@@ -1,1 +1,1253 @@
-{"maj":null,"docs":{}}
+{
+ "maj": "2026-12-12T14:55:55.045Z",
+ "docs": {
+  "actu/fil": {
+   "ts": 1797087028644,
+   "data": {
+    "maj": "samedi 12 décembre, 21 h 47 (heure de Bandung, mise à jour automatique)",
+    "items": [
+     {
+      "id": "conomie-1vuwhgm",
+      "ajout": "2026-12-12T21:35",
+      "heure": "21 h 35",
+      "categorie": "Économie",
+      "titre": "Nouvelle passe d’armes entre la préfectorale et LFI : le préfet des Hauts-de-Seine dépose plainte contre le député Thomas Portes",
+      "resume": "En France, le préfet des Hauts-de-Seine a porté plainte contre le député Thomas Portes. Cette décision fait suite à des propos tenus par l'élu après l'interdiction d'une conférence militante. L'affaire accentue les frictions entre les autorités administratives et le mouvement politique de gauche.",
+      "enjeu": "Ces tensions politiques répétées peuvent compliquer le travail parlementaire et fragiliser la stabilité des décisions publiques en France. Tu pourrais observer un climat plus tendu lors des prochains débats budgétaires et législatifs.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/12/nouvelle-passe-d-armes-entre-la-prefectorale-et-lfi-le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-thomas-portes_6821176_823448.html"
+      }
+     },
+     {
+      "id": "monde-1plkdw2",
+      "ajout": "2026-12-12T21:33",
+      "heure": "21 h 33",
+      "categorie": "Monde",
+      "titre": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie",
+      "resume": "Une violente explosion suivie de multiples détonations s'est produite dans une usine d'explosifs située près de Belgrade. Les autorités dénombrent au moins 11 morts et plus de 1 600 blessés. Les équipes de secours sont mobilisées pour prendre en charge les victimes et sécuriser la zone.",
+      "enjeu": "Une catastrophe industrielle de cette ampleur paralyse la chaîne de production locale et mobilise d'importantes ressources d'urgence en Serbie. Tu pourrais voir un renforcement rapide des audits de sécurité sur les sites à haut risque en Europe.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
+      }
+     },
+     {
+      "id": "monde-1xjn384",
+      "ajout": "2026-12-12T21:10",
+      "heure": "21 h 10",
+      "categorie": "Monde",
+      "titre": "Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire",
+      "resume": "Le Premier ministre belge Bart De Wever a présenté sa démission en raison de désaccords profonds sur le budget national. Les négociations bloquaient sur la répartition entre recettes et réductions de dépenses publiques. Le roi avait déjà refusé son départ quelques semaines auparavant.",
+      "enjeu": "La Belgique traverse une crise budgétaire majeure au cœur de l'Union européenne, ce qui peut inquiéter les marchés sur sa trajectoire de dette. Tu risques de voir le pays entrer dans une période d'incertitude gouvernementale prolongée ou vers de nouvelles élections.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+      }
+     },
+     {
+      "id": "monde-158x0n7",
+      "ajout": "2026-12-12T20:50",
+      "heure": "20 h 50",
+      "categorie": "Monde",
+      "titre": "Turquie : une députée prokurde exige une enquête après une nouvelle découverte d’ossements",
+      "resume": "En Turquie, une parlementaire prokurde réclame l'ouverture d'une enquête après la mise au jour de restes humains. Des militants et des élus soupçonnent qu'il s'agisse de personnes disparues lors d'opérations de sécurité dans les années 1990. Ces découvertes réveillent le souvenir du conflit avec le PKK.",
+      "enjeu": "Ce dossier touche à des contentieux historiques très sensibles qui influencent la cohésion interne et le climat politique de la Turquie. Tu pourrais voir les tensions se raviver entre Ankara et les représentants kurdes au Parlement.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/turquie-une-depute-pro-kurde-exige-une-enquete-apres-une-nouvelle-decouverte-d-ossements_6821170_3210.html"
+      }
+     },
+     {
+      "id": "monde-1rjw2de",
+      "ajout": "2026-12-12T20:37",
+      "heure": "20 h 37",
+      "categorie": "Monde",
+      "titre": "Au Kosovo, la jeunesse mise sur la scène underground pour faire rayonner leur pays",
+      "resume": "Au Kosovo, la moyenne d'âge dépasse à peine 30 ans, ce qui en fait la nation la plus jeune d'Europe. Dans la capitale Pristina, les jeunes s'investissent dans la culture alternative pour affirmer leur singularité. Cette démarche vise à faire connaître le pays depuis son indépendance en 2008.",
+      "enjeu": "Avec sa population très jeune, le Kosovo tente d'attirer l'attention internationale et de bâtir une attractivité culturelle propice au tourisme. À terme, cette créativité peut aider le pays à s'insérer plus activement dans les échanges économiques européens.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261212-au-kosovo-la-jeunesse-mise-sur-la-sc%C3%A8ne-underground-pour-faire-rayonner-leur-pays"
+      }
+     },
+     {
+      "id": "monde-ax32sb",
+      "ajout": "2026-12-12T20:34",
+      "heure": "20 h 34",
+      "categorie": "Monde",
+      "titre": "En Serbie, de puissantes déflagrations dans une usine d’explosifs font au moins 11 morts et 1 600 blessés",
+      "resume": "De fortes déflagrations dans une usine d'explosifs en Serbie ont fait au moins 11 morts et 1 600 blessés. Le ministre de la Défense a précisé qu'une action malveillante ou un sabotage n'était pas exclu. Les enquêteurs poursuivent leurs investigations pour déterminer l'origine exacte du sinistre.",
+      "enjeu": "Si la piste du sabotage est retenue, cela accentuerait les tensions géopolitiques et sécuritaires dans les Balkans, une zone sensible aux portes de l'Europe. Tu pourrais constater un durcissement des règles de sécurité industrielle pour tout le secteur de la défense.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-de-puissantes-deflagrations-dans-une-usine-d-explosifs-font-au-moins-11-morts-et-1-600-blesses_6821137_3211.html"
+      }
+     },
+     {
+      "id": "monde-1ea5svv",
+      "ajout": "2026-12-12T20:29",
+      "heure": "20 h 29",
+      "categorie": "Monde",
+      "titre": "Japon : une foule en larmes afflue au zoo après la mort de Punch, le bébé singe à la peluche",
+      "resume": "Au Japon, de nombreux visiteurs se sont rassemblés au zoo d'Ichikawa pour pleurer la disparition du bébé singe Punch. L'animal était devenu une célébrité après avoir été rejeté par sa mère et s'être consolé avec une peluche. Sa mort a provoqué une profonde tristesse parmi ses admirateurs.",
+      "enjeu": "Cet attachement populaire montre l'impact fort des phénomènes médiatiques et des animaux vedettes sur la fréquentation des parcs et le tourisme intérieur au Japon. Les établissements pourraient renforcer leurs programmes de communication et de parrainage animal.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261212-japon-foule-et-larmes-au-zoo-apr%C3%A8s-la-mort-de-punch-le-b%C3%A9b%C3%A9-singe-%C3%A0-la-peluche"
+      }
+     },
+     {
+      "id": "monde-w9unk0",
+      "ajout": "2026-12-12T20:16",
+      "heure": "20 h 16",
+      "categorie": "Monde",
+      "titre": "Catalogne : Carles Puigdemont au Parlement catalan",
+      "resume": "L'ancien dirigeant indépendantiste Carles Puigdemont est rentré en Espagne après neuf années passées à l'étranger. Son arrivée au Parlement de Catalogne intervient dans un contexte politique tendu, avant un possible changement de gouvernement à Madrid. Ce retour relance un dossier resté très sensible depuis 2017.",
+      "enjeu": "La question catalane influence la stabilité de l'Espagne, un moteur économique clé de la zone euro. Ce retournement politique pourrait compliquer les alliances législatives et créer des remous sur la scène politique espagnole.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-catalogne-carles-puigdemont-au-parlement-catalan"
+      }
+     },
+     {
+      "id": "monde-4k2fy4",
+      "ajout": "2026-12-12T20:14",
+      "heure": "20 h 14",
+      "categorie": "Monde",
+      "titre": "Sabyl Ghoussoub : \"Je ne suis pas libanais, je n'arrive pas à être français\" • FRANCE 24",
+      "resume": "L'écrivain franco-libanais Sabyl Ghoussoub a partagé ses réflexions sur son identité au micro de France 24. Il y détaille son sentiment d'entre-deux, ne se sentant pleinement intégré ni au Liban ni en France. Son récit explore le vécu complexe des personnes partagées entre deux nations.",
+      "enjeu": "Les questions d'identité et de double appartenance concernent des millions de personnes issues de diasporas connectées aux flux économiques internationaux. Ces débats culturels éclairent les liens humains étroits entre l'Europe et le Proche-Orient.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261212-sabyl-ghoussoub-je-ne-suis-pas-libanais-je-n-arrive-pas-%C3%A0-%C3%AAtre-fran%C3%A7ais-%E2%80%A2-france-24"
+      }
+     },
+     {
+      "id": "monde-146tduk",
+      "ajout": "2026-12-12T20:00",
+      "heure": "20 h 00",
+      "categorie": "Monde",
+      "titre": "Au Japon, le déploiement de missiles hypersoniques vivement critiqué par Moscou et Pékin",
+      "resume": "Le Japon a officialisé l'installation de missiles à longue portée sur son île septentrionale d'Hokkaido. Cette initiative, prévue par la feuille de route de sécurité de 2022, a provoqué de vives critiques de la Chine et de la Russie. Tokyo affirme vouloir protéger son territoire face à un environnement sécuritaire dégradé.",
+      "enjeu": "Pour le commerce maritime en Asie, ces déploiements militaires accroissent les frictions entre grandes puissances dans le Pacifique Nord. Tu pourrais voir Pékin et Moscou répliquer en renforçant leurs propres manœuvres dans les eaux régionales.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/au-japon-le-deploiement-de-missiles-hypersoniques-vivement-critique-par-moscou-et-pekin_6821165_3210.html"
+      }
+     },
+     {
+      "id": "conomie-1te4n9a",
+      "ajout": "2026-12-12T20:00",
+      "heure": "20 h 00",
+      "categorie": "Économie",
+      "titre": "En France, la difficile course aux petits réacteurs nucléaires",
+      "resume": "En France, les autorités soutiennent le développement de petits réacteurs nucléaires en complément des installations traditionnelles. Cinq initiatives privées et publiques tentent d'émerger pour alimenter en chaleur les sites industriels. Les porteurs de projets doivent toutefois surmonter des freins financiers et technologiques conséquents.",
+      "enjeu": "Les petits réacteurs nucléaires représentent un marché prometteur pour décarboner les industries lourdes en Europe et ailleurs. Si la France parvient à valider ces concepts, elle pourra exporter son savoir-faire technologique à l'international.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html"
+      }
+     },
+     {
+      "id": "monde-1a3qboz",
+      "ajout": "2026-12-12T19:03",
+      "heure": "19 h 03",
+      "categorie": "Monde",
+      "titre": "Carles Puigdemont de retour en Espagne : pourquoi maintenant ?",
+      "resume": "Carles Puigdemont est revenu sur le sol espagnol après un exil de neuf ans consécutif au référendum de 2017. Cette décision coïncide avec une période politique stratégique en Espagne, marquée par l'attente d'une alternance gouvernementale. Sa présence relance les interrogations sur le traitement judiciaire qui lui sera réservé.",
+      "enjeu": "Le retour de cette figure indépendantiste peut relancer le feuilleton judiciaire et peser sur la gouvernance régionale en Catalogne. Les milieux d'affaires suivront de près le degré d'apaisement institutionnel entre Barcelone et Madrid.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-carles-puigdemont-de-retour-en-espagne-la-page-a-%C3%A9t%C3%A9-tourn%C3%A9e"
+      }
+     },
+     {
+      "id": "monde-3p4k83",
+      "ajout": "2026-12-12T19:03",
+      "heure": "19 h 03",
+      "categorie": "Monde",
+      "titre": "AfricaTech Prize : une nouvelle ère pour l'innovation africaine",
+      "resume": "Le concours Challenge App Afrique célèbre dix années de soutien aux créateurs d'entreprises technologiques sur le continent. Cette initiative pilotée par RFI et France 24 permet de mettre en lumière des applications répondant à des enjeux sociétaux concrets. Elle encourage une nouvelle génération de fondateurs de start-ups.",
+      "enjeu": "L'écosystème numérique africain attire de plus en plus d'investisseurs internationaux et favorise la digitalisation du commerce sur le continent. De tels prix aident les jeunes pousses locales à gagner en visibilité pour lever des fonds à plus grande échelle.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261212-africatech-prize-une-nouvelle-%C3%A8re-pour-l-innovation-africaine"
+      }
+     },
+     {
+      "id": "asie-1jk2x5y",
+      "ajout": "2026-12-12T17:59",
+      "heure": "17 h 59",
+      "categorie": "Asie",
+      "titre": "Corée du Sud: le gouvernement «détruit la vie, l’eau et la nature», à Séoul, les écologistes en colère",
+      "resume": "Plusieurs mouvements de défense de l'environnement ont manifesté dans les rues de Séoul contre la politique du gouvernement. Les écologistes accusent les autorités d'accélérer des projets géants d'aménagement sans consulter la population et au détriment des ressources naturelles. Ils demandent l'arrêt de ces chantiers jugés destructeurs.",
+      "enjeu": "En Corée du Sud, ces mobilisations peuvent ralentir de grands projets d'infrastructures indispensables aux industries locales. Tu pourrais voir le gouvernement contraint d'ouvrir des consultations citoyennes pour éviter de lourds retards de chantier.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261212-cor%C3%A9e-du-sud-le-gouvernement-d%C3%A9truit-la-vie-l-eau-et-la-nature-%C3%A0-s%C3%A9oul-les-%C3%A9cologistes-en-col%C3%A8re"
+      }
+     },
+     {
+      "id": "asie-re4da1",
+      "ajout": "2026-12-12T17:25",
+      "heure": "17 h 25",
+      "categorie": "Asie",
+      "titre": "Taïwan approuve la reprise du nucléaire par un référendum «pas équitable»",
+      "resume": "Taïwan a décidé de relancer sa filière nucléaire après un référendum approuvé par la majorité des électeurs. Le gouvernement a acté un nouveau cadre légal, mettant fin à sa promesse initiale d'abandon total de cette énergie. Certains contestataires dénoncent toutefois un scrutin qu'ils jugent déséquilibré.",
+      "enjeu": "C'est capital pour le commerce mondial : Taïwan abrite les usines de puces électroniques les plus avancées, très gourmandes en énergie continue. La reprise du nucléaire vise à éviter des pannes qui paralyseraient la chaîne mondiale des composants high-tech.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261212-ta%C3%AFwan-approuve-la-reprise-du-nucl%C3%A9aire-par-un-r%C3%A9f%C3%A9rendum-pas-%C3%A9quitable"
+      }
+     },
+     {
+      "id": "asie-1ouuy0h",
+      "ajout": "2026-12-12T16:17",
+      "heure": "16 h 17",
+      "categorie": "Asie",
+      "titre": "La presse thaïlandaise, sous influence chinoise?",
+      "resume": "Une étude de Reporters sans frontières met en lumière les pressions exercées par Pékin sur les journalistes thaïlandais. Des professionnels locaux de l'information évoquent un mélange de pressions directes et de gratifications matérielles visant à orienter les récits médiatiques. L'ONG s'alarme d'un recul de l'indépendance de la presse dans le pays.",
+      "enjeu": "Pour le commerce en Asie du Sud-Est, la dépendance éditoriale envers Pékin influence la manière dont les accords économiques chinois sont présentés au public thaïlandais. Tu pourrais constater une opacité accrue sur les conditions des grands contrats d'infrastructure bilatéraux.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261212-la-presse-tha%C3%AFlandaise-sous-influence-chinoise"
+      }
+     },
+     {
+      "id": "conomie-94o3y4",
+      "ajout": "2026-12-12T16:00",
+      "heure": "16 h 00",
+      "categorie": "Économie",
+      "titre": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent…",
+      "resume": "Dans une chronique, l'économiste Jean Pisani-Ferry relève que la neutralité carbone d'ici 2027 est partagée par les candidats à la présidentielle en France. Cependant, seul Raphaël Glucksmann a formulé une estimation précise du coût budgétaire, chiffré à 200 milliards d'euros sur cinq ans. Les débats portent désormais sur la source de ces financements.",
+      "enjeu": "Les montants massifs requis pour la transition écologique pèseront directement sur les budgets publics et la dette européenne. Si les États empruntent davantage pour financer le climat, cela influencera les taux d'intérêt et l'environnement économique futur.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html"
+      }
+     },
+     {
+      "id": "science-7ayuy3",
+      "ajout": "2026-12-12T16:00",
+      "heure": "16 h 00",
+      "categorie": "Science",
+      "titre": "Sophie Adenot raconte au « Monde » ce qui lui a donné envie de devenir astronaute",
+      "resume": "Deux mois après être revenue sur Terre, Sophie Adenot s'est confiée sur sa trajectoire et sa vocation d'astronaute. Dans cet échange, la spationaute française détaille les rencontres qui ont forgé son parcours scientifique. Elle souhaite également encourager les nouvelles générations à s'orienter vers les carrières spatiales.",
+      "enjeu": "Ces parcours scientifiques d'excellence inspirent de futurs ingénieurs dont l'aéronautique et les entreprises de pointe ont besoin pour innover. Le secteur spatial européen tente ainsi de sécuriser ses talents face à la vive concurrence américaine et asiatique.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/videos/video/2026/12/12/sophie-adenot-raconte-au-monde-ce-qui-lui-a-donne-envie-de-devenir-astronaute_6821144_1669088.html"
+      }
+     },
+     {
+      "id": "science-7jb55g",
+      "ajout": "2026-12-12T16:00",
+      "heure": "16 h 00",
+      "categorie": "Science",
+      "titre": "Seize à la suite, l’énigme maths du « Monde » nᵒ 123",
+      "resume": "Le mathématicien Mickaël Launay propose une nouvelle énigme hebdomadaire dédiée aux nombres premiers dans les colonnes du Monde. L'exercice invite les lecteurs à manipuler des concepts logiques servant d'introduction aux grands problèmes mathématiques. Cette rubrique s'adresse aux passionnés de jeux de calcul.",
+      "enjeu": "La recherche sur les nombres premiers forme la base de la cryptographie, essentielle pour sécuriser les transactions bancaires et le commerce électronique international. Des avancées dans ces théories influencent directement la résilience des réseaux informatiques mondiaux.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/12/seize-a-la-suite-l-enigme-maths-du-monde-n-123_6821143_1650684.html"
+      }
+     },
+     {
+      "id": "science-wbitak",
+      "ajout": "2026-12-12T15:00",
+      "heure": "15 h 00",
+      "categorie": "Science",
+      "titre": "« La santé des femmes est un sujet transversal, qui mérite une stratégie interministérielle, pilotée au plus haut niveau de l’Etat »",
+      "resume": "Des scientifiques et des acteurs du milieu médical ont publié une tribune plaidant pour une politique nationale dédiée à la santé des femmes. Ils appellent l'État à intégrer les différences de sexe et de genre au sein des protocoles de soins et de recherche. Les signataires demandent un plan interministériel pour piloter ces changements.",
+      "enjeu": "Mieux intégrer les spécificités féminines dans la recherche médicale permet de développer des traitements plus efficaces et de réduire l'absentéisme au travail. Tu pourrais voir les laboratoires pharmaceutiques adapter leurs budgets de R&D pour cibler ces besoins précis.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/12/la-sante-des-femmes-est-un-sujet-transversal-qui-merite-une-strategie-interministerielle-pilotee-au-plus-haut-niveau-de-l-etat_6821139_3232.html"
+      }
+     },
+     {
+      "id": "conomie-1lomql2",
+      "ajout": "2026-12-12T13:51",
+      "heure": "13 h 51",
+      "categorie": "Économie",
+      "titre": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
+      "resume": "Le dirigeant canadien Mark Carney et le Premier ministre indien Narendra Modi se réunissent pour acter la réconciliation de leurs deux pays. Les deux chefs d'État prévoient de conclure un accord commercial majeur après des mois d'échanges. Cette avancée met fin à une sévère querelle diplomatique déclenchée en 2023.",
+      "enjeu": "Cet accord de libre-échange relancera les exportations et les flux d'investissements entre l'Inde et le Canada, deux économies interconnectées du G20. Tu pourrais voir les flux de marchandises agricoles, énergétiques et technologiques s'accélérer entre ces deux pays.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
+      }
+     },
+     {
+      "id": "conomie-1bwhy03",
+      "ajout": "2026-12-12T13:00",
+      "heure": "13 h 00",
+      "categorie": "Économie",
+      "titre": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+      "resume": "Le réseau électrique au Royaume-Uni se révèle trop ancien et saturé pour répondre à l'essor des centres de données. Les volumes d'électricité réclamés dépassent largement les capacités disponibles du gestionnaire de réseau. Face à cette situation de blocage, plusieurs entreprises du secteur ont abandonné leurs projets.",
+      "enjeu": "Sans réseau électrique moderne, un pays ne peut pas accueillir les infrastructures informatiques indispensables à l'intelligence artificielle et au commerce digital. Le Royaume-Uni risque de voir ces investissements technologiques se détourner vers d'autres pôles européens ou asiatiques.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html"
+      }
+     },
+     {
+      "id": "asie-1od3qrh",
+      "ajout": "2026-12-12T06:28",
+      "heure": "6 h 28",
+      "categorie": "Asie",
+      "titre": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
+      "resume": "Taïwan a demandé des comptes au fabricant américain Nvidia après la découverte de puces avancées dans un centre de données à Shanghai. Ces composants avaient été assemblés sur le sol taïwanais par l'entreprise Gigabyte Technology. Le ministère local de l'Économie enquête pour comprendre comment ces puces ont contourné les restrictions d'exportation.",
+      "enjeu": "Ce cas met en lumière les failles des contrôles à l'exportation de semi-conducteurs vers la Chine, au centre de la rivalité technologique mondiale. Pour les sous-traitants asiatiques de matériel informatique, cela annonce des règles de conformité beaucoup plus strictes et surveillées par Washington.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain"
+      }
+     }
+    ],
+    "en": {},
+    "gloss": {},
+    "expr": {}
+   }
+  },
+  "foot/derniere": {
+   "ts": 1797086859130,
+   "data": {
+    "maj": "samedi 12 décembre, 21 h 47 (heure de Bandung, mise à jour automatique)",
+    "items": [
+     {
+      "id": "europe-pr5472",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Deux rêves de grandeur, deux façons différentes de le construire",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Le-psg-a-frappe-vite-et-fort-le-paris-fc-mise-sur-le-temps-long-aux-origines-des-reves-de-grandeur-des-clubs-parisiens/1750057#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-jwntjr",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Hugo Lloris fraîchement retraité : que sont devenus les champions du monde 2018 ?",
+      "resume": "Hugo Lloris, le gardien et capitaine des Bleus en 2018, est devenu le 7e champion du monde à mettre un terme à sa carrière sportive. Certains des héros de Russie évoluent encore au très haut niveau, quand d'autres ont emprunté des trajectoires différentes. Point d'étape.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Hugo-lloris-fraichement-retraite-que-sont-devenus-les-champions-du-monde-2018/1750383#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-2r374f",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Le match de Ligue Europa de jeudi ne sera pas une excuse », estime l'entraîneur de l'OL Carlos Vicens, avant de recevoir l'OM en Ligue 1",
+      "resume": "Carlos Vicens, coach de l'OL, alignera sa meilleure équipe contre l'OM ce dimanche (20 h 45), trois jours seulement après avoir affronté l'Union-Saint-Gilloise en Ligue Europa.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-le-match-de-ligue-europa-de-jeudi-ne-sera-pas-une-excuse-estime-l-entraineur-de-l-ol-carlos-vicens-avant-de-recevoir-l-om-en-ligue-1/1750377#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1ccend2",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [
+       "OM",
+       "Lyon"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Le capitaine lyonnais Corentin Tolisso, avant le match face à l'OM : « Il faudra mettre le curseur très haut »",
+      "resume": "Corentin Tolisso, capitaine de Lyon, estime que la réception de l'OM, ce dimanche (20h45), doit inciter ses partenaires à faire preuve d'engagement et d'intensité.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Le-capitaine-lyonnais-corentin-tolisso-avant-le-match-face-a-l-om-il-faudra-mettre-le-curseur-tres-haut/1750376#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1nqxnch",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Qui sont vraiment les hommes de Genesio ?",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Farbos-brechet-dehon-qui-sont-vraiment-les-hommes-de-confiance-de-bruno-genesio-a-l-om/1750239#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1bin8rf",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Sidi Bane (Laval) a écopé de deux cartons jaunes contre Dunkerque en Ligue 2... sans être expulsé !",
+      "resume": "Ahmed Taleb, l'arbitre de Laval-Dunkerque (2-4), vendredi en Ligue 2, a infligé deux avertissements au défenseur lavallois Ahmed Taleb... mais ne l'a pas expulsé, ce qui a permis au joueur de terminer le match ! La commission de discipline de la Ligue devra donc trancher mercredi prochain quant à…",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Sidi-bane-laval-a-ecope-de-deux-cartons-jaunes-contre-dunkerque-en-ligue-2-sans-etre-expulse/1750371#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-1ucj5mn",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "L'OL passera devant la DNCG jeudi 17 décembre",
+      "resume": "L'audition de mi-saison de l'OL devant l'instance de contrôle des finances des clubs se déroulera jeudi prochain dans la matinée à Paris. La DNCG ne devrait pas prendre de sanction supplémentaire grâce à la garantie bancaire de Michele Kang, présidente et actionnaire majoritaire de l'OL.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/L-ol-passera-devant-la-dncg-jeudi-17-decembre/1750367#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-19yi3g2",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Dönnum replacé dans l'axe, la trouvaille fructueuse d'Askou",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/-apres-sa-sortie-on-a-perdu-le-controle-le-toulousain-aron-donnum-replace-dans-l-axe-a-auxerre-une-trouvaille-fructueuse-et-une-option-a-garder-en-tete-pour-2027/1750360#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "blessure-8mmzjk",
+      "date": "2026-12-12",
+      "cat": "Blessure",
+      "clubs": [
+       "Inter",
+       "Milan"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Inter Milan : Yann Bisseck légèrement blessé dans un accident de voiture",
+      "resume": "Souffrant de contusions après un accident de voiture dont il a été victime dans la nuit de vendredi à samedi après avoir perdu le contrôle d'une puissante berline, le défenseur allemand de l'Inter Milan Yann Bisseck est incertain pour le match de la 15e journée de Serie A contre Torino, dimanche.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Inter-milan-yann-bisseck-legerement-blesse-dans-un-accident-de-voiture/1750358#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1pgh8yc",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Que disent les statistiques de l'ascension spectaculaire de l'OM ?",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Progression-en-attaque-defense-toujours-friable-que-disent-les-statistiques-de-l-ascension-spectaculaire-de-l-om-en-ligue-1/1750233#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-1p50qh2",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Bayern Munich : Michael Olise « probablement » absent à Hoffenheim, selon son entraîneur Vincent Kompany",
+      "resume": "Handicapé par une contusion au pied gauche depuis le 20 novembre, l'attaquant du Bayern Munich Michael Olise est très incertain pour le déplacement à Hoffenheim, programmé ce dimanche, dans le cadre de la 13e journée du Championnat d'Allemagne.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Bayern-munich-michael-olise-probablement-absent-a-hoffenheim-selon-son-entraineur-vincent-kompany/1750356#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-yrnykk",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Paulo Dybala : « Ronaldinho et Riquelme, mes idoles de toujours »",
+      "resume": "Joueur élégant dont on attend le grand frisson, l'attaquant argentin de la Roma Paulo Dybala, inspiré par de glorieux anciens, nous parle d'esthétisme, de toucher de balle, d'instinct et d'émotion.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/France-Football/Article/Grand-recit-paulo-dybala-ronaldinho-et-riquelme-mes-idoles-de-toujours/1748157#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1ggtkhm",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [
+       "Inter"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Serie A: Bisseck sanctionné par l'Inter après son accident de la route au milieu de la nuit",
+      "resume": "Quelques heures après son accident de voiture, Yann Bisseck a été écarté par l'Inter pour le match de dimanche en Serie A contre le Torino.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/serie-a/serie-a-bisseck-sanctionne-et-ecarte-par-l-inter-apres-son-accident-de-la-route_AV-202612120257.html"
+      }
+     },
+     {
+      "id": "ligue 1-1faiv4n",
+      "date": "2026-12-12",
+      "cat": "Ligue 1",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "DIRECT. PSG-Paris FC: suivez le match de Ligue 1 entre les deux clubs voisins en live",
+      "resume": "Les deux clubs parisiens s'affrontent ce samedi au Parc des Princes pour le compte de la 14e journée de Ligue 1 (17h15). Un derby de la capitale attendu comme un choc au sommet entre le 1er et le 3e du championnat.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-psg-paris-fc-suivez-le-match-de-ligue-1-entre-les-deux-clubs-voisins-en-live_LS-202612120175.html"
+      }
+     },
+     {
+      "id": "coach-kmf5bw",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "Lyon"
+      ],
+      "fiab": "Très fiable",
+      "titre": "\"Une relation très privilégiée que je n’avais pas à Lyon\": Genesio raconte son lien très fort avec les supporters de l’OM",
+      "resume": "A la veille de retrouver l’Olympique Lyonnais, le club de sa ville, l’entraîneur de l’OM Bruno Genesio a tenté d’expliquer les raisons de sa relation très forte avec les supporters marseillais.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/une-relation-tres-privilegiee-que-je-n-avais-pas-a-lyon-genesio-raconte-son-lien-tres-fort-avec-les-supporters-de-l-om_AV-202612120253.html"
+      }
+     },
+     {
+      "id": "ldc-1gkec3u",
+      "date": "2026-12-12",
+      "cat": "LDC",
+      "clubs": [
+       "Chelsea"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Chelsea",
+      "resume": "Chelsea est un club de football anglais évoluant en Premier League, situé à Londres et fondé en 1905. Ses joueurs sont surnommés les Blues en raison de la couleur de leur maillot et jouent à Stamford Bridge. Todd Boehly a racheté le club à Roman Abramovitch. Chelsea a gagné, entre autres, six fois…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/chelsea_DN-202304160370.html"
+      }
+     },
+     {
+      "id": "ldc-uv94x4",
+      "date": "2026-12-12",
+      "cat": "LDC",
+      "clubs": [
+       "Manchester City",
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Manchester City",
+      "resume": "Manchester City est un club de football anglais évoluant en Premier League, fondé en 1894 et qui se situe dans la ville de Manchester, au nord de l'Angleterre. Les joueurs de l'équipe sont surnommés les Cityzens ou les Skyblues, en référence à la couleur de leur maillot (bleu ciel). Voisin et rival…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city_DN-202304160353.html"
+      }
+     },
+     {
+      "id": "ldc-ldsxyj",
+      "date": "2026-12-12",
+      "cat": "LDC",
+      "clubs": [
+       "Barça",
+       "Liverpool",
+       "Arsenal"
+      ],
+      "fiab": "Très fiable",
+      "titre": "DIRECT. Manchester City-Chelsea: suivez le match de Premier League en live",
+      "resume": "C'est le choc de la 15e journée de Premier League: Manchester City accueille Chelsea ce samedi (18h30). Battus par le Barça en milieu de semaine en Ligue des champions, les Citizens, actuels 2e du championnat, ne voudront pas perdre de précieux points sur le leader Arsenal. Face à eux, les Blues…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/direct-manchester-city-chelsea-suivez-le-match-de-premier-league-en-live_LS-202612120251.html"
+      }
+     },
+     {
+      "id": "europe-1gvnuhq",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [
+       "OM",
+       "Lyon",
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "OL-OM : “Avec les supporters, j’ai une relation privilégiée que je n’avais pas à Lyon”, avoue Genesio",
+      "resume": "Bruno Genesio souligne le lien fort qui l’unit au public marseillais, dont il salue le soutien extraordinaire. Une relation privilégiée qu’il avait connue à Rennes, mais pas dans sa ville natale, Lyon : “Nul n’est prophète en son pays.”.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-ol-om-avec-les-supporters-j-ai-une-relation-privilegiee-que-je-n-avais-pas-a-lyon-avoue-genesio_VN-202612120244.html"
+      }
+     },
+     {
+      "id": "ligue 1-egj7ye",
+      "date": "2026-12-12",
+      "cat": "Ligue 1",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "OM: Genesio donne des nouvelles d'Hojbjerg, incertain pour le choc contre l'OL",
+      "resume": "Lyonnais et Marseillais ont rendez-vous dimanche soir au Groupama Stadium (20h45) pour le choc de la 14e journée de Ligue 1. Bruno Genesio était en conférence de presse ce samedi.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/direct-om-suivez-la-conference-de-presse-de-bruno-genesio-avant-le-match-contre-l-ol_LN-202612120200.html"
+      }
+     },
+     {
+      "id": "coach-z1uf3y",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "OL-OM : \"J'ai envie de le battre à un milliard de %\", Tolisso ne fera pas de cadeau à Genesio",
+      "resume": "Malgré sa relation privilégiée avec le coach de l'OM Bruno Genesio, le capitaine de l'OL Corentin Tolisso n'a pas caché son immense envie de le battre, lors de l'Olympico dimanche soir.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-ol-om-j-ai-envie-de-le-battre-a-un-milliard-de-tolisso-ne-fera-pas-de-cadeau-a-genesio_VN-202612120242.html"
+      }
+     },
+     {
+      "id": "coach-15d3gmo",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "OL-OM: \"J’ai envie de le battre à un milliard de %\", le gentil chambrage de Tolisso envers Genesio avant l'Olympico",
+      "resume": "À quelques heures de retrouver Bruno Genesio lors du choc de Ligue 1 entre l'OL et l'OM ce dimanche (20h45), Corentin Tolisso a loué les qualités de son ancien coach. Ce qui n'empêche pas le milieu de terrain lyonnais d'avoir toujours autant envie de battre le rival marseillais.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-lyon/ol-om-j-ai-envie-de-le-battre-a-un-milliard-de-le-gentil-chambrage-de-tolisso-envers-genesio-avant-l-olympico_AN-202612120238.html"
+      }
+     },
+     {
+      "id": "ligue 1-u82jje",
+      "date": "2026-12-12",
+      "cat": "Ligue 1",
+      "clubs": [
+       "OL"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Ligue 1 : bonne nouvelle pour l’OL face à la DNCG",
+      "resume": "L’OL travaille doucement sur son retour à la norme sur le plan financier. Toujours encadré par la DNCG au niveau de sa masse salariale, le club rhodanien reste toutefois sous surveillance après (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a1007666955102122971-ligue-1-bonne-nouvelle-pour-lol-face-a-la-dncg"
+      }
+     },
+     {
+      "id": "europe-z2hcwm",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Rumeur",
+      "titre": "OL : Corentin Tolisso et Carlos Vicens veulent en découdre avec l’OM !",
+      "resume": "Incapable de remporter leurs trois derniers matches à domicile, l’OL veut renouer avec le succès à la maison ce dimanche face à l’OM (20h45). Présents en conférence de presse ce samedi, Carlos Vicens (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3456082153208187907-ol-corentin-tolisso-et-carlos-vicens-veulent-en-decoudre-avec-lom"
+      }
+     },
+     {
+      "id": "coach-doh0ux",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Tolisso sur Genesio à l’OM : \"ça va me faire bizarre\"",
+      "resume": "L’Olympico de ce dimanche aura une saveur particulière pour Corentin Tolisso. Le milieu de terrain lyonnais retrouvera Bruno Genesio, son ancien entraîneur à l’OL, désormais installé sur le banc de (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5909058184663765359-tolisso-sur-genesio-a-lom-ca-va-me-faire-bizarre"
+      }
+     },
+     {
+      "id": "ldc-1frsr5z",
+      "date": "2026-12-12",
+      "cat": "LDC",
+      "clubs": [
+       "Real Madrid",
+       "Arsenal"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : trois absents pour la réception d’Osasuna",
+      "resume": "Trois jours après sa victoire contre Arsenal (4-2) en Ligue des Champions, le Real Madrid retrouve la Liga à l’occasion de la réception d’Osasuna (dimanche, 21h). José Mourinho vient de communiquer (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2145968469341442730-real-madrid-trois-absents-pour-la-reception-dosasuna"
+      }
+     },
+     {
+      "id": "coach-1docor5",
+      "date": "2026-12-12",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "Lyon"
+      ],
+      "fiab": "Rumeur",
+      "titre": "OM : Bruno Genesio se livre cash sur sa relation difficile avec Lyon",
+      "resume": "De retour sur ses terres natales ce dimanche pour l’Olympico qu’il va vivre pour la première fois depuis le banc de l’OM, Bruno Genesio s’est longuement exprimé ce samedi en conférence de presse sur (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a154204770347343120-om-bruno-genesio-se-livre-cash-sur-sa-relation-difficile-avec-lyon"
+      }
+     },
+     {
+      "id": "europe-17styr",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [
+       "OM",
+       "Nice"
+      ],
+      "fiab": "Rumeur",
+      "titre": "OM : nerf sciatique touché pour Pierre-Emile Højbjerg",
+      "resume": "Buteur dans le temps additionnel contre Nice le week-end dernier (1-0), Pierre-Emile Højbjerg a connu une semaine plus compliquée derrière. Le milieu de terrain a dû renoncer à la réception du Celta (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3646713831005905206-om-nerf-sciatique-touche-pour-pierre-emile-hojbjerg"
+      }
+     },
+     {
+      "id": "europe-zx46nf",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [
+       "Inter",
+       "Milan"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Inter Milan : Yann Bisseck fait un gros accident avec sa Lamborghini",
+      "resume": "Yann Bisseck a frôlé le pire. Le défenseur de l’Inter Milan a été victime d’un accident de la route dans la nuit de vendredi à samedi, à Milan. Selon l’agence de presse italienne Ansa, l’international (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2409180115544517803-inter-milan-yann-bisseck-fait-un-gros-accident-avec-sa-lamborghini"
+      }
+     },
+     {
+      "id": "europe-1595c3r",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Ligue 3 : le Stade Malherbe Caen de Kylian Mbappé s’enfonce à nouveau dans la crise",
+      "resume": "Eliminé de la Coupe de France par un club de Régional 1, le Stade Malherbe de Caen navigue sur une série de quatre défaites de suite, dont deux gifles contre Cannes et Orléans. Les deux premières (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6883310475663569049-ligue-3-le-stade-malherbe-caen-de-kylian-mbappe-senfonce-a-nouveau-dans-la-crise"
+      }
+     },
+     {
+      "id": "ligue 1-18olr2a",
+      "date": "2026-12-12",
+      "cat": "Ligue 1",
+      "clubs": [
+       "OL"
+      ],
+      "fiab": "Rumeur",
+      "titre": "OL : Matthieu Louis-Jean assume le licenciement de Bojan Zekovic",
+      "resume": "Alors que l’OL est actuellement 4e de Ligue 1, le directeur sportif de l’OL Matthieu Louis-Jean est également revenu sur le renvoi de Bojan Zekovic, jeune espoir issu de l’académie, dans un entretien (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3598205833605740451-ol-matthieu-louis-jean-assume-le-licenciement-de-bojan-zekovic"
+      }
+     },
+     {
+      "id": "europe-138cc2x",
+      "date": "2026-12-12",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Laval : l’arbitre oublie d’expulser un joueur après son deuxième carton jaune",
+      "resume": "Le Stade Lavallois a vécu une situation pour le moins improbable face à Dunkerque (2-4), vendredi, lors de la 15e journée de Ligue 2. Averti une première fois à la 62e minute, Sidi Bane a reçu un (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3302942706838072655-laval-larbitre-oublie-dexpulser-un-joueur-apres-son-deuxieme-carton-jaune"
+      }
+     }
+    ],
+    "comptes": []
+   }
+  },
+  "perf/derniere": {
+   "ts": 1797086913813,
+   "data": {
+    "maj": "samedi 12 décembre, 21 h 47 (heure de Bandung, mise à jour automatique)",
+    "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
+    "lignes": [
+     {
+      "cle": "sp500",
+      "nom": "S&P 500",
+      "quoi": "Les 500 plus grandes entreprises américaines. Ton ETF S&P 500 le copie.",
+      "moteurs": "Résultats des grandes entreprises américaines, taux de la Fed, taux de change euro/dollar.",
+      "p1m": -7.26,
+      "p1a": null,
+      "note": "Indice de clôture du 11 décembre : 7 066,17 $ (Yahoo Finance).",
+      "recent": "L'indice américain s'est adjugé +0,28 % sur la dernière séance à 7 066,17 $. Il affiche toutefois un recul de −7,26 % sur l'ensemble du mois écoulé.",
+      "scenarios": {
+       "haussier": "Si la dynamique des grandes valeurs technologiques se poursuit, alors l'indice pourra tenter d'effacer ses pertes mensuelles.",
+       "baissier": "Si les incertitudes économiques mondiales freinent les flux d'achats, alors un retour vers des niveaux inférieurs reste possible.",
+       "surveiller": "La tenue des valeurs de croissance et le moral des investisseurs américains."
+      }
+     },
+     {
+      "cle": "stoxx",
+      "nom": "Stoxx Europe 600",
+      "quoi": "600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.",
+      "moteurs": "Économie européenne, taux de la BCE, banques et industrie.",
+      "p1m": -2.92,
+      "p1a": 10.72,
+      "note": "Indice de clôture du 11 décembre : 643,67 € (Yahoo Finance).",
+      "recent": "Le Stoxx Europe 600 a terminé la séance en repli de −0,64 % à 643,67 €. Sur un mois, il cède −2,92 %, mais conserve un gain de 10,72 % sur un an.",
+      "scenarios": {
+       "haussier": "Si les inquiétudes budgétaires dans la région s'apaisent, alors l'indice pourra retrouver sa trajectoire haussière annuelle.",
+       "baissier": "Si l'instabilité politique en Belgique et en Europe pèse sur la confiance, alors la baisse mensuelle pourrait se prolonger.",
+       "surveiller": "L'évolution des crises budgétaires et gouvernementales au sein de l'Union européenne."
+      }
+     },
+     {
+      "cle": "emerging",
+      "nom": "Marchés émergents",
+      "quoi": "Les grandes entreprises des pays émergents (Chine, Inde, Taïwan, Corée, Brésil…).",
+      "moteurs": "Le dollar, l'économie chinoise, les fabricants de puces asiatiques, les matières premières.",
+      "p1m": -7.64,
+      "p1a": null,
+      "note": "Cours de clôture du 11 décembre : 57,30 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
+      "recent": "L'indice de référence des marchés émergents a progressé de +0,53 % à 57,30 $ lors de la dernière séance. Sa performance sur un mois reste cependant négative à −7,64 %.",
+      "scenarios": {
+       "haussier": "Si la signature d'accords commerciaux comme celui entre l'Inde et le Canada stimule les échanges, alors les actifs émergents pourront rebondir.",
+       "baissier": "Si la faiblesse marquée des places asiatiques comme Séoul ou Jakarta persiste, alors la pression vendeuse continuera.",
+       "surveiller": "L'orientation des flux de capitaux internationaux vers les économies asiatiques."
+      }
+     },
+     {
+      "cle": "nvidia",
+      "nom": "NVIDIA",
+      "quoi": "Le fabricant des puces qui font tourner presque toute l'intelligence artificielle.",
+      "moteurs": "Dépenses des géants du cloud, restrictions d'export vers la Chine, confiance dans le boom de l'IA.",
+      "p1m": -26.59,
+      "p1a": null,
+      "note": "Cours de clôture du 11 décembre : 127,53 $ (Yahoo Finance).",
+      "recent": "Le titre a repris +1,56 % à 127,53 $ lors de la séance récente, après une forte correction mensuelle de −26,59 %. Taïwan réclame désormais des comptes à l'entreprise sur des puces acheminées dans un centre de données à Shanghai.",
+      "scenarios": {
+       "haussier": "Si les explications fournies aux autorités rassurent sur le respect des règles commerciales, alors le titre pourra consolider son rebond.",
+       "baissier": "Si les tensions réglementaires entre Washington, Taïwan et Pékin provoquent de nouvelles restrictions, alors l'action risque de replonger.",
+       "surveiller": "Les conclusions de l'enquête du ministère taïwanais de l'Économie."
+      }
+     },
+     {
+      "cle": "amazon",
+      "nom": "Amazon.com",
+      "quoi": "Le géant du commerce en ligne ; l'essentiel de ses bénéfices vient d'AWS, son cloud.",
+      "moteurs": "Croissance d'AWS, dépenses en centres de données, consommation.",
+      "p1m": -5.18,
+      "p1a": null,
+      "note": "Cours de clôture du 11 décembre : 252,39 $ (Yahoo Finance).",
+      "recent": "Le titre a gagné +1,00 % à 252,39 $ au cours de la dernière journée de cotation. Sur l'ensemble du mois, l'action enregistre une baisse de −5,18 %.",
+      "scenarios": {
+       "haussier": "Si l'intérêt pour les services cloud et la tech américaine se confirme, alors le cours pourra rattraper son retard mensuel.",
+       "baissier": "Si les contraintes électriques pesant sur les centres de données limitent les projets d'expansion, alors la valorisation pourrait en pâtir.",
+       "surveiller": "Les annonces d'infrastructures et de partenariats dans l'alimentation énergétique."
+      }
+     },
+     {
+      "cle": "mastercard",
+      "nom": "MasterCard",
+      "quoi": "Un réseau de paiement qui touche une petite commission sur chaque transaction.",
+      "moteurs": "Dépenses des consommateurs, voyages internationaux, réglementation des frais de carte.",
+      "p1m": 0.09,
+      "p1a": null,
+      "note": "Cours de clôture du 11 décembre : 661,33 $ (Yahoo Finance).",
+      "recent": "Le titre a très peu bougé, terminant la séance à 661,33 $ avec un repli de −0,30 %. Sur un mois, la valeur demeure quasiment stable à +0,09 %.",
+      "scenarios": {
+       "haussier": "Si la reprise des accords commerciaux internationaux soutient les volumes de transactions, alors le titre pourra reprendre de l'élan.",
+       "baissier": "Si la consommation globale ralentit dans le sillage des turbulences économiques, alors l'action pourrait faiblir.",
+       "surveiller": "L'évolution générale des volumes de paiements et du commerce transfrontalier."
+      }
+     },
+     {
+      "cle": "airliquide",
+      "nom": "Air Liquide",
+      "quoi": "Le leader mondial des gaz industriels et médicaux.",
+      "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
+      "p1m": -3.81,
+      "p1a": 28.31,
+      "note": "Cours de clôture du 11 décembre : 184,84 € (Yahoo Finance).",
+      "recent": "L'action s'est contractée de −0,95 % à 184,84 € lors de la dernière séance, et perd −3,81 % sur un mois. Elle conserve néanmoins une progression solide de 28,31 % sur un an.",
+      "scenarios": {
+       "haussier": "Si les projets industriels liés à la transition énergétique et aux technologies se concrétisent en Europe, alors le titre pourra repartir vers le haut.",
+       "baissier": "Si la morosité boursière européenne et les incertitudes économiques s'installent, alors les prises de profits pourraient continuer.",
+       "surveiller": "La dynamique industrielle et la demande de gaz pour la production technologique."
+      }
+     },
+     {
+      "cle": "meta",
+      "nom": "Meta Platforms (A)",
+      "quoi": "La maison mère de Facebook, Instagram et WhatsApp ; presque tout vient de la publicité.",
+      "moteurs": "Recettes publicitaires, dépenses en IA, réglementation.",
+      "p1m": 9.32,
+      "p1a": null,
+      "note": "Cours de clôture du 11 décembre : 687,34 $ (Yahoo Finance).",
+      "recent": "L'action s'est distinguée par une nette hausse de +5,85 % à 687,34 $ sur la séance. Sa progression atteint désormais +9,32 % sur le mois écoulé.",
+      "scenarios": {
+       "haussier": "Si l'engouement pour les grandes plateformes numériques se poursuit à Wall Street, alors le cours pourra maintenir son élan positif.",
+       "baissier": "Si le marché décide de prendre ses bénéfices après ce fort rallye récent, alors une phase de consolidation pourrait survenir.",
+       "surveiller": "Le sentiment des investisseurs sur le secteur de la publicité numérique et de l'IA."
+      }
+     },
+     {
+      "cle": "alphabet",
+      "nom": "Alphabet (A)",
+      "quoi": "La maison mère de Google, YouTube, Google Cloud et Waymo.",
+      "moteurs": "Publicité sur Google face aux assistants IA, Google Cloud, dépenses en puces.",
+      "p1m": -8.38,
+      "p1a": null,
+      "note": "Cours de clôture du 11 décembre : 268,85 $ (Yahoo Finance).",
+      "recent": "L'action a cédé −1,15 % pour s'établir à 268,85 $ lors de la dernière clôture. Sa performance sur un mois ressort en baisse de −8,38 %.",
+      "scenarios": {
+       "haussier": "Si le rebond global du secteur technologique américain s'élargit, alors le titre pourra combler son retard du mois.",
+       "baissier": "Si les obstacles d'alimentation électrique pour les centres de données freinent ses investissements, alors le repli pourrait se prolonger.",
+       "surveiller": "Les solutions apportées pour sécuriser l'approvisionnement en énergie des infrastructures cloud."
+      }
+     },
+     {
+      "cle": "asml",
+      "nom": "ASML",
+      "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
+      "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
+      "p1m": -13.46,
+      "p1a": 29.11,
+      "note": "Cours de clôture du 11 décembre : 1 214,80 € (Yahoo Finance).",
+      "recent": "Le fabricant d'équipements pour puces a rebondi de +2,51 % à 1 214,80 € lors de la dernière séance. Malgré ce sursaut, le titre perd −13,46 % sur un mois, tout en restant en hausse de 29,11 % sur un an.",
+      "scenarios": {
+       "haussier": "Si la demande d'équipements de pointe reste soutenue à Taïwan et en Asie, alors le rebond récent pourra se consolider.",
+       "baissier": "Si le renforcement des contrôles géopolitiques sur les semi-conducteurs perturbe les livraisons, alors l'action pourrait subir de nouveaux à-coups.",
+       "surveiller": "Les décisions politiques internationales relatives au commerce des machines de lithographie."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "titre": "Yahoo Finance — S&P 500",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC"
+     },
+     {
+      "titre": "Yahoo Finance — Stoxx Europe 600",
+      "url": "https://finance.yahoo.com/quote/%5ESTOXX"
+     },
+     {
+      "titre": "Yahoo Finance — Marchés émergents",
+      "url": "https://finance.yahoo.com/quote/EEM"
+     },
+     {
+      "titre": "Yahoo Finance — NVIDIA",
+      "url": "https://finance.yahoo.com/quote/NVDA"
+     },
+     {
+      "titre": "Yahoo Finance — Amazon.com",
+      "url": "https://finance.yahoo.com/quote/AMZN"
+     },
+     {
+      "titre": "Yahoo Finance — MasterCard",
+      "url": "https://finance.yahoo.com/quote/MA"
+     },
+     {
+      "titre": "Yahoo Finance — Air Liquide",
+      "url": "https://finance.yahoo.com/quote/AI.PA"
+     },
+     {
+      "titre": "Yahoo Finance — Meta Platforms (A)",
+      "url": "https://finance.yahoo.com/quote/META"
+     },
+     {
+      "titre": "Yahoo Finance — Alphabet (A)",
+      "url": "https://finance.yahoo.com/quote/GOOGL"
+     },
+     {
+      "titre": "Yahoo Finance — ASML",
+      "url": "https://finance.yahoo.com/quote/ASML.AS"
+     }
+    ]
+   }
+  },
+  "marches/indices": {
+   "ts": 1797086859130,
+   "data": {
+    "maj": "samedi 12 décembre, 21 h 47 (heure de Bandung, mise à jour automatique)",
+    "items": [
+     {
+      "nom": "CAC 40",
+      "valeur": "8 230,29 €",
+      "variation": "−0,37 %",
+      "date": "2026-12-11",
+      "v": -0.37
+     },
+     {
+      "nom": "Stoxx Europe 600",
+      "valeur": "643,67 €",
+      "variation": "−0,64 %",
+      "date": "2026-12-11",
+      "v": -0.64
+     },
+     {
+      "nom": "S&P 500",
+      "valeur": "7 066,17 $",
+      "variation": "+0,28 %",
+      "date": "2026-12-11",
+      "v": 0.28
+     },
+     {
+      "nom": "Nasdaq",
+      "valeur": "23 587,96 $",
+      "variation": "+1,09 %",
+      "date": "2026-12-11",
+      "v": 1.09
+     },
+     {
+      "nom": "Dow Jones",
+      "valeur": "48 993,88 $",
+      "variation": "−0,31 %",
+      "date": "2026-12-11",
+      "v": -0.31
+     },
+     {
+      "nom": "Nikkei (Tokyo)",
+      "valeur": "57 564,61 JPY",
+      "variation": "−3,76 %",
+      "date": "2026-12-11",
+      "v": -3.76
+     },
+     {
+      "nom": "Kospi (Séoul)",
+      "valeur": "5 064,32 KRW",
+      "variation": "−5,36 %",
+      "date": "2026-12-11",
+      "v": -5.36
+     },
+     {
+      "nom": "Jakarta (IHSG)",
+      "valeur": "5 194,49 IDR",
+      "variation": "−2,22 %",
+      "date": "2026-12-11",
+      "v": -2.22
+     },
+     {
+      "nom": "Pétrole Brent",
+      "valeur": "84,77 $",
+      "variation": "−6,00 %",
+      "date": "2026-12-11",
+      "v": -6
+     },
+     {
+      "nom": "Euro / dollar",
+      "valeur": "1,0762",
+      "variation": "−1,19 %",
+      "date": "2026-12-11",
+      "v": -1.19
+     }
+    ]
+   }
+  },
+  "agenda/evenements": {
+   "ts": 1797086859130,
+   "data": {
+    "__enc": 1,
+    "salt": "Up2W+a+pjNCO4Z8qx1zBKg==",
+    "iv": "VIY0HqDZsttmP27/",
+    "ct": "PLG7qWUqxW6YTXKj4yoX05O6tmS6hk92AdoJeXZW8x6wILv07HmzBR9mhpFEXfYvhr6G6vZbXjVen1rS/QpIGMTNBSwGjEkQXzYJC4184VYLA9rnwwReM/6CxezQnZTUA5NBMws3KCaSWKAiingFBchHgFwylFFbDo3m4KoEqKcyS41uz7ag"
+   }
+  },
+  "briefs/2026-12-12": {
+   "ts": 1797086913813,
+   "data": {
+    "date": "2026-12-12",
+    "maj": "2026-12-12, 21 h (heure de Bandung, rédigé par Gemini)",
+    "actu": [
+     {
+      "categorie": "Asie · Semi-conducteurs",
+      "titre": "Taïwan interpelle Nvidia sur des puces en Chine",
+      "resume": "Le ministère taïwanais de l'Économie demande des explications officielles au concepteur américain Nvidia. Des puces graphiques de la marque ont été repérées dans un centre de données situé à Shanghai. Ce matériel a été assemblé sur l'île par l'entreprise locale Gigabyte Technology. Cette interpellation intervient après une audition du patron de Nvidia devant le Congrès américain.",
+      "enjeu": "Cet événement illustre les difficultés à faire respecter les restrictions commerciales dans les technologies de pointe. Une surveillance accrue pourrait compliquer les chaînes logistiques en Asie et les ventes des fabricants de composants.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain"
+      }
+     },
+     {
+      "categorie": "International · Commerce",
+      "titre": "Accord commercial entre le Canada et l'Inde",
+      "resume": "Mark Carney et le dirigeant indien Narendra Modi se rencontrent pour officialiser un accord de libre-échange. Cette signature marque la fin de plusieurs mois d'échanges bilatéraux. Les relations entre les deux pays s'étaient fortement détériorées en 2023. Cette étape scelle leur réconciliation diplomatique et économique.",
+      "enjeu": "Ce rapprochement montre la volonté de diversifier les flux d'échanges mondiaux face aux tensions géopolitiques. Pour l'Inde, cela confirme son rôle central dans le commerce international et les marchés émergents.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
+      }
+     },
+     {
+      "categorie": "Europe · Énergie & Tech",
+      "titre": "Tensions sur le réseau électrique britannique",
+      "resume": "Le réseau électrique au Royaume-Uni se révèle trop ancien et saturé pour répondre aux nouveaux besoins. La demande énergétique des futurs centres de données dépasse largement l'offre disponible. Face à ces contraintes techniques, plusieurs promoteurs ont déjà abandonné leurs projets. Les infrastructures de transport de courant freinent ainsi l'expansion numérique.",
+      "enjeu": "L'accès à l'électricité devient un goulot d'étranglement majeur pour les infrastructures liées à l'intelligence artificielle et au cloud. Sans investissements lourds dans les réseaux, le déploiement technologique pourrait ralentir en Europe.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html"
+      }
+     },
+     {
+      "categorie": "Asie · Énergie",
+      "titre": "Taïwan approuve la relance du nucléaire",
+      "resume": "Taïwan abandonne officiellement sa doctrine historique du zéro nucléaire. Les électeurs ont voté en majorité en faveur de la relance des centrales lors d'un référendum. Dans la foulée, les autorités ont validé un cadre juridique adapté le 10 décembre. Ce choix politique vise à sécuriser l'approvisionnement en électricité de l'île.",
+      "enjeu": "Taïwan abrite les usines de semi-conducteurs les plus avancées de la planète, très dépendantes d'une énergie continue. Garantir cette alimentation électrique est crucial pour la stabilité de l'industrie technologique mondiale.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261212-ta%C3%AFwan-approuve-la-reprise-du-nucl%C3%A9aire-par-un-r%C3%A9f%C3%A9rendum-pas-%C3%A9quitable"
+      }
+     },
+     {
+      "categorie": "Europe · Politique & Budget",
+      "titre": "Démission du Premier ministre en Belgique",
+      "resume": "Le chef du gouvernement belge, Bart De Wever, a présenté sa démission. Cette décision fait suite à une impasse prolongée sur le budget national. Les négociations ont buté sur la conciliation entre les recettes fiscales et les dépenses publiques. Une première tentative de démission avait été rejetée début novembre par le roi.",
+      "enjeu": "Cette crise politique souligne la difficulté des gouvernements européens à assainir leurs finances publiques. Une instabilité prolongée peut peser sur la confiance des investisseurs envers les actifs de la région.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+      }
+     }
+    ],
+    "marches": {
+     "titre": "Séance contrastée entre l'Asie en repli et Wall Street portée par la tech",
+     "resume": "La dernière séance montre des dynamiques très opposées selon les zones géographiques. Aux États-Unis, le S&P 500 avance légèrement de +0,28 % à 7 066,17 $ et le Nasdaq grimpe de +1,09 % à 23 587,96 $, tandis que le Dow Jones cède −0,31 % à 48 993,88 $. En Europe, les indices terminent dans le rouge, le Stoxx Europe 600 reculant de −0,64 % à 643,67 € et le CAC 40 de −0,37 % à 8 230,29 €. Les places asiatiques enregistrent de lourdes pertes : le Nikkei décroche de −3,76 % à 57 564,61 JPY, le Kospi chute de −5,36 % à 5 064,32 KRW et le Jakarta Composite lâche −2,22 % à 5 194,49 IDR. Sur les matières premières, le baril de pétrole Brent subit un net plongeon de −6,00 % pour s'établir à 84,77 $. Enfin, sur le marché des devises, la monnaie européenne faiblit face au billet vert avec un euro / dollar en repli de −1,19 % à 1,0762.",
+     "indices": [
+      {
+       "nom": "CAC 40",
+       "valeur": "8 230,29 €",
+       "variation": "−0,37 %",
+       "note": "Le marché parisien recule modérément de −0,37 % à 8 230,29 €."
+      },
+      {
+       "nom": "Stoxx Europe 600",
+       "valeur": "643,67 €",
+       "variation": "−0,64 %",
+       "note": "L'indice paneuropéen cède −0,64 % à 643,67 €, affecté par les incertitudes politiques et budgétaires régionales."
+      },
+      {
+       "nom": "S&P 500",
+       "valeur": "7 066,17 $",
+       "variation": "+0,28 %",
+       "note": "L'indice large américain progresse modestement de +0,28 % pour finir à 7 066,17 $."
+      },
+      {
+       "nom": "Nasdaq",
+       "valeur": "23 587,96 $",
+       "variation": "+1,09 %",
+       "note": "L'indice technologique surperforme nettement avec un gain de +1,09 % à 23 587,96 $."
+      },
+      {
+       "nom": "Dow Jones",
+       "valeur": "48 993,88 $",
+       "variation": "−0,31 %",
+       "note": "L'indice historique américain termine en petite baisse de −0,31 % à 48 993,88 $."
+      },
+      {
+       "nom": "Nikkei (Tokyo)",
+       "valeur": "57 564,61 JPY",
+       "variation": "−3,76 %",
+       "note": "La place tokyoïte subit une sévère baisse de −3,76 % à 57 564,61 JPY."
+      },
+      {
+       "nom": "Kospi (Séoul)",
+       "valeur": "5 064,32 KRW",
+       "variation": "−5,36 %",
+       "note": "Le marché sud-coréen dévisse lourdement de −5,36 % à 5 064,32 KRW."
+      },
+      {
+       "nom": "Jakarta (IHSG)",
+       "valeur": "5 194,49 IDR",
+       "variation": "−2,22 %",
+       "note": "L'indice indonésien clôture en nette baisse de −2,22 % à 5 194,49 IDR."
+      },
+      {
+       "nom": "Pétrole Brent",
+       "valeur": "84,77 $",
+       "variation": "−6,00 %",
+       "note": "Les cours du brut chutent brutalement de −6,00 % pour atteindre 84,77 $."
+      },
+      {
+       "nom": "Euro / dollar",
+       "valeur": "1,0762",
+       "variation": "−1,19 %",
+       "note": "La devise européenne fléchit de −1,19 % face au dollar américain, à 1,0762."
+      }
+     ],
+     "aSuivre": {
+      "texte": "Les investisseurs surveilleront les retombées des tensions commerciales sur les semi-conducteurs entre Washington, Taïwan et la Chine. Les interrogations sur la capacité des réseaux électriques à alimenter les centres de données resteront aussi au centre des débats pour les géants technologiques. Enfin, l'évolution des budgets en Europe sera déterminante pour la stabilité des marchés d'actions du continent.",
+      "scenarios": {
+       "hausse": "Si l'apaisement diplomatique progresse et que les investissements dans les infrastructures énergétiques soutiennent la tech, alors les indices mondiaux pourront reprendre de la hauteur.",
+       "baisse": "Si les contrôles à l'exportation se durcissent ou si les blocages budgétaires s'étendent en Europe, alors la volatilité et les prises de bénéfices pourraient s'accentuer."
+      }
+     },
+     "concept": {
+      "titre": "Le risque de conformité commerciale (compliance)",
+      "texte": "En finance et commerce international, ce risque désigne la menace de sanctions ou de pertes financières lorsqu'une entreprise enfreint des réglementations, des embargos ou des règles d'exportation. Les gouvernements imposent souvent des limites strictes sur les technologies sensibles pour des raisons stratégiques. Quand des produits se retrouvent sur un marché sous restriction, les sociétés concernées risquent des amendes ou des blocages administratifs. L'actualité de Nvidia et de ses puces découvertes en Chine malgré les restrictions en est un exemple concret. Pour un investisseur débutant, cela montre que les enjeux géopolitiques peuvent directement peser sur les revenus d'une multinationale."
+     },
+     "sources": [
+      {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain"
+      },
+      {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
+      },
+      {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html"
+      },
+      {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261212-ta%C3%AFwan-approuve-la-reprise-du-nucl%C3%A9aire-par-un-r%C3%A9f%C3%A9rendum-pas-%C3%A9quitable"
+      },
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+      }
+     ]
+    },
+    "mensuel": null
+   }
+  }
+ }
+}
