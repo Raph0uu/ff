@@ -1,0 +1,12 @@
+[
+ {"cle":"sp500","nom":"S&P 500","yahoo":"^GSPC","stooq":"^spx","indice":true,"quoi":"Les 500 plus grandes entreprises américaines. Ton ETF S&P 500 le copie.","moteurs":"Résultats des grandes entreprises américaines, taux de la Fed, taux de change euro/dollar."},
+ {"cle":"stoxx","nom":"Stoxx Europe 600","yahoo":"^STOXX","yahoo2":"EXSA.DE","proxy2":"ETF iShares Stoxx Europe 600 pris comme repère","indice":true,"quoi":"600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.","moteurs":"Économie européenne, taux de la BCE, banques et industrie."},
+ {"cle":"emerging","nom":"Marchés émergents","yahoo":"EEM","stooq":"eem.us","proxy":"ETF iShares MSCI Emerging Markets pris comme repère","quoi":"Les grandes entreprises des pays émergents (Chine, Inde, Taïwan, Corée, Brésil…).","moteurs":"Le dollar, l'économie chinoise, les fabricants de puces asiatiques, les matières premières."},
+ {"cle":"nvidia","nom":"NVIDIA","yahoo":"NVDA","stooq":"nvda.us","quoi":"Le fabricant des puces qui font tourner presque toute l'intelligence artificielle.","moteurs":"Dépenses des géants du cloud, restrictions d'export vers la Chine, confiance dans le boom de l'IA."},
+ {"cle":"amazon","nom":"Amazon.com","yahoo":"AMZN","stooq":"amzn.us","quoi":"Le géant du commerce en ligne ; l'essentiel de ses bénéfices vient d'AWS, son cloud.","moteurs":"Croissance d'AWS, dépenses en centres de données, consommation."},
+ {"cle":"mastercard","nom":"MasterCard","yahoo":"MA","stooq":"ma.us","quoi":"Un réseau de paiement qui touche une petite commission sur chaque transaction.","moteurs":"Dépenses des consommateurs, voyages internationaux, réglementation des frais de carte."},
+ {"cle":"airliquide","nom":"Air Liquide","yahoo":"AI.PA","quoi":"Le leader mondial des gaz industriels et médicaux.","moteurs":"Activité industrielle mondiale, marges, réputation de valeur solide."},
+ {"cle":"meta","nom":"Meta Platforms (A)","yahoo":"META","stooq":"meta.us","quoi":"La maison mère de Facebook, Instagram et WhatsApp ; presque tout vient de la publicité.","moteurs":"Recettes publicitaires, dépenses en IA, réglementation."},
+ {"cle":"alphabet","nom":"Alphabet (A)","yahoo":"GOOGL","stooq":"googl.us","quoi":"La maison mère de Google, YouTube, Google Cloud et Waymo.","moteurs":"Publicité sur Google face aux assistants IA, Google Cloud, dépenses en puces."},
+ {"cle":"asml","nom":"ASML","yahoo":"ASML.AS","quoi":"Le fabricant néerlandais des machines qui gravent les puces de pointe.","moteurs":"Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine."}
+]

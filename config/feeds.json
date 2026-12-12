@@ -1,0 +1,15 @@
+{
+ "actu": [
+  {"nom": "France 24", "categorie": "Monde", "url": "https://www.france24.com/fr/rss", "max": 6},
+  {"nom": "Le Monde — International", "categorie": "Monde", "url": "https://www.lemonde.fr/international/rss_full.xml", "max": 5},
+  {"nom": "Le Monde — Économie", "categorie": "Économie", "url": "https://www.lemonde.fr/economie/rss_full.xml", "max": 5},
+  {"nom": "RFI — Asie-Pacifique", "categorie": "Asie", "url": "https://www.rfi.fr/fr/asie-pacifique/rss", "max": 4},
+  {"nom": "franceinfo", "categorie": "France", "url": "https://www.francetvinfo.fr/titres.rss", "max": 4},
+  {"nom": "Le Monde — Sciences", "categorie": "Science", "url": "https://www.lemonde.fr/sciences/rss_full.xml", "max": 3}
+ ],
+ "foot": [
+  {"nom": "L'Équipe — Football", "fiab": "Très fiable", "url": "https://dwh.lequipe.fr/api/edito/rss?path=/Football/", "max": 12},
+  {"nom": "RMC Sport — Football", "fiab": "Très fiable", "url": "https://rmcsport.bfmtv.com/rss/football/", "max": 10},
+  {"nom": "Foot Mercato", "fiab": "Rumeur", "url": "https://www.footmercato.net/flux-rss", "max": 10}
+ ]
+}

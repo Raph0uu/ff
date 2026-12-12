@@ -1,0 +1,5 @@
+{
+ "modele": "gemini-flash-latest",
+ "pause_secondes": 13,
+ "spot_de_pari": true
+}

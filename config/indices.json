@@ -1,0 +1,12 @@
+[
+ {"nom":"CAC 40","yahoo":"^FCHI"},
+ {"nom":"Stoxx Europe 600","yahoo":"^STOXX","yahoo2":"EXSA.DE"},
+ {"nom":"S&P 500","yahoo":"^GSPC","stooq":"^spx"},
+ {"nom":"Nasdaq","yahoo":"^IXIC","stooq":"^ndq"},
+ {"nom":"Dow Jones","yahoo":"^DJI","stooq":"^dji"},
+ {"nom":"Nikkei (Tokyo)","yahoo":"^N225","stooq":"^nkx"},
+ {"nom":"Kospi (Séoul)","yahoo":"^KS11"},
+ {"nom":"Jakarta (IHSG)","yahoo":"^JKSE"},
+ {"nom":"Pétrole Brent","yahoo":"BZ=F","devise":"USD"},
+ {"nom":"Euro / dollar","yahoo":"EURUSD=X","devise":""}
+]
