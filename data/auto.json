@@ -1,11 +1,297 @@
 {
- "maj": "2026-12-12T15:06:03.238Z",
+ "maj": "2026-12-13T02:14:25.894Z",
  "docs": {
   "actu/fil": {
-   "ts": 1797087963238,
+   "ts": 1797128065894,
    "data": {
-    "maj": "samedi 12 décembre, 22 h 01 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 13 décembre, 9 h 07 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "asie-1v4gjpm",
+      "ajout": "2026-12-13T06:13",
+      "heure": "6 h 13",
+      "categorie": "Asie",
+      "titre": "Au Vietnam, les défis de l'éducation malgré la gratuité de l'école",
+      "resume": "Le Vietnam affiche un taux de scolarisation au primaire de plus de 98 %, l'un des plus hauts de la région. Pour viser une croissance à deux chiffres et devenir un pays à revenu élevé, l'État mise sur la formation de sa jeunesse.",
+      "enjeu": "Pour soutenir sa forte croissance en Asie du Sud-Est, le Vietnam doit transformer sa scolarisation massive en compétences adaptées au marché. La réussite de ce modèle éducatif déterminera sa capacité à attirer des investissements industriels à plus haute valeur ajoutée.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261212-au-vietnam-les-d%C3%A9fis-de-l-%C3%A9ducation-malgr%C3%A9-la-gratuit%C3%A9-de-l-%C3%A9cole"
+      }
+     },
+     {
+      "id": "monde-1m5hmuw",
+      "ajout": "2026-12-13T06:12",
+      "heure": "6 h 12",
+      "categorie": "Monde",
+      "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+      "resume": "Le Canada et l'Inde ont conclu un accord de libre-échange historique pour doubler leurs échanges commerciaux. Ce partenariat relance leurs relations diplomatiques, fragilisées en 2023 par des tensions politiques.",
+      "enjeu": "Cet accord montre comment le commerce international peut redémarrer malgré de récentes tensions diplomatiques bilatérales. Si les barrières tombent, les flux de marchandises et d'investissements entre le Canada et l'Inde devraient nettement accélérer.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
+      }
+     },
+     {
+      "id": "asie-12vs0ee",
+      "ajout": "2026-12-13T06:09",
+      "heure": "6 h 09",
+      "categorie": "Asie",
+      "titre": "«Femmes du Japon, libres sous contraintes» de Karyn Nishimura-Poupée",
+      "resume": "Dans son livre, la journaliste Karyn Nishimura-Poupée explore le quotidien et la place des femmes au Japon. Elle y analyse le poids des normes rigides et des non-dits qui encadrent leur vie personnelle et professionnelle.",
+      "enjeu": "L'intégration des femmes sur le marché du travail japonais est un sujet économique majeur face au vieillissement de sa population. L'évolution de ces normes sociales pourrait influencer la productivité et la main-d'œuvre disponible dans la quatrième économie mondiale.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/podcasts/livre-international/20261212-femmes-du-japon-libres-sous-contraintes-de-karyn-nishimura-poup%C3%A9e"
+      }
+     },
+     {
+      "id": "france-1bgdimp",
+      "ajout": "2026-12-13T05:55",
+      "heure": "5 h 55",
+      "categorie": "France",
+      "titre": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
+      "resume": "La mairie de Limoges fait face à un important chantier d'urgence après avoir été gravement incendiée en marge de manifestations le 17 octobre. Les équipes mènent une course contre la montre pour stabiliser la façade.",
+      "enjeu": "Ce projet illustre le coût économique imprévu des dégradations sur les infrastructures publiques pour les collectivités locales. La suite des opérations dépendra du respect des délais de consolidation pour éviter des dépenses de reconstruction encore plus lourdes.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "france-c00lrb",
+      "ajout": "2026-12-13T05:54",
+      "heure": "5 h 54",
+      "categorie": "France",
+      "titre": "\"Des débris sont tombés juste à côté de mon petit-fils\" : plusieurs morts après l’explosion d’une usine en Serbie",
+      "resume": "L'explosion d'une usine près de Belgrade en Serbie a fait plusieurs morts et provoqué d'importants dégâts matériels. Face à ce drame, les pays voisins comme la Hongrie et la Bulgarie ont proposé leur aide d'urgence.",
+      "enjeu": "Les accidents industriels graves peuvent désorganiser des chaînes de production locales et mobiliser la solidarité régionale en Europe. Les enquêtes à venir devront déterminer les défaillances pour évaluer l'impact sur l'activité du site.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/des-debris-sont-tombes-juste-a-cote-de-mon-petit-fils-plusieurs-morts-apres-l-explosion-d-une-usine-en-serbie_8327037.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-1vbr8q8",
+      "ajout": "2026-12-13T04:51",
+      "heure": "4 h 51",
+      "categorie": "Monde",
+      "titre": "En Israël, un parti ultraorthodoxe reproche à Yaïr Lapid, ministre des affaires étrangères, d’avoir travaillé pendant le shabbat",
+      "resume": "En Israël, un parti ultraorthodoxe critique le ministre des affaires étrangères Yaïr Lapid pour avoir travaillé pendant le shabbat. Le parti lui reproche d'avoir mené des échanges internationaux sans motif d'urgence vitale.",
+      "enjeu": "Ces tensions montrent l'influence des règles religieuses sur la vie politique et la gouvernance d'un partenaire clé au Moyen-Orient. Ce type de querelle peut fragiliser des coalitions gouvernementales et retarder des décisions diplomatiques.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/en-israel-un-parti-ultraorthodoxe-reproche-a-yair-lapid-ministre-des-affaires-etrangeres-d-avoir-travaille-pendant-le-shabbat_6821206_3210.html"
+      }
+     },
+     {
+      "id": "monde-1vzwwe4",
+      "ajout": "2026-12-13T04:45",
+      "heure": "4 h 45",
+      "categorie": "Monde",
+      "titre": "Nouvelles frappes des Houthis en Arabie saoudite, après une attaque meurtrière à Aden au Yémen",
+      "resume": "Les Houthis du Yémen ont lancé de nouvelles frappes contre l'Arabie saoudite. Cette action suit une attaque meurtrière contre les garde-côtes à Aden, menée après la saisie d'un chargement d'armes leur étant destiné.",
+      "enjeu": "L'instabilité militaire autour de la péninsule arabique menace directement la sécurité maritime et les routes commerciales du Moyen-Orient. Une escalade pourrait perturber le transport de marchandises et faire réagir les marchés énergétiques mondiaux.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men"
+      }
+     },
+     {
+      "id": "monde-qk2d4d",
+      "ajout": "2026-12-13T04:33",
+      "heure": "4 h 33",
+      "categorie": "Monde",
+      "titre": "Au Sénégal, le député du Pastef Cheikh Bara Ndiaye, poursuivi pour diffamation et injures publiques",
+      "resume": "Le député sénégalais Cheikh Bara Ndiaye, membre du Pastef, a été interpellé alors qu'il partait vers la France. Interdit de sortie du territoire, il est placé en garde à vue pour diffamation et injures publiques.",
+      "enjeu": "La stabilité institutionnelle au Sénégal est surveillée par les observateurs économiques et les investisseurs étrangers. L'évolution de cette affaire judiciaire permettra d'évaluer le climat politique interne et les libertés publiques dans le pays.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261212-au-s%C3%A9n%C3%A9gal-le-d%C3%A9put%C3%A9-du-pastef-cheikh-bara-ndiaye-poursuivi-pour-diffamation-et-injures-publiques"
+      }
+     },
+     {
+      "id": "monde-zuta5j",
+      "ajout": "2026-12-13T04:18",
+      "heure": "4 h 18",
+      "categorie": "Monde",
+      "titre": "Iran : le guide suprême Mojtaba Khamenei refuse le titre de \"marja\", plus haut rang du clergé chiite",
+      "resume": "Le guide suprême iranien Mojtaba Khamenei a annoncé refuser le titre religieux de « marja ». Ce statut de référence théologique chiite suprême était pourtant détenu par son prédécesseur.",
+      "enjeu": "La structure du pouvoir à Téhéran oriente la politique d'un acteur majeur de la région et du marché pétrolier. Les choix d'autorité religieuse et politique du nouveau guide suprême façonneront la stabilité interne du pays à moyen terme.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite"
+      }
+     },
+     {
+      "id": "monde-x3my99",
+      "ajout": "2026-12-13T04:08",
+      "heure": "4 h 08",
+      "categorie": "Monde",
+      "titre": "Afrique : comment se soigner sans se ruiner ? Le défi de la couverture santé universelle",
+      "resume": "Des centaines de millions d'Africains n'ont toujours pas accès à des soins abordables et risquent la précarité pour se soigner. Le déploiement d'une couverture santé universelle reste un défi majeur selon l'OMS.",
+      "enjeu": "L'accès aux soins est un pilier du développement du capital humain et de la productivité sur le continent africain. Sans couverture maladie efficace, les ménages restent vulnérables à des chocs financiers qui freinent la croissance économique locale.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-afrique-comment-se-soigner-sans-se-ruiner-le-d%C3%A9fi-de-la-couverture-sant%C3%A9-universelle"
+      }
+     },
+     {
+      "id": "conomie-7htd2j",
+      "ajout": "2026-12-13T03:39",
+      "heure": "3 h 39",
+      "categorie": "Économie",
+      "titre": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+      "resume": "Les ministères français de la santé, du travail et de l'économie ont subi des cyberattaques sans constat de vol d'informations. Cela intervient après une mise en demeure du fisc par la CNIL pour des failles antérieures.",
+      "enjeu": "La sécurité informatique devient une priorité budgétaire essentielle pour les institutions économiques et les entreprises. Même sans fuite de données avérée, ces attaques répétées incitent à des investissements accrus dans la cybersécurité.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+      }
+     },
+     {
+      "id": "monde-164duxw",
+      "ajout": "2026-12-13T03:29",
+      "heure": "3 h 29",
+      "categorie": "Monde",
+      "titre": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "resume": "Le Pérou a vu disparaître près de 60 % de la superficie de ses glaciers en 62 ans sous l'effet du réchauffement climatique. Rien qu'entre 2020 et 2024, le pays a perdu 121 glaciers supplémentaires.",
+      "enjeu": "La fonte accélérée des glaciers menace directement les réserves en eau douce essentielles à l'agriculture, aux populations et aux activités minières péruviennes. Ce stress hydrique grandissant risque d'engendrer des coûts d'adaptation économiques majeurs dans les prochaines décennies.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html"
+      }
+     },
+     {
+      "id": "conomie-sh2xxl",
+      "ajout": "2026-12-13T03:05",
+      "heure": "3 h 05",
+      "categorie": "Économie",
+      "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le…",
+      "resume": "L'État et ses opérateurs vont prendre en charge plus de la moitié des 4 milliards d'euros d'économies supplémentaires pour le budget 2027. La quasi-totalité des ministères sera mise à contribution, sauf exceptions ciblées.",
+      "enjeu": "Les restrictions budgétaires publiques visent à rassurer les marchés financiers sur la gestion de la dette souveraine de la France. Reste à observer comment ces baisses de dépenses affecteront le fonctionnement des administrations et les services aux entreprises.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html"
+      }
+     },
+     {
+      "id": "france-131dn0u",
+      "ajout": "2026-12-13T02:49",
+      "heure": "2 h 49",
+      "categorie": "France",
+      "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
+      "resume": "L'État et ses agences porteront la majeure partie du nouvel effort d'économies de 4 milliards d'euros pour 2027. Cette mesure annoncée par le gouvernement vise à ramener le déficit public sous les 5 % du PIB.",
+      "enjeu": "Le respect des cibles de déficit public à 5 % du PIB est crucial pour la crédibilité financière de la France au sein de la zone euro. Les arbitrages ministériels à venir montreront quels postes opérationnels supporteront concrètement ces coupes.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-1076b8",
+      "ajout": "2026-12-13T02:18",
+      "heure": "2 h 18",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, guerre en Ukraine : les dernières informations",
+      "resume": "À Zaporijia, une frappe sur des véhicules de transport a fait 27 morts et une cinquantaine de blessés selon les secours ukrainiens. Les hostilités se poursuivent avec de lourdes pertes civiles.",
+      "enjeu": "La poursuite du conflit en Ukraine maintient des tensions géopolitiques élevées sur les marchés des matières premières et de l'énergie. L'instabilité continue de peser sur le commerce régional et la reconstruction future des infrastructures.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-les-dernieres-informations_6818765_3210.html"
+      }
+     },
+     {
+      "id": "monde-rx4qhf",
+      "ajout": "2026-12-13T01:33",
+      "heure": "1 h 33",
+      "categorie": "Monde",
+      "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+      "resume": "Revenu en Catalogne après son exil, Carles Puigdemont découvre un échiquier politique profondément transformé. Son parti conservateur se retrouve désormais concurrencé par une nouvelle formation d'extrême droite régionale.",
+      "enjeu": "La stabilité politique de la Catalogne est scrutée car elle représente un poumon économique et industriel majeur pour l'Espagne. La reconfiguration des forces locales pourrait modifier le dialogue budgétaire et fiscal avec le gouvernement central de Madrid.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html"
+      }
+     },
+     {
+      "id": "monde-1lf2szx",
+      "ajout": "2026-12-13T00:33",
+      "heure": "0 h 33",
+      "categorie": "Monde",
+      "titre": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+      "resume": "Une équipe d'explorateurs parcourt plus de 3 000 kilomètres en Antarctique sur une période de 80 jours. Leur mission est menée sans recourir au moindre carburant d'origine fossile.",
+      "enjeu": "Ce type d'expédition teste les limites de la mobilité propre et de l'autonomie dans des environnements extrêmes. Les enseignements techniques peuvent alimenter la recherche sur les équipements et transports durables à basse consommation.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours"
+      }
+     },
+     {
+      "id": "monde-1jip3pl",
+      "ajout": "2026-12-13T00:30",
+      "heure": "0 h 30",
+      "categorie": "Monde",
+      "titre": "Explosions en Serbie : le pays décrète trois jours de deuil national",
+      "resume": "La Serbie observe trois jours de deuil national à la suite de violentes explosions dans une usine à Baric. L'accident a causé la mort d'une dizaine de personnes et fait des milliers de blessés.",
+      "enjeu": "Une catastrophe industrielle de cette ampleur paralyse des capacités de production et engendre des coûts de réparation et d'indemnisation majeurs pour le pays. Les autorités devront gérer l'impact économique local et renforcer le contrôle de leurs sites à risque.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national"
+      }
+     },
+     {
+      "id": "conomie-1f4d2y9",
+      "ajout": "2026-12-13T00:30",
+      "heure": "0 h 30",
+      "categorie": "Économie",
+      "titre": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+      "resume": "Dans une tribune, l'économiste Jamal Bouoiyour explique le paradoxe du bitcoin. Conçu à l'origine pour fonctionner sans autorité centrale, il doit désormais s'appuyer sur des institutions et infrastructures formelles pour durer.",
+      "enjeu": "Cet éclairage est central pour un débutant qui observe les cryptomonnaies : les actifs numériques finissent souvent par dépendre des régulateurs et banques classiques. L'intégration institutionnelle du bitcoin définira son degré de sécurité juridique et son adoption par la finance traditionnelle.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html"
+      }
+     },
+     {
+      "id": "science-9sqc5d",
+      "ajout": "2026-12-13T00:00",
+      "heure": "0 h 00",
+      "categorie": "Science",
+      "titre": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
+      "resume": "Une sélection de douze ouvrages de sciences est proposée pour les fêtes de fin d'année 2026. Les thématiques abordées s'étendent de l'espace aux océans, en passant par l'archéologie et la biologie.",
+      "enjeu": "L'actualité des publications scientifiques soutient la diffusion des connaissances techniques, indispensables à l'innovation économique. Ces lectures permettent de mieux appréhender les grands enjeux technologiques et climatiques contemporains.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html"
+      }
+     },
+     {
+      "id": "conomie-fo0oif",
+      "ajout": "2026-12-12T23:30",
+      "heure": "23 h 30",
+      "categorie": "Économie",
+      "titre": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
+      "resume": "Le Brésil choisit d'émettre des obligations en yuans chinois, appelées « Panda bonds », pour varier ses financements. Le président Lula souhaite ainsi réduire la dépendance financière du pays envers les États-Unis.",
+      "enjeu": "Cette opération illustre la volonté de plusieurs économies émergentes de diversifier leurs réserves et dettes hors du dollar américain. Le renforcement des liens financiers entre le Brésil et la Chine favorise le rôle international du yuan dans les échanges mondiaux.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html"
+      }
+     },
+     {
+      "id": "france-1hu6gek",
+      "ajout": "2026-12-12T22:43",
+      "heure": "22 h 43",
+      "categorie": "France",
+      "titre": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à…",
+      "resume": "En vue de l'élection présidentielle française de 2027, les partis politiques intensifient leurs contacts avec les influenceurs du web. Ils cherchent à travers ces créateurs à mobiliser de nouveaux profils d'électeurs.",
+      "enjeu": "L'évolution des modes de communication politique reflète la transformation de l'économie des médias et des plateformes numériques. Pour les acteurs économiques et les marques, cette porosité entre influenceurs et politique redéfinit les règles d'audience et d'engagement.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]"
+      }
+     },
      {
       "id": "conomie-1oekmt3",
       "ajout": "2026-12-12T22:00",
@@ -239,84 +525,6 @@
        "titre": "Le Monde — Économie",
        "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html"
       }
-     },
-     {
-      "id": "science-7ayuy3",
-      "ajout": "2026-12-12T16:00",
-      "heure": "16 h 00",
-      "categorie": "Science",
-      "titre": "Sophie Adenot raconte au « Monde » ce qui lui a donné envie de devenir astronaute",
-      "resume": "Deux mois après être revenue sur Terre, Sophie Adenot s'est confiée sur sa trajectoire et sa vocation d'astronaute. Dans cet échange, la spationaute française détaille les rencontres qui ont forgé son parcours scientifique. Elle souhaite également encourager les nouvelles générations à s'orienter vers les carrières spatiales.",
-      "enjeu": "Ces parcours scientifiques d'excellence inspirent de futurs ingénieurs dont l'aéronautique et les entreprises de pointe ont besoin pour innover. Le secteur spatial européen tente ainsi de sécuriser ses talents face à la vive concurrence américaine et asiatique.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/videos/video/2026/12/12/sophie-adenot-raconte-au-monde-ce-qui-lui-a-donne-envie-de-devenir-astronaute_6821144_1669088.html"
-      }
-     },
-     {
-      "id": "science-7jb55g",
-      "ajout": "2026-12-12T16:00",
-      "heure": "16 h 00",
-      "categorie": "Science",
-      "titre": "Seize à la suite, l’énigme maths du « Monde » nᵒ 123",
-      "resume": "Le mathématicien Mickaël Launay propose une nouvelle énigme hebdomadaire dédiée aux nombres premiers dans les colonnes du Monde. L'exercice invite les lecteurs à manipuler des concepts logiques servant d'introduction aux grands problèmes mathématiques. Cette rubrique s'adresse aux passionnés de jeux de calcul.",
-      "enjeu": "La recherche sur les nombres premiers forme la base de la cryptographie, essentielle pour sécuriser les transactions bancaires et le commerce électronique international. Des avancées dans ces théories influencent directement la résilience des réseaux informatiques mondiaux.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/12/seize-a-la-suite-l-enigme-maths-du-monde-n-123_6821143_1650684.html"
-      }
-     },
-     {
-      "id": "science-wbitak",
-      "ajout": "2026-12-12T15:00",
-      "heure": "15 h 00",
-      "categorie": "Science",
-      "titre": "« La santé des femmes est un sujet transversal, qui mérite une stratégie interministérielle, pilotée au plus haut niveau de l’Etat »",
-      "resume": "Des scientifiques et des acteurs du milieu médical ont publié une tribune plaidant pour une politique nationale dédiée à la santé des femmes. Ils appellent l'État à intégrer les différences de sexe et de genre au sein des protocoles de soins et de recherche. Les signataires demandent un plan interministériel pour piloter ces changements.",
-      "enjeu": "Mieux intégrer les spécificités féminines dans la recherche médicale permet de développer des traitements plus efficaces et de réduire l'absentéisme au travail. Tu pourrais voir les laboratoires pharmaceutiques adapter leurs budgets de R&D pour cibler ces besoins précis.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/12/la-sante-des-femmes-est-un-sujet-transversal-qui-merite-une-strategie-interministerielle-pilotee-au-plus-haut-niveau-de-l-etat_6821139_3232.html"
-      }
-     },
-     {
-      "id": "conomie-1lomql2",
-      "ajout": "2026-12-12T13:51",
-      "heure": "13 h 51",
-      "categorie": "Économie",
-      "titre": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
-      "resume": "Le dirigeant canadien Mark Carney et le Premier ministre indien Narendra Modi se réunissent pour acter la réconciliation de leurs deux pays. Les deux chefs d'État prévoient de conclure un accord commercial majeur après des mois d'échanges. Cette avancée met fin à une sévère querelle diplomatique déclenchée en 2023.",
-      "enjeu": "Cet accord de libre-échange relancera les exportations et les flux d'investissements entre l'Inde et le Canada, deux économies interconnectées du G20. Tu pourrais voir les flux de marchandises agricoles, énergétiques et technologiques s'accélérer entre ces deux pays.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
-      }
-     },
-     {
-      "id": "conomie-1bwhy03",
-      "ajout": "2026-12-12T13:00",
-      "heure": "13 h 00",
-      "categorie": "Économie",
-      "titre": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
-      "resume": "Le réseau électrique au Royaume-Uni se révèle trop ancien et saturé pour répondre à l'essor des centres de données. Les volumes d'électricité réclamés dépassent largement les capacités disponibles du gestionnaire de réseau. Face à cette situation de blocage, plusieurs entreprises du secteur ont abandonné leurs projets.",
-      "enjeu": "Sans réseau électrique moderne, un pays ne peut pas accueillir les infrastructures informatiques indispensables à l'intelligence artificielle et au commerce digital. Le Royaume-Uni risque de voir ces investissements technologiques se détourner vers d'autres pôles européens ou asiatiques.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html"
-      }
-     },
-     {
-      "id": "asie-1od3qrh",
-      "ajout": "2026-12-12T06:28",
-      "heure": "6 h 28",
-      "categorie": "Asie",
-      "titre": "Puces Nvidia retrouvées en Chine : Taïwan demande des comptes au géant américain",
-      "resume": "Taïwan a demandé des comptes au fabricant américain Nvidia après la découverte de puces avancées dans un centre de données à Shanghai. Ces composants avaient été assemblés sur le sol taïwanais par l'entreprise Gigabyte Technology. Le ministère local de l'Économie enquête pour comprendre comment ces puces ont contourné les restrictions d'exportation.",
-      "enjeu": "Ce cas met en lumière les failles des contrôles à l'exportation de semi-conducteurs vers la Chine, au centre de la rivalité technologique mondiale. Pour les sous-traitants asiatiques de matériel informatique, cela annonce des règles de conformité beaucoup plus strictes et surveillées par Washington.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain"
-      }
      }
     ],
     "en": {
@@ -369,6 +577,56 @@
       "titre": "Sabyl Ghoussoub: \"I am not Lebanese, I can't manage to be French\" • FRANCE 24",
       "resume": "French-Lebanese writer Sabyl Ghoussoub shared his thoughts on his identity on France 24. He detailed his feeling of being caught in between, feeling fully integrated neither in Lebanon nor in France. His account explores the complex experience of people split between two nations.",
       "enjeu": "Questions of identity and dual belonging affect millions of people from diasporas connected to global economic flows. These cultural debates shed light on the close human ties between Europe and the Middle East."
+     },
+     "asie-1v4gjpm": {
+      "titre": "In Vietnam, education challenges remain despite free schooling",
+      "resume": "Vietnam has a primary school enrolment rate of over 98%, one of the highest in the region. To aim for double-digit growth and become a high-income country, the state is investing in youth training.",
+      "enjeu": "To support its strong growth in South-East Asia, Vietnam must turn massive school enrolment into market-ready skills. The success of this educational model will determine its ability to attract higher value-added industrial investments."
+     },
+     "monde-1m5hmuw": {
+      "titre": "Canada and India sign a 'historic' free trade deal",
+      "resume": "Canada and India have signed a historic free trade deal to double their trade exchanges. This partnership relaunches their diplomatic relations, which were damaged in 2023 by political tensions.",
+      "enjeu": "This agreement shows how international trade can restart despite recent bilateral diplomatic tensions. If trade barriers drop, flows of goods and investments between Canada and India should pick up speed significantly."
+     },
+     "asie-12vs0ee": {
+      "titre": "'Women of Japan, Free Under Constraints' by Karyn Nishimura-Poupée",
+      "resume": "In her book, journalist Karyn Nishimura-Poupée explores the daily life and status of women in Japan. She analyses the weight of rigid rules and unspoken norms that frame their personal and professional lives.",
+      "enjeu": "Integrating women into the Japanese labour market is a major economic topic as the population ages. Changes in these social norms could influence productivity and the available workforce in the world's fourth-largest economy."
+     },
+     "france-1bgdimp": {
+      "titre": "'We can see progress': the massive repair project at Limoges town hall",
+      "resume": "Limoges town hall faces an urgent, large-scale repair project after being badly damaged by fire during protests on 17 October. Teams are in a race against time to stabilise the building's facade.",
+      "enjeu": "This project highlights the unexpected economic cost of damage to public infrastructure for local authorities. Future work will depend on meeting consolidation deadlines to avoid even higher reconstruction costs."
+     },
+     "france-c00lrb": {
+      "titre": "'Debris fell right next to my grandson': several dead after factory blast in Serbia",
+      "resume": "A factory explosion near Belgrade in Serbia killed several people and caused heavy property damage. In response to the tragedy, neighbouring countries such as Hungary and Bulgaria have offered emergency aid.",
+      "enjeu": "Severe industrial accidents can disrupt local supply chains and trigger regional solidarity in Europe. Upcoming investigations will need to identify the failures to assess the impact on the site's activity."
+     },
+     "monde-1vbr8q8": {
+      "titre": "In Israel, ultra-Orthodox party criticises Foreign Minister Yair Lapid for working on Shabbat",
+      "resume": "In Israel, an ultra-Orthodox party has criticised Foreign Minister Yair Lapid for working on Shabbat. The party claims he conducted international talks without any life-or-death emergency.",
+      "enjeu": "These tensions show the influence of religious rules on political life and governance in a key partner in the Middle East. Such disputes can weaken governing coalitions and delay diplomatic decisions."
+     },
+     "monde-1vzwwe4": {
+      "titre": "New Houthi strikes in Saudi Arabia after deadly attack in Aden, Yemen",
+      "resume": "Yemen's Houthis launched fresh strikes against Saudi Arabia. This action follows a deadly attack on coastguards in Aden, carried out after the seizure of a weapons shipment destined for them.",
+      "enjeu": "Military instability around the Arabian Peninsula directly threatens maritime security and Middle Eastern trade routes. An escalation could disrupt freight transport and cause reactions on global energy markets."
+     },
+     "monde-qk2d4d": {
+      "titre": "In Senegal, Pastef MP Cheikh Bara Ndiaye prosecuted for defamation and public insult",
+      "resume": "Senegalese MP Cheikh Bara Ndiaye, a member of Pastef, was detained while leaving for France. Banned from leaving the country, he was placed in police custody for defamation and public insults.",
+      "enjeu": "Institutional stability in Senegal is closely followed by economic observers and foreign investors. Developments in this legal case will help gauge the domestic political climate and civil liberties in the country."
+     },
+     "monde-zuta5j": {
+      "titre": "Iran: Supreme Leader Mojtaba Khamenei rejects title of 'marja', highest rank in Shia clergy",
+      "resume": "Iranian Supreme Leader Mojtaba Khamenei announced that he is turning down the religious title of 'marja'. This supreme Shia theological status was held by his predecessor.",
+      "enjeu": "The power structure in Tehran guides the policy of a major player in the region and in the oil market. The new Supreme Leader's religious and political choices will shape the country's domestic stability in the medium term."
+     },
+     "monde-x3my99": {
+      "titre": "Africa: how to get healthcare without going broke? The challenge of universal health coverage",
+      "resume": "Hundreds of millions of Africans still lack access to affordable healthcare and risk poverty to pay for treatment. Rolling out universal health coverage remains a major challenge, according to the WHO.",
+      "enjeu": "Access to care is a pillar of human capital development and productivity across the African continent. Without effective health insurance, households remain vulnerable to financial shocks that slow down local economic growth."
      }
     },
     "gloss": {
@@ -1071,11 +1329,454 @@
      "catalan": "catalan",
      "former": "ancien",
      "separatist": "séparatiste",
-     "returned": "retourné"
+     "returned": "retourné",
+     "pact": "pacte, accord",
+     "concluded": "conclu",
+     "described": "décrit, qualifié",
+     "treaty": "traité",
+     "double": "doubler",
+     "partner": "partenaire",
+     "nations": "nations, pays",
+     "restart": "relance, reprise",
+     "around": "autour de, environ",
+     "sikh": "sikh",
+     "community": "communauté",
+     "your": "votre, vos",
+     "studies": "études",
+     "how": "comment",
+     "diplomacy": "diplomatie",
+     "revive": "relancer, ranimer",
+     "strengthens": "renforce",
+     "india's": "de l'Inde",
+     "training": "formation",
+     "goals": "objectifs",
+     "vietnam": "Vietnam",
+     "primary": "primaire",
+     "school": "école",
+     "enrolment": "scolarisation, inscription",
+     "rate": "taux",
+     "one": "un, l'un",
+     "highest": "le plus élevé",
+     "south-east": "sud-est",
+     "now": "actuellement, maintenant",
+     "aim": "viser, objectif",
+     "double-digit": "à deux chiffres",
+     "growth": "croissance",
+     "achieve": "atteindre, réaliser",
+     "reach": "atteindre",
+     "high-income": "à haut revenu",
+     "status": "statut, rang",
+     "focus": "se concentrer, priorité",
+     "ongoing": "en cours",
+     "educational": "éducatif",
+     "challenges": "défis, enjeux",
+     "student": "étudiant, élève",
+     "bandung": "Bandung",
+     "rise": "hausse, montée",
+     "essential": "essentiel",
+     "understand": "comprendre",
+     "changes": "changements, évolutions",
+     "regional": "régional",
+     "workforce": "main-d'œuvre",
+     "change": "changement",
+     "competitiveness": "compétitivité",
+     "neighbouring": "voisin",
+     "brazil": "Brésil",
+     "diversifies": "diversifie",
+     "debts": "dettes",
+     "panda": "panda",
+     "bonds": "obligations",
+     "issued": "émis",
+     "called": "appelé, dénommé",
+     "chinese": "chinois",
+     "yuan": "yuan",
+     "president": "président",
+     "lula": "Lula",
+     "wants": "veut, souhaite",
+     "expand": "élargir, développer",
+     "funding": "financement",
+     "sources": "sources",
+     "strategy": "stratégie",
+     "limit": "limiter",
+     "dependence": "dépendance",
+     "pressure": "pression",
+     "increases": "augmente",
+     "beijing's": "de Pékin",
+     "allies": "alliés",
+     "move": "initiative, mesure",
+     "growing": "croissant",
+     "use": "utilisation, usage",
+     "currencies": "devises, monnaies",
+     "affects": "affecte, influence",
+     "monetary": "monétaire",
+     "geopolitics": "géopolitique",
+     "cyberattacks": "cyberattaques",
+     "hit": "toucher, frapper",
+     "french": "français",
+     "ministries": "ministères",
+     "health": "santé",
+     "labour": "travail, emploi",
+     "recent": "récent",
+     "state": "État, étatique",
+     "theft": "vol",
+     "found": "trouvé, constaté",
+     "incidents": "incidents",
+     "shortly": "peu après, bientôt",
+     "cnil": "CNIL",
+     "pointed": "pointé du doigt",
+     "flaws": "failles, défauts",
+     "summer": "été",
+     "intrusions": "intrusions",
+     "affected": "touché, affecté",
+     "nearly": "près de, presque",
+     "million": "million",
+     "users": "utilisateurs",
+     "corporate": "d'entreprise, privé",
+     "networks": "réseaux",
+     "resilience": "résilience",
+     "issue": "enjeu, problème",
+     "economies": "économies",
+     "importance": "importance",
+     "reliable": "fiable",
+     "software": "logiciel",
+     "resigned": "démissionné",
+     "stalemate": "impasse",
+     "coalition": "coalition",
+     "partners": "partenaires",
+     "disagreed": "en désaccord",
+     "balance": "équilibre, solde",
+     "ago": "il y a",
+     "fiscal": "budgétaire, fiscal",
+     "governance": "gouvernance",
+     "regarding": "concernant",
+     "discipline": "discipline",
+     "encourage": "encourager, inciter",
+     "wait-and-see": "attentisme",
+     "attitude": "attitude, posture",
+     "listed": "coté en bourse",
+     "rebound": "rebond",
+     "retreat": "recul, repli",
+     "clear": "clair, net",
+     "differences": "différences, écarts",
+     "geographical": "géographique",
+     "areas": "zones, régions",
+     "dropped": "chuté, baissé",
+     "index": "indice",
+     "ihsg": "IHSG",
+     "absorb": "absorber",
+     "prices": "prix, cours",
+     "steep": "abrupte, forte",
+     "stock": "action, titre",
+     "watch": "surveiller, observer",
+     "whether": "si",
+     "stocks": "actions, valeurs",
+     "diversified": "diversifié",
+     "holdings": "participations, avoirs",
+     "behave": "se comporter",
+     "positive": "positif, favorable",
+     "trend": "tendance",
+     "stabilise": "se stabiliser",
+     "correction": "correction",
+     "uncertainties": "incertitudes",
+     "general": "général",
+     "sentiment": "sentiment, climat",
+     "under": "sous, selon",
+     "bond": "obligation",
+     "issuer": "émetteur",
+     "denominated": "libellé",
+     "allows": "permet",
+     "avoid": "éviter",
+     "relying": "compter sur",
+     "solely": "uniquement",
+     "recently": "récemment",
+     "brazilian": "brésilien",
+     "used": "utilisé",
+     "mechanism": "mécanisme",
+     "reduce": "réduire",
+     "exposure": "exposition",
+     "traditional": "traditionnel",
+     "credit": "crédit",
+     "channels": "canaux, circuits",
+     "spain": "Espagne",
+     "nine": "neuf",
+     "years": "ans, années",
+     "abroad": "à l'étranger",
+     "arrival": "arrivée",
+     "ahead": "devant, en avance",
+     "potential": "potentiel",
+     "madrid": "Madrid",
+     "return": "retour, rendement",
+     "revives": "relance, ravive",
+     "remained": "resté, demeuré",
+     "influences": "influence",
+     "driver": "moteur, vecteur",
+     "eurozone": "zone euro",
+     "turnaround": "redressement, retournement",
+     "alliances": "alliances",
+     "stir": "susciter, agiter",
+     "spanish": "espagnol",
+     "sabyl": "Sabyl",
+     "ghoussoub": "Ghoussoub",
+     "i": "je",
+     "am": "suis",
+     "lebanese": "libanais",
+     "can't": "ne peut pas",
+     "manage": "gérer, réussir",
+     "french-lebanese": "franco-libanais",
+     "writer": "écrivain",
+     "shared": "partagé",
+     "thoughts": "réflexions, avis",
+     "identity": "identité",
+     "detailed": "détaillé",
+     "feeling": "sentiment",
+     "caught": "pris, coincé",
+     "fully": "pleinement, totalement",
+     "integrated": "intégré",
+     "neither": "ni, aucun",
+     "lebanon": "Liban",
+     "nor": "ni",
+     "account": "récit, compte",
+     "explores": "explore, analyse",
+     "complex": "complexe",
+     "experience": "expérience",
+     "split": "divisé, partagé",
+     "dual": "double",
+     "belonging": "appartenance",
+     "millions": "millions",
+     "diasporas": "diasporas",
+     "connected": "connecté, lié",
+     "shed": "jeter, apporter",
+     "light": "lumière, éclairage",
+     "close": "étroit, proche",
+     "ties": "liens, relations",
+     "middle": "Moyen",
+     "east": "Orient",
+     "education": "éducation",
+     "schooling": "scolarisation",
+     "region": "région",
+     "investing": "investir",
+     "youth": "jeunesse",
+     "must": "doit, devoir",
+     "turn": "transformer, tourner",
+     "massive": "massif",
+     "market-ready": "adapté au marché",
+     "skills": "compétences",
+     "success": "succès, réussite",
+     "model": "modèle",
+     "higher": "supérieur, plus élevé",
+     "value-added": "à valeur ajoutée",
+     "sign": "signe, signal",
+     "signed": "signé",
+     "partnership": "partenariat",
+     "relaunches": "relance",
+     "damaged": "endommagé",
+     "barriers": "barrières, obstacles",
+     "should": "devrait",
+     "pick": "prendre, choisir",
+     "speed": "vitesse",
+     "significantly": "significativement",
+     "women": "femmes",
+     "karyn": "Karyn",
+     "nishimura-poup": "Nishimura-Poup",
+     "e": "e",
+     "her": "son, sa",
+     "book": "livre",
+     "journalist": "journaliste",
+     "daily": "quotidien",
+     "life": "vie",
+     "she": "elle",
+     "analyses": "analyse",
+     "weight": "poids",
+     "rigid": "rigide",
+     "unspoken": "implicite, tacite",
+     "norms": "normes",
+     "frame": "encadrer, structurer",
+     "personal": "personnel",
+     "professional": "professionnel",
+     "lives": "vies",
+     "integrating": "intégrer",
+     "japanese": "japonais",
+     "topic": "sujet, thème",
+     "ages": "âges",
+     "social": "social",
+     "productivity": "productivité",
+     "world's": "du monde, mondial",
+     "fourth-largest": "quatrième plus grand",
+     "progress": "progrès, avancée",
+     "repair": "réparation",
+     "project": "projet",
+     "limoges": "Limoges",
+     "town": "ville",
+     "hall": "mairie, hôtel de ville",
+     "faces": "fait face à",
+     "urgent": "urgent",
+     "large-scale": "à grande échelle",
+     "badly": "gravement, lourdement",
+     "fire": "incendie",
+     "protests": "manifestations, contestations",
+     "october": "octobre",
+     "race": "course",
+     "building's": "du bâtiment",
+     "facade": "façade",
+     "unexpected": "imprévu, inattendu",
+     "cost": "coût",
+     "damage": "dégâts, dommages",
+     "depend": "dépendre",
+     "consolidation": "consolidation, renforcement",
+     "deadlines": "délais, échéances",
+     "even": "même",
+     "reconstruction": "reconstruction",
+     "costs": "coûts",
+     "debris": "décombres, débris",
+     "right": "juste, droit",
+     "next": "prochain, à côté",
+     "my": "mon, ma",
+     "grandson": "petit-fils",
+     "blast": "explosion, déflagration",
+     "killed": "tué",
+     "property": "propriété, immobilier",
+     "tragedy": "tragédie",
+     "such": "tel, comme",
+     "hungary": "Hongrie",
+     "bulgaria": "Bulgarie",
+     "offered": "offert, proposé",
+     "aid": "aide, assistance",
+     "severe": "grave, sévère",
+     "accidents": "accidents",
+     "disrupt": "perturber",
+     "trigger": "déclencher",
+     "solidarity": "solidarité",
+     "investigations": "enquêtes",
+     "need": "besoin, nécessité",
+     "identify": "identifier",
+     "failures": "défaillances, échecs",
+     "assess": "évaluer",
+     "site's": "du site",
+     "activity": "activité",
+     "israel": "Israël",
+     "ultra-orthodox": "ultra-orthodoxe",
+     "party": "parti",
+     "criticises": "critique",
+     "yair": "Yair",
+     "lapid": "Lapid",
+     "working": "travailler",
+     "shabbat": "shabbat",
+     "criticised": "critiqué",
+     "claims": "affirmations, revendications",
+     "conducted": "mené, conduit",
+     "talks": "pourparlers, discussions",
+     "life-or-death": "vital, capital",
+     "show": "montrer, spectacle",
+     "religious": "religieux",
+     "weaken": "affaiblir",
+     "governing": "au pouvoir, dirigeant",
+     "coalitions": "coalitions",
+     "delay": "retarder, différer",
+     "houthi": "houthi",
+     "strikes": "frappes",
+     "saudi": "saoudien",
+     "arabia": "Arabie",
+     "deadly": "meurtrier, mortel",
+     "attack": "attaque",
+     "aden": "Aden",
+     "yemen": "Yémen",
+     "yemen's": "du Yémen",
+     "houthis": "houthis",
+     "launched": "lancé",
+     "coastguards": "garde-côtes",
+     "carried": "mené, transporté",
+     "seizure": "saisie, confiscation",
+     "weapons": "armes",
+     "shipment": "cargaison, envoi",
+     "destined": "destiné",
+     "them": "eux, leur",
+     "military": "militaire",
+     "arabian": "arabique",
+     "peninsula": "péninsule",
+     "threatens": "menace",
+     "maritime": "maritime",
+     "eastern": "oriental, de l'est",
+     "routes": "routes, voies",
+     "escalation": "escalade",
+     "freight": "fret",
+     "transport": "transport",
+     "reactions": "réactions",
+     "senegal": "Sénégal",
+     "pastef": "Pastef",
+     "cheikh": "Cheikh",
+     "bara": "Bara",
+     "ndiaye": "Ndiaye",
+     "prosecuted": "poursuivi en justice",
+     "defamation": "diffamation",
+     "insult": "outrage, insulte",
+     "senegalese": "sénégalais",
+     "member": "membre, député",
+     "detained": "détenu",
+     "leaving": "quittant, départ",
+     "placed": "placé",
+     "police": "police",
+     "custody": "garde à vue",
+     "insults": "insultes, outrages",
+     "institutional": "institutionnel",
+     "closely": "étroitement, de près",
+     "observers": "observateurs",
+     "gauge": "mesurer, évaluer",
+     "civil": "civile",
+     "liberties": "libertés",
+     "iran": "Iran",
+     "supreme": "suprême",
+     "mojtaba": "Mojtaba",
+     "khamenei": "Khamenei",
+     "rejects": "rejette",
+     "title": "titre",
+     "marja": "marja",
+     "rank": "rang, grade",
+     "shia": "chiite",
+     "clergy": "clergé",
+     "iranian": "iranien",
+     "announced": "annoncé",
+     "turning": "tournant, refusant",
+     "theological": "théologique",
+     "held": "détenu, occupé",
+     "predecessor": "prédécesseur",
+     "structure": "structure",
+     "tehran": "Téhéran",
+     "guides": "oriente, guide",
+     "player": "acteur, joueur",
+     "leader's": "du dirigeant",
+     "choices": "choix",
+     "shape": "façonner, modeler",
+     "medium": "moyen",
+     "africa": "Afrique",
+     "get": "obtenir, accéder",
+     "healthcare": "soins de santé",
+     "broke": "ruiné, fauché",
+     "challenge": "défi",
+     "universal": "universel",
+     "coverage": "couverture",
+     "hundreds": "centaines",
+     "africans": "Africains",
+     "lack": "manquer de",
+     "affordable": "abordable",
+     "poverty": "pauvreté",
+     "pay": "payer",
+     "treatment": "traitement",
+     "rolling": "déploiement",
+     "according": "selon",
+     "care": "soins",
+     "pillar": "pilier",
+     "development": "développement",
+     "african": "africain",
+     "continent": "continent",
+     "effective": "efficace",
+     "insurance": "assurance",
+     "households": "ménages, foyers",
+     "vulnerable": "vulnérable",
+     "shocks": "chocs"
     },
     "expr": {
      "data centre": "centre de données",
-     "supply chains": "chaînes logistiques",
+     "supply chains": "chaînes d'approvisionnement",
      "free trade agreement": "accord de libre-échange",
      "power grid": "réseau électrique",
      "power stations": "centrales électriques",
@@ -1091,15 +1792,514 @@
      "public spending": "dépenses publiques",
      "cuddly toy": "peluche",
      "domestic tourism": "tourisme intérieur",
-     "economic driver": "moteur économique"
+     "economic driver": "moteur économique",
+     "trade flows": "flux commerciaux",
+     "emerging countries": "pays émergents",
+     "enrolment rate": "taux de scolarisation",
+     "high-income country": "pays à revenu supérieur",
+     "funding sources": "sources de capitaux",
+     "data theft": "vol de données",
+     "public finances": "finances publiques",
+     "head of government": "chef du gouvernement",
+     "prime minister": "premier ministre",
+     "tax revenues": "rentrées fiscales",
+     "wait-and-see attitude": "attentisme",
+     "domestic market": "marché intérieur",
+     "value-added": "valeur ajoutée",
+     "trade barriers": "barrières commerciales",
+     "labour market": "marché du travail",
+     "social norms": "normes sociales",
+     "town hall": "mairie",
+     "race against time": "course contre la montre",
+     "local authorities": "collectivités locales",
+     "property damage": "dégâts matériels",
+     "emergency aid": "aide d'urgence",
+     "ultra-orthodox": "ultraorthodoxe",
+     "foreign minister": "ministre des affaires étrangères",
+     "arabian peninsula": "péninsule arabique",
+     "trade routes": "routes commerciales",
+     "police custody": "garde à vue",
+     "civil liberties": "libertés publiques",
+     "supreme leader": "guide suprême",
+     "medium term": "moyen terme",
+     "universal health coverage": "couverture santé universelle",
+     "human capital": "capital humain"
     }
    }
   },
   "foot/derniere": {
-   "ts": 1797087700507,
+   "ts": 1797127654408,
    "data": {
-    "maj": "samedi 12 décembre, 22 h 01 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 13 décembre, 9 h 07 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "ligue 1-1uvt96q",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Buteur et impliqué dans les tous les bons coups des Lensois contre Nice : Florian Sotoca, le « papi » qui ne se fixe « aucune limite »",
+      "resume": "À 36 ans, l'attaquant lensois Florian Sotoca a livré un match généreux et été impliqué sur les deux buts de sa formation ce samedi à Nice (2-1) en Ligue 1.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Buteur-et-implique-dans-les-tous-les-bons-coups-des-lensois-contre-nice-florian-sotoca-le-papi-qui-ne-se-fixe-aucune-limite/1750576#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-7fi4c1",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Troyes enfin récompensé avec ce succès à Brest arraché au bout du temps additionnel",
+      "resume": "Avec une envie permanente de jouer, l'Estac est allée chercher un succès pas immérité à Brest ce samedi (1-0), sur un penalty dans le temps additionnel.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Troyes-enfin-recompense-avec-ce-succes-a-brest-arrache-au-bout-du-temps-additionnel/1750572#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1r1185o",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Aguerd : «Bien sûr qu'il y a un côté revanchard !»",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Nayef-aguerd-sur-son-retour-au-plus-haut-niveau-avec-l-om-bien-sur-qu-il-y-a-un-cote-revanchard/1750450#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-70e01p",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Pantaloni : «On n’a pas été à la hauteur»",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Ligue-1-nice-olivier-pantaloni-apres-la-defaite-de-nice-contre-lens-on-n-a-pas-ete-a-la-hauteur/20247560#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-g7vdyp",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Les notes d'Angers-Strasbourg",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Les-notes-d-angers-strasbourg-camara-robuste-el-ouazzani-genereux/1750563#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-shtc35",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Les notes de Le Havre - Le Mans : Bodart dans la lumière, Gueye en galère",
+      "resume": "Les Havrais ont enchaîné une deuxième victoire en Championnat contre Le Mans (2-0), samedi à domicile, notamment grâce à leur gardien, auteur de parades décisives. Malgré de nombreuses occasions, l'attaquant Dame Gueye n'a pas réussi à trouver la solution.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Les-notes-de-le-havre-le-mans-bodart-dans-la-lumiere-gueye-en-galere/1750567#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-13lg7u8",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "OM",
+       "Lens",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Je ne sais pas si c'est dans les têtes, ou le fait d'avoir un peu trop pris confiance » : battu par Lens, Nice termine une sale semaine",
+      "resume": "Battu sur le fil par l'OM (0-1) dimanche dernier et secoué par l'affaire de la vidéo raciste dans la foulée, Nice a mis un terme à une triste semaine en s'inclinant à domicile contre Lens, ce samedi (1-2).",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-je-ne-sais-pas-si-c-est-dans-les-tetes-ou-le-fait-d-avoir-un-peu-trop-pris-confiance-battu-par-lens-nice-termine-une-sale-semaine/1750562#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-f9nl1a",
+      "date": "2026-12-13",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Vitor Matos après la défaite de Strasbourg à Angers : « On essaye mais ça ne fonctionne pas »",
+      "resume": "Encore battu à Angers ce samedi soir (0-1), Strasbourg s'enlise en Ligue 1. Son entraîneur Vitor Matos cherche des solutions...",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Vitor-matos-apres-la-defaite-de-strasbourg-a-angers-on-essaye-mais-ca-ne-fonctionne-pas/1750561#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1jldupc",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Les notes de Brest-Troyes",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Les-notes-de-brest-troyes-konate-regale-avant-les-fetes-nonge-plonge-avant-2027/1750558#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-8d6b1n",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "OL Lyonnes surclasse Nantes à la Beaujoire avec un triplé d'Ada Hegerberg et termine la phase aller d'Arkema Première Ligue invaincu",
+      "resume": "Large vainqueur de Nantes (6-0), samedi soir à la Beaujoire, OL Lyonnes enchaîne une onzième victoire de rang en Championnat et boucle la phase aller avec une moyenne de près de six buts marqués par match.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Ol-lyonnes-surclasse-nantes-a-la-beaujoire-avec-un-triple-d-ada-hegerberg-et-termine-la-phase-aller-d-arkema-premiere-ligue-invaincu/1750555#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ldc-a0bko",
+      "date": "2026-12-13",
+      "cat": "LDC",
+      "clubs": [
+       "Lens",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Les notes de Nice-Lens : Sotoca et Thauvin remettent Lens à flot",
+      "resume": "Emmené par l'inoxydable Florian Sotoca et son capitaine Florian Thauvin, décisifs sur les deux buts, Lens a confirmé ce samedi soir à Nice (2-1) la belle réaction entrevue face à Bodö/Glimt en Ligue des champions et en profite pour recoller au tir groupé de la première partie de tableau, tandis que…",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Les-notes-de-nice-lens-sotoca-et-thauvin-remettent-lens-a-flot/1750554#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-cu2bf7",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Rosenior : «Hors de question de laisser Pagis rater la naissance de son enfant»",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Ligue-1-paris-fc-liam-rosenior-apres-psg-le-havre-hors-de-question-de-laisser-pablo-pagis-rater-la-naissance-de-son-enfant/20247554#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-13klabb",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "OM",
+       "OL",
+       "Tottenham"
+      ],
+      "fiab": "Très fiable",
+      "titre": "France, OM, OL, Tottenham, Manchester... Barthez ou Lloris ? L'After ne peut pas choisir",
+      "resume": "Après l'annonce de la retraite sportive de Hugo Lloris, L'After s'est demandé qui était le meilleure entre le gardien champion du monde 2018 et Fabien Barthez. Carine Galli, Maxime Chanot et Walid Acherchour ne sont pas du tout d'accord.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/equipe-de-france/video-france-om-ol-tottenham-manchester-barthez-ou-lloris-l-after-ne-peut-pas-choisir_VN-202612120423.html"
+      }
+     },
+     {
+      "id": "ldc-1kb2v6j",
+      "date": "2026-12-13",
+      "cat": "LDC",
+      "clubs": [
+       "Lens",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Nice 1-2 Lens : \"Une sortie de crise ? J'espère\" veut croire Digard",
+      "resume": "Lens s'est imposé 2-1 à Nice, ce samedi pour la 14e journée de Ligue 1. Après leur victoire en Ligue des champions en milieu de semaine, les Artésiens se sont relancés en Ligue 1. C'est du moins le souhait du coach lensois Didier Digard.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-nice-1-2-lens-une-sortie-de-crise-j-espere-veut-croire-digard_VN-202612120415.html"
+      }
+     },
+     {
+      "id": "europe-q70v3d",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "C'est imminent pour Cristiano Ronaldo: quand CR7 va-t-il atteindre la mythique barre des 1000 buts? On a fait le calcul",
+      "resume": "Buteur ce samedi lors de la victoire d'Al-Nassr contre Al Shabab (2-1), Cristiano Ronaldo a trouvé le chemin des filets pour la 989e fois de sa carrière. Il n'est désormais plus qu'à 11 réalisations d'atteindre la mythique barre des 1000 buts.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/c-est-imminent-pour-cristiano-ronaldo-quand-cr7-va-t-il-atteindre-la-mythique-barre-des-1000-buts_AV-202612120402.html"
+      }
+     },
+     {
+      "id": "europe-2o84hf",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid",
+       "Manchester United",
+       "Juventus"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Cristiano Ronaldo",
+      "resume": "Cristiano Ronaldo dos Santos Aveiro, plus souvent appelé Ronaldo ou Cristiano Ronaldo et surnommé CR7, est né le 5 février 1985 à Funchal à Madère. A l'été 2021, il est retourné jouer au club où il s'était révélé, Manchester United, avant de faire les beaux jours du Real Madrid et de la Juventus…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/cristiano-ronaldo_DN-202108310501.html"
+      }
+     },
+     {
+      "id": "ligue 1-27301w",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "PSG 2-0 Paris FC : \"Le choc a fait pschitt\" regrette Acherchour",
+      "resume": "Le derby de la capitale pour le PSG ! Les champions d'Europe ont battu 2-0 le Paris FC, ce samedi pour la 14e journée de ligue 1. La rencontre était attendue mais il n'y a pas eu match tant la domination des hommes de Luis Enrique a été totale. Grâce à ce succès, le PSG conforte sa place de leader…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-psg-2-0-paris-fc-le-choc-a-fait-pschitt-regrette-acherchour_VN-202612120404.html"
+      }
+     },
+     {
+      "id": "ldc-e99zm0",
+      "date": "2026-12-13",
+      "cat": "LDC",
+      "clubs": [
+       "Lens",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Nice-Lens: semaine parfaite pour les Sang et Or qui retrouvent la victoire en Ligue 1",
+      "resume": "Large vainqueur de Bodo/Gilmt en Ligue des champions, le RC Lens (8e) devait se relancer en Ligue 1 après un surprenant revers face au Havre. Contre Nice (9e), les Sang et Or ont été cliniques via Florian Sotoca (13e) et Samson Baidoo (53e) (1-2). La réduction du score de Jonathan Clauss (64e) n'a…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-nice-lens-suivez-le-match-de-la-14e-journee-de-ligue-en-live_LS-202612120294.html"
+      }
+     },
+     {
+      "id": "ligue 1-10n62qu",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Angers-Strasbourg: le hold-up du SCO qui retrouve la victoire près de trois mois après son dernier succès",
+      "resume": "Angers s'est imposé dans la douleur face au Racing club de Strasbourg ce samedi soir (2-1) lors de la 14e journée de Ligue 1. Le SCO retrouve le succès près de trois mois après sa dernière victoire. Les Alsaciens auront énormément loupé devant les cages et nourriront des regrets.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-angers-strasbourg-suivez-le-match-de-la-14e-journee-de-ligue-1-en-live_LS-202612120295.html"
+      }
+     },
+     {
+      "id": "ligue 1-179as1t",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Lens",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "En feu avec Lens, Thauvin peut-il battre le record de passes décisives en Ligue 1 détenu par Di Maria?",
+      "resume": "Passeur décisif ce samedi sur la pelouse de Nice, Florian Thauvin a déjà délivré sa 9e offrande en 14 journées de Ligue 1. Le capitaine de Lens peut légitimement viser son record personnel, mais aussi celui du championnat.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/en-feu-avec-lens-thauvin-peut-il-battre-le-record-de-passes-decisives-en-ligue-1-detenu-par-di-maria_AV-202612120383.html"
+      }
+     },
+     {
+      "id": "mercato-1q4owzi",
+      "date": "2026-12-13",
+      "cat": "Mercato",
+      "clubs": [
+       "Lille",
+       "Marseille",
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Florian Thauvin",
+      "resume": "Florian Thauvin est un joueur de football français né le 26 janvier 1993 à Orléans. Milieu offensif pouvant jouer ailier, il a été formé à Grenoble, où il a effectué ses début professionnels avant de rejoindre Bastia. C'est en Corse qui aura franchi un cap, avant de rejoindre l'Olympique de…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/florian-thauvin_DN-202508100324.html"
+      }
+     },
+     {
+      "id": "ligue 1-1semh6d",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Coupe Intercontinentale 2026 : \"On y va pour gagner\" Hernandez lance la finale contre Mamelodi",
+      "resume": "Le PSG a battu 2-0 le voisin parisien, le Paris FC, ce samedi pour la 14e journée de la Ligue 1. Mercredi, Paris tentera de conserver son titre Intercontinental contre les Mamelodi Sundowns. Le doublé et rien d'autre pour Lucas Hernandez.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/video-coupe-intercontinentale-2026-on-y-va-pour-gagner-hernandez-lance-la-finale-contre-mamelodi_VN-202612120381.html"
+      }
+     },
+     {
+      "id": "europe-1o2wpg0",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "Chelsea",
+       "Manchester City"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Chelsea : Morgan Rogers explique sa célébration polémique avec Cole Palmer",
+      "resume": "Cet après-midi, Manchester City et Chelsea nous ont offert un match nul spectaculaire (3-3). Buteur, Morgan Rogers a fait parler de lui en mimant une arrestation avec Cole Palmer pour célébrer son (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a1824045621102156672-chelsea-morgan-rogers-explique-sa-celebration-polemique-avec-cole-palmer"
+      }
+     },
+     {
+      "id": "europe-kkkkdy",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Les proches de Vinícius Júnior lui demandent de quitter le Real Madrid au plus vite !",
+      "resume": "Un peu plus de huit ans après son arrivée à Madrid, l’attaquant brésilien va-t-il plier bagage ? Ses proches le poussent désormais à prendre l’une des décisions les plus difficiles de sa (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6676630058110829834-les-proches-de-vinicius-junior-lui-demandent-de-quitter-le-real-madrid-au-plus-vite"
+      }
+     },
+     {
+      "id": "coach-15y5ge6",
+      "date": "2026-12-13",
+      "cat": "Coach",
+      "clubs": [
+       "Rennes"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Rennes : Romain Saïss prédit la réussite de Walid Regragui",
+      "resume": "Alors que le Stade Rennais attend l’arrivée imminente de Walid Regragui dès la semaine prochaine pour un contrat de 2 ans, comme révélé par nos soins, avant une première sur le banc le week-end (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4322288002604208037-rennes-romain-saiss-predit-la-reussite-de-walid-regragui"
+      }
+     },
+     {
+      "id": "europe-156jjmx",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Paris 13 Atletico : la provocation de Wissam Ben Yedder après son but contre Amiens",
+      "resume": "Titulaire face à Amiens pour la première fois de la saison ce samedi en Ligue 3, Wissam Ben Yedder a marqué malgré la défaite de son équipe. L’attaquant de 36 ans avait égalisé juste avant la mi-temps (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2845624131823461101-paris-13-atletico-la-provocation-de-wissam-ben-yedder-apres-son-but-contre-amiens"
+      }
+     },
+     {
+      "id": "ligue 1-3rl6os",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Lens",
+       "Nice"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Ligue 1 : belle opération pour Lens, Strasbourg perd encore, Troyes sort de la zone rouge",
+      "resume": "Belle opération du RC Lens qui s’est imposé à Nice (2-1). Le Mans s’est fait piéger au Havre, tandis que Strasbourg a encore perdu.Après la victoire du Paris Saint-Germain face au Paris FC (2-0), (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4906767262617492614-ligue-1-belle-operation-pour-lens-strasbourg-perd-encore-troyes-sort-de-la-zone-rouge"
+      }
+     },
+     {
+      "id": "ligue 1-pqx1vq",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Le rappeur SDM dévoile le joueur avec qui il pourrait faire un feat",
+      "resume": "Et si Randal Kolo Muani troquait ses crampons contre un micro le temps d’un morceau ? Invité exceptionnel de Ligue 1+ ce samedi soir à l’occasion du multiplex de la 14e journée de Ligue 1, SDM a livré (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a9204744342612164977-le-rappeur-sdm-devoile-le-joueur-avec-qui-il-pourrait-faire-un-feat"
+      }
+     },
+     {
+      "id": "europe-1amqe3v",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "Barça"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Ligue 2 : Reims fait tomber Metz et grimpe sur le podium",
+      "resume": "Belle opération du Stade de Reims. Le club champenois est allé s’imposer ce samedi soir sur la pelouse de Metz en Ligue 2 (1-2). L’ancien joueur du Barça, Sergio Akieme, avait lancé son équipe en (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a7486987632559191271-ligue-2-reims-fait-tomber-metz-et-grimpe-sur-le-podium"
+      }
+     },
+     {
+      "id": "europe-1a4woia",
+      "date": "2026-12-13",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "PSG : la réponse touchante de Luis Campos aux supporters parisiens",
+      "resume": "De retour au Parc des Princes ce samedi à l’occasion de la victoire du Paris Saint-Germain face au Paris FC (2-0), Luis Campos a reçu une belle marque d’affection de la part des supporters parisiens. (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a7017275586247266510-psg-la-reponse-touchante-de-luis-campos-aux-supporters-parisiens"
+      }
+     },
+     {
+      "id": "ligue 1-dhoax9",
+      "date": "2026-12-13",
+      "cat": "Ligue 1",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Entre le PSG et le Paris FC, la rivalité n’a jamais existé",
+      "resume": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4869538145082554159-entre-le-psg-et-le-paris-fc-la-rivalite-na-jamais-existe"
+      }
+     },
+     {
+      "id": "mercato-4tdtt5",
+      "date": "2026-12-13",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Liga : Yassir Zabiri dépasse Lamine Yamal et se rapproche de Kylian Mbappé",
+      "resume": "Yassir Zabiri ne s’arrête plus ! Alors que le Racing Santander se déplace sur la pelouse du Real Betis ce samedi à l’occasion de la 14e journée de Liga, l’attaquant marocain, prêté par le Stade (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a7861264067428127833-liga-yassir-zabiri-depasse-lamine-yamal-et-se-rapproche-de-kylian-mbappe"
+      }
+     },
      {
       "id": "coach-5p7on1",
       "date": "2026-12-12",
@@ -1521,120 +2721,15 @@
        "titre": "Foot Mercato",
        "url": "https://www.footmercato.net/a5909058184663765359-tolisso-sur-genesio-a-lom-ca-va-me-faire-bizarre"
       }
-     },
-     {
-      "id": "ldc-1frsr5z",
-      "date": "2026-12-12",
-      "cat": "LDC",
-      "clubs": [
-       "Real Madrid",
-       "Arsenal"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : trois absents pour la réception d’Osasuna",
-      "resume": "Trois jours après sa victoire contre Arsenal (4-2) en Ligue des Champions, le Real Madrid retrouve la Liga à l’occasion de la réception d’Osasuna (dimanche, 21h). José Mourinho vient de communiquer (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a2145968469341442730-real-madrid-trois-absents-pour-la-reception-dosasuna"
-      }
-     },
-     {
-      "id": "coach-1docor5",
-      "date": "2026-12-12",
-      "cat": "Coach",
-      "clubs": [
-       "OM",
-       "Lyon"
-      ],
-      "fiab": "Rumeur",
-      "titre": "OM : Bruno Genesio se livre cash sur sa relation difficile avec Lyon",
-      "resume": "De retour sur ses terres natales ce dimanche pour l’Olympico qu’il va vivre pour la première fois depuis le banc de l’OM, Bruno Genesio s’est longuement exprimé ce samedi en conférence de presse sur (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a154204770347343120-om-bruno-genesio-se-livre-cash-sur-sa-relation-difficile-avec-lyon"
-      }
-     },
-     {
-      "id": "europe-17styr",
-      "date": "2026-12-12",
-      "cat": "Europe",
-      "clubs": [
-       "OM",
-       "Nice"
-      ],
-      "fiab": "Rumeur",
-      "titre": "OM : nerf sciatique touché pour Pierre-Emile Højbjerg",
-      "resume": "Buteur dans le temps additionnel contre Nice le week-end dernier (1-0), Pierre-Emile Højbjerg a connu une semaine plus compliquée derrière. Le milieu de terrain a dû renoncer à la réception du Celta (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3646713831005905206-om-nerf-sciatique-touche-pour-pierre-emile-hojbjerg"
-      }
-     },
-     {
-      "id": "europe-zx46nf",
-      "date": "2026-12-12",
-      "cat": "Europe",
-      "clubs": [
-       "Inter",
-       "Milan"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Inter Milan : Yann Bisseck fait un gros accident avec sa Lamborghini",
-      "resume": "Yann Bisseck a frôlé le pire. Le défenseur de l’Inter Milan a été victime d’un accident de la route dans la nuit de vendredi à samedi, à Milan. Selon l’agence de presse italienne Ansa, l’international (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a2409180115544517803-inter-milan-yann-bisseck-fait-un-gros-accident-avec-sa-lamborghini"
-      }
-     },
-     {
-      "id": "europe-1595c3r",
-      "date": "2026-12-12",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Ligue 3 : le Stade Malherbe Caen de Kylian Mbappé s’enfonce à nouveau dans la crise",
-      "resume": "Eliminé de la Coupe de France par un club de Régional 1, le Stade Malherbe de Caen navigue sur une série de quatre défaites de suite, dont deux gifles contre Cannes et Orléans. Les deux premières (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6883310475663569049-ligue-3-le-stade-malherbe-caen-de-kylian-mbappe-senfonce-a-nouveau-dans-la-crise"
-      }
-     },
-     {
-      "id": "ligue 1-18olr2a",
-      "date": "2026-12-12",
-      "cat": "Ligue 1",
-      "clubs": [
-       "OL"
-      ],
-      "fiab": "Rumeur",
-      "titre": "OL : Matthieu Louis-Jean assume le licenciement de Bojan Zekovic",
-      "resume": "Alors que l’OL est actuellement 4e de Ligue 1, le directeur sportif de l’OL Matthieu Louis-Jean est également revenu sur le renvoi de Bojan Zekovic, jeune espoir issu de l’académie, dans un entretien (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3598205833605740451-ol-matthieu-louis-jean-assume-le-licenciement-de-bojan-zekovic"
-      }
-     },
-     {
-      "id": "europe-138cc2x",
-      "date": "2026-12-12",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Laval : l’arbitre oublie d’expulser un joueur après son deuxième carton jaune",
-      "resume": "Le Stade Lavallois a vécu une situation pour le moins improbable face à Dunkerque (2-4), vendredi, lors de la 15e journée de Ligue 2. Averti une première fois à la 62e minute, Sidi Bane a reçu un (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3302942706838072655-laval-larbitre-oublie-dexpulser-un-joueur-apres-son-deuxieme-carton-jaune"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1797087700507,
+   "ts": 1797127774260,
    "data": {
-    "maj": "samedi 12 décembre, 22 h 01 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 13 décembre, 9 h 07 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -1645,7 +2740,12 @@
       "p1m": -7.26,
       "p1a": null,
       "note": "Indice de clôture du 11 décembre : 7 066,17 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +0,28 %. Sur un mois : −7,26 %."
+      "recent": "Le S&P 500 a terminé la séance du 11 décembre en hausse de 0,28 % à 7 066,17 $. Malgré ce rebond journalier, l'indice accuse une baisse de 7,26 % sur le dernier mois.",
+      "scenarios": {
+       "haussier": "Si les composantes technologiques maintiennent leurs gains, l'indice pourrait poursuivre sa reprise technique.",
+       "baissier": "Si les inquiétudes sur la croissance mondiale s'étendent, la tendance mensuelle négative pourrait se prolonger.",
+       "surveiller": "La tenue du niveau des 7 000 points lors des prochaines clôtures."
+      }
      },
      {
       "cle": "stoxx",
@@ -1655,7 +2755,12 @@
       "p1m": -2.92,
       "p1a": 10.72,
       "note": "Indice de clôture du 11 décembre : 643,67 € (Yahoo Finance).",
-      "recent": "Dernière séance : −0,64 %. Sur un mois : −2,92 %."
+      "recent": "Le Stoxx Europe 600 a fléchi de 0,64 % lors de la dernière séance pour clôturer à 643,67 €. Sur l'horizon d'un mois, il recule de 2,92 %, mais conserve une hausse de 10,72 % sur un an.",
+      "scenarios": {
+       "haussier": "Si les tensions budgétaires en Europe s'apaisent, l'indice pourrait retrouver une trajectoire positive vers ses sommets.",
+       "baissier": "Si l'instabilité politique en Belgique et les débats sur les budgets pèsent sur le climat des affaires, l'indice pourrait continuer de glisser.",
+       "surveiller": "L'évolution des discussions budgétaires au sein des pays de la zone euro."
+      }
      },
      {
       "cle": "emerging",
@@ -1665,7 +2770,12 @@
       "p1m": -7.64,
       "p1a": null,
       "note": "Cours de clôture du 11 décembre : 57,30 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "Dernière séance : +0,53 %. Sur un mois : −7,64 %."
+      "recent": "Le panier des Marchés émergents a rebondi de 0,53 % à 57,30 $ lors de la séance du 11 décembre. Il reste néanmoins en baisse de 7,64 % sur un mois complet.",
+      "scenarios": {
+       "haussier": "Si les accords commerciaux comme celui entre l'Inde et le Canada soutiennent l'activité des pays en développement, le cours pourrait se redresser.",
+       "baissier": "Si la forte baisse des marchés asiatiques comme Tokyo, Séoul et Jakarta contamine l'ensemble de la zone, la baisse mensuelle pourrait s'accentuer.",
+       "surveiller": "Le comportement des indices asiatiques après les fortes baisses de Jakarta et Séoul."
+      }
      },
      {
       "cle": "nvidia",
@@ -1675,7 +2785,12 @@
       "p1m": -26.59,
       "p1a": null,
       "note": "Cours de clôture du 11 décembre : 127,53 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,56 %. Sur un mois : −26,59 %."
+      "recent": "L'action NVIDIA a progressé de 1,56 % lors de la séance du 11 décembre, s'établissant à 127,53 $. Ce sursaut intervient après un recul important de 26,59 % sur un mois.",
+      "scenarios": {
+       "haussier": "Si l'appétit pour le matériel informatique de pointe reprend, le titre pourrait tenter d'effacer une partie de ses pertes récentes.",
+       "baissier": "Si les prises de bénéfices et la volatilité sur les semi-conducteurs reprennent, l'action pourrait tester des niveaux inférieurs.",
+       "surveiller": "La stabilisation du cours au-dessus du seuil récent des 127 $."
+      }
      },
      {
       "cle": "amazon",
@@ -1685,7 +2800,12 @@
       "p1m": -5.18,
       "p1a": null,
       "note": "Cours de clôture du 11 décembre : 252,39 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,00 %. Sur un mois : −5,18 %."
+      "recent": "Le titre Amazon a gagné 1,00 % pour terminer à 252,39 $ le 11 décembre. Sur le dernier mois, la performance de l'action reste négative avec un repli de 5,18 %.",
+      "scenarios": {
+       "haussier": "Si la consommation de fin d'année et les services en ligne restent dynamiques, le cours pourrait rebondir plus nettement.",
+       "baissier": "Si les dépenses des ménages ralentissent, la pression vendeuse observée sur le mois pourrait reprendre.",
+       "surveiller": "Le maintien du titre au-dessus des 250 $."
+      }
      },
      {
       "cle": "mastercard",
@@ -1695,7 +2815,12 @@
       "p1m": 0.09,
       "p1a": null,
       "note": "Cours de clôture du 11 décembre : 661,33 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −0,30 %. Sur un mois : +0,09 %."
+      "recent": "MasterCard a enregistré une légère baisse de 0,30 % à 661,33 $ lors de la dernière séance. Sa variation sur un mois est quasi stable avec une progression de 0,09 %.",
+      "scenarios": {
+       "haussier": "Si les flux de paiements transfrontaliers et le commerce mondial s'accélèrent, le cours pourrait repartir à la hausse.",
+       "baissier": "Si le ralentissement des échanges internationaux réduit les volumes de transactions, l'action pourrait perdre ses gains mensuels.",
+       "surveiller": "La résistance du cours autour de la zone des 660 $."
+      }
      },
      {
       "cle": "airliquide",
@@ -1705,7 +2830,12 @@
       "p1m": -3.81,
       "p1a": 28.31,
       "note": "Cours de clôture du 11 décembre : 184,84 € (Yahoo Finance).",
-      "recent": "Dernière séance : −0,95 %. Sur un mois : −3,81 %."
+      "recent": "L'action Air Liquide a reculé de 0,95 % lors de la séance du 11 décembre pour finir à 184,84 €. Malgré un repli de 3,81 % sur un mois, le titre affiche une solide progression de 28,31 % sur un an.",
+      "scenarios": {
+       "haussier": "Si la demande en gaz industriels pour la transition énergétique reste soutenue, le titre pourrait renouer avec sa tendance annuelle haussière.",
+       "baissier": "Si la production industrielle en Europe marque le pas, le titre pourrait accentuer son repli mensuel.",
+       "surveiller": "La stabilité de la valorisation au-dessus des 180 €."
+      }
      },
      {
       "cle": "meta",
@@ -1715,7 +2845,12 @@
       "p1m": 9.32,
       "p1a": null,
       "note": "Cours de clôture du 11 décembre : 687,34 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +5,85 %. Sur un mois : +9,32 %."
+      "recent": "Meta a bondi de 5,85 % lors de la dernière séance, atteignant 687,34 $. Cette forte hausse porte sa progression sur un mois à +9,32 %.",
+      "scenarios": {
+       "haussier": "Si l'intérêt pour ses plateformes et ses recettes publicitaires se maintient, le titre pourrait poursuivre sur cette impulsion.",
+       "baissier": "Si des prises de gains interviennent après cette hausse rapide, le cours pourrait consolider à court terme.",
+       "surveiller": "La capacité du cours à consolider au-dessus des 680 $."
+      }
      },
      {
       "cle": "alphabet",
@@ -1725,7 +2860,12 @@
       "p1m": -8.38,
       "p1a": null,
       "note": "Cours de clôture du 11 décembre : 268,85 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −1,15 %. Sur un mois : −8,38 %."
+      "recent": "Alphabet a cédé 1,15 % le 11 décembre pour clôturer à 268,85 $. L'action affiche une performance négative de 8,38 % sur la période d'un mois.",
+      "scenarios": {
+       "haussier": "Si les investissements dans les outils numériques rassurent les marchés, le titre pourrait rebondir vers ses niveaux passés.",
+       "baissier": "Si les pressions concurrentielles et la baisse mensuelle s'intensifient, l'action pourrait continuer de s'affaiblir.",
+       "surveiller": "La tenue du plancher des 265 $."
+      }
      },
      {
       "cle": "asml",
@@ -1735,7 +2875,12 @@
       "p1m": -13.46,
       "p1a": 29.11,
       "note": "Cours de clôture du 11 décembre : 1 214,80 € (Yahoo Finance).",
-      "recent": "Dernière séance : +2,51 %. Sur un mois : −13,46 %."
+      "recent": "Le cours d'ASML a progressé de 2,51 % le 11 décembre, terminant à 1 214,80 €. Bien qu'en repli de 13,46 % sur un mois, la valeur reste en forte hausse de 29,11 % sur un an.",
+      "scenarios": {
+       "haussier": "Si les commandes d'équipements pour semi-conducteurs redémarrent, l'action pourrait retrouver sa trajectoire haussière annuelle.",
+       "baissier": "Si les contraintes sur le commerce des technologies avancées pèsent sur l'industrie, le recul mensuel pourrait reprendre.",
+       "surveiller": "Le maintien du cours au-delà de la barre des 1 200 €."
+      }
      }
     ],
     "sources": [
@@ -1783,9 +2928,9 @@
    }
   },
   "marches/indices": {
-   "ts": 1797087700507,
+   "ts": 1797127654408,
    "data": {
-    "maj": "samedi 12 décembre, 22 h 01 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 13 décembre, 9 h 07 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
@@ -1861,12 +3006,12 @@
    }
   },
   "agenda/evenements": {
-   "ts": 1797087700507,
+   "ts": 1797127654408,
    "data": {
     "__enc": 1,
-    "salt": "QnO21wY2hr0PhkbElxLKgQ==",
-    "iv": "nFftnz6RjGMW3m/y",
-    "ct": "kzQiPXxXRa3eEM1LlemxzhKnzJ1zFhwKiZu2xioauARJiVWD0Nga5PsduY+FhDxMclMIgzAu9Qz+LRJ61Vzf7Q+tdgBK6EDpm8dbqH08Wij9qgEnKoJkFswhYc3BIK528BPMHwjS8mGwoENDVN0Bt+9sGOy+Gsp2sIV6TkaUnNMg2CpTVrh9"
+    "salt": "hC9YG4bLZG/Dt3YC4Km4xQ==",
+    "iv": "TodFy44LJv1KNJCj",
+    "ct": "DWqPLcBz0G+2mI4bQ3xfqheWbwbaD8sl28FFL9CMndef9CW+VYZUMj9jLyGL0g9tqVa5Nw7uBDuNdAknpBcZN7QmdN80JjGMtND3yQA7UpQAbpCe0RolpAnoK668XGbE9x21kw0O35sKwPpRSwN+7yMAV/N+ar+NFDpbOJubYvQtchtvgAQB1g=="
    }
   },
   "briefs/2026-12-12": {
@@ -2796,12 +3941,697 @@
    }
   },
   "paris/spot": {
-   "ts": 1797087834011,
+   "ts": 1797127961195,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "samedi 12 décembre 2026 à 16:01",
+    "maj": "dimanche 13 décembre 2026 à 03:07",
     "sources": []
+   }
+  },
+  "briefs/2026-12-13": {
+   "ts": 1797128065894,
+   "data": {
+    "date": "2026-12-13",
+    "maj": "2026-12-13, 9 h (heure de Bandung, rédigé par Gemini)",
+    "actu": [
+     {
+      "categorie": "Monde · Commerce international",
+      "titre": "Pacte commercial entre l'Inde et le Canada",
+      "resume": "Le Canada et l'Inde ont conclu un accord bilatéral de libre-échange qualifié d'historique. Ce traité vise à plus que doubler les flux commerciaux entre les deux nations partenaires. Il marque également une relance des relations diplomatiques, fragilisées depuis 2023 à la suite de tensions entourant la communauté sikh au Canada.",
+      "enjeu": "Pour tes études en commerce international, cet accord illustre comment la diplomatie économique peut relancer les flux bilatéraux. Il renforce aussi le rôle de l'Inde dans les chaînes d'approvisionnement des pays émergents.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
+      }
+     },
+     {
+      "categorie": "Asie · Économie et éducation",
+      "titre": "Objectifs de formation au Vietnam",
+      "resume": "Le Vietnam enregistre un taux de scolarisation en primaire supérieur à 98 %, l'un des plus élevés d'Asie du Sud-Est. Les autorités visent désormais une croissance économique à deux chiffres pour le pays. Pour y parvenir et atteindre le statut de pays à revenu supérieur, l'accent est mis sur la qualification de la jeunesse malgré plusieurs défis éducatifs persistants.",
+      "enjeu": "En tant qu'étudiant à Bandung, suivre l'essor de l'Asie du Sud-Est est primordial pour comprendre l'évolution de la main-d'œuvre régionale. Cela peut modifier la compétitivité industrielle des pays émergents voisins.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261212-au-vietnam-les-d%C3%A9fis-de-l-%C3%A9ducation-malgr%C3%A9-la-gratuit%C3%A9-de-l-%C3%A9cole"
+      }
+     },
+     {
+      "categorie": "Économie · Finance internationale",
+      "titre": "Le Brésil diversifie ses dettes avec les Panda bonds",
+      "resume": "Le Brésil a émis des obligations dénommées Panda bonds en monnaie chinoise, le yuan. Le président Lula souhaite élargir les sources de capitaux pour son gouvernement. Cette stratégie cherche à limiter la dépendance financière envers les États-Unis alors que les pressions de Washington augmentent sur les alliés de Pékin.",
+      "enjeu": "Cette démarche montre l'usage grandissant des devises alternatives au dollar dans le financement des pays émergents. Cela impacte directement la géopolitique monétaire et les flux de capitaux internationaux.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html"
+      }
+     },
+     {
+      "categorie": "Économie · Cybersécurité",
+      "titre": "Cyberattaques contre plusieurs ministères français",
+      "resume": "Les ministères français de la santé, du travail et de l'économie ont subi des cyberattaques récentes. Les autorités précisent qu'aucun vol de données n'a été constaté durant ces incidents. Peu avant, la CNIL avait pointé du doigt des failles aux finances publiques après des intrusions estivales ayant touché près d'un million d'usagers.",
+      "enjeu": "La sécurisation des réseaux administratifs et d'entreprises devient un enjeu de résilience majeur pour les économies européennes. Cela souligne l'importance des investissements dans l'infrastructure numérique et les logiciels fiables.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+      }
+     },
+     {
+      "categorie": "Monde · Politique et budget",
+      "titre": "Démission du chef du gouvernement en Belgique",
+      "resume": "Le Premier ministre belge Bart De Wever a remis sa démission en raison d'une impasse politique sur le budget de l'État. Les partenaires de coalition s'opposaient sur l'équilibre à trouver entre nouvelles rentrées fiscales et coupes dans les dépenses publiques. Le souverain avait refusé un précédent départ quelques semaines plus tôt.",
+      "enjeu": "Cette instabilité budgétaire rappelle les difficultés de gouvernance en Europe face à la discipline budgétaire. Cela peut nourrir l'attentisme des investisseurs sur les actifs européens cotés.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+      }
+     }
+    ],
+    "marches": {
+     "titre": "Séance mitigée entre rebond technologique à Wall Street et repli en Asie",
+     "resume": "La séance du 11 décembre 2026 montre des écarts marqués selon les zones géographiques. À Wall Street, le Nasdaq a progressé de 1,09 % à 23 587,96 $ et le S&P 500 a pris 0,28 % à 7 066,17 $, tandis que le Dow Jones a cédé 0,31 % à 48 993,88 $. En Europe, le Stoxx Europe 600 a reculé de 0,64 % à 643,67 € et le CAC 40 a perdu 0,37 % à 8 230,29 €. Les places asiatiques ont nettement baissé avec le Nikkei à -3,76 % (57 564,61 JPY), le Kospi à -5,36 % (5 064,32 KRW) et l'indice de Jakarta (IHSG) à -2,22 % (5 194,49 IDR). Sur les matières premières et les devises, le pétrole Brent a chuté de 6,00 % à 84,77 $ et l'euro s'est déprécié de 1,19 % face au dollar à 1,0762.",
+     "indices": [
+      {
+       "nom": "CAC 40",
+       "valeur": "8 230,29 €",
+       "variation": "−0,37 %",
+       "note": ""
+      },
+      {
+       "nom": "Stoxx Europe 600",
+       "valeur": "643,67 €",
+       "variation": "−0,64 %",
+       "note": "Le marché européen recule de 0,64 % à 643,67 €, tout en conservant un gain de 10,72 % sur un an."
+      },
+      {
+       "nom": "S&P 500",
+       "valeur": "7 066,17 $",
+       "variation": "+0,28 %",
+       "note": "L'indice américain progresse légèrement de 0,28 % à 7 066,17 $, restant sur une baisse de 7,26 % sur un mois."
+      },
+      {
+       "nom": "Nasdaq",
+       "valeur": "23 587,96 $",
+       "variation": "+1,09 %",
+       "note": "Le secteur technologique américain s'est démarqué positivement avec une avance de 1,09 % à 23 587,96 $."
+      },
+      {
+       "nom": "Dow Jones",
+       "valeur": "48 993,88 $",
+       "variation": "−0,31 %",
+       "note": ""
+      },
+      {
+       "nom": "Nikkei (Tokyo)",
+       "valeur": "57 564,61 JPY",
+       "variation": "−3,76 %",
+       "note": ""
+      },
+      {
+       "nom": "Kospi (Séoul)",
+       "valeur": "5 064,32 KRW",
+       "variation": "−5,36 %",
+       "note": ""
+      },
+      {
+       "nom": "Jakarta (IHSG)",
+       "valeur": "5 194,49 IDR",
+       "variation": "−2,22 %",
+       "note": "La bourse locale indonésienne a terminé la dernière séance en net repli de 2,22 % à 5 194,49 IDR."
+      },
+      {
+       "nom": "Pétrole Brent",
+       "valeur": "84,77 $",
+       "variation": "−6,00 %",
+       "note": "Le baril a enregistré une lourde chute de 6,00 % pour terminer à 84,77 $."
+      },
+      {
+       "nom": "Euro / dollar",
+       "valeur": "1,0762",
+       "variation": "−1,19 %",
+       "note": ""
+      }
+     ],
+     "aSuivre": {
+      "texte": "Les marchés devront digérer la chute marquée des cours du pétrole et le repli appuyé des bourses asiatiques. Il faudra suivre si le rebond des valeurs technologiques américaines parvient à soutenir les indices mondiaux. Cela influencera directement le comportement de tes lignes diversifiées en Europe et aux États-Unis.",
+      "scenarios": {
+       "hausse": "Si la dynamique positive des grandes valeurs technologiques américaines se prolonge, alors le S&P 500 et les marchés d'actions pourraient stabiliser leurs pertes récentes.",
+       "baisse": "Si la correction observée en Asie et les incertitudes budgétaires européennes pèsent sur le sentiment général, alors les indices Stoxx Europe 600 et Marchés émergents pourraient rester sous pression."
+      }
+     },
+     "concept": {
+      "titre": "Panda bonds",
+      "texte": "Un Panda bond est une obligation émise sur le marché intérieur chinois par un émetteur étranger, libellée en yuans. Cela permet à un État ou une entreprise internationale de lever de la dette directement auprès des investisseurs locaux en Chine. L'émetteur cherche souvent à diversifier ses sources de financement pour éviter de dépendre exclusivement du dollar américain. Récemment, le gouvernement brésilien a justement utilisé ce mécanisme pour émettre de la dette en yuans afin de réduire son exposition aux canaux de crédit traditionnels des États-Unis."
+     },
+     "sources": [
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
+      },
+      {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261212-au-vietnam-les-d%C3%A9fis-de-l-%C3%A9ducation-malgr%C3%A9-la-gratuit%C3%A9-de-l-%C3%A9cole"
+      },
+      {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html"
+      },
+      {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+      },
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+      }
+     ]
+    },
+    "mensuel": null,
+    "en": {
+     "actu": [
+      {
+       "titre": "Trade pact between India and Canada",
+       "resume": "Canada and India have concluded a bilateral free trade agreement described as historic. This treaty aims to more than double trade flows between the two partner nations. It also marks a restart in diplomatic relations, which were weakened since 2023 following tensions around the Sikh community in Canada.",
+       "enjeu": "For your studies in international trade, this agreement shows how economic diplomacy can revive bilateral flows. It also strengthens India's role in the supply chains of emerging countries."
+      },
+      {
+       "titre": "Training goals in Vietnam",
+       "resume": "Vietnam has a primary school enrolment rate of over 98%, one of the highest in South-East Asia. The authorities now aim for double-digit economic growth for the country. To achieve this and reach high-income country status, the focus is on training young people despite several ongoing educational challenges.",
+       "enjeu": "As a student in Bandung, following the rise of South-East Asia is essential to understand changes in the regional workforce. This could change the industrial competitiveness of neighbouring emerging countries."
+      },
+      {
+       "titre": "Brazil diversifies its debts with Panda bonds",
+       "resume": "Brazil has issued bonds called Panda bonds in Chinese currency, the yuan. President Lula wants to expand funding sources for his government. This strategy aims to limit financial dependence on the United States as pressure from Washington increases on Beijing's allies.",
+       "enjeu": "This move shows the growing use of alternative currencies to the dollar to finance emerging countries. It directly affects monetary geopolitics and international capital flows."
+      },
+      {
+       "titre": "Cyberattacks hit several French ministries",
+       "resume": "The French ministries of health, labour, and the economy were hit by recent cyberattacks. The authorities state that no data theft was found during these incidents. Shortly before, the CNIL pointed out flaws in public finances after summer intrusions affected nearly 1 million users.",
+       "enjeu": "Securing administrative and corporate networks is becoming a major resilience issue for European economies. This highlights the importance of investments in digital infrastructure and reliable software."
+      },
+      {
+       "titre": "Resignation of the head of government in Belgium",
+       "resume": "Belgian Prime Minister Bart De Wever has resigned due to a political stalemate over the state budget. The coalition partners disagreed on the balance between new tax revenues and cuts in public spending. The king had rejected an earlier resignation a few weeks ago.",
+       "enjeu": "This fiscal instability highlights governance difficulties in Europe regarding fiscal discipline. It could encourage a wait-and-see attitude among investors towards listed European assets."
+      }
+     ],
+     "marches": {
+      "titre": "Mixed session between tech rebound on Wall Street and retreat in Asia",
+      "resume": "The session on 11 December 2026 shows clear differences across geographical areas. On Wall Street, the Nasdaq rose by 1.09% to $23,587.96 and the S&P 500 gained 0.28% to $7,066.17, while the Dow Jones fell by 0.31% to $48,993.88. In Europe, the Stoxx Europe 600 fell by 0.64% to €643.67 and the CAC 40 lost 0.37% to €8,230.29. Asian markets dropped sharply, with the Nikkei down 3.76% (57,564.61 JPY), the Kospi down 5.36% (5,064.32 KRW), and the Jakarta index (IHSG) down 2.22% (5,194.49 IDR). In commodities and currencies, Brent crude oil dropped by 6.00% to $84.77 and the euro fell by 1.19% against the dollar to 1.0762.",
+      "aSuivre": {
+       "texte": "Markets will have to absorb the sharp fall in oil prices and the steep decline in Asian stock markets. Investors will watch whether the rebound in US tech stocks can support global indices. This will directly influence how your diversified holdings in Europe and the United States behave.",
+       "scenarios": {
+        "hausse": "If the positive trend in major US tech stocks continues, the S&P 500 and equity markets could stabilise their recent losses.",
+        "baisse": "If the correction seen in Asia and European budget uncertainties weigh on general sentiment, the Stoxx Europe 600 and Emerging Markets indices could remain under pressure."
+       }
+      },
+      "concept": {
+       "titre": "Panda bonds",
+       "texte": "A Panda bond is a bond issued on the Chinese domestic market by a foreign issuer and denominated in yuan. This allows a foreign state or international company to raise debt directly from local investors in China. The issuer often aims to diversify its funding sources to avoid relying solely on the US dollar. Recently, the Brazilian government used this exact mechanism to issue debt in yuan to reduce its exposure to traditional credit channels in the United States."
+      }
+     },
+     "mensuel": null,
+     "gloss": {
+      "pact": "pacte, accord",
+      "concluded": "conclu",
+      "described": "décrit, qualifié",
+      "treaty": "traité",
+      "double": "doubler",
+      "partner": "partenaire",
+      "nations": "nations, pays",
+      "restart": "relance, reprise",
+      "around": "autour de, environ",
+      "sikh": "sikh",
+      "community": "communauté",
+      "your": "votre, vos",
+      "studies": "études",
+      "how": "comment",
+      "diplomacy": "diplomatie",
+      "revive": "relancer, ranimer",
+      "strengthens": "renforce",
+      "india's": "de l'Inde",
+      "training": "formation",
+      "goals": "objectifs",
+      "vietnam": "Vietnam",
+      "primary": "primaire",
+      "school": "école",
+      "enrolment": "scolarisation, inscription",
+      "rate": "taux",
+      "one": "un, l'un",
+      "highest": "le plus élevé",
+      "south-east": "sud-est",
+      "now": "actuellement, maintenant",
+      "aim": "viser, objectif",
+      "double-digit": "à deux chiffres",
+      "growth": "croissance",
+      "achieve": "atteindre, réaliser",
+      "reach": "atteindre",
+      "high-income": "à haut revenu",
+      "status": "statut, rang",
+      "focus": "se concentrer, priorité",
+      "ongoing": "en cours",
+      "educational": "éducatif",
+      "challenges": "défis, enjeux",
+      "student": "étudiant, élève",
+      "bandung": "Bandung",
+      "rise": "hausse, montée",
+      "essential": "essentiel",
+      "understand": "comprendre",
+      "changes": "changements, évolutions",
+      "regional": "régional",
+      "workforce": "main-d'œuvre",
+      "change": "changement",
+      "competitiveness": "compétitivité",
+      "neighbouring": "voisin",
+      "brazil": "Brésil",
+      "diversifies": "diversifie",
+      "debts": "dettes",
+      "panda": "panda",
+      "bonds": "obligations",
+      "issued": "émis",
+      "called": "appelé, dénommé",
+      "chinese": "chinois",
+      "yuan": "yuan",
+      "president": "président",
+      "lula": "Lula",
+      "wants": "veut, souhaite",
+      "expand": "élargir, développer",
+      "funding": "financement",
+      "sources": "sources",
+      "strategy": "stratégie",
+      "limit": "limiter",
+      "dependence": "dépendance",
+      "pressure": "pression",
+      "increases": "augmente",
+      "beijing's": "de Pékin",
+      "allies": "alliés",
+      "move": "initiative, mesure",
+      "growing": "croissant",
+      "use": "utilisation, usage",
+      "currencies": "devises, monnaies",
+      "affects": "affecte, influence",
+      "monetary": "monétaire",
+      "geopolitics": "géopolitique",
+      "cyberattacks": "cyberattaques",
+      "hit": "toucher, frapper",
+      "french": "français",
+      "ministries": "ministères",
+      "health": "santé",
+      "labour": "travail, emploi",
+      "recent": "récent",
+      "state": "État, étatique",
+      "theft": "vol",
+      "found": "trouvé, constaté",
+      "incidents": "incidents",
+      "shortly": "peu après, bientôt",
+      "cnil": "CNIL",
+      "pointed": "pointé du doigt",
+      "flaws": "failles, défauts",
+      "summer": "été",
+      "intrusions": "intrusions",
+      "affected": "touché, affecté",
+      "nearly": "près de, presque",
+      "million": "million",
+      "users": "utilisateurs",
+      "corporate": "d'entreprise, privé",
+      "networks": "réseaux",
+      "resilience": "résilience",
+      "issue": "enjeu, problème",
+      "economies": "économies",
+      "importance": "importance",
+      "reliable": "fiable",
+      "software": "logiciel",
+      "resigned": "démissionné",
+      "stalemate": "impasse",
+      "coalition": "coalition",
+      "partners": "partenaires",
+      "disagreed": "en désaccord",
+      "balance": "équilibre, solde",
+      "ago": "il y a",
+      "fiscal": "budgétaire, fiscal",
+      "governance": "gouvernance",
+      "regarding": "concernant",
+      "discipline": "discipline",
+      "encourage": "encourager, inciter",
+      "wait-and-see": "attentisme",
+      "attitude": "attitude, posture",
+      "listed": "coté en bourse",
+      "rebound": "rebond",
+      "retreat": "recul, repli",
+      "clear": "clair, net",
+      "differences": "différences, écarts",
+      "geographical": "géographique",
+      "areas": "zones, régions",
+      "dropped": "chuté, baissé",
+      "index": "indice",
+      "ihsg": "IHSG",
+      "absorb": "absorber",
+      "prices": "prix, cours",
+      "steep": "abrupte, forte",
+      "stock": "action, titre",
+      "watch": "surveiller, observer",
+      "whether": "si",
+      "stocks": "actions, valeurs",
+      "diversified": "diversifié",
+      "holdings": "participations, avoirs",
+      "behave": "se comporter",
+      "positive": "positif, favorable",
+      "trend": "tendance",
+      "stabilise": "se stabiliser",
+      "correction": "correction",
+      "uncertainties": "incertitudes",
+      "general": "général",
+      "sentiment": "sentiment, climat",
+      "under": "sous, selon",
+      "bond": "obligation",
+      "issuer": "émetteur",
+      "denominated": "libellé",
+      "allows": "permet",
+      "avoid": "éviter",
+      "relying": "compter sur",
+      "solely": "uniquement",
+      "recently": "récemment",
+      "brazilian": "brésilien",
+      "used": "utilisé",
+      "mechanism": "mécanisme",
+      "reduce": "réduire",
+      "exposure": "exposition",
+      "traditional": "traditionnel",
+      "credit": "crédit",
+      "channels": "canaux, circuits",
+      "spain": "Espagne",
+      "nine": "neuf",
+      "years": "ans, années",
+      "abroad": "à l'étranger",
+      "arrival": "arrivée",
+      "ahead": "devant, en avance",
+      "potential": "potentiel",
+      "madrid": "Madrid",
+      "return": "retour, rendement",
+      "revives": "relance, ravive",
+      "remained": "resté, demeuré",
+      "influences": "influence",
+      "driver": "moteur, vecteur",
+      "eurozone": "zone euro",
+      "turnaround": "redressement, retournement",
+      "alliances": "alliances",
+      "stir": "susciter, agiter",
+      "spanish": "espagnol",
+      "sabyl": "Sabyl",
+      "ghoussoub": "Ghoussoub",
+      "i": "je",
+      "am": "suis",
+      "lebanese": "libanais",
+      "can't": "ne peut pas",
+      "manage": "gérer, réussir",
+      "french-lebanese": "franco-libanais",
+      "writer": "écrivain",
+      "shared": "partagé",
+      "thoughts": "réflexions, avis",
+      "identity": "identité",
+      "detailed": "détaillé",
+      "feeling": "sentiment",
+      "caught": "pris, coincé",
+      "fully": "pleinement, totalement",
+      "integrated": "intégré",
+      "neither": "ni, aucun",
+      "lebanon": "Liban",
+      "nor": "ni",
+      "account": "récit, compte",
+      "explores": "explore, analyse",
+      "complex": "complexe",
+      "experience": "expérience",
+      "split": "divisé, partagé",
+      "dual": "double",
+      "belonging": "appartenance",
+      "millions": "millions",
+      "diasporas": "diasporas",
+      "connected": "connecté, lié",
+      "shed": "jeter, apporter",
+      "light": "lumière, éclairage",
+      "close": "étroit, proche",
+      "ties": "liens, relations",
+      "middle": "Moyen",
+      "east": "Orient",
+      "education": "éducation",
+      "schooling": "scolarisation",
+      "region": "région",
+      "investing": "investir",
+      "youth": "jeunesse",
+      "must": "doit, devoir",
+      "turn": "transformer, tourner",
+      "massive": "massif",
+      "market-ready": "adapté au marché",
+      "skills": "compétences",
+      "success": "succès, réussite",
+      "model": "modèle",
+      "higher": "supérieur, plus élevé",
+      "value-added": "à valeur ajoutée",
+      "sign": "signe, signal",
+      "signed": "signé",
+      "partnership": "partenariat",
+      "relaunches": "relance",
+      "damaged": "endommagé",
+      "barriers": "barrières, obstacles",
+      "should": "devrait",
+      "pick": "prendre, choisir",
+      "speed": "vitesse",
+      "significantly": "significativement",
+      "women": "femmes",
+      "karyn": "Karyn",
+      "nishimura-poup": "Nishimura-Poup",
+      "e": "e",
+      "her": "son, sa",
+      "book": "livre",
+      "journalist": "journaliste",
+      "daily": "quotidien",
+      "life": "vie",
+      "she": "elle",
+      "analyses": "analyse",
+      "weight": "poids",
+      "rigid": "rigide",
+      "unspoken": "implicite, tacite",
+      "norms": "normes",
+      "frame": "encadrer, structurer",
+      "personal": "personnel",
+      "professional": "professionnel",
+      "lives": "vies",
+      "integrating": "intégrer",
+      "japanese": "japonais",
+      "topic": "sujet, thème",
+      "ages": "âges",
+      "social": "social",
+      "productivity": "productivité",
+      "world's": "du monde, mondial",
+      "fourth-largest": "quatrième plus grand",
+      "progress": "progrès, avancée",
+      "repair": "réparation",
+      "project": "projet",
+      "limoges": "Limoges",
+      "town": "ville",
+      "hall": "mairie, hôtel de ville",
+      "faces": "fait face à",
+      "urgent": "urgent",
+      "large-scale": "à grande échelle",
+      "badly": "gravement, lourdement",
+      "fire": "incendie",
+      "protests": "manifestations, contestations",
+      "october": "octobre",
+      "race": "course",
+      "building's": "du bâtiment",
+      "facade": "façade",
+      "unexpected": "imprévu, inattendu",
+      "cost": "coût",
+      "damage": "dégâts, dommages",
+      "depend": "dépendre",
+      "consolidation": "consolidation, renforcement",
+      "deadlines": "délais, échéances",
+      "even": "même",
+      "reconstruction": "reconstruction",
+      "costs": "coûts",
+      "debris": "décombres, débris",
+      "right": "juste, droit",
+      "next": "prochain, à côté",
+      "my": "mon, ma",
+      "grandson": "petit-fils",
+      "blast": "explosion, déflagration",
+      "killed": "tué",
+      "property": "propriété, immobilier",
+      "tragedy": "tragédie",
+      "such": "tel, comme",
+      "hungary": "Hongrie",
+      "bulgaria": "Bulgarie",
+      "offered": "offert, proposé",
+      "aid": "aide, assistance",
+      "severe": "grave, sévère",
+      "accidents": "accidents",
+      "disrupt": "perturber",
+      "trigger": "déclencher",
+      "solidarity": "solidarité",
+      "investigations": "enquêtes",
+      "need": "besoin, nécessité",
+      "identify": "identifier",
+      "failures": "défaillances, échecs",
+      "assess": "évaluer",
+      "site's": "du site",
+      "activity": "activité",
+      "israel": "Israël",
+      "ultra-orthodox": "ultra-orthodoxe",
+      "party": "parti",
+      "criticises": "critique",
+      "yair": "Yair",
+      "lapid": "Lapid",
+      "working": "travailler",
+      "shabbat": "shabbat",
+      "criticised": "critiqué",
+      "claims": "affirmations, revendications",
+      "conducted": "mené, conduit",
+      "talks": "pourparlers, discussions",
+      "life-or-death": "vital, capital",
+      "show": "montrer, spectacle",
+      "religious": "religieux",
+      "weaken": "affaiblir",
+      "governing": "au pouvoir, dirigeant",
+      "coalitions": "coalitions",
+      "delay": "retarder, différer",
+      "houthi": "houthi",
+      "strikes": "frappes",
+      "saudi": "saoudien",
+      "arabia": "Arabie",
+      "deadly": "meurtrier, mortel",
+      "attack": "attaque",
+      "aden": "Aden",
+      "yemen": "Yémen",
+      "yemen's": "du Yémen",
+      "houthis": "houthis",
+      "launched": "lancé",
+      "coastguards": "garde-côtes",
+      "carried": "mené, transporté",
+      "seizure": "saisie, confiscation",
+      "weapons": "armes",
+      "shipment": "cargaison, envoi",
+      "destined": "destiné",
+      "them": "eux, leur",
+      "military": "militaire",
+      "arabian": "arabique",
+      "peninsula": "péninsule",
+      "threatens": "menace",
+      "maritime": "maritime",
+      "eastern": "oriental, de l'est",
+      "routes": "routes, voies",
+      "escalation": "escalade",
+      "freight": "fret",
+      "transport": "transport",
+      "reactions": "réactions",
+      "senegal": "Sénégal",
+      "pastef": "Pastef",
+      "cheikh": "Cheikh",
+      "bara": "Bara",
+      "ndiaye": "Ndiaye",
+      "prosecuted": "poursuivi en justice",
+      "defamation": "diffamation",
+      "insult": "outrage, insulte",
+      "senegalese": "sénégalais",
+      "member": "membre, député",
+      "detained": "détenu",
+      "leaving": "quittant, départ",
+      "placed": "placé",
+      "police": "police",
+      "custody": "garde à vue",
+      "insults": "insultes, outrages",
+      "institutional": "institutionnel",
+      "closely": "étroitement, de près",
+      "observers": "observateurs",
+      "gauge": "mesurer, évaluer",
+      "civil": "civile",
+      "liberties": "libertés",
+      "iran": "Iran",
+      "supreme": "suprême",
+      "mojtaba": "Mojtaba",
+      "khamenei": "Khamenei",
+      "rejects": "rejette",
+      "title": "titre",
+      "marja": "marja",
+      "rank": "rang, grade",
+      "shia": "chiite",
+      "clergy": "clergé",
+      "iranian": "iranien",
+      "announced": "annoncé",
+      "turning": "tournant, refusant",
+      "theological": "théologique",
+      "held": "détenu, occupé",
+      "predecessor": "prédécesseur",
+      "structure": "structure",
+      "tehran": "Téhéran",
+      "guides": "oriente, guide",
+      "player": "acteur, joueur",
+      "leader's": "du dirigeant",
+      "choices": "choix",
+      "shape": "façonner, modeler",
+      "medium": "moyen",
+      "africa": "Afrique",
+      "get": "obtenir, accéder",
+      "healthcare": "soins de santé",
+      "broke": "ruiné, fauché",
+      "challenge": "défi",
+      "universal": "universel",
+      "coverage": "couverture",
+      "hundreds": "centaines",
+      "africans": "Africains",
+      "lack": "manquer de",
+      "affordable": "abordable",
+      "poverty": "pauvreté",
+      "pay": "payer",
+      "treatment": "traitement",
+      "rolling": "déploiement",
+      "according": "selon",
+      "care": "soins",
+      "pillar": "pilier",
+      "development": "développement",
+      "african": "africain",
+      "continent": "continent",
+      "effective": "efficace",
+      "insurance": "assurance",
+      "households": "ménages, foyers",
+      "vulnerable": "vulnérable",
+      "shocks": "chocs"
+     },
+     "expr": {
+      "free trade agreement": "accord de libre-échange",
+      "trade flows": "flux commerciaux",
+      "supply chains": "chaînes d'approvisionnement",
+      "emerging countries": "pays émergents",
+      "enrolment rate": "taux de scolarisation",
+      "high-income country": "pays à revenu supérieur",
+      "funding sources": "sources de capitaux",
+      "data theft": "vol de données",
+      "public finances": "finances publiques",
+      "head of government": "chef du gouvernement",
+      "prime minister": "premier ministre",
+      "tax revenues": "rentrées fiscales",
+      "public spending": "dépenses publiques",
+      "wait-and-see attitude": "attentisme",
+      "domestic market": "marché intérieur",
+      "value-added": "valeur ajoutée",
+      "trade barriers": "barrières commerciales",
+      "labour market": "marché du travail",
+      "social norms": "normes sociales",
+      "town hall": "mairie",
+      "race against time": "course contre la montre",
+      "local authorities": "collectivités locales",
+      "property damage": "dégâts matériels",
+      "emergency aid": "aide d'urgence",
+      "ultra-orthodox": "ultraorthodoxe",
+      "foreign minister": "ministre des affaires étrangères",
+      "arabian peninsula": "péninsule arabique",
+      "trade routes": "routes commerciales",
+      "police custody": "garde à vue",
+      "civil liberties": "libertés publiques",
+      "supreme leader": "guide suprême",
+      "medium term": "moyen terme",
+      "universal health coverage": "couverture santé universelle",
+      "human capital": "capital humain"
+     }
+    }
    }
   }
  }
