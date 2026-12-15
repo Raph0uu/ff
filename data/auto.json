@@ -1,11 +1,271 @@
 {
- "maj": "2026-12-15T02:08:42.684Z",
+ "maj": "2026-12-15T10:27:07.938Z",
  "docs": {
   "actu/fil": {
-   "ts": 1797300522683,
+   "ts": 1797330427938,
    "data": {
-    "maj": "mardi 15 décembre, 9 h 04 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 15 décembre, 17 h 17 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "france-1g62e9e",
+      "ajout": "2026-12-15T16:55",
+      "heure": "16 h 55",
+      "categorie": "France",
+      "titre": "Affaire Marion Wagon : ce que change la publication du décret tant attendu par les parents de l'enfant disparue en 1996",
+      "resume": "Un nouveau décret permet d'inscrire l'ADN des victimes de crimes non élucidés ou de leurs proches au fichier national automatisé des empreintes génétiques. Cette démarche nécessite leur accord et vise à faciliter leur identification.",
+      "enjeu": "Cette évolution juridique modernisation le suivi judiciaire en France et pourrait accélérer la résolution de dossiers anciens. Elle pose aussi des jalons pour les débats éthiques autour de la gestion des données génétiques.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/affaire-marion-wagon-ce-que-change-la-publication-du-decret-tant-attendu-par-les-parents-de-l-enfant-disparue-en-1996_8329860.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "science-10uywz",
+      "ajout": "2026-12-15T16:38",
+      "heure": "16 h 38",
+      "categorie": "Science",
+      "titre": "Des néandertaliens auraient utilisé l’ocre pour traiter les peaux de bêtes",
+      "resume": "Des archéologues ont découvert des traces d'ocre sur des outils en os vieux de plus de 50 000 ans en Allemagne. Cela indique que les Néandertaliens utilisaient déjà ce pigment pour travailler les peaux de bêtes.",
+      "enjeu": "Cette découverte apporte des éléments nouveaux sur l'histoire des premières techniques de traitement des matériaux par l'humain. Elle montre une maîtrise technique très ancienne bien avant l'artisanat moderne.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/15/des-neandertaliens-auraient-utilise-l-ocre-pour-traiter-les-peaux-de-betes_6821812_1650684.html"
+      }
+     },
+     {
+      "id": "monde-1lzx89w",
+      "ajout": "2026-12-15T16:37",
+      "heure": "16 h 37",
+      "categorie": "Monde",
+      "titre": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
+      "resume": "Marine Le Pen estime que l'hommage national à Ginette Kolinka ne doit pas exclure le Rassemblement national. La famille de la rescapée d'Auschwitz s'était pourtant opposée à la présence du parti à cette commémoration.",
+      "enjeu": "Les débats sur la présence de certains partis aux cérémonies nationales illustrent les tensions politiques récurrentes en France. Cela reflète les clivages persistants autour du travail de mémoire et de la légitimité républicaine.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite"
+      }
+     },
+     {
+      "id": "monde-w3nv6b",
+      "ajout": "2026-12-15T16:37",
+      "heure": "16 h 37",
+      "categorie": "Monde",
+      "titre": "Voici à quoi vont ressembler nos futurs billets",
+      "resume": "La Banque centrale européenne a présenté la nouvelle apparence de ses futurs billets en euros. Ce changement esthétique s'inscrit dans la modernisation régulière de la monnaie fiduciaire européenne.",
+      "enjeu": "Le renouvellement des billets garantit la sécurité fiduciaire et la lutte contre la contrefaçon dans la deuxième zone économique mondiale. Cela influence la gestion logistique des banques centrales et le coût d'émission de la monnaie physique.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/economie/video/2026/12/15/voici-a-quoi-vont-ressembler-nos-futurs-billets_6821811_3234.html"
+      }
+     },
+     {
+      "id": "monde-1fsjg18",
+      "ajout": "2026-12-15T16:32",
+      "heure": "16 h 32",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, guerre en Ukraine : un premier avion transportant des prisonniers de guerre ukrainiens a atterri en Biélorussie",
+      "resume": "Un premier vol transportant des prisonniers ukrainiens a atterri en Biélorussie dans le cadre d'un échange record. Prévu pour concerner 3 404 détenus au total, cet accord avait été négocié à Abou Dhabi entre Moscou et Kiev.",
+      "enjeu": "Cet échange massif montre que des canaux diplomatiques fonctionnent encore malgré la guerre. Une baisse des tensions militaires pourrait à terme influencer les marchés régionaux et la sécurité des routes maritimes de la mer Noire.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-un-premier-avion-transportant-des-prisonniers-de-guerre-ukrainiens-a-atterri-en-bielorussie_6821338_3210.html"
+      }
+     },
+     {
+      "id": "monde-1ybbe03",
+      "ajout": "2026-12-15T16:25",
+      "heure": "16 h 25",
+      "categorie": "Monde",
+      "titre": "Changement climatique : la France lance une plaforme pour aider à prévenir les catastrophes",
+      "resume": "Le gouvernement français a mis en ligne un portail national sur les impacts du dérèglement climatique, développé par Météo-France. Cette plateforme offre des données pour aider les territoires à anticiper les risques et à s'adapter.",
+      "enjeu": "La gestion des aléas climatiques devient essentielle pour les chaînes logistiques, les assurances et les infrastructures de transport. Ces données aident les entreprises et les régions à anticiper les chocs climatiques sur l'activité économique.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/france/20261215-changement-climatique-la-france-lance-une-plaforme-pour-aider-%C3%A0-pr%C3%A9venir-les-catastrophes"
+      }
+     },
+     {
+      "id": "conomie-7o3p7q",
+      "ajout": "2026-12-15T16:24",
+      "heure": "16 h 24",
+      "categorie": "Économie",
+      "titre": "AstraZeneca rachète le spécialiste de l’obésité Rhythm Pharmaceuticals pour plus de 10 milliards de dollars",
+      "resume": "Le groupe pharmaceutique AstraZeneca va acheter l'entreprise américaine Rhythm Pharmaceuticals pour plus de 10 milliards de dollars. Spécialisée dans les formes rares d'obésité, cette cible doit être intégrée d'ici début 2027.",
+      "enjeu": "Le marché des traitements contre l'obésité est en forte expansion mondiale et attire d'immenses capitaux. Cette opération montre que les grands laboratoires sont prêts à payer cher pour sécuriser de futures parts de marché pharmaceutiques.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/15/astrazeneca-rachete-le-specialiste-de-l-obesite-rhythm-pour-plus-de-10-milliards-de-dollars_6821808_3234.html"
+      }
+     },
+     {
+      "id": "monde-1f45d0z",
+      "ajout": "2026-12-15T16:23",
+      "heure": "16 h 23",
+      "categorie": "Monde",
+      "titre": "Recours judiciaires de Le Pen : les différents scénarios d'ici la présidentielle",
+      "resume": "La Cour de cassation examine une question prioritaire de constitutionnalité déposée par Marine Le Pen dans l'affaire des assistants parlementaires. Cette démarche procédurale pourrait modifier le calendrier judiciaire de la responsable politique.",
+      "enjeu": "L'issue de ces procédures judiciaires est déterminante pour l'échiquier politique français en vue des prochaines élections. Pour les marchés européens, l'incertitude électorale influence souvent la perception du risque souverain français.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/info-en-continu/20261215-recours-judiciaires-de-le-pen-les-diff%C3%A9rents-sc%C3%A9narios-d-ici-la-pr%C3%A9sidentielle"
+      }
+     },
+     {
+      "id": "monde-1csto11",
+      "ajout": "2026-12-15T16:22",
+      "heure": "16 h 22",
+      "categorie": "Monde",
+      "titre": "Au G20, les images du face-à-face entre Vladimir Poutine et les Européens",
+      "resume": "Au sommet du G20, les dirigeants européens ont contesté le discours en visioconférence de Vladimir Poutine accusant l'Occident dans le conflit ukrainien. Le président russe a coupé sa caméra immédiatement après son intervention, évitant le débat direct.",
+      "enjeu": "Le dialogue de sourds au G20 confirme le blocage géopolitique entre la Russie et les pays occidentaux. Ces tensions prolongent les incertitudes sur le commerce mondial, les sanctions économiques et les approvisionnements énergétiques.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/video/2026/12/15/au-g20-les-images-du-face-a-face-entre-vladimir-poutine-et-les-europeens_6821807_3210.html"
+      }
+     },
+     {
+      "id": "monde-1wpehzs",
+      "ajout": "2026-12-15T16:03",
+      "heure": "16 h 03",
+      "categorie": "Monde",
+      "titre": "Au G20, l’Inde et les Etats-Unis affirment être parvenus à un « accord commercial » aux contours flous",
+      "resume": "Donald Trump et Narendra Modi ont annoncé un accord commercial bilatéral évalué par Washington à 500 milliards de dollars lors du G20 à Miami. Cependant, les modalités concrètes et le calendrier d'application de ce texte restent encore flous.",
+      "enjeu": "L'Inde est au cœur des stratégies de diversification commerciale des grandes puissances face à la Chine. Si cet accord bilatéral se concrétise, il pourrait restructurer les flux d'échanges technologiques et manufacturiers en Asie.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html"
+      }
+     },
+     {
+      "id": "monde-4j8d2n",
+      "ajout": "2026-12-15T16:00",
+      "heure": "16 h 00",
+      "categorie": "Monde",
+      "titre": "Le Maroc nomme pour la première fois une ambassadrice en Israël",
+      "resume": "Le Maroc a nommé pour la première fois une ambassadrice en Israël après la désignation de Gadi Eisenkot à la tête du gouvernement israélien. La diplomate Zineb Bentahila a été désignée par le roi pour diriger cette mission diplomatique.",
+      "enjeu": "La diplomatie bilatérale renforce les partenariats économiques et les accords d'investissement entre le Maghreb et le Moyen-Orient. La suite dépendra de la stabilité régionale globale pour transformer ces relations en flux commerciaux durables.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/15/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-alors-qu-un-nouveau-chapitre-s-ouvre-pour-les-deux-pays_6821805_3212.html"
+      }
+     },
+     {
+      "id": "monde-vdgqu8",
+      "ajout": "2026-12-15T15:51",
+      "heure": "15 h 51",
+      "categorie": "Monde",
+      "titre": "En direct : l'intelligence artificielle au sommet du G20 mardi",
+      "resume": "Les dirigeants du G20 réunis à Miami consacrent leur deuxième journée de débats à la régulation de l'intelligence artificielle. Le dossier suscite de nombreuses divergences au sein des principales économies mondiales.",
+      "enjeu": "Les règles mondiales sur l'intelligence artificielle déterminent la compétitivité future des géants de la tech américains et asiatiques. L'absence de consensus international pourrait fragmenter le marché numérique et créer des barrières réglementaires.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-en-direct-intelligence-artificielle-sommet-g20-mardi"
+      }
+     },
+     {
+      "id": "science-1k2gqq5",
+      "ajout": "2026-12-15T15:46",
+      "heure": "15 h 46",
+      "categorie": "Science",
+      "titre": "À 13 et 16 ans, ils se souviennent de presque tout ce qu’ils ont vécu",
+      "resume": "Des chercheurs en neuropsychologie ont analysé le profil de deux adolescents capables de se souvenir de la quasi-totalité de leur vie passée. Cette mémoire autobiographique exceptionnelle fait l'objet de publications scientifiques conjointes.",
+      "enjeu": "Ces recherches permettent de mieux comprendre les mécanismes cérébraux de la mémoire et de l'apprentissage. À terme, ces travaux pourraient inspirer de nouvelles approches dans les sciences cognitives et le traitement des troubles de la mémoire.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/15/a-13-et-16-ans-ils-se-souviennent-de-presque-tout-ce-qu-ils-ont-vecu_6821802_6579630.html"
+      }
+     },
+     {
+      "id": "conomie-1t7bkg1",
+      "ajout": "2026-12-15T15:03",
+      "heure": "15 h 03",
+      "categorie": "Économie",
+      "titre": "Airbags Takata : Stellantis va indemniser les automobilistes concernés",
+      "resume": "Stellantis va verser des indemnités mensuelles comprises entre 120 et 580 euros aux propriétaires dont les voitures sont immobilisées à cause d'airbags Takata défectueux. Plus d'un million de véhicules du groupe sont concernés.",
+      "enjeu": "Les rappels massifs de sécurité coûtent des centaines de millions d'euros aux constructeurs et pèsent sur leurs marges opérationnelles. Cela illustre aussi les risques majeurs de chaîne d'approvisionnement liés aux défaillances de sous-traitants mondiaux.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/15/airbags-takata-stellantis-va-indemniser-les-automobilistes-concernes_6821798_3234.html"
+      }
+     },
+     {
+      "id": "conomie-1fbnrpk",
+      "ajout": "2026-12-15T15:00",
+      "heure": "15 h 00",
+      "categorie": "Économie",
+      "titre": "En Allemagne, le modèle de l’industrie automobile remis en cause, après les annonces de dizaines de milliers de suppressions de postes",
+      "resume": "L'industrie automobile allemande traverse une crise profonde marquée par des dizaines de milliers de suppressions d'emplois annoncées. Les constructeurs comme les équipementiers subissent des bouleversements structurels majeurs.",
+      "enjeu": "L'Allemagne est le moteur industriel de l'Europe, et sa filière automobile subit de plein fouet la concurrence des véhicules électriques asiatiques. Des restructurations massives risquent de ralentir la croissance européenne et d'affecter les fournisseurs mondiaux.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/15/en-allemagne-le-modele-de-l-industrie-automobile-remis-en-cause-apres-les-annonces-de-dizaines-de-milliers-de-suppressions-de-postes_6821797_3234.html"
+      }
+     },
+     {
+      "id": "france-1er3m4",
+      "ajout": "2026-12-15T14:46",
+      "heure": "14 h 46",
+      "categorie": "France",
+      "titre": "Hommage à Ginette Kolinka : \"À chaque fois que la République nous convoque, nous répondons présent\", affirme le député RN Sébastien Chenu",
+      "resume": "Le député Sébastien Chenu a confirmé que le Rassemblement national participerait à l'hommage national pour Ginette Kolinka au nom de la présence républicaine. Cette décision maintient la position du parti malgré le désaccord de la famille.",
+      "enjeu": "Les tensions autour de la présence des élus aux commémorations reflètent les frictions politiques internes en France. Cela participe au climat d'incertitude politique dans le pays, suivi par les observateurs de la scène européenne.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-wus50l",
+      "ajout": "2026-12-15T14:39",
+      "heure": "14 h 39",
+      "categorie": "Monde",
+      "titre": "Boxe : après l'or olympique et les polémiques, Imane Khelif remonte sur le ring",
+      "resume": "La championne olympique algérienne Imane Khelif dispute un combat à Paris pour ses débuts dans la boxe professionnelle. Cette apparition intervient plus de deux ans après son titre olympique marqué par d'importants débats médiatiques.",
+      "enjeu": "Ce combat marque une transition vers l'économie lucrative de la boxe professionnelle internationale, très suivie en Afrique et au Moyen-Orient. Cela attire de nouveaux sponsors et diffuseurs vers les événements sportifs à forte visibilité médiatique.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/sports/20261215-boxe-apr%C3%A8s-l-or-olympique-et-les-pol%C3%A9miques-imane-khelif-remonte-sur-le-ring"
+      }
+     },
+     {
+      "id": "monde-wpqw45",
+      "ajout": "2026-12-15T13:57",
+      "heure": "13 h 57",
+      "categorie": "Monde",
+      "titre": "Le Kremlin cherche-t-il une \"confrontation\" avec l'Otan ?",
+      "resume": "La presse internationale revient sur le discours de fermeté de Vladimir Poutine au G20 et sur les craintes de confrontation durable avec l'Otan. En parallèle, les relations politiques internes en Ukraine montrent des signes de tension.",
+      "enjeu": "La persistance des tensions entre Moscou et l'Otan maintient un risque géopolitique élevé pour les marchés mondiaux de matières premières et de fret. Cela renforce également les budgets de défense des pays occidentaux au détriment d'autres dépenses publiques.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261215-le-kremlin-cherche-t-il-une-confrontation-avec-l-otan"
+      }
+     },
+     {
+      "id": "france-1fpualk",
+      "ajout": "2026-12-15T12:03",
+      "heure": "12 h 03",
+      "categorie": "France",
+      "titre": "\"Destruction du Hamas\" et recherche de \"rationalité\" : la stratégie pour Gaza du nouveau Premier ministre d’Israël, Gadi Eisenkot",
+      "resume": "Le Premier ministre israélien Gadi Eisenkot a fixé un délai de dix-huit mois pour éliminer le Hamas à Gaza. En parallèle, la diplomatie israélienne a publiquement reconnu la gravité de la crise humanitaire vécue par les civils locaux.",
+      "enjeu": "La stabilité du Moyen-Orient est cruciale pour le commerce maritime via la mer Rouge et pour les marchés pétroliers. L'orientation stratégique du nouveau gouvernement israélien sera scrutée par les partenaires économiques régionaux et internationaux.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/destruction-du-hamas-et-recherche-de-rationalite-la-strategie-pour-gaza-du-nouveau-premier-ministre-d-israel-gadi-eisenkot_8328558.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "france-2l4dcm",
+      "ajout": "2026-12-15T12:02",
+      "heure": "12 h 02",
+      "categorie": "France",
+      "titre": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur…",
+      "resume": "Les partis politiques français sont consultés sur un éventuel changement des dates de l'élection présidentielle de 2027, prévues les 18 avril et 2 mai. Certains candidats préfèrent avancer le vote pour contourner les mobilisations syndicales du 1er mai.",
+      "enjeu": "La date du scrutin présidentiel influence le calendrier des réformes économiques et le climat des affaires en France. Les marchés financiers apprécient la prévisibilité électorale pour évaluer la trajectoire budgétaire du pays.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-[lestitres]"
+      }
+     },
      {
       "id": "monde-h1775i",
       "ajout": "2026-12-15T09:00",
@@ -265,319 +525,9 @@
        "titre": "Le Monde — Sciences",
        "url": "https://www.lemonde.fr/sciences/article/2026/12/14/ces-chercheurs-au-chevet-d-especes-en-peril-aucune-action-de-protection-serieuse-n-est-possible-si-elle-ne-s-appuie-pas-sur-la-science_6821605_1650684.html"
       }
-     },
-     {
-      "id": "science-4hzlf4",
-      "ajout": "2026-12-14T23:30",
-      "heure": "23 h 30",
-      "categorie": "Science",
-      "titre": "Frédéric Jiguet, ornithologue : « On ne réintroduit pas une espèce pour se faire plaisir, mais pour la sauver »",
-      "resume": "Dans un entretien, le biologiste Frédéric Jiguet insiste sur la nécessité d'évaluer scientifiquement les programmes de sauvegarde de la biodiversité avant d'agir. Il souligne que la destruction rapide des habitats des oiseaux est provoquée par les activités économiques et humaines.",
-      "enjeu": "L'impact des activités humaines sur les habitats naturels pousse les régulateurs à imposer des normes plus strictes aux secteurs économiques.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/14/frederic-jiguet-ornithologue-on-ne-reintroduit-pas-une-espece-pour-se-faire-plaisir-mais-pour-la-sauver_6821597_1650684.html"
-      }
-     },
-     {
-      "id": "conomie-1ufr605",
-      "ajout": "2026-12-14T22:42",
-      "heure": "22 h 42",
-      "categorie": "Économie",
-      "titre": "CNews : l’Arcom prononce de nouvelles sanctions record",
-      "resume": "Le régulateur des médias, l'Arcom, a infligé deux sanctions financières d'un montant combiné de 650 000 euros à la chaîne de télévision CNews. La station du groupe Bolloré devra également lire un communiqué officiel à son antenne pour un autre manquement à ses obligations.",
-      "enjeu": "Ce renforcement des sanctions illustre le risque réglementaire et financier qui pèse sur les entreprises de l'audiovisuel en France.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/14/cnews-l-arcom-prononce-de-nouvelles-sanctions-record_6821588_3234.html"
-      }
-     },
-     {
-      "id": "science-et5y8h",
-      "ajout": "2026-12-14T21:47",
-      "heure": "21 h 47",
-      "categorie": "Science",
-      "titre": "Et si la joie avait une odeur ? Les ressorts scientifiques d’une émotion contagieuse",
-      "resume": "Des recherches scientifiques mettent en lumière les différents mécanismes par lesquels se transmet la joie entre les personnes. En plus de la voix, du sourire et des gestes, cette émotion positive pourrait aussi se diffuser via des odeurs corporelles imperceptibles.",
-      "enjeu": "Les découvertes sur la communication des émotions peuvent intéresser les industries du bien-être, de la santé et du marketing sensoriel.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/intimites/article/2026/12/14/et-si-la-joie-avait-une-odeur-les-ressorts-scientifiques-d-une-emotion-contagieuse_6821582_6190330.html"
-      }
-     },
-     {
-      "id": "monde-1wbt081",
-      "ajout": "2026-12-14T17:30",
-      "heure": "17 h 30",
-      "categorie": "Monde",
-      "titre": "Israël : le nouveau gouvernement change de ton sur Gaza",
-      "resume": "Le nouveau chef de la diplomatie israélienne, Yaïr Lapid, a promis de restaurer l'image extérieure du pays et a qualifié la situation à Gaza de tragédie humaine. Il a critiqué la gestion passée sous Benjamin Netanyahu et s'est engagé à faire évoluer l'approche internationale d'Israël.",
-      "enjeu": "L'évolution diplomatique au Proche-Orient influence la stabilité d'une zone clé pour le transport maritime et le pétrole. Une désescalade durable pourrait réduire les primes de risque sur le fret international.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-isra%C3%ABl-le-nouveau-gouvernement-change-de-ton-sur-gaza"
-      }
-     },
-     {
-      "id": "monde-1h4buuy",
-      "ajout": "2026-12-14T17:30",
-      "heure": "17 h 30",
-      "categorie": "Monde",
-      "titre": "L’Ukraine, l’autre échec de Donald Trump",
-      "resume": "Donald Trump fait face à des difficultés pour peser sur le règlement de la guerre en Ukraine, tout comme sur le dossier iranien. Son approche diplomatique montre des limites face aux rapports de force sur le terrain. Les observateurs y voient une illustration des blocages actuels de la politique étrangère américaine.",
-      "enjeu": "Les tensions persistantes en Europe de l'Est maintiennent l'incertitude sur les cours des matières premières agricoles et énergétiques. Une diplomatie américaine en difficulté risque de prolonger ces blocages logistiques à l'échelle mondiale.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/14/l-ukraine-l-autre-echec-de-donald-trump_6821553_3232.html"
-      }
-     },
-     {
-      "id": "conomie-wwtb7r",
-      "ajout": "2026-12-14T17:26",
-      "heure": "17 h 26",
-      "categorie": "Économie",
-      "titre": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
-      "resume": "Selon une étude de l'éditeur de logiciels de paie Silae et Ouest-France, près de 40 % des salariés du privé ont perdu du pouvoir d'achat depuis 2021. La faible progression de leurs salaires n'a pas permis de compenser la hausse des prix. Les gains de rémunération restent insuffisants face à l'inflation.",
-      "enjeu": "La baisse du pouvoir d'achat freine la consommation intérieure, principal moteur de la croissance en Europe. Pour le commerce mondial, cela peut réduire les débouchés des biens importés et inciter les banques centrales à la prudence.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/14/pres-de-quatre-salaries-sur-dix-ont-perdu-du-pouvoir-d-achat-depuis-2021_6821552_3234.html"
-      }
-     },
-     {
-      "id": "monde-m568w8",
-      "ajout": "2026-12-14T17:24",
-      "heure": "17 h 24",
-      "categorie": "Monde",
-      "titre": "En Chine, les images du séisme de magnitude 5,8 qui a fait 61 morts",
-      "resume": "Un tremblement de terre de magnitude 5,8 a frappé la province du Gansu, dans le nord-ouest de la Chine, faisant 61 morts et une centaine de blessés. Le président Xi Jinping a demandé la mobilisation totale des moyens de secours. Les autorités s'efforcent d'aider les populations locales touchées.",
-      "enjeu": "Les catastrophes naturelles majeures en Chine peuvent affecter les infrastructures de transport et les chaînes logistiques régionales. Cela peut entraîner des arrêts temporaires d'activité dans les provinces intérieures et nécessiter d'importants investissements de reconstruction.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/video/2026/12/14/en-chine-les-images-du-seisme-de-magnitude-5-8-qui-a-fait-61-morts_6821551_3210.html"
-      }
-     },
-     {
-      "id": "france-ufrzhl",
-      "ajout": "2026-12-14T17:24",
-      "heure": "17 h 24",
-      "categorie": "France",
-      "titre": "Budget de la Sécu : l'Assemblée nationale rejette une première motion de censure, déposée par les écologistes, associés aux insoumis et aux…",
-      "resume": "L'Assemblée nationale a rejeté une première motion de censure contre le gouvernement, déposée par les groupes écologistes et insoumis sur le budget de la Sécurité sociale. Une seconde motion, portée par les socialistes après l'emploi du 49.3, reste à examiner. Les débats budgétaires maintiennent une forte tension au Parlement.",
-      "enjeu": "L'instabilité politique autour des lois de finances complique la gestion des comptes publics et peut peser sur les taux d'emprunt de la France. Une incertitude prolongée inquiète les marchés obligataires européens.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-3ku20d",
-      "ajout": "2026-12-14T17:16",
-      "heure": "17 h 16",
-      "categorie": "Monde",
-      "titre": "Israël : le nouveau gouvernement approuve une commission d’enquête indépendante sur le 7-Octobre",
-      "resume": "Le gouvernement israélien, dirigé par le nouveau Premier ministre Gadi Eisenkot, a formellement approuvé l'ouverture d'une commission d'enquête indépendante sur les attaques du 7 octobre. Cette mesure constituait un engagement fort de sa campagne. Elle a été entérinée dès le premier conseil des ministres.",
-      "enjeu": "Cette initiative politique interne en Israël peut modifier les équilibres régionaux au Moyen-Orient. La clarification des responsabilités est scrutée par les partenaires commerciaux et diplomatiques pour évaluer la stabilité future de l'exécutif israélien.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/14/israel-le-nouveau-gouvernement-approuve-une-commission-d-enquete-independante-sur-le-7-octobre_6821550_6325529.html"
-      }
-     },
-     {
-      "id": "monde-14vasq8",
-      "ajout": "2026-12-14T17:06",
-      "heure": "17 h 06",
-      "categorie": "Monde",
-      "titre": "EN DIRECT, guerre en Ukraine : le Kremlin annonce une prochaine déclaration sur la possibilité d’une trêve de Noël en Ukraine",
-      "resume": "Le porte-parole du Kremlin a annoncé qu'une prise de parole interviendrait prochainement concernant une potentielle trêve de Noël en Ukraine. Vladimir Poutine doit aussi s'exprimer par visioconférence au sommet du G20 à Miami. Sa participation directe aux échanges avec les autres dirigeants n'est toutefois pas programmée.",
-      "enjeu": "Une annonce de trêve, même temporaire, peut détendre les marchés de l'énergie et des céréales échangées à l'international. Les signaux envoyés par Moscou lors des sommets mondiaux restent décisifs pour anticiper les flux commerciaux.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-le-kremlin-annonce-une-prochaine-declaration-sur-la-possibilite-d-une-treve-de-noel-en-ukraine_6821338_3210.html"
-      }
-     },
-     {
-      "id": "france-1qy8bhx",
-      "ajout": "2026-12-14T17:00",
-      "heure": "17 h 00",
-      "categorie": "France",
-      "titre": "Le Premier ministre israélien Gadi Eisenkot promet que le Hamas sera \"détruit ou désarmé\" d'ici un an et demi",
-      "resume": "Le Premier ministre israélien Gadi Eisenkot a affirmé son intention de voir le Hamas détruit ou désarmé d'ici un an et demi. En parallèle, son gouvernement a validé la mise en place d'une commission d'enquête d'État sur les événements du 7 octobre. L'exécutif combine ainsi objectifs militaires et réexamen institutionnel interne.",
-      "enjeu": "L'horizon fixé pour ces opérations militaires montre que les tensions sécuritaires vont perdurer dans la zone, maintenant les incertitudes sur les routes maritimes du Proche-Orient. Cela retarde toute perspective de normalisation économique régionale rapide.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-nouveau-premier-ministre-israelien-gadi-eisenkot-promet-que-le-hamas-sera-detruit-ou-desarme-d-ici-un-an-et-demi_8328183.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-1t8uzm4",
-      "ajout": "2026-12-14T16:43",
-      "heure": "16 h 43",
-      "categorie": "France",
-      "titre": "\"Ce ne sera pas simple\" : avant de se rendre au sommet du G20, Emmanuel Macron se fait peu d'illusions sur une avancée en Ukraine",
-      "resume": "Le président français Emmanuel Macron s'est montré pessimiste quant à de réels progrès sur la guerre en Ukraine lors du sommet du G20 en Floride. Bien que la Russie y soit invitée, le président ukrainien n'a pas été convié malgré les demandes françaises. Les divergences diplomatiques entre participants restent très marquées.",
-      "enjeu": "L'absence d'avancée diplomatique globale entre grandes puissances maintient les barrières commerciales et les sanctions économiques intactes. Les flux marchands entre l'Europe, l'Asie et l'Amérique restent perturbés par cette fragmentation géopolitique.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/g20/ce-ne-sera-pas-simple-pour-son-dernier-g20-emmanuel-macron-se-fait-peu-d-illusions-sur-une-avancee-en-ukraine_8328402.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-te7w9q",
-      "ajout": "2026-12-14T16:36",
-      "heure": "16 h 36",
-      "categorie": "Monde",
-      "titre": "🔴 Israël : le nouveau gouvernement Eisenkot approuve la création d'une commission d'enquête sur le 7-Octobre",
-      "resume": "Le gouvernement mené par Gadi Eisenkot a validé la mise en place d'une commission d'enquête indépendante sur les événements du 7 octobre. Cette décision concrétise une promesse électorale du nouveau Premier ministre. Elle ouvre la voie à des auditions officielles sur la gestion des événements.",
-      "enjeu": "L'examen des défaillances sécuritaires passées peut fragiliser la classe politique israélienne et influer sur sa politique étrangère. Cela conditionne le climat des affaires et les investissements étrangers dans le secteur technologique du pays.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261214-isra%C3%ABl-gadi-eisenkot-lance-commission-enqu%C3%AAte-7-octobre"
-      }
-     },
-     {
-      "id": "monde-158iijc",
-      "ajout": "2026-12-14T16:32",
-      "heure": "16 h 32",
-      "categorie": "Monde",
-      "titre": "En Inde, une explosion dans une mine de charbon fait au moins deux morts, une cinquantaine de mineurs bloqués",
-      "resume": "Une explosion survenue dimanche dans une mine de charbon en Inde a causé la mort d'au moins deux personnes et bloqué une cinquantaine d'ouvriers. Les secours ont de grandes difficultés à intervenir au-delà du treizième niveau à cause de fortes émanations de monoxyde de carbone. Les opérations de sauvetage se poursuivent dans des conditions dangereuses.",
-      "enjeu": "L'Inde dépend fortement du charbon pour alimenter ses usines et soutenir sa croissance industrielle. De tels accidents rappellent les risques pesant sur la sécurité d'approvisionnement énergétique d'un pays pivot pour le commerce asiatique.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/14/inde-une-explosion-dans-une-mine-de-charbon-fait-au-moins-deux-morts-une-cinquantaine-de-mineurs-bloques_6821545_3210.html"
-      }
-     },
-     {
-      "id": "conomie-4fuh92",
-      "ajout": "2026-12-14T16:30",
-      "heure": "16 h 30",
-      "categorie": "Économie",
-      "titre": "« Ouvrir la boîte de Pandore de la rémunération des dépôts, c’est remettre en cause le crédit immobilier à taux fixe pour tous »",
-      "resume": "Une analyse économique avertit que rémunérer les dépôts des comptes courants, comme le suggère Marine Le Pen, menacerait les prêts immobiliers à taux fixe en France. Ce système permet aujourd'hui d'assurer des financements stables pour les ménages. Selon cette tribune, toucher à cet équilibre fragiliserait l'ensemble du secteur bancaire national.",
-      "enjeu": "Modifier la structure de rémunération des banques pourrait renchérir le coût des crédits immobiliers et pénaliser le secteur de la construction. Ce mécanisme illustre comment une réglementation bancaire influence directement l'activité économique réelle.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/14/ouvrir-la-boite-de-pandore-de-la-remuneration-des-depots-c-est-remettre-en-cause-le-credit-immobilier-a-taux-fixe-pour-tous_6821544_3234.html"
-      }
-     },
-     {
-      "id": "monde-vchbm",
-      "ajout": "2026-12-14T16:23",
-      "heure": "16 h 23",
-      "categorie": "Monde",
-      "titre": "Ligue 1 : Marseille domine Lyon et consolide sa deuxième place",
-      "resume": "L'Olympique de Marseille l'a emporté 2-1 sur le terrain de Lyon grâce à deux buts d'Amine Gouiri. Cette victoire permet au club phocéen de conforter sa deuxième place au classement de la Ligue 1. Marseille se maintient ainsi à huit longueurs du Paris Saint-Germain.",
-      "enjeu": "Les résultats sportifs et le classement ont un impact sur les revenus de billetterie, de sponsoring et de droits télévisés des clubs professionnels. Une qualification européenne améliore directement les bilans financiers des entreprises du football.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261214-ligue-1-marseille-domine-lyon-et-consolide-sa-deuxi%C3%A8me-place"
-      }
-     },
-     {
-      "id": "conomie-1ti1ii6",
-      "ajout": "2026-12-14T16:14",
-      "heure": "16 h 14",
-      "categorie": "Économie",
-      "titre": "Arrêts de travail : les partenaires sociaux envisagent de prolonger la négociation",
-      "resume": "Les syndicats et les organisations patronales souhaitent repousser l'échéance de leurs négociations sur l'indemnisation des arrêts de travail. Ils estiment que le calendrier imposé par le gouvernement ne laisse pas assez de temps pour bâtir un compromis. Une demande officielle de délai supplémentaire doit être déposée lors de leur réunion.",
-      "enjeu": "Le coût et l'encadrement des arrêts de travail pèsent sur les charges des entreprises et l'équilibre des finances publiques. Pour les entreprises exportatrices, l'évolution de ces coûts sociaux affecte directement la compétitivité face aux concurrents étrangers.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/14/arrets-de-travail-les-partenaires-sociaux-envisagent-de-prolonger-la-negociation_6821540_823448.html"
-      }
-     },
-     {
-      "id": "monde-1rpfr6d",
-      "ajout": "2026-12-14T16:00",
-      "heure": "16 h 00",
-      "categorie": "Monde",
-      "titre": "Paris-Amsterdam : le low cost ferroviaire entre en gare",
-      "resume": "La compagnie privée néerlandaise GoVolta démarre ce lundi une nouvelle offre de trains à bas coût reliant Paris et Amsterdam, avec des prix débutant à 19 euros. Cette initiative illustre l'essor de la concurrence ferroviaire transfrontalière en Europe. Le modèle économique de ces liaisons reste néanmoins délicat à équilibrer sur la durée.",
-      "enjeu": "L'arrivée d'opérateurs ferroviaires à bas coût stimule la concurrence sur les liaisons européennes et modifie la mobilité des voyageurs. Mais la rentabilité de ce modèle reste à prouver face aux coûts d'infrastructure et d'énergie.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261214-paris-amsterdam-le-low-cost-ferroviaire-entre-en-gare"
-      }
-     },
-     {
-      "id": "conomie-b36lk8",
-      "ajout": "2026-12-14T16:00",
-      "heure": "16 h 00",
-      "categorie": "Économie",
-      "titre": "« Tout à une livre » : l’impossible promesse de Poundland rattrapé par l’inflation et la concurrence",
-      "resume": "La chaîne britannique Poundland, connue pour vendre des articles à une livre, a été placée en redressement judiciaire. L'enseigne a souffert d'une forte inflation sur ses approvisionnements et de la rivalité féroce des plateformes chinoises discount en ligne. Son positionnement historique à prix unique est devenu intenable.",
-      "enjeu": "La faillite de cette enseigne illustre l'impact de la concurrence directe du e-commerce chinois à très bas coût sur la distribution traditionnelle occidentale. Pour le commerce international, cela confirme la montée en puissance logistique des plateformes asiatiques.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/14/tout-a-une-livre-l-impossible-promesse-de-poundland-rattrape-par-l-inflation-et-la-concurrence_6821538_3234.html"
-      }
-     },
-     {
-      "id": "conomie-xayhvg",
-      "ajout": "2026-12-14T15:38",
-      "heure": "15 h 38",
-      "categorie": "Économie",
-      "titre": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
-      "resume": "Une grève contre l'ouverture à la concurrence perturbe le trafic des lignes de train J et L ainsi que du RER A en région parisienne. Les prévisions de circulation annoncées par la SNCF ont été respectées, avec des cadences réduites sur ces axes. Les usagers doivent adapter leurs déplacements face à ces ralentissements.",
-      "enjeu": "Les mouvements sociaux liés à l'ouverture à la concurrence ralentissent les trajets quotidiens et freinent l'activité des entreprises en Île-de-France. Pour l'économie, ces blocages répétés peuvent générer des pertes de productivité notables.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/14/ile-de-france-trois-lignes-de-rer-et-trains-regionaux-perturbees-par-une-greve-contre-la-concurrence_6821535_3234.html"
-      }
      }
     ],
     "en": {
-     "monde-1wbt081": {
-      "titre": "Israel: the new government changes its tone on Gaza",
-      "resume": "The new Israeli foreign minister, Yaïr Lapid, promised to restore the country's image abroad and called the situation in Gaza a human tragedy. He criticised the past management under Benjamin Netanyahu and pledged to change Israel's international approach.",
-      "enjeu": "Diplomatic developments in the Middle East influence the stability of a key area for shipping and oil. A lasting de-escalation could reduce risk premiums on international freight."
-     },
-     "monde-1h4buuy": {
-      "titre": "Ukraine: another failure for Donald Trump",
-      "resume": "Donald Trump faces difficulties in influencing the settlement of the war in Ukraine, as well as the Iranian issue. His diplomatic approach shows limits against the balance of power on the ground. Observers see this as an illustration of the current deadlocks in US foreign policy.",
-      "enjeu": "Continuing tensions in Eastern Europe maintain uncertainty over agricultural and energy commodity prices. A struggling US diplomacy risks extending these logistics bottlenecks worldwide."
-     },
-     "conomie-wwtb7r": {
-      "titre": "Nearly four in ten employees have lost purchasing power since 2021",
-      "resume": "According to a study by payroll software company Silae and Ouest-France, nearly 40% of private sector employees have lost purchasing power since 2021. Weak wage growth has failed to offset rising prices. Pay increases remain insufficient in the face of inflation.",
-      "enjeu": "The drop in purchasing power slows domestic consumption, the main engine of growth in Europe. For global trade, this can reduce outlets for imported goods and push central banks to remain cautious."
-     },
-     "monde-m568w8": {
-      "titre": "In China, footage of the magnitude 5.8 earthquake that killed 61 people",
-      "resume": "A magnitude 5.8 earthquake struck Gansu province in north-west China, killing 61 people and injuring around a hundred. President Xi Jinping called for the full mobilisation of emergency resources. The authorities are working to help the affected local populations.",
-      "enjeu": "Major natural disasters in China can damage transport infrastructure and regional supply chains. This can lead to temporary shutdowns in inland provinces and require large investments for reconstruction."
-     },
-     "france-ufrzhl": {
-      "titre": "Social Security budget: the National Assembly rejects a first no-confidence vote, tabled by environmentalists, left-wing parties and…",
-      "resume": "The National Assembly rejected a first motion of no confidence against the government, tabled by green and left-wing groups over the Social Security budget. A second motion, submitted by the Socialists after the use of Article 49.3, has yet to be examined. Budget debates maintain high tension in Parliament.",
-      "enjeu": "Political instability around finance bills complicates the management of public accounts and can weigh on French borrowing rates. Prolonged uncertainty worries European bond markets."
-     },
-     "monde-3ku20d": {
-      "titre": "Israel: new government approves independent commission of inquiry into 7 October",
-      "resume": "The Israeli government, led by new Prime Minister Gadi Eisenkot, formally approved the launch of an independent commission of inquiry into the 7 October attacks. This measure was a strong campaign promise. It was endorsed during the very first cabinet meeting.",
-      "enjeu": "This domestic political move in Israel can alter regional balances in the Middle East. The clarification of responsibilities is closely watched by trade and diplomatic partners to evaluate the future stability of the Israeli government."
-     },
-     "monde-14vasq8": {
-      "titre": "LIVE, war in Ukraine: the Kremlin announces an upcoming statement on a possible Christmas truce in Ukraine",
-      "resume": "The Kremlin spokesperson announced that a statement would be made soon regarding a potential Christmas truce in Ukraine. Vladimir Putin is also scheduled to speak by video conference at the G20 summit in Miami. However, his direct participation in discussions with other leaders is not planned.",
-      "enjeu": "A truce announcement, even a temporary one, can ease global energy and grain markets. Signals sent by Moscow during world summits remain crucial for anticipating trade flows."
-     },
-     "france-1qy8bhx": {
-      "titre": "Israeli Prime Minister Gadi Eisenkot promises Hamas will be \"destroyed or disarmed\" within a year and a half",
-      "resume": "Israeli Prime Minister Gadi Eisenkot stated his intention to see Hamas destroyed or disarmed within a year and a half. At the same time, his government approved the creation of a state commission of inquiry into the events of 7 October. The executive is thus combining military goals with internal institutional review.",
-      "enjeu": "The timeframe set for these military operations shows that security tensions will persist in the area, maintaining uncertainty over Middle Eastern shipping routes. This delays any hope of quick regional economic normalisation."
-     },
-     "france-1t8uzm4": {
-      "titre": "\"It will not be simple\": before heading to G20 summit, Emmanuel Macron has few illusions about progress in Ukraine",
-      "resume": "French President Emmanuel Macron appeared pessimistic about real progress on the war in Ukraine during the G20 summit in Florida. Although Russia was invited, the Ukrainian president was not asked to attend despite French requests. Diplomatic disagreements among participants remain very sharp.",
-      "enjeu": "The lack of global diplomatic progress between major powers keeps trade barriers and economic sanctions in place. Goods flows between Europe, Asia, and the Americas remain disrupted by this geopolitical fragmentation."
-     },
-     "monde-te7w9q": {
-      "titre": "🔴 Israel: new Eisenkot government approves creation of commission of inquiry into 7 October",
-      "resume": "The government led by Gadi Eisenkot has approved the establishment of an independent commission of inquiry into the events of 7 October. This decision fulfils an election promise made by the new prime minister. It paves the way for official hearings on how the events were handled.",
-      "enjeu": "Examining past security failures can weaken the Israeli political class and influence its foreign policy. This determines the business climate and foreign investment in the country's technology sector."
-     },
      "monde-h1775i": {
       "titre": "In Myanmar, the 'Venerable W' and hate preachers return",
       "resume": "In Myanmar, ultranationalist preacher Wirathu called International Court of Justice judges fanatics during a rally. This reaction follows the court's ruling finding Naypyidaw guilty of genocide against the Rohingya minority.",
@@ -627,6 +577,56 @@
       "titre": "LIVE, war in Ukraine: Russia and Ukraine confirm holiday ceasefires",
       "resume": "Moscow and Kyiv confirmed three temporary ceasefires on the frontline during the holiday season. These halts in fighting are scheduled for Christmas, New Year, and Orthodox Christmas, following statements by Donald Trump.",
       "enjeu": "A lull, even a temporary one, could reduce price volatility for oil and agricultural commodities."
+     },
+     "france-1g62e9e": {
+      "titre": "Marion Wagon case: what changes with the publication of the long-awaited decree for the parents of the missing child in 1996",
+      "resume": "A new decree allows the DNA of victims of unsolved crimes, or their relatives, to be added to the national automated genetic database. This step requires their consent and aims to make their identification easier.",
+      "enjeu": "This legal change modernises judicial monitoring in France and could speed up the resolution of cold cases. It also sets the stage for ethical debates on genetic data management."
+     },
+     "science-10uywz": {
+      "titre": "Neanderthals reportedly used ochre to treat animal skins",
+      "resume": "Archaeologists have found traces of ochre on bone tools older than 50,000 years in Germany. This shows that Neanderthals already used this pigment to work with animal hides.",
+      "enjeu": "This discovery brings new details to the history of early human material processing techniques. It shows very early technical skills long before modern craftsmanship."
+     },
+     "monde-1lzx89w": {
+      "titre": "Tribute to Ginette Kolinka: for Marine Le Pen, the ceremony cannot be held by \"excluding\" the RN",
+      "resume": "Marine Le Pen believes that the national tribute to Ginette Kolinka should not exclude the Rassemblement National. Yet, the family of the Auschwitz survivor had opposed the party's presence at this commemoration.",
+      "enjeu": "Debates over the presence of certain political parties at national ceremonies highlight recurring political tensions in France. This reflects ongoing divisions around historical memory and republican legitimacy."
+     },
+     "monde-w3nv6b": {
+      "titre": "Here is what our future banknotes will look like",
+      "resume": "The European Central Bank has unveiled the new look of its future euro banknotes. This aesthetic change is part of the regular modernisation of European cash.",
+      "enjeu": "Renewing banknotes ensures cash security and fights counterfeiting in the world's second-largest economic area. It affects the logistical management of central banks and the cost of issuing physical currency."
+     },
+     "monde-1fsjg18": {
+      "titre": "LIVE, war in Ukraine: a first plane carrying Ukrainian prisoners of war has landed in Belarus",
+      "resume": "A first flight carrying Ukrainian prisoners has landed in Belarus as part of a record exchange. Planned to involve 3,404 detainees in total, this deal was negotiated in Abu Dhabi between Moscow and Kyiv.",
+      "enjeu": "This massive exchange shows that diplomatic channels still work despite the war. A drop in military tensions could eventually influence regional markets and the safety of Black Sea shipping routes."
+     },
+     "monde-1ybbe03": {
+      "titre": "Climate change: France launches a platform to help prevent disasters",
+      "resume": "The French government has launched an online national portal on the impacts of climate change, developed by Météo-France. This platform provides data to help local areas anticipate risks and adapt.",
+      "enjeu": "Managing climate hazards is becoming essential for supply chains, insurance companies, and transport infrastructure. This data helps businesses and regions anticipate climate shocks to economic activity."
+     },
+     "conomie-7o3p7q": {
+      "titre": "AstraZeneca buys obesity specialist Rhythm Pharmaceuticals for over 10 billion dollars",
+      "resume": "The pharmaceutical group AstraZeneca will buy the American company Rhythm Pharmaceuticals for more than 10 billion dollars. Specialised in rare forms of obesity, this target is set to be integrated by early 2027.",
+      "enjeu": "The market for obesity treatments is growing fast worldwide and attracts huge capital. This deal shows that major pharmaceutical firms are willing to pay high prices to secure future market share."
+     },
+     "monde-1f45d0z": {
+      "titre": "Le Pen's legal appeals: the different scenarios before the presidential election",
+      "resume": "The Court of Cassation is examining a priority preliminary ruling on constitutionality filed by Marine Le Pen in the parliamentary assistants case. This procedural step could change the political leader's legal timetable.",
+      "enjeu": "The outcome of these legal proceedings is decisive for the French political landscape ahead of the next elections. For European markets, election uncertainty often affects how French sovereign risk is perceived."
+     },
+     "monde-1csto11": {
+      "titre": "At the G20, images of the face-to-face between Vladimir Putin and Europeans",
+      "resume": "At the G20 summit, European leaders challenged Vladimir Putin's video speech, in which he accused the West over the Ukrainian conflict. The Russian president turned off his camera right after his speech, avoiding direct debate.",
+      "enjeu": "The dialogue of the deaf at the G20 confirms the geopolitical stalemate between Russia and Western nations. These tensions prolong uncertainties over global trade, economic sanctions, and energy supplies."
+     },
+     "monde-1wpehzs": {
+      "titre": "At the G20, India and the United States claim to have reached a \"trade deal\" with vague outlines",
+      "resume": "Donald Trump and Narendra Modi announced a bilateral trade deal valued by Washington at 500 billion dollars during the G20 in Miami. However, the exact terms and the rollout schedule for this text remain vague.",
+      "enjeu": "India is central to the trade diversification strategies of major powers facing China. If this bilateral deal becomes reality, it could reshape trade flows in technology and manufacturing across Asia."
      }
     },
     "gloss": {
@@ -2565,11 +2565,173 @@
      "kyiv": "Kyiv",
      "frontline": "ligne de front",
      "halts": "arrêts, suspensions",
-     "price": "prix, cours"
+     "price": "prix, cours",
+     "marion": "marionnette",
+     "wagon": "wagon",
+     "publication": "publication",
+     "long-awaited": "très attendu",
+     "decree": "décret",
+     "parents": "parents",
+     "missing": "disparu",
+     "child": "enfant",
+     "dna": "ADN",
+     "unsolved": "non résolu",
+     "crimes": "crimes",
+     "relatives": "proches",
+     "automated": "automatisé",
+     "genetic": "génétique",
+     "database": "base de données",
+     "requires": "exige",
+     "consent": "consentement",
+     "identification": "identification",
+     "easier": "plus facile",
+     "judicial": "judiciaire",
+     "monitoring": "surveillance",
+     "resolution": "résolution",
+     "cold": "froid",
+     "cases": "affaires",
+     "sets": "définit",
+     "stage": "étape",
+     "ethical": "éthique",
+     "neanderthals": "Néandertaliens",
+     "reportedly": "selon certaines sources",
+     "ochre": "ocre",
+     "skins": "peaux",
+     "archaeologists": "archéologues",
+     "traces": "traces",
+     "bone": "os",
+     "tools": "outils",
+     "older": "plus ancien",
+     "germany": "Allemagne",
+     "pigment": "pigment",
+     "hides": "peaux brutes",
+     "details": "détails",
+     "history": "histoire",
+     "material": "matériel",
+     "processing": "traitement",
+     "techniques": "techniques",
+     "craftsmanship": "savoir-faire artisanal",
+     "tribute": "hommage",
+     "ginette": "Ginette",
+     "kolinka": "Kolinka",
+     "ceremony": "cérémonie",
+     "cannot": "ne peut pas",
+     "excluding": "à l'exclusion de",
+     "rn": "RN",
+     "believes": "estime",
+     "exclude": "exclure",
+     "rassemblement": "rassemblement",
+     "family": "famille",
+     "auschwitz": "Auschwitz",
+     "opposed": "opposé",
+     "party's": "du parti",
+     "presence": "présence",
+     "commemoration": "commémoration",
+     "certain": "certain",
+     "ceremonies": "cérémonies",
+     "recurring": "récurrent",
+     "divisions": "divisions",
+     "republican": "républicain",
+     "legitimacy": "légitimité",
+     "here": "ici",
+     "our": "notre",
+     "look": "regard",
+     "like": "comme",
+     "aesthetic": "esthétique",
+     "regular": "régulier",
+     "modernisation": "modernisation",
+     "renewing": "renouvellement",
+     "ensures": "garantit",
+     "fights": "lutte contre",
+     "counterfeiting": "contrefaçon",
+     "logistical": "logistique",
+     "issuing": "émission",
+     "physical": "physique",
+     "plane": "avion",
+     "prisoners": "prisonniers",
+     "landed": "a atterri",
+     "belarus": "Biélorussie",
+     "flight": "vol",
+     "record": "record",
+     "involve": "impliquer",
+     "detainees": "détenus",
+     "total": "total",
+     "negotiated": "négocié",
+     "abu": "Abou",
+     "dhabi": "Dhabi",
+     "eventually": "finalement",
+     "black": "noir",
+     "sea": "mer",
+     "platform": "plateforme",
+     "prevent": "empêcher",
+     "online": "en ligne",
+     "portal": "portail",
+     "developed": "développé",
+     "t": "t",
+     "o-france": "o-france",
+     "adapt": "s'adapter",
+     "managing": "gestion",
+     "hazards": "aléas",
+     "helps": "aide",
+     "astrazeneca": "AstraZeneca",
+     "buys": "rachète",
+     "obesity": "obésité",
+     "specialist": "spécialiste",
+     "rhythm": "rythme",
+     "pharmaceuticals": "produits pharmaceutiques",
+     "billion": "milliard",
+     "dollars": "dollars",
+     "pharmaceutical": "pharmaceutique",
+     "group": "groupe",
+     "buy": "acheter",
+     "specialised": "spécialisé",
+     "rare": "rare",
+     "forms": "formes",
+     "target": "cibler",
+     "treatments": "traitements",
+     "fast": "rapide",
+     "huge": "immense",
+     "willing": "disposé",
+     "pen's": "de Pen",
+     "different": "différent",
+     "scenarios": "scénarios",
+     "cassation": "cassation",
+     "priority": "priorité",
+     "preliminary": "préliminaire",
+     "constitutionality": "constitutionnalité",
+     "assistants": "assistants",
+     "procedural": "procédural",
+     "timetable": "calendrier",
+     "outcome": "résultat",
+     "proceedings": "procédure",
+     "decisive": "décisif",
+     "sovereign": "souverain",
+     "perceived": "perçu",
+     "images": "images",
+     "face-to-face": "en face-à-face",
+     "challenged": "contesté",
+     "turned": "tourné",
+     "off": "hors",
+     "camera": "caméra",
+     "avoiding": "évitant",
+     "deaf": "sourd",
+     "western": "occidental",
+     "prolong": "prolonger",
+     "claim": "revendication",
+     "outlines": "esquisse",
+     "valued": "valorisé",
+     "terms": "modalités",
+     "schedule": "calendrier",
+     "text": "texte",
+     "diversification": "diversification",
+     "strategies": "stratégies",
+     "becomes": "devient",
+     "reality": "réalité",
+     "reshape": "remodeler"
     },
     "expr": {
      "data centre": "centre de données",
-     "supply chains": "chaînes d'approvisionnement",
+     "supply chains": "chaînes logistiques",
      "free trade agreement": "accord de libre-échange",
      "power grid": "réseau électrique",
      "power stations": "centrales électriques",
@@ -2586,7 +2748,7 @@
      "cuddly toy": "peluche",
      "domestic tourism": "tourisme intérieur",
      "economic driver": "moteur économique",
-     "trade flows": "flux commerciaux",
+     "trade flows": "flux d'échanges / flux commerciaux",
      "emerging countries": "pays émergents",
      "enrolment rate": "taux de scolarisation",
      "high-income country": "pays à revenu supérieur",
@@ -2689,15 +2851,455 @@
      "cost of living": "coût de la vie",
      "rules of the game": "règles du jeu",
      "united front": "front uni / position commune",
-     "raw materials": "matières premières"
+     "raw materials": "matières premières",
+     "unsolved crimes": "crimes non élucidés",
+     "cold cases": "affaires non élucidées / dossiers anciens",
+     "sets the stage for": "pose les jalons pour / prépare le terrain pour",
+     "bone tools": "outils en os",
+     "animal hides": "peaux de bêtes",
+     "prisoners of war": "prisonniers de guerre",
+     "climate change": "changement climatique / dérèglement climatique",
+     "market share": "parts de marché",
+     "legal proceedings": "procédures judiciaires",
+     "sovereign risk": "risque souverain",
+     "turned off": "coupé / éteint",
+     "dialogue of the deaf": "dialogue de sourds",
+     "trade deal": "accord commercial"
     }
    }
   },
   "foot/derniere": {
-   "ts": 1797300279150,
+   "ts": 1797329823815,
    "data": {
-    "maj": "mardi 15 décembre, 9 h 04 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 15 décembre, 17 h 17 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "europe-12ygtsk",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "Lyon",
+       "Chelsea",
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Le week-end de rêve offert par Rayan Cherki à des enfants malades pour assister à Manchester City - Chelsea",
+      "resume": "Rayan Cherki a offert un week-end inoubliable aux enfants de l'hôpital des Massues à Lyon. Le Français est parrain de l'association « Aider Son Prochain », a invité plusieurs jeunes en Angleterre pour assister au match Manchester City-Chelsea le samedi, puis à l'entraînement de Manchester City le…",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Le-week-end-de-reve-offert-par-rayan-cherki-a-des-enfants-malades-pour-assister-a-manchester-city-chelsea/1751044#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1hecf23",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Une association britannique appelle à introduire un remplacement temporaire en cas de commotion cérébrale",
+      "resume": "L'association britannique Headway, spécialisée dans les traumatismes crâniens, a de nouveau appelé à introduire des remplacements temporaires en cas de commotion cérébrale.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Une-association-britannique-appelle-a-introduire-un-remplacement-temporaire-en-cas-de-commotion-cerebrale/1751039#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-13r20wx",
+      "date": "2026-12-15",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "Lyon"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Tenu en haute estime par son entraîneur et fixé en pointe, Amine Gouiri est devenu plus fort que jamais à l'OM",
+      "resume": "Deuxième meilleur buteur de L1 et auteur d'un doublé à Lyon dimanche (2-1), Amine Gouiri est devenu incontournable à l'OM, où il exploite enfin pleinement son potentiel.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Tenu-en-haute-estime-par-son-entraineur-et-pas-pousse-par-la-concurrence-amine-gouiri-est-devenu-plus-fort-que-jamais-a-l-om/1750988#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-nc3azv",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Pour le PSG, une finale de Coupe intercontinentale jouée dans un stade peu rempli ?",
+      "resume": "Lundi, seulement 20 000 billets avaient été vendus pour la finale de la coupe intercontinentale entre le PSG et les Sud-Africains Mamelodi Sundowns, qui a lieu mercredi (17 heures, heure française).",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Une-finale-de-coupe-intercontinentale/1751035#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-egxmkc",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Mendes : « Yamal est actuellement le meilleur joueur du monde »",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Ballon-d-or-mendes-yamal-est-actuellement-le-meilleur-joueur-du-monde/20247724#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1hphlqs",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Futur stade du PSG : l'heure de vérité finalement repoussée à 2027 ?",
+      "resume": "La décision n'est pas encore totalement arrêtée, mais le PSG réfléchit à reporter l'annonce du choix de son futur stade. Elle pourrait finalement intervenir début 2027. Le club souhaite finir l'analyse des études des trois sites concurrents : le Parc des Princes, Massy et Poissy.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Futur-stade-du-psg-l-heure-de-verite-finalement-repoussee-a-2027/1751004#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-buloup",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "700 000 euros bruts mensuels et primes pour actions « décisives » : le contrat en or de Pierre-Emerick Aubameyang à l'OM",
+      "resume": "Arrivé à l'OM en juillet 2023, l'attaquant gabonais Pierre-Emerick Aubameyang a bénéficié d'un contrat particulièrement rémunérateur. Nouveau récit de L'Équipe explore, « Le mystère McCourt » en dévoile les contours.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/700-000-euros-bruts-mensuels-et-primes-pour-actions-decisives-le-contrat-en-or-de-pierre-emerick-aubameyang-a-l-om/1750888#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-1in54u",
+      "date": "2026-12-15",
+      "cat": "Mercato",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Bruno Genesio veut garder à tout prix Amine Gouiri, la pierre angulaire de son attaque à l'OM",
+      "resume": "Lors d'un mercato hivernal qui s'annonce chaud à l'OM, Bruno Genesio veut tout faire pour garder Amine Gouiri, comme ses autres cadres.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Bruno-genesio-veut-garder-a-tout-prix-amine-gouiri-la-pierre-angulaire-de-son-attaque-a-l-om/1750994#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-27wm6b",
+      "date": "2026-12-15",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "L'arbitrage français joue sa petite comédie en coulisses et les clubs en sont les dindons de la farce",
+      "resume": "Derrière les désignations d'arbitres en Ligue 1, les petites manoeuvres et les querelles de pouvoir semblent avoir pris le pas sur l'intérêt du jeu. Les clubs et les supporters sont les premiers à faire les frais de cette drôle de cuisine.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/L-arbitrage-francais-joue-sa-petite-comedie-en-coulisses-et-les-clubs-en-sont-les-dindons-de-la-farce/1751029#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1dmk7a8",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Toujours sous « vigilance renforcée » en raison du conflit au Moyen-Orient, Doha se prépare à accueillir la finale de la Coupe…",
+      "resume": "Soumise aux alertes aux missiles en février, la capitale du Qatar, Doha, a retrouvé un quotidien calme. Où les événements sportifs, dont la Coupe intercontinentale, se déroulent normalement. Sans crainte apparente.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Comment-doha-prepare-la-finale-de-la-coupe-intercontinentale-alors-que-la-ville-est-encore-placee-en-vigilance-renforcee-en-raison-du-conflit-au-moyen-orient/1750980#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-4qm2oa",
+      "date": "2026-12-15",
+      "cat": "Coach",
+      "clubs": [
+       "Rennes"
+      ],
+      "fiab": "Très fiable",
+      "titre": "DIRECT. Walid Regragui à Rennes: suivez en live la présentation du nouvel entraîneur rennais",
+      "resume": "Suivez en live la conférence de presse de présentation de Walid Regragui comme nouvel entraîneur du Stade Rennais, ce mardi à partir de 11h. L'ancien sélectionneur du Maroc remplace Franck Haise, démis de ses fonctions le 27 novembre.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-walid-regragui-a-rennes-suivez-en-live-la-presentation-du-nouvel-entraineur-rennais_LN-202612150374.html"
+      }
+     },
+     {
+      "id": "ldc-3l335t",
+      "date": "2026-12-15",
+      "cat": "LDC",
+      "clubs": [
+       "Barça",
+       "Inter"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Francesco Acerbi, buteur héroïque de l'Inter contre le Barça en 2025 en Ligue des champions, prend sa retraite",
+      "resume": "Francesco Acerbi, célèbre pour son but lors du choc Inter-Barça (4-3, a.p.) en Ligue des champions mais aussi pour de nombreuses polémiques entre accusation de racisme et claquage de porte de la sélection, a annoncé sa retraite sportive lundi à 38 ans.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/serie-a/francesco-acerbi-buteur-heroique-de-l-inter-contre-le-barca-en-2025-en-ligue-des-champions-prend-sa-retraite_AV-202612150368.html"
+      }
+     },
+     {
+      "id": "europe-fw71f4",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "Barça"
+      ],
+      "fiab": "Très fiable",
+      "titre": "\"J'étais très, très en colère contre eux\": Umtiti règle ses comptes après ses années de souffrance au Barça",
+      "resume": "Lors de son passage dans l'émission \"El Camino de Mario\" de Mario Suarez, Samuel Umtiti est revenu sur ses années de souffrance au Barça après le titre à la Coupe du monde 2018 avec l'équipe de France. Gêné par des problèmes récurrents au genou, l'ancien défenseur s'est senti abandonné par le club…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/j-etais-tres-tres-en-colere-contre-eux-umtiti-regle-ses-comptes-apres-ses-annees-de-souffrance-au-barca_AV-202612150344.html"
+      }
+     },
+     {
+      "id": "europe-1qqk25f",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Officiel",
+      "titre": "Lutte d'influence, Turpin \"très politique\"... Tout comprendre sur la polémique qui secoue l'arbitrage français",
+      "resume": "Une vidéo issue d'une visioconférence entre Benoît Bastien et Philippe Jeanne, deux responsables des arbitres à la FFF, fait polémique depuis sa divulgation ce lundi. Les deux officiels y critiquent sans filtre Clément Turpin et Brice Parinet et tentent de réduire leur influence. RMC Sport fait le…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/lutte-d-influence-turpin-tres-politique-tout-comprendre-sur-la-polemique-qui-secoue-l-arbitrage-francais_AV-202612150330.html"
+      }
+     },
+     {
+      "id": "europe-1u77sw4",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "\"Infantino a une position très claire pour le Maroc\", la finale de la Coupe du monde 2030 ne devrait pas avoir lieu en Espagne, selon Tebas",
+      "resume": "Javier Tebas, président de la Ligue de football espagnole, estime que le Maroc est le mieux placé pour accueillir la finale de la Coupe du monde 2030, objet d'un bras de fer avec l'Espagne, l'un des trois co-organisateurs de la compétition avec le Portugal.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-du-monde/infantino-a-une-position-tres-claire-pour-le-maroc-la-finale-de-la-coupe-du-monde-2030-ne-devrait-pas-avoir-lieu-en-espagne-selon-tebas_AV-202612150309.html"
+      }
+     },
+     {
+      "id": "europe-l08gfl",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "CAN: Aubameyang ne ferme pas la porte à un retour avec le Gabon, mais à une condition",
+      "resume": "Évincé du groupe lors de la CAN et désigné comme le responsable de l'élimination du Gabon au premier tour de la compétition, Pierre-Emerick Aubameyang s'est mis en retrait de la sélection nationale. Dans un entretien à DAZN, l'ancien joueur de l'OM a assuré ne pas fermer la porte à un retour, à une…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/can-aubameyang-ne-ferme-pas-la-porte-a-un-retour-avec-le-gabon-mais-a-une-condition_AV-202612150277.html"
+      }
+     },
+     {
+      "id": "europe-zldo3",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "Tottenham"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Un masque pour se moquer d'un consultant et de Tottenham, la célébration osée des joueurs de Hull City",
+      "resume": "Le promu Hull City a encore frappé un grand coup en s'imposant face à Tottenham (2-0), lundi en Premier League. Les Tigers en ont même profité pour se moquer des Spurs et d'un consultant lors de leurs célébrations.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/un-masque-pour-se-moquer-d-un-consultant-et-de-tottenham-la-celebration-osee-des-joueurs-de-hull-city_AV-202612150180.html"
+      }
+     },
+     {
+      "id": "europe-19n04sy",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Nouveau trophée individuel pour Mbappé: l'attaquant du Real récompensé par la presse madrilène",
+      "resume": "Alors qu’Harry Kane a remporté le prix BBC de la personnalité sportive de l'année 2026, Kylian Mbappé a été mis à l'honneur par le quotidien madrilène AS. La superstar du Real Madrid a reçu un prix spécial lors des AS Sports Awards ce lundi soir.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/kylian-mbappe/nouveau-trophee-individuel-pour-mbappe-l-attaquant-du-real-recompense-par-la-presse-madrilene_AV-202612150174.html"
+      }
+     },
+     {
+      "id": "ldc-prbly2",
+      "date": "2026-12-15",
+      "cat": "LDC",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Real Madrid",
+      "resume": "Le Real Madrid est un club de football espagnol fondé en 1902. L'équipe de la \"Maison Blanche\", surnommée \"Merengue\" en raison de la couleur blanche du maillot, évolue dans le stade Santiago-Bernabeu. Le Real est le club le plus titré de l'histoire en Ligue des champions avec 14 sacres. A son…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/real-madrid_DN-202304140701.html"
+      }
+     },
+     {
+      "id": "europe-5b08c1",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Le RB Leipzig fixe un tarif fou pour Antonio Nusa",
+      "resume": "Bien placé sur la liste du PSG, Antonio Nusa intéresse aussi des clubs de Premier League. Si le RB Leipzig n’exclut pas un départ cet hiver, le prix réclamé a de quoi refroidir les courtisans…Recruter (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a1935016179617022854-le-rb-leipzig-fixe-un-tarif-fou-pour-antonio-nusa"
+      }
+     },
+     {
+      "id": "europe-1hhorjy",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "Juventus"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Juventus : Luciano Spalletti sur un siège éjectable",
+      "resume": "La crise couve du côté de Turin. Alors que la Juventus s’est une nouvelle fois inclinée face à Monza (1-2) malgré l’ouverture du score de Nick Woltemade avant la pause, la position de Luciano (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6325573501127180561-juventus-luciano-spalletti-sur-un-siege-ejectable"
+      }
+     },
+     {
+      "id": "mercato-10v89wu",
+      "date": "2026-12-15",
+      "cat": "Mercato",
+      "clubs": [
+       "Bayern",
+       "Manchester City"
+      ],
+      "fiab": "Rumeur",
+      "titre": "L’agacement curieux de Kylian Mbappé contre José Mourinho, les coupables de la crise au Bayern Munich",
+      "resume": "Kylian Mbappé mécontent, les coupables du Bayern désignés et Manchester City qui attend sa sentence, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse sportive (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6428211252851963273-lagacement-curieux-de-kylian-mbappe-contre-jose-mourinho-les-coupables-de-la-crise-au-bayern-munich"
+      }
+     },
+     {
+      "id": "europe-1wqy5jy",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Ibrahim Maza, élu meilleur joueur algérien de l’année",
+      "resume": "Ibrahim Maza a été sacré meilleur joueur algérien de l’année 2026 en remportant le Fennec d’Or. Le milieu offensif du Bayer Leverkusen a devancé une concurrence composée de Riyad Mahrez, Ramy (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a981825681292519411-ibrahim-maza-elu-meilleur-joueur-algerien-de-lannee"
+      }
+     },
+     {
+      "id": "europe-1wxeepc",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "PSG : la décision finale pour le futur stade pourrait être repoussée !",
+      "resume": "Le dossier du Parc des Princes demeure l’un des chantiers majeurs du Paris Saint-Germain à court terme, mais son dénouement pourrait bien prendre du retard. Alors que le club de la capitale s’était (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a7643397959702752482-psg-la-decision-finale-pour-le-futur-stade-pourrait-etre-repoussee"
+      }
+     },
+     {
+      "id": "europe-z3mn4t",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "OL"
+      ],
+      "fiab": "Rumeur",
+      "titre": "L’OL a déjà ciblé un premier départ cet hiver !",
+      "resume": "Auteur d’un début de saison mi-figue mi-raisin, Ernest Nuamah pourrait être l’une des belles ventes de l’hiver lyonnais. L’OL est ouvert à son départ et quelques courtisans se manifestent déjà de (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5163920275066460522-lol-a-deja-cible-un-premier-depart-cet-hiver"
+      }
+     },
+     {
+      "id": "europe-vzmum7",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "« Avec 1000 buts, Ronaldo sera le plus grand joueur de l’histoire » : la sortie forte de Jorge Mendes",
+      "resume": "Désormais crédité de 989 buts en carrière après avoir trouvé le chemin des filets ce week-end en Saudi Pro League sur une passe décisive de João Félix, Cristiano Ronaldo se rapproche un peu plus de la (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6864021242974248846-avec-1000-buts-ronaldo-sera-le-plus-grand-joueur-de-lhistoire-la-sortie-forte-de-jorge-mendes"
+      }
+     },
+     {
+      "id": "mercato-g22uif",
+      "date": "2026-12-15",
+      "cat": "Mercato",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Le Bayern Munich va tenter de recruter Kai Havertz",
+      "resume": "Confronté à une avalanche de blessures et à une pénurie de résultats, le Bayern Munich réfléchit à l’idée de se renforcer durant le mercato hivernal. Et la presse allemande annonce que le club (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8112584501436755328-le-bayern-munich-va-tenter-de-recruter-kai-havertz"
+      }
+     },
+     {
+      "id": "ligue 1-rgg8je",
+      "date": "2026-12-15",
+      "cat": "Ligue 1",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Rumeur",
+      "titre": "OM : la réponse cash d’Amine Gouiri sur son avenir",
+      "resume": "Éblouissant depuis le début de la saison et encore bourreau de l’OL ce dimanche soir lors de l’Olympico avec un doublé décisif au Groupama Stadium (11 buts en 14 journées de Ligue 1), Amine Gouiri (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2716662022333146071-om-la-reponse-cash-damine-gouiri-sur-son-avenir"
+      }
+     },
+     {
+      "id": "europe-13juut0",
+      "date": "2026-12-15",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : Kylian Mbappé a remporté un nouveau trophée",
+      "resume": "Distingué ce lundi lors des AS Sports Awards 2026 organisés à l’hôtel Palace de Madrid, Kylian Mbappé a reçu une mention spéciale venant saluer une année individuelle hors norme. Le quotidien sportif (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8072161357951826221-real-madrid-kylian-mbappe-a-remporte-un-nouveau-trophee"
+      }
+     },
      {
       "id": "ligue 1-1yueznz",
       "date": "2026-12-15",
@@ -3132,444 +3734,15 @@
        "titre": "Foot Mercato",
        "url": "https://www.footmercato.net/a5884308324413686497-un-vainqueur-de-leuro-2021-prend-sa-retraite"
       }
-     },
-     {
-      "id": "europe-qg8ukr",
-      "date": "2026-12-15",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "« C’est comme ça que Turpin en achète certains » : la vidéo des propos chocs de Benoît Bastien contre Clément Turpin fait scandale !",
-      "resume": "L’arbitrage français doit faire face à un énorme scandale. Benoît Bastien et Philippe Jeanne ont été enregistrés en train de tenir des propos durs contre Clément Turpin. Ce soir, le journaliste Romain (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5807265265692544597-cest-comme-ca-que-turpin-en-achete-certains-la-video-des-propos-chocs-de-benoit-bastien-contre-clement-turpin-fait-scandale"
-      }
-     },
-     {
-      "id": "coach-1ax8n9l",
-      "date": "2026-12-14",
-      "cat": "Coach",
-      "clubs": [
-       "Rennes"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Rennes officialise la nomination de Walid Regragui sur le banc et le retour d'Olivier Cloarec en tant que président",
-      "resume": "Comme attendu, Walid Regragui est le nouvel entraîneur du Stade Rennais après l'intérim assuré par Sébastien Tambouret, tandis qu'Olivier Cloarec fera son retour à la présidence en 2027. En attendant, Nicolas de Tavernost va assurer l'intérim.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Rennes-officialise-la-nomination-de-walid-regragui-sur-le-banc-et-le-retour-d-olivier-cloarec-en-tant-que-president/1750864#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-aoam70",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "Rennes"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Changement de présidence à Toulouse : Richard Declaude va succéder à Olivier Cloarec, en partance pour Rennes",
-      "resume": "Comme évoqué ces derniers jours dans « L'Équipe », Olivier Cloarec va quitter Toulouse pour prendre la présidence du Stade Rennais. Il sera remplacé par Richard Declaude, directeur général du TFC depuis mars, à partir du mois de janvier.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Changement-de-presidence-a-toulouse-richard-declaude-va-succeder-a-olivier-cloarec-en-partance-pour-rennes/1750857#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1qvwhqt",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Le bus de Feyenoord bloqué par ses supporters après la défaite concédée à Groningue",
-      "resume": "Après une nouvelle défaite à Groningue (5-6), les joueurs de Feyenoord ont vécu un retour très mouvementé à leur centre d'entraînement, dimanche.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Le-bus-de-feyenoord-bloque-par-ses-supporters-apres-la-defaite-concedee-a-groningue/1750854#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-1h8xacl",
-      "date": "2026-12-14",
-      "cat": "Coach",
-      "clubs": [
-       "Milan",
-       "Naples"
-      ],
-      "fiab": "Rumeur",
-      "titre": "« Je n'en ai rien à foutre » : furieux de patienter pour répondre à DAZN, Massimiliano Allegri s'emporte après le nul entre Naples et l'AC…",
-      "resume": "Furieux de devoir attendre trop longtemps selon lui pour répondre aux questions de DAZN dans la foulée de Ruben Amorim après Naples - AC Milan (1-1), le coach de Naples Massimiliano Allegri a fait un esclandre en direct.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/-je-n-en-ai-rien-a-foutre-furieux-de-patienter-pour-repondre-a-dazn-massimiliano-allegri-s-emporte-apres-le-nul-entre-naples-et-l-ac-milan/1750850#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-a2i1oq",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Zagadou de retour en force, Mateta en mode sauveur",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/L-equipe-type-des-francais-du-week-end-zagadou-de-retour-en-force-mateta-en-mode-sauveur/1750810#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ligue 1-1s1u7sk",
-      "date": "2026-12-14",
-      "cat": "Ligue 1",
-      "clubs": [
-       "OM",
-       "Lyon",
-       "Monaco"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Nagida incisif, Gouiri décisif : l'équipe type de la 14e journée de Ligue 1",
-      "resume": "Mahamadou Nagida, auteur de trois passes décisives face à Monaco (4-2) et Amine Gouiri, qui a inscrit un doublé à Lyon (2-1) avec l'OM, sont deux des joueurs les plus en vue de la 14e et dernière journée de la Ligue 1 avant la trêve hivernale.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Nagida-incisif-gouiri-decisif-l-equipe-type-de-la-14e-journee-de-ligue-1/1750847#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1vws3kg",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "La surface de l'OM, épicentre de la densité marseillaise et de la tendreté lyonnaise",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Contre-l-ol-la-surface-de-l-om-a-ete-une-terre-de-miracles-ou-se-sont-illustrees-la-densite-marseillaise-et-la-tendrete-lyonnaise/1750843#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-n83wua",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Tolisso, une soirée comme 9 à oublier",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Le-role-de-numero-9-ne-lui-a-pas-reussi-corentin-tolisso-une-soiree-face-a-l-om-a-oublier/1750823#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-12bhk1w",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Cruz Azul remporte son onzième titre de champion du Mexique",
-      "resume": "Vainqueur du Chivas Guadalajara à l'issue de l'épreuve des tirs au but, Cruz Azul, club de Mexico, s'est adjugé un second titre de champion national d'affilée, le onzième de son histoire.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Cruz-azul-remporte-son-onzieme-titre-de-champion-du-mexique/1750838#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-5xfzxa",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Kompany : «On finira par retrouver la place qu’on mérite»",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Video/Bundesliga-vincent-kompany-on-finira-par-retrouver-la-place-qu-on-merite/20247658#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1vss96a",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "PSG: 1.000 supporters parisiens attendus à Doha pour la finale de la Coupe Intercontinentale",
-      "resume": "Pour la finale de la Coupe Intercontinentale face au Mamelodi Sundowns mercredi à Doha (Qatar), le PSG sera accompagné par plus de 1.000 supporters au stade Ahmad-ben-Ali. Le club de la capitale a de nouveau choisi de prendre en charge une part importante des frais de voyage.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-intercontinentale/psg-1-000-supporters-parisiens-attendus-a-doha-pour-la-finale-de-la-coupe-intercontinentale_AV-202612140389.html"
-      }
-     },
-     {
-      "id": "europe-70adjx",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Merci de m'avoir montré la personne de merde que tu es\": le violent clash entre Podence et Joao Félix qui l'a insulté de \"nain de merde\"",
-      "resume": "Adversaires en Saudi Pro League, les Portugais Daniel Podence et João Félix sont partis au clash ce samedi lors d'Al-Nassr-Al Shabab (2-1). Le premier reproche au second de l'avoir insulté de \"nain de merde\".",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/merci-de-m-avoir-montre-la-personne-de-merde-que-tu-es-le-violent-clash-entre-podence-et-joao-felix-qui-l-a-insulte-de-nain-de-merde_AV-202612140379.html"
-      }
-     },
-     {
-      "id": "coach-1lycu9m",
-      "date": "2026-12-14",
-      "cat": "Coach",
-      "clubs": [
-       "Rennes"
-      ],
-      "fiab": "Très fiable",
-      "titre": "La révolution attendue: Rennes officialise les arrivées de Walid Regragui et d'Olivier Cloarec",
-      "resume": "Comme annoncé, le Stade Rennais a officialisé l'arrivée de Walid Regragui comme nouvel entraîneur après l'éviction de Franck Haise et l'intérim réussi de Sébastien Tambouret. Une tête bien connue arrive aussi à la présidence.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/la-revolution-attendue-rennes-officialise-les-arrivees-de-walid-regragui-et-d-olivier-cloarec_AP-202612140375.html"
-      }
-     },
-     {
-      "id": "europe-3edw41",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Une Superligue à 8 clubs en Liga? La folle idée menée par le président du Real Madrid, Florentino Perez",
-      "resume": "Selon Marca, le président du Real Madrid, Florentino Perez, souhaiterait diviser la Liga en deux, avec huit équipes \"les plus riches\" d'un côté et douze de l'autre.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/liga/une-superligue-a-8-clubs-en-liga-la-folle-idee-menee-par-le-president-du-real-madrid-florentino-perez_AV-202612140362.html"
-      }
-     },
-     {
-      "id": "mercato-kzvwlr",
-      "date": "2026-12-14",
-      "cat": "Mercato",
-      "clubs": [
-       "Rennes"
-      ],
-      "fiab": "Rumeur",
-      "titre": "DIRECT. Mercato: Rennes officialise son nouvel entraîneur... et son nouveau président",
-      "resume": "Suivez en live toutes les infos et rumeurs du mercato à un peu plus de deux semaines de l'ouverture du marché d'hiver avec du mouvement attendu en Ligue 1 et dans certains grands clubs européens.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-14-decembre-2026_LN-202612140130.html"
-      }
-     },
-     {
-      "id": "ldc-uv94x4",
-      "date": "2026-12-14",
-      "cat": "LDC",
-      "clubs": [
-       "Manchester City",
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Manchester City",
-      "resume": "Manchester City est un club de football anglais évoluant en Premier League, fondé en 1894 et qui se situe dans la ville de Manchester, au nord de l'Angleterre. Les joueurs de l'équipe sont surnommés les Cityzens ou les Skyblues, en référence à la couleur de leur maillot (bleu ciel). Voisin et rival…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city_DN-202304160353.html"
-      }
-     },
-     {
-      "id": "europe-17olhxw",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester City"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Fraude à un milliard de Manchester City: l'appel débute ce lundi, un verdict attendu rapidement",
-      "resume": "C’est ce lundi que débute l’audience d’appel concernant les infractions financières pour lesquelles Manchester City a été reconnu coupable fin septembre. Elle s’achèvera le 24 décembre au plus tard. Le club mancunien risque très gros.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/fraude-a-un-milliard-de-manchester-city-ce-qui-attend-le-club-anglais-en-audience-d-appel_AN-202612140339.html"
-      }
-     },
-     {
-      "id": "ligue 1-6r6mv3",
-      "date": "2026-12-14",
-      "cat": "Ligue 1",
-      "clubs": [
-       "Marseille",
-       "OM",
-       "OL"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Le petit braquage\" du \"gang des Marseillais\": la presse provençale savoure la victoire de l’OM face à l’OL",
-      "resume": "Au lendemain du succès obtenu par l’Olympique de Marseille sur la pelouse de l’Olympique Lyonnais (1-2) dimanche en clôture de la 14e journée de Ligue 1, la presse provençale salue l’épatante première partie de saison réalisée par l’équipe de Bruno Genesio.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ligue-1/le-petit-braquage-du-gang-des-marseillais-la-presse-provencale-savoure-la-victoire-de-l-om-face-a-l-ol_AV-202612140275.html"
-      }
-     },
-     {
-      "id": "ligue 1-12isqak",
-      "date": "2026-12-14",
-      "cat": "Ligue 1",
-      "clubs": [
-       "OM",
-       "OL"
-      ],
-      "fiab": "Très fiable",
-      "titre": "OM: \"Gouiri a passé un cap\", comment l'attaquant marseillais s'est métamorphosé cette saison",
-      "resume": "Double buteur contre son club formateur, Amine Gouiri a offert la victoire à l'OM contre l'OL en Ligue 1 ce dimanche (2-1). Nouvelle illustration de la première partie de saison canon de l'attaquant algérien de 26 ans, qui a véritablement \"passé un cap\".",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-gouiri-a-passe-un-cap-comment-l-attaquant-marseillais-s-est-metamorphose-cette-saison_AV-202612140233.html"
-      }
-     },
-     {
-      "id": "europe-19s7zpe",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : José Mourinho met un énorme stop aux rumeurs de départ autour de Thiago Pitarch",
-      "resume": "Après l’écrasante victoire du Real Madrid face à Osasuna (5-0) ce dimanche, au cours de laquelle le jeune Thiago Pitarch a effectué une entrée en jeu remarquée lors du dernier quart d’heure pour (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a2360511246449594329-real-madrid-jose-mourinho-met-un-enorme-stop-aux-rumeurs-de-depart-autour-de-thiago-pitarch"
-      }
-     },
-     {
-      "id": "coach-vfg2ci",
-      "date": "2026-12-14",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Walid Regragui devient le nouvel entraîneur du Stade Rennais",
-      "resume": "Libre depuis son départ du Maroc, Walid Regragui est le nouvel entraîneur du Stade Rennais. L’ancien sélectionneur des Lions de l’Atlas devrait incarner le nouveau projet sportif de la famille (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3649800651020703997-walid-regragui-devient-le-nouvel-entraineur-du-stade-rennais"
-      }
-     },
-     {
-      "id": "europe-q2v35g",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid",
-       "Arsenal"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : Ferland Mendy a fait son grand retour après 225 jours",
-      "resume": "Le Real Madrid a vécu une semaine parfaite. En effet, après la grosse victoire contre Arsenal en C1, la Maison Blanche a enchainé les buts en Liga. Lors de la large victoire du Real Madrid face à (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8475781746228359448-real-madrid-ferland-mendy-a-fait-son-grand-retour-apres-225-jours"
-      }
-     },
-     {
-      "id": "mercato-1avpbcl",
-      "date": "2026-12-14",
-      "cat": "Mercato",
-      "clubs": [
-       "Bayern",
-       "Manchester United"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Manchester United inquiète fortement l’Angleterre, le Bayern s’enfonce dans la crise",
-      "resume": "Manchester United continue de sombrer, c’est la crise totale à Munich, La Roma crie au scandale après la défaite dans le derby, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5198229075607456096-manchester-united-inquiete-fortement-langleterre-le-bayern-senfonce-dans-la-crise"
-      }
-     },
-     {
-      "id": "mercato-1dutoac",
-      "date": "2026-12-14",
-      "cat": "Mercato",
-      "clubs": [
-       "Real Madrid",
-       "Manchester United"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : la story remarquée de JJ Gabriel au Bernabéu",
-      "resume": "Alors que son transfert en provenance de Manchester United attend encore l’aval réglementaire de la FIFA pour les joueurs mineurs, le jeune talent anglais JJ Gabriel a affiché sa présence au Santiago (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a1897767523203437402-real-madrid-la-story-remarquee-de-jj-gabriel-au-bernabeu"
-      }
-     },
-     {
-      "id": "coach-j96oy0",
-      "date": "2026-12-14",
-      "cat": "Coach",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Manchester United : Pochettino veut peser sur le choix du futur directeur sportif",
-      "resume": "Alors que Manchester United est en quête d’un nouveau directeur sportif depuis le licenciement de Jason Wilcox le mois dernier, seulement 13 jours après l’arrivée de Mauricio Pochettino sur le banc, (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4888921652711803992-manchester-united-pochettino-veut-peser-sur-le-choix-du-futur-directeur-sportif"
-      }
-     },
-     {
-      "id": "mercato-ea5kxv",
-      "date": "2026-12-14",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Mercato PSG : la presse espagnole relance la piste Julián Álvarez !",
-      "resume": "Alors que le PSG réfléchit déjà à renforcer son secteur offensif pour le prochain mercato en raison des blessures de Khvicha Kvaratskhelia et Désiré Doué, le nom de Julián Álvarez refait surface dans (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a640856837649944023-mercato-psg-la-presse-espagnole-relance-la-piste-julian-alvarez"
-      }
-     },
-     {
-      "id": "europe-122ocop",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : plus de 1000 supporters attendus à Doha pour la finale de la Coupe Intercontinentale",
-      "resume": "Le Paris Saint-Germain a posé le pied à Doha ce dimanche soir en vue de la finale de la Coupe intercontinentale face aux Sud-Africains des Mamelodi Sundowns, programmée ce mercredi à 17h. Comme le (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4498352582647823551-psg-plus-de-1000-supporters-attendus-a-doha-pour-la-finale-de-la-coupe-intercontinentale"
-      }
-     },
-     {
-      "id": "europe-3i7m7t",
-      "date": "2026-12-14",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : José Mourinho est en train de réussir son pari fou",
-      "resume": "Longtemps miné par les divisions internes et les problèmes de cohabitation entre ses stars, le Real Madrid semble enfin avoir retrouvé son équilibre sous les ordres de José Mourinho. Les larges (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3191414350147734658-real-madrid-jose-mourinho-est-en-train-de-reussir-son-pari-fou"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1797300338124,
+   "ts": 1797329823815,
    "data": {
-    "maj": "mardi 15 décembre, 9 h 04 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 15 décembre, 17 h 17 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -3580,147 +3753,97 @@
       "p1m": -7.63,
       "p1a": null,
       "note": "Indice de clôture du 14 décembre : 6 984,58 $ (Yahoo Finance).",
-      "recent": "L'indice a cédé 1,15 % lors de sa dernière séance pour finir à 6 984,58 $. Sa performance affiche une baisse de 7,63 % sur un mois.",
-      "scenarios": {
-       "haussier": "si le calme revient sur les taux et que les résultats macroéconomiques soutiennent les valeurs américaines.",
-       "baissier": "si les incertitudes commerciales issues des discussions internationales continuent de peser sur les grandes capitalisations.",
-       "surveiller": "l'évolution des clôtures quotidiennes autour du palier des 7 000 points."
-      }
+      "recent": "Dernière séance : −1,15 %. Sur un mois : −7,63 %."
      },
      {
       "cle": "stoxx",
       "nom": "Stoxx Europe 600",
       "quoi": "600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.",
       "moteurs": "Économie européenne, taux de la BCE, banques et industrie.",
-      "p1m": -2.92,
-      "p1a": null,
-      "note": "Indice de clôture du 11 décembre : 643,67 € (Yahoo Finance).",
-      "recent": "L'indice européen a clôturé le 11 décembre à 643,67 €, soit un recul de 0,64 % sur la séance. Il enregistre un repli de 2,92 % sur un mois glissant.",
-      "scenarios": {
-       "haussier": "si l'accalmie temporaire sur le front de l'Est soutient la confiance des investisseurs sur le continent.",
-       "baissier": "si la stagnation économique et les litiges commerciaux internationaux limitent l'appétit pour les actions européennes.",
-       "surveiller": "les retombées des échanges diplomatiques du G20 sur l'économie de la zone euro."
-      }
+      "p1m": -3.64,
+      "p1a": 9.86,
+      "note": "Indice de clôture du 15 décembre : 639,98 € (Yahoo Finance).",
+      "recent": "Dernière séance : −0,34 %. Sur un mois : −3,64 %."
      },
      {
       "cle": "emerging",
       "nom": "Marchés émergents",
       "quoi": "Les grandes entreprises des pays émergents (Chine, Inde, Taïwan, Corée, Brésil…).",
       "moteurs": "Le dollar, l'économie chinoise, les fabricants de puces asiatiques, les matières premières.",
-      "p1m": -7.64,
+      "p1m": -7.32,
       "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 57,30 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "Le panier indiciel a progressé de 0,53 % le 11 décembre à 57,30 $. Malgré ce répit journalier, la tendance reste négative avec −7,64 % sur un mois.",
-      "scenarios": {
-       "haussier": "si le dollar s'assouplit et que les perspectives de croissance en Asie émergente s'améliorent.",
-       "baissier": "si les tensions régionales en Asie de l'Est ou des chocs locaux pèsent sur les flux de capitaux internationaux.",
-       "surveiller": "la dynamique des devises émergentes face au dollar américain."
-      }
+      "note": "Cours de clôture du 14 décembre : 56,46 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
+      "recent": "Dernière séance : −1,47 %. Sur un mois : −7,32 %."
      },
      {
       "cle": "nvidia",
       "nom": "NVIDIA",
       "quoi": "Le fabricant des puces qui font tourner presque toute l'intelligence artificielle.",
       "moteurs": "Dépenses des géants du cloud, restrictions d'export vers la Chine, confiance dans le boom de l'IA.",
-      "p1m": -26.59,
+      "p1m": -24.09,
       "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 127,53 $ (Yahoo Finance).",
-      "recent": "Le titre a repris 1,56 % lors de la séance du 11 décembre pour se fixer à 127,53 $. Il reste cependant en fort repli de 26,59 % sur un mois.",
-      "scenarios": {
-       "haussier": "si les annonces autour de l'intelligence artificielle confirment une demande forte sans contrainte réglementaire excessive.",
-       "baissier": "si les appels à encadrer la croissance de l'IA lors des sommets internationaux freinent les valorisations du secteur.",
-       "surveiller": "les conclusions officielles du G20 de Miami concernant la régulation technologique."
-      }
+      "note": "Cours de clôture du 14 décembre : 123,62 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −3,07 %. Sur un mois : −24,09 %."
      },
      {
       "cle": "amazon",
       "nom": "Amazon.com",
       "quoi": "Le géant du commerce en ligne ; l'essentiel de ses bénéfices vient d'AWS, son cloud.",
       "moteurs": "Croissance d'AWS, dépenses en centres de données, consommation.",
-      "p1m": -5.18,
+      "p1m": -5.02,
       "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 252,39 $ (Yahoo Finance).",
-      "recent": "L'action a enregistré une hausse de 1,00 % pour terminer à 252,39 $ le 11 décembre. Sur l'ensemble du mois, elle est en baisse de 5,18 %.",
-      "scenarios": {
-       "haussier": "si la consommation de fin d'année et la demande de services cloud restent bien orientées.",
-       "baissier": "si la baisse générale de Wall Street et la concurrence sur les marges pèsent sur le titre.",
-       "surveiller": "la solidité des volumes de vente durant la période des fêtes."
-      }
+      "note": "Cours de clôture du 14 décembre : 253,28 $ (Yahoo Finance).",
+      "recent": "Dernière séance : +0,35 %. Sur un mois : −5,02 %."
      },
      {
       "cle": "mastercard",
       "nom": "MasterCard",
       "quoi": "Un réseau de paiement qui touche une petite commission sur chaque transaction.",
       "moteurs": "Dépenses des consommateurs, voyages internationaux, réglementation des frais de carte.",
-      "p1m": 0.09,
+      "p1m": -0.69,
       "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 661,33 $ (Yahoo Finance).",
-      "recent": "La valeur a très légèrement reculé de 0,30 % à 661,33 $ le 11 décembre. Sur un mois, elle affiche une performance quasi stable à +0,09 %.",
-      "scenarios": {
-       "haussier": "si les flux de paiements mondiaux et les voyages transfrontaliers conservent leur bonne dynamique.",
-       "baissier": "si un ralentissement du commerce international pèse sur les volumes de transactions traités.",
-       "surveiller": "la résilience des dépenses de consommation dans les économies développées."
-      }
+      "note": "Cours de clôture du 14 décembre : 656,65 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −0,71 %. Sur un mois : −0,69 %."
      },
      {
       "cle": "airliquide",
       "nom": "Air Liquide",
       "quoi": "Le leader mondial des gaz industriels et médicaux.",
       "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
-      "p1m": -3.81,
-      "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 184,84 € (Yahoo Finance).",
-      "recent": "Le cours a baissé de 0,95 % pour finir à 184,84 € le 11 décembre. Le titre subit une contraction de 3,81 % sur les trente derniers jours.",
-      "scenarios": {
-       "haussier": "si la demande de gaz industriels et les projets liés à la transition énergétique soutiennent l'activité.",
-       "baissier": "si la faiblesse de la production manufacturière en Europe freine les volumes livrés.",
-       "surveiller": "les signaux de reprise de la production industrielle européenne."
-      }
+      "p1m": -4.48,
+      "p1a": 27.29,
+      "note": "Cours de clôture du 15 décembre : 184,66 € (Yahoo Finance).",
+      "recent": "Dernière séance : −0,09 %. Sur un mois : −4,48 %."
      },
      {
       "cle": "meta",
       "nom": "Meta Platforms (A)",
       "quoi": "La maison mère de Facebook, Instagram et WhatsApp ; presque tout vient de la publicité.",
       "moteurs": "Recettes publicitaires, dépenses en IA, réglementation.",
-      "p1m": 9.32,
+      "p1m": 2.72,
       "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 687,34 $ (Yahoo Finance).",
-      "recent": "Le titre a bondi de 5,85 % le 11 décembre à 687,34 $. Il signe une progression solide de 9,32 % sur un mois glissant.",
-      "scenarios": {
-       "haussier": "si les investissements dans les outils d'IA renforcent encore la rentabilité des plateformes publicitaires.",
-       "baissier": "si la volonté des dirigeants du G20 de réguler l'IA entraîne de nouvelles obligations contraignantes.",
-       "surveiller": "les discussions multilatérales sur les règles applicables aux grandes plateformes numériques."
-      }
+      "note": "Cours de clôture du 14 décembre : 659,14 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −4,10 %. Sur un mois : +2,72 %."
      },
      {
       "cle": "alphabet",
       "nom": "Alphabet (A)",
       "quoi": "La maison mère de Google, YouTube, Google Cloud et Waymo.",
       "moteurs": "Publicité sur Google face aux assistants IA, Google Cloud, dépenses en puces.",
-      "p1m": -8.38,
+      "p1m": -9.87,
       "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 268,85 $ (Yahoo Finance).",
-      "recent": "L'action a terminé en repli de 1,15 % à 268,85 $ lors de la séance du 11 décembre. Sur un mois, le titre affiche une baisse de 8,38 %.",
-      "scenarios": {
-       "haussier": "si les déploiements d'outils d'IA rassurent le marché quant au maintien de ses parts de marché dans la recherche.",
-       "baissier": "si les pressions réglementaires internationales et la prudence générale à Wall Street persistent.",
-       "surveiller": "l'impact des débats mondiaux sur l'éthique et la concurrence dans l'intelligence artificielle."
-      }
+      "note": "Cours de clôture du 14 décembre : 266,59 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −0,84 %. Sur un mois : −9,87 %."
      },
      {
       "cle": "asml",
       "nom": "ASML",
       "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
       "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
-      "p1m": -13.46,
-      "p1a": null,
-      "note": "Cours de clôture du 11 décembre : 1 214,80 € (Yahoo Finance).",
-      "recent": "Le fabricant de semi-conducteurs a progressé de 2,51 % à 1 214,80 € le 11 décembre. Sa tendance sur un mois demeure toutefois en baisse de 13,46 %.",
-      "scenarios": {
-       "haussier": "si les commandes d'équipements pour puces avancées restent soutenues par la course globale aux infrastructures technologiques.",
-       "baissier": "si les discussions commerciales au G20 préfigurent de nouvelles restrictions sur les exportations d'équipements de pointe.",
-       "surveiller": "les politiques d'échanges technologiques évoquées lors des rendez-vous internationaux."
-      }
+      "p1m": -10.77,
+      "p1a": 28.31,
+      "note": "Cours de clôture du 15 décembre : 1 194,60 € (Yahoo Finance).",
+      "recent": "Dernière séance : −1,65 %. Sur un mois : −10,77 %."
      }
     ],
     "sources": [
@@ -3768,23 +3891,23 @@
    }
   },
   "marches/indices": {
-   "ts": 1797300279150,
+   "ts": 1797329823815,
    "data": {
-    "maj": "mardi 15 décembre, 9 h 04 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 15 décembre, 17 h 17 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
-      "valeur": "8 230,29 €",
-      "variation": "−0,37 %",
-      "date": "2026-12-11",
-      "v": -0.37
+      "valeur": "8 197,73 €",
+      "variation": "−0,22 %",
+      "date": "2026-12-15",
+      "v": -0.22
      },
      {
       "nom": "Stoxx Europe 600",
-      "valeur": "643,67 €",
-      "variation": "−0,64 %",
-      "date": "2026-12-11",
-      "v": -0.64
+      "valeur": "639,98 €",
+      "variation": "−0,34 %",
+      "date": "2026-12-15",
+      "v": -0.34
      },
      {
       "nom": "S&P 500",
@@ -3809,31 +3932,31 @@
      },
      {
       "nom": "Nikkei (Tokyo)",
-      "valeur": "58 148,64 JPY",
-      "variation": "+1,01 %",
+      "valeur": "58 198,21 JPY",
+      "variation": "−0,83 %",
       "date": "2026-12-15",
-      "v": 1.01
+      "v": -0.83
      },
      {
       "nom": "Kospi (Séoul)",
-      "valeur": "4 967,00 KRW",
-      "variation": "−1,92 %",
+      "valeur": "5 010,04 KRW",
+      "variation": "−2,36 %",
       "date": "2026-12-15",
-      "v": -1.92
+      "v": -2.36
      },
      {
       "nom": "Jakarta (IHSG)",
-      "valeur": "5 194,49 IDR",
-      "variation": "−2,22 %",
-      "date": "2026-12-11",
-      "v": -2.22
+      "valeur": "5 120,50 IDR",
+      "variation": "−0,97 %",
+      "date": "2026-12-15",
+      "v": -0.97
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "84,84 $",
-      "variation": "+0,07 %",
+      "valeur": "82,50 $",
+      "variation": "−2,69 %",
       "date": "2026-12-15",
-      "v": 0.07
+      "v": -2.69
      },
      {
       "nom": "Euro / dollar",
@@ -3846,12 +3969,12 @@
    }
   },
   "agenda/evenements": {
-   "ts": 1797300279150,
+   "ts": 1797329823815,
    "data": {
     "__enc": 1,
-    "salt": "MbA1DBnfjZ385xpKPZp15A==",
-    "iv": "pjsHpjD9zSJMFNVS",
-    "ct": "pff9c9XeeuR+fSFTuXs7u2nNGbXXOmpL+LHWE/HwsJuJOIwLGbPiadc5Sz+dIhDyxs5z4O4KRMSkNNZdFuGUxRHqh9TD5MkfMDDdH8F5n6qsyvyHVTNVnBMelYJdXx5gSANR/aNLDdn2sFC9cNUwMXvpCVTueOgY5zlwutDsS1T25jRZTA=="
+    "salt": "tCvFy+CXQJfLFS9f7igoYA==",
+    "iv": "gmhbUkE33Vi+yAxR",
+    "ct": "BejeSS7RsFYDMQYd3A8t5mpp2HxMuGpeFR4IJWcBEZ8mvdgx2eDdMFycjVZGpHfWiBk5g/i2iN+IZETj77agp9drLqBOEYuuevhZYYc8xbIQQfU3+2e60qkxwPyWBNbYMgo6lD2VAwx3oAw2T0iiP+VRw/X8eoliIq/s7XggpaFaNLgRLko="
    }
   },
   "briefs/2026-12-12": {
@@ -4781,11 +4904,11 @@
    }
   },
   "paris/spot": {
-   "ts": 1797300442593,
+   "ts": 1797330061242,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "mardi 15 décembre 2026 à 03:04",
+    "maj": "mardi 15 décembre 2026 à 11:17",
     "sources": []
    }
   },
@@ -6081,7 +6204,169 @@
       "kyiv": "Kyiv",
       "frontline": "ligne de front",
       "halts": "arrêts, suspensions",
-      "price": "prix, cours"
+      "price": "prix, cours",
+      "marion": "marionnette",
+      "wagon": "wagon",
+      "publication": "publication",
+      "long-awaited": "très attendu",
+      "decree": "décret",
+      "parents": "parents",
+      "missing": "disparu",
+      "child": "enfant",
+      "dna": "ADN",
+      "unsolved": "non résolu",
+      "crimes": "crimes",
+      "relatives": "proches",
+      "automated": "automatisé",
+      "genetic": "génétique",
+      "database": "base de données",
+      "requires": "exige",
+      "consent": "consentement",
+      "identification": "identification",
+      "easier": "plus facile",
+      "judicial": "judiciaire",
+      "monitoring": "surveillance",
+      "resolution": "résolution",
+      "cold": "froid",
+      "cases": "affaires",
+      "sets": "définit",
+      "stage": "étape",
+      "ethical": "éthique",
+      "neanderthals": "Néandertaliens",
+      "reportedly": "selon certaines sources",
+      "ochre": "ocre",
+      "skins": "peaux",
+      "archaeologists": "archéologues",
+      "traces": "traces",
+      "bone": "os",
+      "tools": "outils",
+      "older": "plus ancien",
+      "germany": "Allemagne",
+      "pigment": "pigment",
+      "hides": "peaux brutes",
+      "details": "détails",
+      "history": "histoire",
+      "material": "matériel",
+      "processing": "traitement",
+      "techniques": "techniques",
+      "craftsmanship": "savoir-faire artisanal",
+      "tribute": "hommage",
+      "ginette": "Ginette",
+      "kolinka": "Kolinka",
+      "ceremony": "cérémonie",
+      "cannot": "ne peut pas",
+      "excluding": "à l'exclusion de",
+      "rn": "RN",
+      "believes": "estime",
+      "exclude": "exclure",
+      "rassemblement": "rassemblement",
+      "family": "famille",
+      "auschwitz": "Auschwitz",
+      "opposed": "opposé",
+      "party's": "du parti",
+      "presence": "présence",
+      "commemoration": "commémoration",
+      "certain": "certain",
+      "ceremonies": "cérémonies",
+      "recurring": "récurrent",
+      "divisions": "divisions",
+      "republican": "républicain",
+      "legitimacy": "légitimité",
+      "here": "ici",
+      "our": "notre",
+      "look": "regard",
+      "like": "comme",
+      "aesthetic": "esthétique",
+      "regular": "régulier",
+      "modernisation": "modernisation",
+      "renewing": "renouvellement",
+      "ensures": "garantit",
+      "fights": "lutte contre",
+      "counterfeiting": "contrefaçon",
+      "logistical": "logistique",
+      "issuing": "émission",
+      "physical": "physique",
+      "plane": "avion",
+      "prisoners": "prisonniers",
+      "landed": "a atterri",
+      "belarus": "Biélorussie",
+      "flight": "vol",
+      "record": "record",
+      "involve": "impliquer",
+      "detainees": "détenus",
+      "total": "total",
+      "negotiated": "négocié",
+      "abu": "Abou",
+      "dhabi": "Dhabi",
+      "eventually": "finalement",
+      "black": "noir",
+      "sea": "mer",
+      "platform": "plateforme",
+      "prevent": "empêcher",
+      "online": "en ligne",
+      "portal": "portail",
+      "developed": "développé",
+      "t": "t",
+      "o-france": "o-france",
+      "adapt": "s'adapter",
+      "managing": "gestion",
+      "hazards": "aléas",
+      "helps": "aide",
+      "astrazeneca": "AstraZeneca",
+      "buys": "rachète",
+      "obesity": "obésité",
+      "specialist": "spécialiste",
+      "rhythm": "rythme",
+      "pharmaceuticals": "produits pharmaceutiques",
+      "billion": "milliard",
+      "dollars": "dollars",
+      "pharmaceutical": "pharmaceutique",
+      "group": "groupe",
+      "buy": "acheter",
+      "specialised": "spécialisé",
+      "rare": "rare",
+      "forms": "formes",
+      "target": "cibler",
+      "treatments": "traitements",
+      "fast": "rapide",
+      "huge": "immense",
+      "willing": "disposé",
+      "pen's": "de Pen",
+      "different": "différent",
+      "scenarios": "scénarios",
+      "cassation": "cassation",
+      "priority": "priorité",
+      "preliminary": "préliminaire",
+      "constitutionality": "constitutionnalité",
+      "assistants": "assistants",
+      "procedural": "procédural",
+      "timetable": "calendrier",
+      "outcome": "résultat",
+      "proceedings": "procédure",
+      "decisive": "décisif",
+      "sovereign": "souverain",
+      "perceived": "perçu",
+      "images": "images",
+      "face-to-face": "en face-à-face",
+      "challenged": "contesté",
+      "turned": "tourné",
+      "off": "hors",
+      "camera": "caméra",
+      "avoiding": "évitant",
+      "deaf": "sourd",
+      "western": "occidental",
+      "prolong": "prolonger",
+      "claim": "revendication",
+      "outlines": "esquisse",
+      "valued": "valorisé",
+      "terms": "modalités",
+      "schedule": "calendrier",
+      "text": "texte",
+      "diversification": "diversification",
+      "strategies": "stratégies",
+      "becomes": "devient",
+      "reality": "réalité",
+      "reshape": "remodeler"
      },
      "expr": {
       "bring together": "réunir / rassembler",
