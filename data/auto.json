@@ -1,11 +1,284 @@
 {
- "maj": "2026-12-18T01:30:24.514Z",
+ "maj": "2026-12-18T09:15:07.614Z",
  "docs": {
   "actu/fil": {
-   "ts": 1797557059664,
+   "ts": 1797585307614,
    "data": {
-    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 16 h 08 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "monde-17th4mt",
+      "ajout": "2026-12-18T16:00",
+      "heure": "16 h 00",
+      "categorie": "Monde",
+      "titre": "En Suisse, des accommodements raisonnables avec la neutralité",
+      "resume": "Les électeurs helvétiques ont rejeté dans les urnes un projet de « neutralité totale », puis assoupli la loi sur les exportations d’armes. Inquiète, la nation alpine prend conscience de sa vulnérabilité militaire face aux menaces hybrides et de la lassitude de ses voisins face à son indécision.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/18/en-suisse-des-accommodements-raisonnables-avec-la-neutralite_6822792_3232.html"
+      }
+     },
+     {
+      "id": "conomie-1yhw5fb",
+      "ajout": "2026-12-18T16:00",
+      "heure": "16 h 00",
+      "categorie": "Économie",
+      "titre": "Le sud de la Sarthe aux prises avec les fermetures d’entreprise : « Ça a duré un quart d’heure, on nous a présenté trois slides et c’était…",
+      "resume": "Le territoire peine à se relever des pertes d’emplois industriels accumulées depuis vingt ans. Dernier coup dur : l’arrêt du fabricant d’emballages de luxe Pusterla à Mayet.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-sud-de-la-sarthe-aux-prises-avec-les-fermetures-d-entreprise-ca-a-dure-un-quart-d-heure-on-nous-a-presente-trois-slides-et-c-etait-termine_6822791_3234.html"
+      }
+     },
+     {
+      "id": "monde-13xk955",
+      "ajout": "2026-12-18T15:55",
+      "heure": "15 h 55",
+      "categorie": "Monde",
+      "titre": "Royaume-Uni : le plan d'Andy Burnham sur le grill",
+      "resume": "À la une de la presse vendredi : un plan sur dix ans présenté par le Premier ministre britannique Andy Burnham, un hommage national rendu à Ginette Kolinka, rescapée d'Auschwitz, et le projet de compte en banque caché du président de la FIFA Gianni Infantino.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261218-royaume-uni-le-plan-d-andy-burnham-sur-le-grill"
+      }
+     },
+     {
+      "id": "monde-1oswsww",
+      "ajout": "2026-12-18T15:48",
+      "heure": "15 h 48",
+      "categorie": "Monde",
+      "titre": "Le sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte",
+      "resume": "La destitution de l’ex-alliée devenue l’ennemie jurée du président Bongbong Marcos rebat les cartes de la présidentielle de 2028.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html"
+      }
+     },
+     {
+      "id": "france-g1qi67",
+      "ajout": "2026-12-18T15:40",
+      "heure": "15 h 40",
+      "categorie": "France",
+      "titre": "Le chanteur William Sheller, connu notamment pour son titre \"Un homme heureux\", est mort à l'âge de 80 ans",
+      "resume": "Le chanteur s'est éteint jeudi, a annoncé sa fille Johanna Hand sur Facebook.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-1ognrr9",
+      "ajout": "2026-12-18T15:28",
+      "heure": "15 h 28",
+      "categorie": "Monde",
+      "titre": "Nvidia : le ministre du commerce américain auditionné devant le Congrès",
+      "resume": "Howard Lutnick, le ministre du commerce américain, a été auditionné ce jeudi 17 décembre au sujet de son rôle dans l’affaire Nvidia.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/video/2026/12/18/nvidia-le-ministre-du-commerce-americain-auditionne-devant-le-congres_6822788_3210.html"
+      }
+     },
+     {
+      "id": "monde-jrgaft",
+      "ajout": "2026-12-18T14:57",
+      "heure": "14 h 57",
+      "categorie": "Monde",
+      "titre": "En Israël, flambée de violences contre les citoyens arabes depuis l’arrivée au pouvoir de Gadi Eisenkot",
+      "resume": "Une semaine après l’investiture du nouveau gouvernement, les agressions racistes, les expéditions punitives et les appels au meurtre de la part de militants d’extrême droite se multiplient en Israël et en Cisjordanie occupée. Le successeur de Benyamin Nétanyahou impute ces actes à des années d’incitation à la haine…",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html"
+      }
+     },
+     {
+      "id": "conomie-1lpdmm6",
+      "ajout": "2026-12-18T14:30",
+      "heure": "14 h 30",
+      "categorie": "Économie",
+      "titre": "Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté",
+      "resume": "Le milliardaire franco-israélien a conclu un accord avec ses créanciers pour réduire la dette colossale de cet important fournisseur d’Internet et de télévision outre-Atlantique. Mais il est contraint, en contrepartie, d’en céder complètement le contrôle.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html"
+      }
+     },
+     {
+      "id": "monde-1egd74u",
+      "ajout": "2026-12-18T14:24",
+      "heure": "14 h 24",
+      "categorie": "Monde",
+      "titre": "Coupe du Roi : le Real Madrid en huitièmes de finale après sa victoire facile face au Real Avila",
+      "resume": "Grâce à des buts de Denzel Dumfries, Carlos Espi et Vinicius Junior, le Real Madrid s'est imposé tranquillement jeudi face au Real Avila, club de quatrième division espagnole. Voilà trois saisons que la Coupe du Roi échappe aux Merengues, qui sont, cette année, plus que jamais en quête d'un trophée majeur.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261218-espagne-coupe-du-roi-lreal-madrid-en-huitiemes-de-finale-apres-sa-victoire-facile-face-au-real-avila"
+      }
+     },
+     {
+      "id": "monde-d06d1v",
+      "ajout": "2026-12-18T14:24",
+      "heure": "14 h 24",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée",
+      "resume": "Les autorités d’occupation russes ont confirmé une nouvelle attaque contre le pont de Crimée, vendredi. « La circulation est actuellement suspendue, et tous les services nécessaires sont à pied d’œuvre », a annoncé le gouverneur installé par Moscou.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
+      }
+     },
+     {
+      "id": "france-1tg06d2",
+      "ajout": "2026-12-18T14:20",
+      "heure": "14 h 20",
+      "categorie": "France",
+      "titre": "En meeting en Guadeloupe, Jean-Luc Mélenchon s'inquiète de l'organisation de la présidentielle : \"Quand est-ce qu'on vote ? On ne sait pas\"",
+      "resume": "Le candidat de La France insoumise a évoqué jeudi les conséquences du possible avancement des dates du scrutin et du calendrier de la décision de la Cour de cassation sur le pourvoi de Marine Le Pen.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "france-nharr2",
+      "ajout": "2026-12-18T14:14",
+      "heure": "14 h 14",
+      "categorie": "France",
+      "titre": "Retraités, étudiants, entreprises... Ce qui va changer avec l'adoption du budget 2027",
+      "resume": "Le budget 2027 doit être définitivement adopté vendredi. Revalorisation des pensions, gel de certaines aides, suppression d'avantages fiscaux : le tour des principaux changements.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/retraites-etudiants-entreprises-ce-qui-va-changer-avec-l-adoption-du-budget-2027_8313543.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "conomie-1ak1v7y",
+      "ajout": "2026-12-18T14:07",
+      "heure": "14 h 07",
+      "categorie": "Économie",
+      "titre": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+      "resume": "Le PDG du groupe français, reconnu comme un des leaders européens de l’hébergement pour entreprises, lance ses propres modèles et services d’IA. Il y voit, explique-t-il dans un entretien au « Monde », un enjeu « d’indépendance stratégique ».",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html"
+      }
+     },
+     {
+      "id": "monde-mbsuse",
+      "ajout": "2026-12-18T14:06",
+      "heure": "14 h 06",
+      "categorie": "Monde",
+      "titre": "Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue",
+      "resume": "L'Ukraine a attaqué vendredi le pont de Crimée, qui relie la péninsule ukrainienne annexée au territoire russe, et la circulation a été suspendue, selon les déclarations d'un responsable russe. Une partie de ce pont stratégique a été détruite le mois dernier après des frappes ukrainiennes. Suivez le direct.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
+      }
+     },
+     {
+      "id": "france-1r6hm9d",
+      "ajout": "2026-12-18T14:01",
+      "heure": "14 h 01",
+      "categorie": "France",
+      "titre": "Emmanuel Macron convoque un conseil de défense ce matin à 10 heures, en amont de la mobilisation de samedi",
+      "resume": "Le ministre de l'Intérieur Laurent Nuñez a fait état jeudi d'\"appels inquiétants\" à \"tonalité insurrectionnelle\" publiés sur les réseaux sociaux, face auxquels les forces de l'ordre seront \"intraitables\".",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/manifestations/emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10-heures-en-amont-de-la-mobilisation-de-samedi_8334576.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "asie-k0hxt6",
+      "ajout": "2026-12-18T12:58",
+      "heure": "12 h 58",
+      "categorie": "Asie",
+      "titre": "Indonésie: le Parlement ratifie une loi qui rendra plus difficile l'exécution des condamnés à mort",
+      "resume": "En Indonésie, aucun détenu n'a été exécuté depuis dix ans, mais le pays pourrait aller encore un peu plus loin. Jeudi 17 décembre, le Parlement a adopté une loi visant à assouplir le cadre dans lequel s'applique la peine de mort. Une avancée saluée par les défenseurs des droits humains, qui appellent toutefois à son…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261218-indon%C3%A9sie-le-parlement-ratifie-une-loi-qui-rendra-plus-difficile-l-ex%C3%A9cution-des-condamn%C3%A9s-%C3%A0-mort"
+      }
+     },
+     {
+      "id": "conomie-1yy1e3v",
+      "ajout": "2026-12-18T12:47",
+      "heure": "12 h 47",
+      "categorie": "Économie",
+      "titre": "« La taxation des plus hauts patrimoines est à la fois nécessaire et juste »",
+      "resume": "Dans une tribune au « Monde », l’ancien ministre des finances Eric Lombard et quatre économistes dont Olivier Blanchard et Jean Pisani-Ferry proposent un impôt sur la fortune de 0,5 % par an au-dessus de 5 millions d’euros de patrimoine.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/18/la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-necessaire-et-juste_6822773_3232.html"
+      }
+     },
+     {
+      "id": "conomie-1bpdgv",
+      "ajout": "2026-12-18T12:30",
+      "heure": "12 h 30",
+      "categorie": "Économie",
+      "titre": "Engrais et soja : les angles morts de la « souveraineté » agricole française",
+      "resume": "« La France sous dépendances » (2/8). La France importe plus de 70 % de ses engrais, que les conflits en Ukraine et au Moyen-Orient ont renchéri, et dépend de ses importations pour l’alimentation animale, en particulier des poulets, dont elle souhaite relancer la production. La fabrication hexagonale de fertilisants…",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html"
+      }
+     },
+     {
+      "id": "monde-1bavyk8",
+      "ajout": "2026-12-18T10:16",
+      "heure": "10 h 16",
+      "categorie": "Monde",
+      "titre": "Attentat de Sydney : l'enquête pointe un raté de la police et appelle à mieux protéger les juifs",
+      "resume": "Un an après l'attentat antisémite qui a fait 16 morts à Bondi Beach, près de Sydney, la commission d'enquête australienne a pointé vendredi un raté de la police locale dans l'octroi d'un permis de port d'armes à l'un des tireurs. Tout en dédouanant les services de renseignement, le rapport alerte sur la persistance de…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/asie-pacifique/20261218-australie-attentat-sydney-bondi-beach-enquete-pointe-rate-de-police-appelle-mieux-proteger-juifs-antisemitisme"
+      }
+     },
+     {
+      "id": "asie-1l7yhvt",
+      "ajout": "2026-12-18T09:21",
+      "heure": "9 h 21",
+      "categorie": "Asie",
+      "titre": "Australie: après l’attentat de Sydney, l’enquête pointe un raté dans l’octroi d’un permis de port d’armes",
+      "resume": "La commission d'enquête australienne a mis en cause un raté de la police locale qui avait octroyé un port d'armes à l'un des deux auteurs de l'attentat antisémite qui avait fait 16 morts près de Sydney en 2025, appelant à mieux protéger les institutions juives.",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261218-australie-apr%C3%A8s-l-attentat-de-sydney-l-enqu%C3%AAte-pointe-un-rat%C3%A9-dans-l-octroi-d-un-permis-de-port-d-armes"
+      }
+     },
+     {
+      "id": "science-vfhj5g",
+      "ajout": "2026-12-18T09:14",
+      "heure": "9 h 14",
+      "categorie": "Science",
+      "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des…",
+      "resume": "La start-up californienne a présenté, jeudi, 270 « conjectures », et prévoit d’attribuer aux chercheurs qui souhaitent les tester une bourse de 120 000 dollars en numéraire, assortie de 100 000 dollars en crédits d’utilisation de son intelligence artificielle.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html"
+      }
+     },
      {
       "id": "monde-h80fgr",
       "ajout": "2026-12-18T06:38",
@@ -252,381 +525,58 @@
        "titre": "Le Monde — Sciences",
        "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html"
       }
-     },
-     {
-      "id": "science-1yv43tg",
-      "ajout": "2026-12-17T23:00",
-      "heure": "23 h 00",
-      "categorie": "Science",
-      "titre": "Jacqueline Bloch, la physicienne qui habille la lumière de matière",
-      "resume": "La directrice de recherche au CNRS, qui reçoit jeudi la médaille d’or de l’organisme, s’est spécialisée dans les polaritons, de curieux objets microscopiques.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/17/jacqueline-bloch-la-physicienne-qui-habille-la-lumiere-de-matiere_6822576_1650684.html"
-      }
-     },
-     {
-      "id": "asie-1kbtofk",
-      "ajout": "2026-12-17T17:36",
-      "heure": "17 h 36",
-      "categorie": "Asie",
-      "titre": "Philippines: le Sénat vote la destitution et l'inéligibilité de la vice-présidente Sara Duterte",
-      "resume": "Le Sénat philippin a voté, jeudi 17 décembre, en faveur de la destitution et de l'inéligibilité de la vice-présidente, Sara Duterte, anéantissant ses espoirs pour la présidentielle de 2028. Jugée coupable d'enrichissement inexpliqué à l'issue d'un procès qu'elle a dénoncé comme politique, la fille de l'ancien…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte"
-      }
-     },
-     {
-      "id": "science-9r0ll4",
-      "ajout": "2026-12-17T17:30",
-      "heure": "17 h 30",
-      "categorie": "Science",
-      "titre": "« Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! »",
-      "resume": "Afin d’atteindre l’objectif de 80 % de couverture vaccinale fixé pour 2030 contre les HPV, responsables de plus de 7 000 cas de cancer en France chaque année, il est nécessaire de refonder la santé scolaire, appelle, dans une tribune au « Monde », l’hématologiste David Smadja.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html"
-      }
-     },
-     {
-      "id": "asie-1ef5we5",
-      "ajout": "2026-12-17T17:04",
-      "heure": "17 h 04",
-      "categorie": "Asie",
-      "titre": "Comment la Chine étend son influence en formant les futurs chefs militaires africains",
-      "resume": "Chaque année, la Chine propose quelque 2 000 places dans ses académies militaires à des ressortissants d’une quarantaine de pays africains. Une stratégie d’influence à long terme qui accompagne la percée des industriels chinois de l’armement sur le continent. Pékin diffuse aussi sa propre conception des rapports entre…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-comment-la-chine-%C3%A9tend-son-influence-en-formant-les-futurs-chefs-militaires-africains"
-      }
-     },
-     {
-      "id": "france-qpxu7e",
-      "ajout": "2026-12-17T16:41",
-      "heure": "16 h 41",
-      "categorie": "France",
-      "titre": "Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque",
-      "resume": "La famille Mulliez a revendu la marque Pimkie à des repreneurs en 2023. \"Cash Investigation\" révèle les dessous de cette vente totalement confidentielle, et très particulière puisqu’il s’agit d’une vente dite \"à prix négatif\". Les Mulliez ont donné de l’argent aux acheteurs pour qu’ils reprennent leur entreprise en…",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-179snw5",
-      "ajout": "2026-12-17T16:03",
-      "heure": "16 h 03",
-      "categorie": "Monde",
-      "titre": "En direct : suivez l'hommage national pour Ginette Kolinka aux Invalides",
-      "resume": "Emmanuel Macron préside l'hommage national rendu à Ginette Kolinka dans la cour des Invalides. La survivante du camp d’Auschwitz-Birkenau s'est éteinte à 101 ans après avoir consacré sa vie à témoigner.",
-      "enjeu": "Cet hommage national rappelle l'importance de préserver la mémoire historique collective face aux tensions politiques actuelles. Il souligne aussi comment les commémorations officielles peuvent devenir des moments d'expression civique et de débat public.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique"
-      }
-     },
-     {
-      "id": "monde-1ubuv6c",
-      "ajout": "2026-12-17T16:00",
-      "heure": "16 h 00",
-      "categorie": "Monde",
-      "titre": "Comment Sheikh Hasina, ex-dirigeante honnie, menace de déstabiliser le Bangladesh",
-      "resume": "Chassée du pouvoir en 2024 et condamnée à mort pour crimes contre l'humanité, l'ex-première ministre bangladaise Sheikh Hasina pourrait revenir d'Inde. Cette simple perspective crée de très fortes tensions dans son pays.",
-      "enjeu": "Cette crise politique menace la stabilité d'un pays clé d'Asie du Sud, ce qui peut perturber ses chaînes d'approvisionnement et son commerce régional. Des troubles prolongés risquent aussi d'affecter les relations diplomatiques et économiques entre le Bangladesh et l'Inde voisine.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/17/comment-sheikh-hasina-ex-dirigeante-honnie-menace-de-destabiliser-le-bangladesh_6822519_3232.html"
-      }
-     },
-     {
-      "id": "monde-1up88zn",
-      "ajout": "2026-12-17T15:59",
-      "heure": "15 h 59",
-      "categorie": "Monde",
-      "titre": "Crise du logement en Europe : de grandes disparités au sein de l'UE qui tente de réagir",
-      "resume": "La crise du logement s'aggrave à travers toute l'Union européenne, où la flambée des prix pèse lourdement sur le budget des ménages. Des manifestations éclatent dans plusieurs pays pendant que les institutions européennes cherchent des solutions.",
-      "enjeu": "La hausse des prix du logement réduit fortement le pouvoir d'achat des ménages, pesant directement sur la consommation et l'économie européenne. Face à la multiplication des manifestations, l'Union européenne pourrait devoir coordonner de nouvelles politiques d'aide ou de régulation.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261217-crise-du-logement-en-europe-de-grandes-disparit%C3%A9s-au-sein-de-l-ue-qui-tente-de-r%C3%A9agir"
-      }
-     },
-     {
-      "id": "france-re79mw",
-      "ajout": "2026-12-17T15:36",
-      "heure": "15 h 36",
-      "categorie": "France",
-      "titre": "Hommage à Ginette Kolinka : la présence du RN malgré l'opposition de la famille est \"totalement indigne\", réagit Éric Dupond-Moretti",
-      "resume": "L'ancien ministre Éric Dupond-Moretti critique vivement la venue du Rassemblement national à l'hommage de Ginette Kolinka. Cette présence a lieu malgré le désaccord exprimé par la famille de la défunte.",
-      "enjeu": "Cette controverse illustre les fractures de la vie politique française autour des cérémonies mémorielles et de la légitimité des partis d'opposition. Elle montre comment un hommage d'État peut rapidement cristalliser des tensions partisanes.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-la-presence-du-rn-malgre-l-opposition-de-la-famille-est-totalement-indigne-reagit-eric-dupond-moretti_8333112.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-yjluhz",
-      "ajout": "2026-12-17T15:14",
-      "heure": "15 h 14",
-      "categorie": "France",
-      "titre": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
-      "resume": "Des lycéens près de Toulouse se remémorent leur rencontre avec Ginette Kolinka après la disparition de cette dernière. Ils affirment désormais vouloir relayer fidèlement son message et ses souvenirs de déportation.",
-      "enjeu": "Le travail de mémoire auprès des jeunes générations garantit la continuité de l'éducation civique et de la transmission de l'histoire. Il s'agit d'un enjeu majeur pour lutter durablement contre l'oubli et les discriminations à l'école.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-11cornx",
-      "ajout": "2026-12-17T14:32",
-      "heure": "14 h 32",
-      "categorie": "Monde",
-      "titre": "Hommage à Ginette Kolinka : l'un des petits-fils ne participera pas à la cérémonie",
-      "resume": "Roman, petit-fils de Ginette Kolinka, a refusé d'assister à l'hommage national aux Invalides. Il a justifié son absence par le rejet de la participation du Rassemblement national à cette cérémonie.",
-      "enjeu": "Ce boycott familial illustre le malaise récurrent en France face à la normalisation et à la participation du RN aux commémorations officielles. Il montre que la question mémorielle reste un sujet politique particulièrement sensible.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn"
-      }
-     },
-     {
-      "id": "monde-1b8r3vz",
-      "ajout": "2026-12-17T14:29",
-      "heure": "14 h 29",
-      "categorie": "Monde",
-      "titre": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d'influence étrangère",
-      "resume": "Une enquête préliminaire vise Xenia Fedorova, ancienne chroniqueuse sur CNews. La justice parisienne lui reproche de ne pas s'être inscrite sur le registre légal des activités d'influence étrangère.",
-      "enjeu": "Ce dossier met en lumière le renforcement des règles européennes pour tracer l'argent et l'ingérence étrangère dans les médias. L'enquête judiciaire pourrait durcir le cadre de transparence imposé aux commentateurs et aux acteurs économiques internationaux en France.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/france/20261217-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re"
-      }
-     },
-     {
-      "id": "monde-h1k9fh",
-      "ajout": "2026-12-17T14:02",
-      "heure": "14 h 02",
-      "categorie": "Monde",
-      "titre": "Le PSG de Luis Enrique remporte sa deuxième Coupe intercontinentale et son 14e titre",
-      "resume": "Le Paris Saint-Germain a remporté sa deuxième Coupe intercontinentale en battant les Sud-Africains de Mamelodi Sundowns 2-0. Le club parisien a largement dominé la rencontre pour décrocher ce nouveau trophée.",
-      "enjeu": "Cette victoire illustre la place grandissante du football d'affaires et la valorisation financière des clubs sur la scène mondiale. Le développement de compétitions intercontinentales ouvre aussi de nouveaux marchés publicitaires et de diffusion en Afrique et ailleurs.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261217-le-psg-de-luis-enrique-remporte-sa-deuxi%C3%A8me-coupe-intercontinentale-et-son-14e-titre"
-      }
-     },
-     {
-      "id": "france-1pe7qkh",
-      "ajout": "2026-12-17T14:01",
-      "heure": "14 h 01",
-      "categorie": "France",
-      "titre": "\"Le RN lui vole cet adieu à la nation\", déplore un des petits-fils de Ginette Kolinka, qui n'assistera pas à la cérémonie d'hommage",
-      "resume": "Les petits-fils de Ginette Kolinka ont publiquement contesté la venue du Rassemblement national à la cérémonie officielle. L'un d'eux a choisi de ne pas s'y rendre pour dénoncer cette présence.",
-      "enjeu": "Les déclarations des proches de la disparue montrent la difficulté d'organiser des hommages républicains consensuels en période de forte polarisation politique. Elles posent la question du protocole de l'État face aux souhaits privés des familles.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-n-assistera-pas-a-la-ceremonie_8333055.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-foohf1",
-      "ajout": "2026-12-17T13:58",
-      "heure": "13 h 58",
-      "categorie": "Économie",
-      "titre": "« Le Travail de l’ombre, et l’ombre du travail » : dans les coulisses de la mécanique prud’homale",
-      "resume": "Dans un livre, le juriste Florian Charlot raconte son expérience de défenseur de salariés devant les conseils de prud’hommes. Il appelle les syndicats à s'investir davantage dans la défense des conditions de travail.",
-      "enjeu": "Le bon fonctionnement de la justice prud'homale est central pour le climat social et la régulation du marché de l'emploi en France. Une meilleure prise en compte des conditions de travail pourrait faire évoluer les négociations entre employeurs et représentants syndicaux.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/17/le-travail-de-l-ombre-et-l-ombre-du-travail-dans-les-coulisses-de-la-mecanique-prud-homale_6822511_6768900.html"
-      }
-     },
-     {
-      "id": "monde-35wg06",
-      "ajout": "2026-12-17T13:32",
-      "heure": "13 h 32",
-      "categorie": "Monde",
-      "titre": "En direct : la Russie affirme avoir frappé un navire transportant une cargaison militaire en mer Noire",
-      "resume": "La Russie a annoncé avoir ciblé un navire transportant du matériel militaire en mer Noire, ainsi que deux ponts à Zaporijjia. Les tensions militaires et les bombardements se poursuivent sur ce théâtre de conflit.",
-      "enjeu": "Les frappes en mer Noire touchent directement une voie stratégique essentielle pour le fret maritime et les flux commerciaux mondiaux. Cela peut renchérir les coûts de transport, faire monter les primes d'assurance maritime et perturber le transit de marchandises.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261217-en-direct-la-russie-affirme-avoir-frapp%C3%A9-un-navire-transportant-une-cargaison-militaire-en-mer-noire"
-      }
-     },
-     {
-      "id": "monde-2l48xx",
-      "ajout": "2026-12-17T13:14",
-      "heure": "13 h 14",
-      "categorie": "Monde",
-      "titre": "La famille de Hrant Dink, journaliste turc d’origine arménienne tué en pleine rue en 2007, demande la réouverture de l’enquête",
-      "resume": "La famille du journaliste Hrant Dink, tué en 2007 à Istanbul, réclame une nouvelle enquête judiciaire. Deux ONG affirment, après analyse des images et des tirs, que le meurtrier condamné n'a pas agi seul.",
-      "enjeu": "Cette affaire touche à la liberté de la presse et à la protection des minorités en Turquie, des sujets surveillés de près par la communauté internationale. Une révision judiciaire pourrait influencer la situation politique interne et les relations diplomatiques du pays.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/17/turquie-la-famille-d-un-journaliste-assassine-en-2007-demande-la-reouverture-de-l-enquete_6822509_3210.html"
-      }
-     },
-     {
-      "id": "conomie-2k5t8o",
-      "ajout": "2026-12-17T13:12",
-      "heure": "13 h 12",
-      "categorie": "Économie",
-      "titre": "Cadeaux de Noël : les enveloppes de billets, ça se prépare… mais pas dès octobre !",
-      "resume": "Une héritière fait l'objet d'un litige après avoir retiré 20 000 euros sur les comptes de sa mère avant son décès. Elle assure que cette somme devait servir de cadeaux de Noël anticipés pour les petits-enfants.",
-      "enjeu": "Cette affaire rappelle l'importance de bien connaître les règles juridiques et bancaires qui encadrent les dons familiaux pour éviter les conflits de succession. Les erreurs de gestion financière peuvent entraîner de lourds litiges juridiques.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/17/cadeaux-de-noel-les-enveloppes-de-billets-ca-se-prepare-mais-pas-des-octobre_6822508_1657007.html"
-      }
-     },
-     {
-      "id": "monde-msbmwy",
-      "ajout": "2026-12-17T12:58",
-      "heure": "12 h 58",
-      "categorie": "Monde",
-      "titre": "EN DIRECT, guerre en Ukraine : les attaques russes ont fait cinq morts et 59 blessés à Kharkiv et à Zaporijia en vingt-quatre heures",
-      "resume": "Des bombardements russes ont provoqué au moins cinq décès et des dizaines de blessés à Kharkiv et Zaporijia en 24 heures. De multiples bâtiments civils, commerciaux et industriels ont été lourdement endommagés.",
-      "enjeu": "La destruction d'infrastructures économiques, scientifiques et civiles affaiblit durablement l'économie de l'Ukraine et alourdit le coût de sa future reconstruction. L'intensification de ces frappes maintient une incertitude géopolitique forte pour les partenaires internationaux.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-nous-preservons-notre-unite-se-felicite-volodymyr-zelensky-apres-le-sommet-de-l-union-europeenne_6821338_3210.html"
-      }
-     },
-     {
-      "id": "asie-1gvc9rd",
-      "ajout": "2026-12-17T12:58",
-      "heure": "12 h 58",
-      "categorie": "Asie",
-      "titre": "L'Indonésie se rêve en acteur de la paix dans le monde, le conflit en Papouasie occidentale l'accable",
-      "resume": "De violentes émeutes ont fait au moins 64 morts et des milliers de déplacés en Papouasie occidentale. Ces violences récurrentes entre indépendantistes et armée compliquent les ambitions de l'Indonésie de se poser en acteur pacificateur mondial.",
-      "enjeu": "Ce conflit intérieur pèse sur l'image diplomatique de l'Indonésie, qui cherche à s'affirmer comme un médiateur de paix influent sur la scène mondiale. Les tensions en Papouasie risquent aussi de freiner les investissements et le développement économique dans cette région de l'archipel.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-l-indon%C3%A9sie-se-r%C3%AAve-en-acteur-de-la-paix-dans-le-monde-le-conflit-en-papouasie-occidentale-l-accablea"
-      }
-     },
-     {
-      "id": "monde-85cipj",
-      "ajout": "2026-12-17T12:32",
-      "heure": "12 h 32",
-      "categorie": "Monde",
-      "titre": "Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce…",
-      "resume": "Donald Trump a bloqué une loi votée par le Congrès qui devait forcer la justice à publier des documents sur l'affaire Epstein. La Chambre des représentants s'apprête à voter pour tenter de passer outre ce veto.",
-      "enjeu": "Ce bras de fer institutionnel teste l'équilibre des pouvoirs entre la présidence et le Congrès américain sur fond de transparence judiciaire. Le vote des parlementaires montrera s'il existe une majorité suffisante pour contourner l'opposition présidentielle.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
-      }
      }
     ],
     "en": {
-     "conomie-sng1ok": {
-      "titre": "Togo corruption trial: French financial prosecutor seeks heavy sentence against Vincent Bolloré",
-      "resume": "The National Financial Prosecutor's Office has requested a four-year suspended prison sentence and a five-year management ban against Vincent Bolloré. The businessman is on trial in Paris for bribing a foreign public official and complicity in breach of trust in Togo. The court's final ruling is expected at the end of the trial.",
-      "enjeu": "Anti-corruption rules heavily affect multinational governance and the reputation of top executives. If judges follow these requests, it could restrict Vincent Bolloré's business activities and push global firms to tighten ethical checks."
+     "monde-17th4mt": {
+      "titre": "In Switzerland, Pragmatic Adjustments to Neutrality",
+      "resume": "Swiss voters rejected a 'total neutrality' proposal at the ballot box, then eased the law on arms exports. Worried, the Alpine nation is realising its military vulnerability to hybrid threats and its neighbours' frustration with its indecision.",
+      "enjeu": ""
      },
-     "monde-1r0puu3": {
-      "titre": "South Sudan: violent clashes leave several dead and force people to flee",
-      "resume": "In eastern South Sudan, anti-government militias attacked the national army and the Murle community in the Greater Pibor Administrative Area. The fighting left several people dead and displaced local residents. Authorities have not yet published an exact casualty count.",
-      "enjeu": "Ongoing insecurity and armed conflict threaten regional stability and slow economic development in East Africa. If violence continues, refugee flows could grow and make the humanitarian crisis even worse."
+     "conomie-1yhw5fb": {
+      "titre": "Southern Sarthe Struggles with Factory Closures: 'It lasted fifteen minutes, they showed us three slides and it was over…'",
+      "resume": "The area is struggling to recover from the loss of manufacturing jobs built up over twenty years. The latest blow: the shutdown of luxury packaging maker Pusterla in Mayet.",
+      "enjeu": ""
      },
-     "monde-80bswj": {
-      "titre": "Google pays one billion dollars to end youth AI lawsuit",
-      "resume": "Google has agreed to pay one billion dollars to settle legal action by the US consumer protection agency. The authority accused the group of turning on artificial intelligence tools by default for students on its search engine. Schools and parents will now be able to use a version without AI-generated summaries.",
-      "enjeu": "Tech rules and child protection measures create new compliance duties for digital giants. This financial deal could encourage other regulators worldwide to demand similar limits on artificial intelligence rollouts."
+     "monde-13xk955": {
+      "titre": "UK: Andy Burnham's Plan Under Fire",
+      "resume": "On the front pages on Friday: a ten-year plan presented by British Prime Minister Andy Burnham, a national tribute to Auschwitz survivor Ginette Kolinka, and the secret bank account project of FIFA President Gianni Infantino.",
+      "enjeu": ""
      },
-     "monde-1krj3oa": {
-      "titre": "Canada links Iran to shootings targeting the Jewish community and a US consulate",
-      "resume": "Canadian intelligence agencies say recent shootings at Jewish businesses, synagogues, and the US consulate in Toronto match Iranian methods. They also report foiling deadly attack plots directed by Tehran. Canadian authorities are watching these threats closely.",
-      "enjeu": "Claims of foreign interference increase geopolitical risks and can harm global diplomatic ties. The situation could lead to stricter security measures and fresh international sanctions on Iran."
+     "monde-1oswsww": {
+      "titre": "Philippine Senate Impeaches Vice President Sara Duterte and Bars Her from Office",
+      "resume": "The impeachment of the former ally turned sworn enemy of President Bongbong Marcos reshuffles the cards for the 2028 presidential election.",
+      "enjeu": ""
      },
-     "monde-1q21bv0": {
-      "titre": "Spanish economist Pablo Hernandez de Cos formally appointed ECB president",
-      "resume": "Spanish economist Pablo Hernandez de Cos has been officially named president of the European Central Bank. Currently head of the Bank for International Settlements, he will succeed Christine Lagarde on 8 February 2027. His term will begin as the current president steps down.",
-      "enjeu": "The European Central Bank steers monetary policy and interest rates in the eurozone, shaping global financial markets and international trade. Investors will watch the incoming president closely to anticipate how he will tackle inflation."
+     "france-g1qi67": {
+      "titre": "Singer William Sheller, Known for His Song 'Un homme heureux', Dies at 80",
+      "resume": "The singer passed away on Thursday, his daughter Johanna Hand announced on Facebook.",
+      "enjeu": ""
      },
-     "monde-3oi4k1": {
-      "titre": "G20: Did Donald Trump insult Emmanuel Macron and humiliate Andy Burnham?",
-      "resume": "The G20 summit ended with a joint statement that did not mention climate change or the war in Ukraine. Meanwhile, rumours claiming Donald Trump insulted Emmanuel Macron and Andy Burnham spread across social media. Fact-checkers found these viral videos were misleading.",
-      "enjeu": "Misinformation and viral disputes can disrupt diplomatic relations during major international economic summits. Such media noise makes it harder to assess commitments made by world powers on trade and climate."
+     "monde-1ognrr9": {
+      "titre": "Nvidia: US Commerce Secretary Questioned Before Congress",
+      "resume": "Howard Lutnick, the US Commerce Secretary, was questioned this Thursday, 17 December, about his role in the Nvidia case.",
+      "enjeu": ""
      },
-     "monde-1g0leoq": {
-      "titre": "Canada: intelligence services point to Iranian role in attacks on Jewish sites and US consulate",
-      "resume": "Canadian intelligence blames Iran for attacks carried out against Jewish community locations and the US consulate. In response, Canadian Prime Minister Mark Carney warned publicly that the country would defend itself. Ottawa condemned hostile acts on its territory.",
-      "enjeu": "An open diplomatic crisis between Canada and Iran could raise security tensions in North America and hurt international cooperation. A strong response from Ottawa might bring bilateral sanctions or diplomat expulsions."
+     "monde-jrgaft": {
+      "titre": "In Israel, Surge in Violence Against Arab Citizens Since Gadi Eisenkot Took Power",
+      "resume": "One week after the inauguration of the new government, racist attacks, punitive raids, and death threats by far-right activists are multiplying in Israel and the occupied West Bank. Benjamin Netanyahu's successor blames these acts on years of incitement to hatred…",
+      "enjeu": ""
      },
-     "monde-nibcxr": {
-      "titre": "Spain's Pablo Hernandez de Cos officially named head of the ECB",
-      "resume": "European leaders have confirmed the appointment of Pablo Hernandez de Cos to lead the ECB starting in early 2027. They also approved France's Laurence Boone and Germany's Markus Brunnermeier for the bank's executive board. This new team will replace the one led by Christine Lagarde.",
-      "enjeu": "Changes in the ECB leadership team guide the financial stability of the eurozone, a major trade partner for Asia. Their decisions will directly affect the value of the euro and borrowing costs for businesses."
+     "conomie-1lpdmm6": {
+      "titre": "After France, Patrick Drahi Prepares to Leave the US by Giving Up Control of Heavily Indebted Cable Operator Optimum",
+      "resume": "The French-Israeli billionaire has reached an agreement with his creditors to reduce the massive debt of this major American internet and television provider. But in return, he is forced to hand over full control.",
+      "enjeu": ""
      },
-     "monde-1xwb1v2": {
-      "titre": "UN faces unprecedented crisis with no successor picked for Antonio Guterres",
-      "resume": "The United Nations Security Council has failed for the eleventh time to pick a successor to Antonio Guterres. The current secretary-general's term ends on 31 December, leaving complete uncertainty over future leadership. The UN is facing an unprecedented diplomatic crisis.",
-      "enjeu": "The leadership deadlock at the UN reveals deep divisions among major powers and weakens the multilateral system needed for world trade. Without a consensus in the Security Council, the top post could sit empty."
+     "monde-1egd74u": {
+      "titre": "Copa del Rey: Real Madrid Through to Last 16 After Easy Win Against Real Avila",
+      "resume": "Thanks to goals from Denzel Dumfries, Carlos Espi, and Vinicius Junior, Real Madrid comfortably won on Thursday against Real Avila, a Spanish fourth-tier club. The Merengues have not won the Copa del Rey for three seasons and are, this year, more eager than ever to secure a major trophy.",
+      "enjeu": ""
      },
-     "france-1qexhen": {
-      "titre": "Sébastien Lecornu uses Article 49.3 twice more on 2027 state and social security budgets",
-      "resume": "Minister Sébastien Lecornu used Article 49.3 twice more to push through the 2027 state budget and social security budget. The bills still face no-confidence motions filed by left-wing opposition parties. Final passage depends on parliament rejecting these motions.",
-      "enjeu": "Passing budget bills sets taxes and public spending for Europe's second-largest economy. Using emergency constitutional powers reflects sharp parliamentary tensions that could fuel political uncertainty in France."
-     },
-     "monde-179snw5": {
-      "titre": "Live: follow the national tribute to Ginette Kolinka at Les Invalides",
-      "resume": "Emmanuel Macron is leading the national tribute paid to Ginette Kolinka in the courtyard of Les Invalides. The Auschwitz-Birkenau survivor passed away at the age of 101 after dedicating her life to giving testimony.",
-      "enjeu": "This national tribute is a reminder of how important it is to protect shared historical memory amid current political tensions. It also shows how official commemorations can turn into moments for public debate and civic expression."
-     },
-     "monde-1ubuv6c": {
-      "titre": "How Sheikh Hasina, the hated former leader, threatens to destabilise Bangladesh",
-      "resume": "Driven out of power in 2024 and sentenced to death for crimes against humanity, former Bangladeshi prime minister Sheikh Hasina could return from India. Just the prospect of this is causing huge tensions in her country.",
-      "enjeu": "This political crisis threatens the stability of a key country in South Asia, which could disrupt its supply chains and regional trade. Prolonged unrest also risks damaging diplomatic and economic relations between Bangladesh and neighbouring India."
-     },
-     "monde-1up88zn": {
-      "titre": "Housing crisis in Europe: major disparities across an EU trying to react",
-      "resume": "The housing crisis is getting worse across the European Union, where soaring prices are putting a heavy strain on household budgets. Protests are breaking out in several countries while European institutions look for solutions.",
-      "enjeu": "Rising housing costs are sharply reducing household purchasing power, directly weighing on consumer spending and the European economy. Faced with growing protests, the European Union may need to coordinate new support policies or regulations."
-     },
-     "france-re79mw": {
-      "titre": "Tribute to Ginette Kolinka: the RN's presence despite the family's opposition is \"completely shameful\", reacts Éric Dupond-Moretti",
-      "resume": "Former minister Éric Dupond-Moretti has strongly criticised the Rassemblement national attending Ginette Kolinka's tribute. The party attended even though the late survivor's family voiced their disagreement.",
-      "enjeu": "This controversy highlights divisions in French political life over memorial ceremonies and the legitimacy of opposition parties. It shows how a state tribute can quickly bring partisan tensions to the fore."
-     },
-     "france-yjluhz": {
-      "titre": "\"Tell what she said and change nothing\": secondary school students moved by meeting Ginette Kolinka",
-      "resume": "Secondary school students near Toulouse are looking back on their meeting with Ginette Kolinka after her death. They now say they want to faithfully pass on her message and her memories of deportation.",
-      "enjeu": "Work on collective memory with younger generations ensures the continuity of civic education and the teaching of history. It is a major challenge for fighting against forgetfulness and discrimination in schools in the long term."
-     },
-     "monde-11cornx": {
-      "titre": "Tribute to Ginette Kolinka: one of the grandsons will not attend the ceremony",
-      "resume": "Roman, a grandson of Ginette Kolinka, refused to attend the national tribute at Les Invalides. He explained his absence by his rejection of the Rassemblement national's presence at the ceremony.",
-      "enjeu": "This boycott by the family illustrates the recurring unease in France regarding the normalisation and presence of the RN at official commemorations. It shows that remembrance remains a particularly sensitive political subject."
-     },
-     "monde-1b8r3vz": {
-      "titre": "Xenia Fedorova investigated for failing to declare foreign influence activities",
-      "resume": "A preliminary investigation has been opened into Xenia Fedorova, a former commentator on CNews. Paris prosecutors accuse her of failing to register on the legal register of foreign influence activities.",
-      "enjeu": "This case highlights stricter European rules to track money and foreign interference in the media. The judicial investigation could toughen the transparency framework imposed on international commentators and business figures in France."
-     },
-     "monde-h1k9fh": {
-      "titre": "Luis Enrique's PSG wins its second Intercontinental Cup and 14th title",
-      "resume": "Paris Saint-Germain won its second Intercontinental Cup by beating South Africa's Mamelodi Sundowns 2-0. The Parisian club clearly dominated the match to pick up this new trophy.",
-      "enjeu": "This victory illustrates the growing importance of corporate football and the financial value of clubs on the global stage. The growth of intercontinental competitions also creates new advertising and broadcast markets in Africa and beyond."
-     },
-     "france-1pe7qkh": {
-      "titre": "\"The RN is stealing this farewell to the nation from her\", laments one of Ginette Kolinka's grandsons, who will not attend the tribute ceremony",
-      "resume": "Ginette Kolinka's grandsons publicly challenged the presence of the Rassemblement national at the official ceremony. One of them decided not to go in order to speak out against their attendance.",
-      "enjeu": "Statements from the late survivor's relatives show how difficult it is to organise consensus-based republican tributes during a period of sharp political polarisation. They raise questions about state protocol when faced with families' private wishes."
-     },
-     "conomie-foohf1": {
-      "titre": "\"Shadow work, and the shadow of work\": behind the scenes of the employment tribunal system",
-      "resume": "In a book, legal expert Florian Charlot describes his experience defending employees before French employment tribunals. He urges trade unions to get more involved in defending working conditions.",
-      "enjeu": "The effective functioning of employment tribunals is central to labour relations and the regulation of the French job market. Paying more attention to working conditions could influence talks between employers and union representatives."
+     "monde-d06d1v": {
+      "titre": "LIVE, War in Ukraine: Ukrainian Army Attacks Crimean Bridge Again",
+      "resume": "Russian occupation authorities confirmed a new attack on the Crimean Bridge on Friday. 'Traffic is currently halted, and all necessary emergency teams are at work,' announced the Moscow-installed governor.",
+      "enjeu": ""
      }
     },
     "gloss": {
@@ -3334,7 +3284,202 @@
      "functioning": "fonctionnement",
      "job": "emploi",
      "paying": "rémunérateur",
-     "employers": "employeurs"
+     "employers": "employeurs",
+     "cars": "voitures",
+     "import": "importer, importation",
+     "vehicles": "véhicules",
+     "excluded": "exclu",
+     "because": "parce que, car",
+     "customs": "douanes",
+     "previously": "auparavant",
+     "formalises": "officialise",
+     "block": "bloquer, bloc",
+     "carmakers": "constructeurs automobiles",
+     "hardening": "durcissement",
+     "protectionism": "protectionnisme",
+     "forces": "force, contraint",
+     "redirect": "réorienter",
+     "southeast": "sud-est",
+     "commerce": "commerce",
+     "secretary": "secrétaire, ministre",
+     "questioned": "interrogé, contesté",
+     "howard": "Howard",
+     "lutnick": "Lutnick",
+     "chipmaker": "fabricant de puces",
+     "defended": "défendu",
+     "himself": "lui-même",
+     "laxity": "laxisme",
+     "department": "ministère, département",
+     "plays": "joue",
+     "oversees": "supervise",
+     "enforcement": "application, exécution",
+     "processors": "processeurs",
+     "impeachment": "destitution",
+     "vice": "vice-",
+     "philippines": "Philippines",
+     "senate": "Sénat",
+     "impeach": "destituer",
+     "sara": "Sara",
+     "duterte": "Duterte",
+     "unjustified": "injustifié",
+     "enrichment": "enrichissement",
+     "permanently": "définitivement",
+     "blocks": "bloque",
+     "ambitions": "ambitions",
+     "neighbour": "voisin",
+     "negative": "négatif",
+     "net": "net",
+     "migration": "migration, solde migratoire",
+     "census": "recensement",
+     "bureau": "bureau, agence",
+     "reported": "signalé, rapporté",
+     "recorded": "enregistré",
+     "decades": "décennies",
+     "saw": "a vu, a enregistré",
+     "overall": "global, général",
+     "mainly": "principalement",
+     "slowdown": "ralentissement",
+     "immigration": "immigration",
+     "presidency": "présidence",
+     "arrivals": "arrivées",
+     "indirectly": "indirectement",
+     "surge": "forte hausse, envolée",
+     "rents": "loyers",
+     "hitting": "frappant, touchant",
+     "collaborative": "collaboratif",
+     "unavoidable": "inévitable",
+     "recovery": "reprise, redressement",
+     "prospects": "perspectives",
+     "gains": "gains, hausses",
+     "finish": "clôture, fin",
+     "tokyo": "Tokyo",
+     "posted": "affiché, enregistré",
+     "seoul": "Séoul",
+     "congressional": "du Congrès",
+     "asml": "ASML",
+     "microchips": "puces électroniques",
+     "taken": "pris",
+     "sale": "vente",
+     "introduced": "introduit, lancé",
+     "critical": "critique, stratégique",
+     "rival": "concurrent",
+     "electronic": "électronique",
+     "components": "composants",
+     "monitors": "surveille",
+     "benefiting": "bénéficiant",
+     "switzerland": "Suisse",
+     "pragmatic": "pragmatique",
+     "adjustments": "ajustements",
+     "neutrality": "neutralité",
+     "swiss": "suisse",
+     "proposal": "proposition",
+     "ballot": "scrutin, vote",
+     "box": "urne",
+     "eased": "assoupli, allégé",
+     "arms": "armes, armements",
+     "worried": "inquiet",
+     "alpine": "alpin",
+     "realising": "réalisant, prenant conscience",
+     "vulnerability": "vulnérabilité",
+     "hybrid": "hybride",
+     "neighbours": "voisins",
+     "frustration": "frustration",
+     "indecision": "indécision",
+     "southern": "du sud, méridional",
+     "sarthe": "Sarthe",
+     "struggles": "difficultés, lutte",
+     "closures": "fermetures",
+     "lasted": "a duré",
+     "minutes": "minutes",
+     "slides": "chutes, baisses",
+     "recover": "récupérer, rebondir",
+     "jobs": "emplois",
+     "built": "construit",
+     "twenty": "vingt",
+     "blow": "coup dur",
+     "shutdown": "fermeture, arrêt",
+     "packaging": "emballage, conditionnement",
+     "pusterla": "Pusterla",
+     "mayet": "Mayet",
+     "burnham's": "de Burnham",
+     "pages": "pages",
+     "friday": "vendredi",
+     "ten-year": "dix ans, décennal",
+     "secret": "secret",
+     "fifa": "FIFA",
+     "gianni": "Gianni",
+     "infantino": "Infantino",
+     "philippine": "philippin",
+     "impeaches": "met en accusation",
+     "bars": "interdit, bloque",
+     "ally": "allié",
+     "sworn": "assermenté, juré",
+     "bongbong": "Bongbong",
+     "marcos": "Marcos",
+     "reshuffles": "remanie",
+     "cards": "cartes",
+     "singer": "chanteur",
+     "william": "William",
+     "sheller": "Sheller",
+     "known": "connu",
+     "song": "chanson",
+     "homme": "homme",
+     "heureux": "heureux",
+     "dies": "décède, meurt",
+     "thursday": "jeudi",
+     "johanna": "Johanna",
+     "hand": "main",
+     "facebook": "Facebook",
+     "arab": "arabe",
+     "citizens": "citoyens",
+     "inauguration": "investiture, inauguration",
+     "racist": "raciste",
+     "punitive": "punitif",
+     "raids": "raids, incursions",
+     "far-right": "extrême droite",
+     "multiplying": "se multipliant",
+     "occupied": "occupé",
+     "netanyahu's": "de Netanyahou",
+     "incitement": "incitation",
+     "hatred": "haine",
+     "patrick": "Patrick",
+     "drahi": "Drahi",
+     "control": "contrôle",
+     "indebted": "endetté",
+     "cable": "câble",
+     "operator": "opérateur",
+     "optimum": "Optimum",
+     "french-israeli": "franco-israélien",
+     "billionaire": "milliardaire",
+     "creditors": "créanciers",
+     "internet": "internet",
+     "television": "télévision",
+     "provider": "fournisseur",
+     "forced": "forcé, contraint",
+     "copa": "Copa",
+     "del": "del",
+     "rey": "Rey",
+     "easy": "facile",
+     "avila": "Ávila",
+     "thanks": "grâce à, remerciements",
+     "denzel": "Denzel",
+     "dumfries": "Dumfries",
+     "carlos": "Carlos",
+     "espi": "Espi",
+     "vinicius": "Vinícius",
+     "comfortably": "confortablement",
+     "fourth-tier": "quatrième division",
+     "merengues": "merengues",
+     "seasons": "saisons",
+     "eager": "désireux, impatient",
+     "ever": "jamais, toujours",
+     "crimean": "de Crimée",
+     "bridge": "pont",
+     "occupation": "occupation",
+     "halted": "interrompu, stoppé",
+     "necessary": "nécessaire",
+     "moscow-installed": "installé par Moscou",
+     "governor": "gouverneur"
     },
     "expr": {
      "data centre": "centre de données",
@@ -3346,7 +3491,7 @@
      "foreign exchange market": "marché des devises",
      "crude oil": "pétrole brut",
      "profit-taking": "prises de bénéfices",
-     "export controls": "contrôles à l'exportation",
+     "export controls": "contrôles aux exportations",
      "trade compliance": "conformité commerciale",
      "retail investors": "investisseurs particuliers",
      "added value": "valeur ajoutée",
@@ -3395,7 +3540,7 @@
      "golf course": "terrain de golf",
      "court ruling": "décision de justice",
      "slow down": "ralentir / freiner",
-     "hand over": "remettre, livrer",
+     "hand over": "céder le contrôle / transmettre",
      "life sentence": "peine de prison à perpétuité",
      "opinion piece": "tribune (de presse)",
      "supply chain": "chaîne d'approvisionnement",
@@ -3446,7 +3591,7 @@
      "against a backdrop of": "dans un contexte de",
      "nuclear weapons": "armes nucléaires",
      "defence strategy": "stratégie de défense",
-     "stock markets": "places boursières / marchés d'actions",
+     "stock markets": "marchés actions",
      "end-of-year holidays": "fêtes de fin d'année",
      "death toll": "bilan des morts / nombre de victimes",
      "banknotes": "billets de banque",
@@ -3517,15 +3662,434 @@
      "behind the scenes": "dans les coulisses",
      "employment tribunal": "conseil de prud'hommes",
      "trade union": "syndicat",
-     "working conditions": "conditions de travail"
+     "working conditions": "conditions de travail",
+     "customs tariffs": "barrières douanières",
+     "net migration": "solde migratoire",
+     "at the ballot box": "dans les urnes",
+     "under fire": "sur le grill / sous le feu des critiques",
+     "last 16": "huitièmes de finale",
+     "at work": "à pied d'œuvre",
+     "bar from holding public office": "rendre inéligible",
+     "sworn enemy": "ennemi juré"
     }
    }
   },
   "foot/derniere": {
-   "ts": 1797557059664,
+   "ts": 1797584883406,
    "data": {
-    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 16 h 08 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "mercato-6o9dki",
+      "date": "2026-12-18",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "France Télévisions officialise la prolongation de ses droits TV de la Coupe de France de football jusqu'en 2032",
+      "resume": "France Télévisions a officialisé ce vendredi matin la prolongation de ses droits TV de la Coupe de France jusqu'en 2032. Le groupe audiovisuel public reste le diffuseur de la compétition au côté de beIN Sports, qui détient l'intégralité des matches.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Medias/Actualites/France-televisions-officialise-la-prolongation-de-ses-droits-tv-de-la-coupe-de-france-de-football-jusqu-en-2032/1751744#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-nbutey",
+      "date": "2026-12-18",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Heung-min Son confirmé comme capitaine de la Corée du Sud par Robert Moreno",
+      "resume": "Malgré des rumeurs de tensions entre les joueurs chevronnés, le nouveau sélectionneur de la Corée du Sud, l'ancien monégasque Robert Moreno, confirme son capitaine Heung-min Son.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Heung-min-son-confirme-comme-capitaine-de-la-coree-du-sud-par-robert-moreno/1751740#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-j176rn",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Les pros peuvent-ils encore laisser leur recette aux amateurs ?",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Les-clubs-pros-peuvent-ils-encore-laisser-leur-recette-aux-amateurs-en-coupe-de-france/1751670#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-hdna3u",
+      "date": "2026-12-18",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Capela, l'entraîneur qui s'est formé avec les grands noms du foot",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Des-cours-avec-rafel-pol-une-semaine-de-stage-avec-pochettino-un-diplome-remis-par-florentino-perez-alexis-capela-l-entraineur-de-milizac-qui-va-defier-le-psg-s-est-forme-avec-les-grands-noms-du-foot/1751682#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-1lfat6s",
+      "date": "2026-12-18",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Nice-Toulouse en Coupe de France ?",
+      "resume": "Pour le compte des 32es de finale de la Coupe de France, Nice reçoit Toulouse. Ce choc 100 % Ligue 1 ouvrira le bal du dernier week-end de foot hexagonal de 2026. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-nice-toulouse-en-coupe-de-france/1751108#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-d7jals",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Quand Medhi Benatia recadrait Mason Greenwood : « Oh toi, tu crois que le club est à ton père »",
+      "resume": "Ancien directeur du football à l'OM, Medhi Benatia a imposé un style direct auprès des joueurs. Nouveau récit de L'Équipe explore, « Le mystère McCourt » revient notamment sur un échange épicé avec Mason Greenwood.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Quand-medhi-benatia-recadrait-mason-greenwood-oh-toi-tu-crois-que-le-club-est-a-ton-pere/1751718#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-65awvd",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Bayern Munich - Werder Brême en Bundesliga ?",
+      "resume": "Pour le compte de la quatorzième journée de Bundesliga, le Bayern Munich (4e) reçoit le Werder Brême (7e). Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-bayern-munich-werder-breme-en-bundesliga/1751082#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-u5esa4",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Oberlauterbach et Reipertswiller, deux villages alsaciens en pleine magie de Noël",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Oberlauterbach-et-reipertswiller-comment-deux-villages-alsaciens-se-preparent-a-affronter-lens-et-strasbourg-en-coupe-de-france/1751691#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1t13tl5",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Le club veut l'amener en haut » : nouvelle chance pour Mathys Niflore, probable gardien titulaire avec Toulouse à Nice en Coupe de France",
+      "resume": "Mathys Niflore devrait remplacer Guillaume Restes dans le but toulousain, ce vendredi (18 heures) à Nice en 32es de finale de la Coupe de France. L'occasion pour le jeune gardien (19 ans) de poursuivre son apprentissage du haut niveau.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-le-club-veut-l-amener-en-haut-nouvelle-chance-pour-mathys-niflore-probable-gardien-titulaire-avec-toulouse-a-nice-en-coupe-de-france/1751710#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-h31qq6",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Comment Saint-Paul-en-Jarez, club de R3 et petit poucet de la Coupe de France, va rentabiliser son match de rêve à Geoffroy-Guichard face à…",
+      "resume": "Le petit poucet (R3) qui reçoit Troyes samedi (18 heures) à Geoffroy-Guichard rentrera dans ses frais. Avec près de 8 000 billets vendus, une énorme mobilisation bénévole, l'aide de l'Estac et des collectivités, il pourra même améliorer son quotidien.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Comment-saint-paul-en-jarez-club-de-r3-et-petit-poucet-de-la-coupe-de-france-va-rentabiliser-son-match-de-reve-a-geoffroy-guichard-face-a-troyes/1751581#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-idlh87",
+      "date": "2026-12-18",
+      "cat": "Coach",
+      "clubs": [
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Boulhendi, Abdi, Sanson : à Nice, aux habituels remplaçants de saisir leur chance face à Toulouse en Coupe de France",
+      "resume": "Nice va faire un peu tourner ce vendredi face à Toulouse en 32es de finale de Coupe de France (18 heures), et c'est une chance pour les joueurs en manque de temps de jeu, mais aussi un défi, car la plus-value escomptée en sortie de banc ne saute pas toujours aux yeux.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Boulhendi-abdi-sanson-a-nice-aux-habituels-remplacants-de-saisir-leur-chance-face-a-toulouse-en-coupe-de-france/1751659#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-pqh3mm",
+      "date": "2026-12-18",
+      "cat": "Coach",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« C'est le meilleur entraîneur du monde » : Nasser al-Khelaïfi élogieux envers Luis Enrique",
+      "resume": "Le président du PSG, Nasser al-Khelaïfi, ne cesse de le répéter : avoir nommé Luis Enrique entraîneur à l'été 2023 est sûrement l'une des meilleures décisions sportives de sa présidence.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-c-est-le-meilleur-entraineur-du-monde-nasser-al-khelaifi-elogieux-envers-luis-enrique/1751677#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-tavy1e",
+      "date": "2026-12-18",
+      "cat": "Ligue 1",
+      "clubs": [
+       "OM",
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "DNCG: pourquoi l'OM a été sanctionné sur le plan sportif mais pas l'OL",
+      "resume": "Après leur passage devant la DNCG jeudi, l'OM et l'OL n'ont pas écopé des mêmes sanctions. À l’inverse du club rhodanien, le deuxième de Ligue 1 a obtenu la levée de l'encadrement de sa masse salariale, mais a été sanctionné d'un point au classement du championnat. Explications.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/dncg-pourquoi-l-om-a-ete-sanctionne-sur-le-plan-sportif-mais-pas-l-ol_AV-202612180326.html"
+      }
+     },
+     {
+      "id": "europe-14wg87a",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Ligue Conférence: l’incroyable élimination de Mjällby malgré 99,9% de chances de qualification à 10 minutes de la fin du match",
+      "resume": "Mjällby a terminé à la 25e place du classement, synonyme d’élimination, en phase de ligue de la Ligue Conférence. Premier éliminé, le club suédois se trouvait pourtant en ballottage très favorable avant la sixième journée disputée jeudi et a même compté 99,9% de chances de se qualifier à dix…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/europa-conference-league/ligue-conference-l-incroyable-elimination-de-mjallby-malgre-99-9-de-chances-de-qualification-a-10-minutes-de-la-fin-du-match_AV-202612180321.html"
+      }
+     },
+     {
+      "id": "ligue 1-1mfk0re",
+      "date": "2026-12-18",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Coupe de France: un accord annoncé sur le gong entre France Télévisions et la FFF pour la diffusion des matchs en clair",
+      "resume": "Quelques heures avant le début des 32es de finale de la Coupe de France, marqués par l'entrée en lice des clubs de Ligue 1, la FFF et France Télévisions annoncent ce vendredi un accord pluriannuel pour la diffusion de matchs en clair. beIN Sports restant le diffuseur principal de la compétition.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-un-accord-annonce-sur-le-gong-entre-france-televisions-et-la-fff-pour-la-diffusion-des-matchs-en-clair_AN-202612180303.html"
+      }
+     },
+     {
+      "id": "ldc-2pq16d",
+      "date": "2026-12-18",
+      "cat": "LDC",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Robert Lewandowski",
+      "resume": "Robert Lewandowski est né le 21 août 1988 à Varsovie. Il est footballeur international polonais et évolue au poste d’attaquant de pointe au Bayern Munich. Vainqueur de la Ligue des champions avec les Munichois en 2020, le buteur a battu en mai 2021 le record de buts inscrits par Gerd Müller en…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/robert-lewandowski_DN-202108310562.html"
+      }
+     },
+     {
+      "id": "mercato-qddgqj",
+      "date": "2026-12-18",
+      "cat": "Mercato",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Pourquoi Robert Lewandowski met le Bayern Munich dans l'embarras",
+      "resume": "En visite en Pologne mercredi, Robert Lewandowski s'est dit prêt à revenir aider le Bayern Munich, son ancien club. Une proposition qui a provoqué des réactions embarrassées au sein du club bavarois.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/bundesliga/pourquoi-robert-lewandowski-met-le-bayern-munich-dans-l-embarras_AV-202612180272.html"
+      }
+     },
+     {
+      "id": "europe-my78yw",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Equipiers à Al-Hilal, Ollie Watkins et Crysencio Summerville ont failli en venir aux mains",
+      "resume": "Malgré la victoire face à Abha (1-0) ce jeudi dans le championnat saoudien, Ollie Watkins et Crysencio Summerville ont failli en venir aux mains après le coup de sifflet final. Simone Inzaghi est même intervenu pour séparer les deux coéquipiers d'Al-Hilal.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/equipuiers-a-al-hilal-ollie-watkins-et-crysencio-summerville-ont-failli-en-venir-aux-mains_AV-202612180192.html"
+      }
+     },
+     {
+      "id": "europe-wmz9tt",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "\"Une erreur de jeunesse\": la réaction ferme du Real Madrid aux envies de départ d'Endrick",
+      "resume": "Selon la presse espagnole, le Real Madrid ne veut pas laisser partir son jeune ailier Endrick malgré ses déclarations jeudi clamant ses envies d'ailleurs, faute de temps de jeu avec les Merengues.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/une-erreur-de-jeunesse-la-reaction-ferme-du-real-madrid-aux-envies-de-depart-d-endrick_AV-202612180087.html"
+      }
+     },
+     {
+      "id": "europe-1u3xz58",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Le montant colossal déboursé par Netflix pour obtenir les droits TV des deux prochaines Coupe du monde",
+      "resume": "Comme annoncé la semaine dernière, Netflix a confirmé avoir obtenu les droits de diffusion aux Etats-Unis des deux prochaines Coupes du monde contre un montant gigantesque.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-du-monde/le-montant-colossal-debourse-par-netflix-pour-obtenir-les-droits-tv-des-deux-prochaines-coupe-du-monde_AV-202612180062.html"
+      }
+     },
+     {
+      "id": "mercato-jylgxj",
+      "date": "2026-12-18",
+      "cat": "Mercato",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : un journaliste clashe Endrick",
+      "resume": "Le cas Endrick va sérieusement pimenter le mercato hivernal du Real Madrid. Le jeune Brésilien a affiché clairement ses envies hier soir à la suite de la victoire du Real Madrid en Coupe du Roi. « Je (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a490005589028243337-real-madrid-un-journaliste-clashe-endrick"
+      }
+     },
+     {
+      "id": "europe-1wwojoq",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "PSG",
+       "Arsenal"
+      ],
+      "fiab": "Rumeur",
+      "titre": "RB Leipzig : Marcel Schäfer refait sa spéciale à Arsenal et au PSG !",
+      "resume": "Courtisé par les Gunners et le PSG, l’ailier norvégien se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un départ cet hiver. (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5738162948494911566-rb-leipzig-marcel-schafer-refait-sa-speciale-a-arsenal-et-au-psg"
+      }
+     },
+     {
+      "id": "europe-1n2tntp",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Coupe de France : France Télévisions conserve ses droits jusqu’en 2032",
+      "resume": "Bonne nouvelle pour les amateurs de la Coupe de France. France Télévisions va continuer de diffuser gratuitement la compétition jusqu’à l’issue de la saison 2031-2032. Après plusieurs semaines (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6561739761011478922-coupe-de-france-france-televisions-conserve-ses-droits-jusquen-2032"
+      }
+     },
+     {
+      "id": "ligue 1-19xszmv",
+      "date": "2026-12-18",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Rémy Cabella est de nouveau sans club !",
+      "resume": "À 36 ans et après une pige de 6 mois au FC Nantes (2 buts en 11 matches de L1), Remy Cabella avait décidé de retourner en Grèce après une première expérience du côté de l’Olympiakos. Mais l’expérience (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a366469115514241470-remy-cabella-est-de-nouveau-sans-club"
+      }
+     },
+     {
+      "id": "mercato-1i524x9",
+      "date": "2026-12-18",
+      "cat": "Mercato",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Mercato : l’OM vise trois recrues",
+      "resume": "Durement sanctionné par la DNCG, le club phocéen a toutefois récupéré plus de libertés sur la gestion de sa masse salariale et de ses transferts. De quoi confirmer son envie de se renforcer en (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4836652963151890054-mercato-lom-vise-trois-recrues"
+      }
+     },
+     {
+      "id": "europe-1fdqudu",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : le message mystérieux de Vinicius Jr",
+      "resume": "À quelques jours de la fin de l’année 2026, Vinicius Junior a intrigué les supporters du Real Madrid avec une publication sur ses réseaux sociaux. Dans une story Instagram, l’international brésilien a (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a27703387252597984-real-madrid-le-message-mysterieux-de-vinicius-jr"
+      }
+     },
+     {
+      "id": "europe-lcvh75",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Le Real Madrid a frappé un grand coup en coulisses après la sortie fracassante d’Endrick",
+      "resume": "Titulaire et passeur décisif hier soir en Coupe du Roi face à Ávila (3-1), l’attaquant brésilien a surpris tout le monde en annonçant publiquement son désir de quitter la Casa Blanca dès cet hiver. Et (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4206627126314977771-le-real-madrid-a-frappe-un-grand-coup-en-coulisses-apres-la-sortie-fracassante-dendrick"
+      }
+     },
+     {
+      "id": "europe-8nip9w",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Bayern Munich : un investissement d’Harry Kane tourne au fiasco",
+      "resume": "Si tout semble sourire à Harry Kane sur les terrains, ses investissements en dehors du football connaissent quelques turbulences. Selon Bild, la marque de vêtements de sport Reflo, dont l’attaquant du (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a7085197385202404474-bayern-munich-un-investissement-dharry-kane-tourne-au-fiasco"
+      }
+     },
+     {
+      "id": "europe-rxcz1o",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Le nouveau projet scandaleux d’Infantino évité de justesse",
+      "resume": "Cloué au pilori après la Coupe du Monde 2026, mais finalement soutenu par de nombreuses confédérations (Afrique et Amérique du Sud notamment), Gianni Infantino a de fortes chances de se voir confier (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2295114506152681830-le-nouveau-projet-scandaleux-dinfantino-evite-de-justesse"
+      }
+     },
      {
       "id": "ligue 1-1j2ks68",
       "date": "2026-12-18",
@@ -3976,433 +4540,15 @@
        "titre": "L'Équipe — Football",
        "url": "https://www.lequipe.fr/Football/Actualites/Le-milieu-de-flamengo-jorginho-suspendu-quatre-mois-pour-dopage-apres-un-controle-positif-avant-sa-demi-finale-de-copa-libertadores/1751454#at_medium=RSS_feeds"
       }
-     },
-     {
-      "id": "europe-iqcfrs",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Bakola avait abusé du Guronsan",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Darryl-bakola-victime-d-un-malaise-apres-avoir-abuse-du-guronsan/1751342#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1pzanj4",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Monaco"
-      ],
-      "fiab": "Très fiable",
-      "titre": "À quelle heure et sur quelle chaîne voir Monaco - Lincoln Red Imps en Ligue conférence ?",
-      "resume": "Pour le compte de la sixième journée de Ligue Conférence, Monaco (1er) reçoit le Lincoln Red Imps (34e). Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-monaco-lincoln-red-imps-en-ligue-conference/1751047#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-1regni7",
-      "date": "2026-12-17",
-      "cat": "Mercato",
-      "clubs": [
-       "Monaco"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Un gardien de prison dans le but et un policier de 45 ans dans le groupe : à la découverte des Lincoln Red Imps, l'adversaire gibraltarien…",
-      "resume": "Avec un budget annuel de 1,2 million d'euros et des joueurs qui, pour certains, exercent un second métier, les Lincoln Red Imps s'apprêtent à défier l'AS Monaco, ce jeudi soir (21 heures) au stade Louis-II en Ligue Conférence.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Un-gardien-de-prison-dans-le-but-et-un-policier-de-45-ans-dans-le-groupe-a-la-decouverte-des-lincoln-red-imps-l-adversaire-gibraltarien-de-monaco-en-ligue-conference/1751331#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-zqnw8k",
-      "date": "2026-12-17",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Stéphane Dumont, l'entraîneur de Troyes, se livre sur son style de jeu et ses influences : « Tout est tactique »",
-      "resume": "Passionné de jeu, l'entraîneur de l'Estac, Stéphane Dumont, se livre sur son style, ses pensées et ce qui l'anime sur le terrain.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Stephane-dumont-l-entraineur-de-troyes-se-livre-sur-son-style-de-jeu-et-ses-influences-tout-est-tactique/1751366#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-donk5j",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Monaco"
-      ],
-      "fiab": "Très fiable",
-      "titre": "La Ligue Conférence ne rapportera financièrement pas grand-chose à Monaco, mais il peut en tirer profit",
-      "resume": "La réception du club gibraltarien de Lincoln Red Imps, ce jeudi soir (21 heures), et la participation à la Ligue Conférence ne font pas perdre d'argent à Monaco. Mais le gain financier est assez limité.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Peu-de-liquide-dans-cette-coupe-la-ligue-conference-ne-rapportera-financierement-pas-grand-chose-a-monaco/1751356#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1f4fr47",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Lille"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Impérial depuis deux matches dans le but du Havre : « Maintenant qu'il est lancé, vous allez voir le vrai Bodart »",
-      "resume": "Après un passage totalement raté à Lille, le gardien belge Arnaud Bodart reste sur deux excellentes prestations avec Le Havre, où il est en train de réussir son rebond, à 28 ans.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Imperial-depuis-deux-matches-dans-le-but-du-havre-maintenant-qu-il-est-lance-vous-allez-voir-le-vrai-bodart/1751433#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-yulqmo",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Championnat d'Arabie saoudite",
-      "resume": "La Saudi Pro League est le championnat saoudien de football, qui se compose de 18 équipes dont de grosses écuries comme Al Nassr, Al Hilal, Al Ettifaq, Al Ittihad, Al Shabab. L'Arabie saoudite a réussi à attirer les plus grandes stars, dans les pas de Cristiano Ronaldo, comme Karim Benzema, N'Golo…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/championnat-d-arabie-saoudite_DN-202308060381.html"
-      }
-     },
-     {
-      "id": "europe-2o84hf",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid",
-       "Manchester United",
-       "Juventus"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Cristiano Ronaldo",
-      "resume": "Cristiano Ronaldo dos Santos Aveiro, plus souvent appelé Ronaldo ou Cristiano Ronaldo et surnommé CR7, est né le 5 février 1985 à Funchal à Madère. A l'été 2021, il est retourné jouer au club où il s'était révélé, Manchester United, avant de faire les beaux jours du Real Madrid et de la Juventus…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/cristiano-ronaldo_DN-202108310501.html"
-      }
-     },
-     {
-      "id": "europe-x41rmf",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Il est petit et gros\": Cristiano Ronaldo s’est-il vraiment moqué d’un stadier dans une vidéo polémique?",
-      "resume": "Auteur d’un doublé ce mercredi lors de la victoire d’Al-Nassr contre Al-Fayha (4-2), Cristiano Ronaldo se retrouve également au cœur d’une polémique après une potentielle blague grossophobe envers un stadier.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/il-est-petit-et-gros-cristiano-ronaldo-s-est-il-vraiment-moque-d-un-stadier-dans-une-video-polemique_AV-202612170299.html"
-      }
-     },
-     {
-      "id": "mercato-qj7vka",
-      "date": "2026-12-17",
-      "cat": "Mercato",
-      "clubs": [
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "DIRECT. Mercato: journée cruciale pour l'OM, entendu par la DNCG ce jeudi",
-      "resume": "Suivez en live toutes les informations et rumeurs du mercato à deux semaines de l'ouverture du marché d'hiver qui pourrait entraîner une bataille entre plusieurs cadors pour l'ailier de Leipzig, Antonio Nusa.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-17-decembre-2026_LN-202612170241.html"
-      }
-     },
-     {
-      "id": "europe-82tvn9",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Il ne fait pas partie des 10 meilleurs en Europe\", l'avis tranché sur Matvey Safonov d'un spécialiste des gardiens",
-      "resume": "Invité régulier de l'After Foot sur RMC, Thierry Barnerat, spécialiste des gardiens de but et analyste de la performance personnelle de Thibaut Courtois, juge assez sévèrement le niveau de Matvey Safonov, le gardien du PSG.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/il-ne-fait-pas-partie-des-10-meilleurs-en-europe-l-avis-tranche-sur-matvey-safonov-d-un-specialiste-des-gardiens_AV-202612170170.html"
-      }
-     },
-     {
-      "id": "ldc-2uoltf",
-      "date": "2026-12-17",
-      "cat": "LDC",
-      "clubs": [
-       "Marseille",
-       "OM",
-       "Monaco"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Didier Deschamps",
-      "resume": "Didier Deschamps, né le 15 octobre 1968 à Bayonne, est un des rares footballeur à avoir gagné la Coupe du monde comme joueur et comme sélectionneur. Originaire du Pays basque puis formé au FC Nantes, il évolue rapidement au poste de milieu défensif sous les couleurs nantaises mais il fait…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/didier-deschamps_DN-202108310503.html"
-      }
-     },
-     {
-      "id": "coach-1iwlgtf",
-      "date": "2026-12-17",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Je ne voulais pas de quelque chose d’improvisé\": les vérités de Deschamps sur l’absence d’hommage de la FFF",
-      "resume": "Didier Deschamps a répondu ce mercredi à la polémique sur l'absence d'hommage en son honneur organisé par la Fédération française de football. Le prédécesseur de Zinédine Zidane comme sélectionneur de l'équipe de France a ouvert la porte à une cérémonie mais à une condition.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/equipe-de-france/je-ne-voulais-pas-de-quelque-chose-d-improvise-les-verites-de-deschamps-sur-l-absence-d-hommage-de-la-fff_AV-202612170168.html"
-      }
-     },
-     {
-      "id": "coach-vcv1l8",
-      "date": "2026-12-17",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Un pur fantasme\", Didier Deschamps dément être fâché avec Zinédine Zidane",
-      "resume": "Dans une interview à Paris-Match, Didier Deschamps a évoqué sa relation Zinédine Zidane, son ancien partenaire en club et en sélection qui a pris sa succession sur le banc de l'équipe de France depuis l'été dernier.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/equipe-de-france/un-pur-fantasme-didier-deschamps-dement-etre-fache-avec-zinedine-zidane_AV-202612170138.html"
-      }
-     },
-     {
-      "id": "mercato-1hj74qk",
-      "date": "2026-12-17",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Barcelone",
-       "Dortmund"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Ousmane Dembélé",
-      "resume": "Ousmane Dembélé est un footballeur international français né à Vernon en 1997. Jeune surdoué formé en Normandie et au stade rennais, il explose à Dortmund avant de rejoindre le FC Barcelone pour pallier le départ de Neymar au PSG, c'est à l'époque le deuxième plus gros transfert de l'histoire du…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ousmane-dembele_DN-202210100814.html"
-      }
-     },
-     {
-      "id": "europe-31v2at",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"On a l'impression que ce n'est plus un joueur du PSG\", Daniel Riolo s'interroge sur le niveau d'Ousmane Dembélé",
-      "resume": "La performance en dents de scie d'Ousmane Dembélé sur le côté droit de l'attaque parisienne, mercredi en finale de la Coupe intercontinentale, suscite de nombreuses interrogations chez Daniel Riolo sur la saison du Ballon d'or 2025.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/on-a-l-impression-que-ce-n-est-plus-un-joueur-du-psg-daniel-riolo-s-interroge-sur-le-niveau-d-ousmane-dembele_AV-202612170093.html"
-      }
-     },
-     {
-      "id": "europe-1k9debw",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Italie : un ancien international condamné à 12 ans de prison",
-      "resume": "Ancien international italien et finaliste de la Coupe du monde 1970, Fabrizio Poletti se retrouve au cœur d’une lourde affaire judiciaire. Selon les informations du Sun, l’ancien défenseur de 83 ans a (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5984449185329513753-italie-un-ancien-international-condamne-a-12-ans-de-prison"
-      }
-     },
-     {
-      "id": "coach-6q6d89",
-      "date": "2026-12-17",
-      "cat": "Coach",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : Guy Stéphan s’incline devant le travail de Luis Enrique",
-      "resume": "En s’imposant face aux Mamelodi Sundowns (2-0) mercredi soir en Coupe intercontinentale, le Paris Saint-Germain a décroché son quatorzième trophée depuis l’arrivée de Luis Enrique sur son banc en (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5735943503002359290-psg-guy-stephan-sincline-devant-le-travail-de-luis-enrique"
-      }
-     },
-     {
-      "id": "europe-emvh7s",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Cristiano Ronaldo au coeur d’une improbable polémique de harcèlement",
-      "resume": "Auteur d’un doublé face à Al-Fayha, Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a1722418741756221927-cristiano-ronaldo-au-coeur-dune-improbable-polemique-de-harcelement"
-      }
-     },
-     {
-      "id": "europe-xqui2p",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Flamengo : Jorginho suspendu quatre mois pour dopage !",
-      "resume": "Mauvaise nouvelle pour Jorginho et Flamengo. Selon l’AFP, qui s’appuie sur une source interne au club brésilien, le milieu de terrain de 34 ans a écopé d’une suspension de quatre mois prononcée par la (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8179150625075555394-flamengo-jorginho-suspendu-quatre-mois-pour-dopage"
-      }
-     },
-     {
-      "id": "europe-idqno8",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Équipe de France : Didier Deschamps prend la défense de Kylian Mbappé",
-      "resume": "S’il n’est plus à la tête de l’équipe de France depuis le mois de juillet, Didier Deschamps continue de défendre son ancien capitaine. Dans un entretien accordé à [Paris (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8102684756450975706-equipe-de-france-didier-deschamps-prend-la-defense-de-kylian-mbappe"
-      }
-     },
-     {
-      "id": "europe-fo7qte",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Coupe Intercontinentale : le Mamelodi Sundowns s’agenouille devant l’invincible PSG",
-      "resume": "Dominés par le PSG en finale de la Coupe Intercontinentale, les Mamelodi Sundowns ont pu mesurer le fossé qui les sépare encore des meilleures équipes du football mondial.Le Paris Saint-Germain a (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3435796221843619219-coupe-intercontinentale-le-mamelodi-sundowns-sagenouille-devant-linvincible-psg"
-      }
-     },
-     {
-      "id": "europe-11f3s4z",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Équipe de France : Didier Deschamps vide son sac sur Zinédine Zidane",
-      "resume": "Près de cinq mois après avoir cédé sa place à Zinédine Zidane à la tête de l’équipe de France, Didier Deschamps a profité d’un entretien accordé à Paris Match pour mettre les choses au clair sur sa (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6792232333068255537-equipe-de-france-didier-deschamps-vide-son-sac-sur-zinedine-zidane"
-      }
-     },
-     {
-      "id": "coach-nfyfk5",
-      "date": "2026-12-17",
-      "cat": "Coach",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : Luis Enrique refuse de se comparer à Ancelotti et Guardiola",
-      "resume": "Après le nouveau sacre du PSG en Coupe intercontinentale, Luis Enrique a été interrogé sur ses résultats et sur la comparaison avec des entraîneurs comme Carlo Ancelotti ou Pep Guardiola. Le (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a7586084491402134048-psg-luis-enrique-refuse-de-se-comparer-a-ancelotti-et-guardiola"
-      }
-     },
-     {
-      "id": "europe-1evar56",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : Jérôme Rothen tire le signal d’alarme",
-      "resume": "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe Intercontinentale, le Paris Saint-Germain s’est adjugé un nouveau sacre. Une belle récompense pour le club francilien qui continue de se (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5545525449605496814-psg-jerome-rothen-tire-le-signal-dalarme"
-      }
-     },
-     {
-      "id": "europe-k22ny3",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Naples"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Une bagarre dingue en Coupe d'Italie entre Viery et Scott McTominay, qui sort avec la bouche en sang",
-      "resume": "À la fin du 8e de finale de Coupe d'Italie entre Naples et la Fiorentina (1-1, 4-5 aux t.a.b.) mercredi, Scott McTominay et Viery se sont violemment empoignés, l'Écossais terminant même avec une partie de sa lèvre en sang. Les deux joueurs ont été expulsés.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Une-bagarre-dingue-en-coupe-d-italie-entre-viery-et-scott-mctominay-qui-sort-avec-la-bouche-en-sang/1751446#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-ixo8vf",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Atlético"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Coupe du Roi : l'Atlético de Madrid déroule, la Real Sociedad et Valence se font peur, Osasuna éliminé par une D3",
-      "resume": "Finaliste de la dernière édition, l'Atlético de Madrid n'a pas raté son entrée en lice et s'est aisément qualifié pour les huitièmes de finale de la Coupe du Roi ce mercredi soir. En revanche, Valence et la Real Sociedad ont eu très chaud, alors qu'Osasuna est tombé contre une D3 et a confirmé…",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Coupe-du-roi-l-atletico-de-madrid-deroule-la-real-sociedad-et-valence-se-font-peur-osasuna-elimine-par-une-d3/1751444#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1dudyyr",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Cardoso : « Vraiment fier de mes joueurs »",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Video/Coupe-intercontinentale-cardoso-vraiment-fier-de-mes-joueurs/20247831#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "blessure-1ewmdru",
-      "date": "2026-12-17",
-      "cat": "Blessure",
-      "clubs": [
-       "PSG",
-       "Juventus"
-      ],
-      "fiab": "Très fiable",
-      "titre": "PSG (F) : Olga Carmona sérieusement touchée à une cheville",
-      "resume": "Face à la Juventus, l'Espagnole Olga Carmona (26 ans) est sortie en début de seconde période, sérieusement blessée à la cheville droite.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Psg-f-olga-carmona-serieusement-touchee-a-une-cheville/1751442#at_medium=RSS_feeds"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1797557199285,
+   "ts": 1797584883406,
    "data": {
-    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 16 h 08 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4413,147 +4559,97 @@
       "p1m": -1.96,
       "p1a": null,
       "note": "Indice de clôture du 17 décembre : 7 196,60 $ (Yahoo Finance).",
-      "recent": "L'indice américain a enregistré un fort rebond de +3,19 % le 17 décembre pour clôturer à 7 196,60 $. Sa performance reste toutefois négative sur un mois avec une baisse cumulée de −1,96 %.",
-      "scenarios": {
-       "haussier": "si l'optimisme se confirme sur les grandes capitalisations américaines, l'indice pourrait effacer ses pertes du mois écoulé.",
-       "baissier": "si les craintes économiques ou démographiques aux États-Unis reprennent le dessus, l'indice pourrait reperdre ses gains récents.",
-       "surveiller": "l'évolution des politiques économiques et commerciales annoncées par Washington."
-      }
+      "recent": "Dernière séance : +3,19 %. Sur un mois : −1,96 %."
      },
      {
       "cle": "stoxx",
       "nom": "Stoxx Europe 600",
       "quoi": "600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.",
       "moteurs": "Économie européenne, taux de la BCE, banques et industrie.",
-      "p1m": -5.02,
-      "p1a": null,
-      "note": "Indice de clôture du 16 décembre : 629,03 € (Yahoo Finance).",
-      "recent": "Le Stoxx Europe 600 a terminé la séance du 16 décembre en baisse de −0,89 % à 629,03 €. Sur l'ensemble du mois, l'indice européen affiche un repli marqué de −5,02 %.",
-      "scenarios": {
-       "haussier": "si la situation économique sur le continent se stabilise et soutient la consommation, l'indice pourrait amorcer un redressement.",
-       "baissier": "si la crise du logement et le ralentissement de la demande continuent de peser sur le climat des affaires, l'indice pourrait s'enfoncer davantage.",
-       "surveiller": "la publication des prochaines données sur l'activité économique européenne."
-      }
+      "p1m": -0.83,
+      "p1a": 9.12,
+      "note": "Indice de clôture du 18 décembre : 638,72 € (Yahoo Finance).",
+      "recent": "Dernière séance : +0,34 %. Sur un mois : −0,83 %."
      },
      {
       "cle": "emerging",
       "nom": "Marchés émergents",
       "quoi": "Les grandes entreprises des pays émergents (Chine, Inde, Taïwan, Corée, Brésil…).",
       "moteurs": "Le dollar, l'économie chinoise, les fabricants de puces asiatiques, les matières premières.",
-      "p1m": -5.16,
+      "p1m": -1.27,
       "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 55,85 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "L'ETF représentatif a progressé de +1,93 % le 16 décembre pour atteindre 55,85 $. Sur une période d'un mois, il conserve néanmoins une perte globale de −5,16 %.",
-      "scenarios": {
-       "haussier": "si le dynamisme des marchés asiatiques comme Tokyo ou Séoul se transmet aux places émergentes, le cours pourrait poursuivre son rebond.",
-       "baissier": "si l'instabilité politique régionale, comme aux Philippines, freine les flux de capitaux internationaux, le titre pourrait repartir à la baisse.",
-       "surveiller": "les flux d'investissements et les tensions géopolitiques en Asie."
-      }
+      "note": "Cours de clôture du 17 décembre : 57,53 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
+      "recent": "Dernière séance : +3,01 %. Sur un mois : −1,27 %."
      },
      {
       "cle": "nvidia",
       "nom": "NVIDIA",
       "quoi": "Le fabricant des puces qui font tourner presque toute l'intelligence artificielle.",
       "moteurs": "Dépenses des géants du cloud, restrictions d'export vers la Chine, confiance dans le boom de l'IA.",
-      "p1m": -21.05,
+      "p1m": -11.38,
       "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 123,28 $ (Yahoo Finance).",
-      "recent": "Le cours a rebondi de +3,41 % le 16 décembre pour finir à 123,28 $, malgré une chute de −21,05 % sur le mois. L'entreprise est au cœur de l'actualité politique avec l'audition du ministre du Commerce américain au Congrès.",
-      "scenarios": {
-       "haussier": "si les auditions parlementaires écartent tout nouveau durcissement réglementaire contre ses ventes, le titre pourrait accentuer son redressement.",
-       "baissier": "si Washington impose de nouveaux contrôles drastiques sur ses exportations de processeurs avancés, la pression vendeuse pourrait reprendre.",
-       "surveiller": "les conclusions de l'enquête parlementaire américaine sur les exportations de puces."
-      }
+      "note": "Cours de clôture du 17 décembre : 137,77 $ (Yahoo Finance).",
+      "recent": "Dernière séance : +11,75 %. Sur un mois : −11,38 %."
      },
      {
       "cle": "amazon",
       "nom": "Amazon.com",
       "quoi": "Le géant du commerce en ligne ; l'essentiel de ses bénéfices vient d'AWS, son cloud.",
       "moteurs": "Croissance d'AWS, dépenses en centres de données, consommation.",
-      "p1m": -2.89,
+      "p1m": 0.6,
       "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 250,29 $ (Yahoo Finance).",
-      "recent": "L'action a enregistré un léger repli de −0,23 % lors de la séance du 16 décembre, clôturant à 250,29 $. Sur un mois, le titre affiche un recul modéré de −2,89 %.",
-      "scenarios": {
-       "haussier": "si la confiance des consommateurs américains reste solide et stimule le commerce en ligne, le titre pourrait repartir vers le haut.",
-       "baissier": "si la baisse du solde migratoire et les tensions sur le pouvoir d'achat brident les dépenses des ménages, la valeur pourrait glisser.",
-       "surveiller": "les indicateurs de consommation des ménages américains."
-      }
+      "note": "Cours de clôture du 17 décembre : 259,43 $ (Yahoo Finance).",
+      "recent": "Dernière séance : +3,65 %. Sur un mois : +0,60 %."
      },
      {
       "cle": "mastercard",
       "nom": "MasterCard",
       "quoi": "Un réseau de paiement qui touche une petite commission sur chaque transaction.",
       "moteurs": "Dépenses des consommateurs, voyages internationaux, réglementation des frais de carte.",
-      "p1m": -2.88,
+      "p1m": 0.01,
       "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 642,64 $ (Yahoo Finance).",
-      "recent": "Le titre a progressé de +0,43 % le 16 décembre pour finir à 642,64 $. Sur l'ensemble du mois, l'action enregistre une baisse de −2,88 %.",
-      "scenarios": {
-       "haussier": "si le volume des transactions financières internationales continue de croître, l'action pourrait retrouver une trajectoire positive.",
-       "baissier": "si le commerce transfrontalier et les dépenses de consommation ralentissent au niveau mondial, le titre pourrait subir des dégagements.",
-       "surveiller": "l'évolution globale des dépenses de consommation par carte bancaire."
-      }
+      "note": "Cours de clôture du 17 décembre : 645,77 $ (Yahoo Finance).",
+      "recent": "Dernière séance : +0,49 %. Sur un mois : +0,01 %."
      },
      {
       "cle": "airliquide",
       "nom": "Air Liquide",
       "quoi": "Le leader mondial des gaz industriels et médicaux.",
       "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
-      "p1m": -6,
-      "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 181,64 € (Yahoo Finance).",
-      "recent": "Le titre a reculé de −1,59 % le 16 décembre pour terminer à 181,64 €. La valeur accuse désormais une baisse de −6,00 % sur un mois.",
-      "scenarios": {
-       "haussier": "si la demande industrielle européenne redémarre et soutient les volumes de gaz, le cours pourrait se reprendre.",
-       "baissier": "si les difficultés économiques générales en Europe pèsent sur l'activité des usines clientes, l'action pourrait continuer de baisser.",
-       "surveiller": "l'activité manufacturière et les commandes industrielles en Europe."
-      }
+      "p1m": -3.99,
+      "p1a": 25.47,
+      "note": "Cours de clôture du 18 décembre : 182,16 € (Yahoo Finance).",
+      "recent": "Dernière séance : +0,40 %. Sur un mois : −3,99 %."
      },
      {
       "cle": "meta",
       "nom": "Meta Platforms (A)",
       "quoi": "La maison mère de Facebook, Instagram et WhatsApp ; presque tout vient de la publicité.",
       "moteurs": "Recettes publicitaires, dépenses en IA, réglementation.",
-      "p1m": 8.22,
+      "p1m": 13.72,
       "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 677,91 $ (Yahoo Finance).",
-      "recent": "L'action a gagné +3,07 % lors de la séance du 16 décembre à 677,91 $. C'est la ligne la plus performante sur un mois avec un gain notable de +8,22 %.",
-      "scenarios": {
-       "haussier": "si la dynamique forte observée sur les valeurs technologiques américaines perdure, le cours pourrait tester de nouveaux sommets.",
-       "baissier": "si les investisseurs décident de prendre leurs bénéfices après la récente hausse mensuelle, le titre pourrait consolider à la baisse.",
-       "surveiller": "le climat général du secteur numérique à Wall Street."
-      }
+      "note": "Cours de clôture du 17 décembre : 703,80 $ (Yahoo Finance).",
+      "recent": "Dernière séance : +3,82 %. Sur un mois : +13,72 %."
      },
      {
       "cle": "alphabet",
       "nom": "Alphabet (A)",
       "quoi": "La maison mère de Google, YouTube, Google Cloud et Waymo.",
       "moteurs": "Publicité sur Google face aux assistants IA, Google Cloud, dépenses en puces.",
-      "p1m": -6.25,
+      "p1m": -0.1,
       "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 266,00 $ (Yahoo Finance).",
-      "recent": "Le cours a progressé de +1,31 % le 16 décembre pour clôturer à 266,00 $. L'action reste cependant orientée à la baisse sur un mois, affichant un recul de −6,25 %.",
-      "scenarios": {
-       "haussier": "si les dépenses publicitaires numériques mondiales repartent à la hausse, le cours pourrait combler son retard du mois.",
-       "baissier": "si les pressions réglementaires sur les géants de la technologie s'accentuent, le titre pourrait retomber vers de plus bas niveaux.",
-       "surveiller": "les dépenses publicitaires globales des entreprises mondiales."
-      }
+      "note": "Cours de clôture du 17 décembre : 279,92 $ (Yahoo Finance).",
+      "recent": "Dernière séance : +5,23 %. Sur un mois : −0,10 %."
      },
      {
       "cle": "asml",
       "nom": "ASML",
       "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
       "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
-      "p1m": -6.17,
-      "p1a": null,
-      "note": "Cours de clôture du 16 décembre : 1 226,00 € (Yahoo Finance).",
-      "recent": "Le spécialiste européen des machines pour semi-conducteurs a grimpé de +2,39 % le 16 décembre à 1 226,00 €. Sur un mois, la valeur accuse néanmoins une baisse de −6,17 %.",
-      "scenarios": {
-       "haussier": "si la forte reprise des valeurs de puces en Asie et aux États-Unis soutient les perspectives du secteur, le titre pourrait prolonger son rebond.",
-       "baissier": "si le débat politique américain sur les puces pousse à des restrictions d'équipements encore plus strictes, l'action pourrait faiblir.",
-       "surveiller": "les décisions gouvernementales sur les licences d'exportation de matériel de pointe."
-      }
+      "p1m": 2.66,
+      "p1a": 45,
+      "note": "Cours de clôture du 18 décembre : 1 294,40 € (Yahoo Finance).",
+      "recent": "Dernière séance : −0,35 %. Sur un mois : +2,66 %."
      }
     ],
     "sources": [
@@ -4601,23 +4697,23 @@
    }
   },
   "marches/indices": {
-   "ts": 1797557059664,
+   "ts": 1797584883406,
    "data": {
-    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 16 h 08 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
-      "valeur": "8 012,95 €",
-      "variation": "−1,37 %",
-      "date": "2026-12-16",
-      "v": -1.37
+      "valeur": "8 096,13 €",
+      "variation": "+0,27 %",
+      "date": "2026-12-18",
+      "v": 0.27
      },
      {
       "nom": "Stoxx Europe 600",
-      "valeur": "629,03 €",
-      "variation": "−0,89 %",
-      "date": "2026-12-16",
-      "v": -0.89
+      "valeur": "638,72 €",
+      "variation": "+0,34 %",
+      "date": "2026-12-18",
+      "v": 0.34
      },
      {
       "nom": "S&P 500",
@@ -4642,49 +4738,49 @@
      },
      {
       "nom": "Nikkei (Tokyo)",
-      "valeur": "60 793,00 JPY",
-      "variation": "+4,76 %",
+      "valeur": "60 482,35 JPY",
+      "variation": "+1,20 %",
       "date": "2026-12-18",
-      "v": 4.76
+      "v": 1.2
      },
      {
       "nom": "Kospi (Séoul)",
-      "valeur": "5 216,58 KRW",
-      "variation": "+3,51 %",
+      "valeur": "5 150,48 KRW",
+      "variation": "−0,06 %",
       "date": "2026-12-18",
-      "v": 3.51
+      "v": -0.06
      },
      {
       "nom": "Jakarta (IHSG)",
-      "valeur": "5 076,00 IDR",
-      "variation": "−0,87 %",
-      "date": "2026-12-16",
-      "v": -0.87
+      "valeur": "5 156,78 IDR",
+      "variation": "+1,89 %",
+      "date": "2026-12-18",
+      "v": 1.89
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "87,18 $",
-      "variation": "+1,16 %",
+      "valeur": "86,99 $",
+      "variation": "−2,98 %",
       "date": "2026-12-18",
-      "v": 1.16
+      "v": -2.98
      },
      {
       "nom": "Euro / dollar",
-      "valeur": "1,0739",
-      "variation": "+0,63 %",
+      "valeur": "1,0724",
+      "variation": "+0,49 %",
       "date": "2026-12-18",
-      "v": 0.63
+      "v": 0.49
      }
     ]
    }
   },
   "agenda/evenements": {
-   "ts": 1797557059664,
+   "ts": 1797584883406,
    "data": {
     "__enc": 1,
-    "salt": "HNNDGGWUKgl3TDMmVptEPw==",
-    "iv": "UfWubF1z/rv+cWD9",
-    "ct": "upQgbMJnDlpPQyI9U3JyPogscZKGc/WUA3ekDLdPUP2gwYZj9CQk5xfzAnysuAAQ/cMQn7WuoaukZBVBxNjIJyg+IxFmK0yYOyZaRbhA4pAdD1DJNnE8nnRPwLNwDx2mRiVbvecUYTX4M1mexk9j2DHZkZIq1H9naE71d+vJgRUmJROgJdqf1NFwkziZiX2JGbcsvoBqKizG9BUW95h0xYKI2zM3pzbwMeBESH7LFi/BkiDJz/Ale615F+k4XS8beIjez0SppgJENGVr5iBh5bAt7GMAxxiOZnjzSyZ7UCgZ2dqBPeq3xwKLMde9Qk4idQ=="
+    "salt": "4qxS0msG8H1CQWrOY7GTaA==",
+    "iv": "neED8W+S053lEHRx",
+    "ct": "+yv3PKYKOoTR2QGVhoNqsEBRajsVNcW5IuyOlMNR/ovWFu99lHdJamhL/w+yb1WnNLIe6X0Fz695FA+i8p6YPDflfwOgYCXQXVq9ZcxPJzjC7jXC1e8sA7MERp+8tI8Sax9CobiJTBphsylm1wIA2AYIXVE9/QMITvnZuBN4/FK1xxaXfjRaJ1UQWxZTqnPkhrRic77wDURiseGXD6x7vmOmhUGE0zHeO+WfiOH4mp9pBc7idjOjt131fiLLKv9AlacJHsfDq3aXXjDJeb0cLQfsy+s1JTRHMNS62gUZ/p1zXLzJEvisVwzXqb0GkEmpe6I="
    }
   },
   "briefs/2026-12-12": {
@@ -5614,11 +5710,11 @@
    }
   },
   "paris/spot": {
-   "ts": 1797557349678,
+   "ts": 1797585024915,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "vendredi 18 décembre 2026 à 02:24",
+    "maj": "vendredi 18 décembre 2026 à 10:08",
     "sources": []
    }
   },
@@ -8160,7 +8256,7 @@
    }
   },
   "briefs/2026-12-18": {
-   "ts": 1797557199285,
+   "ts": 1797585307614,
    "data": {
     "date": "2026-12-18",
     "maj": "2026-12-18, 8 h (heure de Bandung, rédigé par Gemini)",
@@ -8315,7 +8411,265 @@
       }
      ]
     },
-    "mensuel": null
+    "mensuel": null,
+    "en": {
+     "actu": [
+      {
+       "titre": "Ban on Chinese Cars in the United States",
+       "resume": "The US Congress has voted to ban the import of vehicles from China. In reality, these cars were already almost excluded from American territory because of very high customs tariffs previously imposed by Washington. This political decision formalises and strengthens the block on access to the American market for Chinese carmakers.",
+       "enjeu": "This measure shows the hardening of protectionism between the world's two largest economic powers. It forces Asian manufacturers to redirect their exports towards other regions such as Southeast Asia or Europe."
+      },
+      {
+       "titre": "US Commerce Secretary Questioned over Nvidia",
+       "resume": "Howard Lutnick, the US Commerce Secretary, was questioned by members of Congress about a controversy linked to the chipmaker Nvidia. The government official defended himself against any claims of laxity regarding national security rules. His department plays a key role in this matter because it directly oversees the enforcement of export controls on sensitive technologies.",
+       "enjeu": "Restrictions on semiconductors have a direct impact on the global tech supply chain and on Asian markets. Tighter sanctions would limit sales of advanced processors to certain partner countries."
+      },
+      {
+       "titre": "Impeachment of the Vice President of the Philippines",
+       "resume": "The Senate of the Philippines has voted to impeach Vice President Sara Duterte and bar her from holding public office. She was found guilty of unjustified enrichment after a process she called a political attack against her. This parliamentary vote permanently blocks her ambitions for the 2028 presidential election in the country.",
+       "enjeu": "This political crisis in a direct neighbour of Indonesia creates institutional uncertainty within the ASEAN region. Investors are closely monitoring the political stability of these emerging countries to assess investment risks."
+      },
+      {
+       "titre": "Negative Net Migration for the United States",
+       "resume": "The US Census Bureau reported that the country recorded negative net migration, an unprecedented situation in several decades. The report states that 17 US states and the capital Washington saw their populations decline between 2025 and 2026. This overall drop is mainly linked to the slowdown in international immigration under Donald Trump's presidency.",
+       "enjeu": "The drop in labour arrivals can weigh on economic growth and worsen worker shortages for American businesses. This indirectly influences production costs and wage pressures in the medium term."
+      },
+      {
+       "titre": "Tensions in the European Union Housing Market",
+       "resume": "The housing crisis continues to worsen across the European Union. The ongoing surge in property prices and rents is heavily hitting the purchasing power of European households. Facing growing public protests, EU institutions are trying to develop collaborative solutions.",
+       "enjeu": "Rising unavoidable housing costs limit overall household spending across the European continent. This complicates economic recovery prospects for businesses that rely on domestic demand in the region."
+      }
+     ],
+     "marches": {
+      "titre": "Sharp Rise on Wall Street and in Asia",
+      "resume": "Stock markets showed strong gains during their recent sessions, driven by a clear rebound in New York on 17 December. The S&P 500 jumped +3.19% to finish at $7,196.60, while the Nasdaq rose +4.14% to $24,420.18 and the Dow Jones +2.21% to $48,973.79. In Asia on 18 December, the Nikkei in Tokyo posted a sharp rise of +4.76% to JPY 60,793.00, and the Kospi in Seoul gained +3.51% to KRW 5,216.58. In Europe, during the previous session on 16 December, the CAC 40 fell -1.37% to €8,012.95 and the Stoxx Europe 600 dropped -0.89% to €629.03. In Jakarta, the IHSG index closed down -0.87% at IDR 5,076.00 on 16 December. In commodities and currency markets, Brent crude rose +1.16% to $87.18 and the euro stood at $1.0739 (+0.63%).",
+      "aSuivre": {
+       "texte": "Investors should watch for any official statements from the US congressional hearings regarding export restrictions on semiconductors. These political decisions can directly affect your portfolio stocks exposed to chips and digital technology, such as NVIDIA or ASML. Asian market reactions to global trade tensions also remain crucial.",
+       "scenarios": {
+        "hausse": "if governments maintain stable trade policies without new technology barriers, then major tech companies and global indices could continue their rebound.",
+        "baisse": "if political and trade tensions between Washington and Asia worsen around microchips, then indices and semiconductor stocks could fall again."
+       }
+      },
+      "concept": {
+       "titre": "Export Restrictions",
+       "texte": "Export restrictions are measures taken by a government to ban or limit the sale of certain goods abroad. These rules are often introduced for national security reasons, to protect critical technologies, or to weaken an economic rival. For example, they can target advanced industrial equipment or electronic components such as chips. The hearing of US Secretary Howard Lutnick on the enforcement of controls targeting Nvidia clearly illustrates this mechanism: the state closely monitors technology sales to prevent rival powers from benefiting from them."
+      }
+     },
+     "mensuel": null,
+     "gloss": {
+      "cars": "voitures",
+      "import": "importer, importation",
+      "vehicles": "véhicules",
+      "excluded": "exclu",
+      "because": "parce que, car",
+      "customs": "douanes",
+      "previously": "auparavant",
+      "formalises": "officialise",
+      "block": "bloquer, bloc",
+      "carmakers": "constructeurs automobiles",
+      "hardening": "durcissement",
+      "protectionism": "protectionnisme",
+      "forces": "force, contraint",
+      "redirect": "réorienter",
+      "southeast": "sud-est",
+      "commerce": "commerce",
+      "secretary": "secrétaire, ministre",
+      "questioned": "interrogé, contesté",
+      "howard": "Howard",
+      "lutnick": "Lutnick",
+      "chipmaker": "fabricant de puces",
+      "defended": "défendu",
+      "himself": "lui-même",
+      "laxity": "laxisme",
+      "department": "ministère, département",
+      "plays": "joue",
+      "oversees": "supervise",
+      "enforcement": "application, exécution",
+      "processors": "processeurs",
+      "impeachment": "destitution",
+      "vice": "vice-",
+      "philippines": "Philippines",
+      "senate": "Sénat",
+      "impeach": "destituer",
+      "sara": "Sara",
+      "duterte": "Duterte",
+      "unjustified": "injustifié",
+      "enrichment": "enrichissement",
+      "permanently": "définitivement",
+      "blocks": "bloque",
+      "ambitions": "ambitions",
+      "neighbour": "voisin",
+      "negative": "négatif",
+      "net": "net",
+      "migration": "migration, solde migratoire",
+      "census": "recensement",
+      "bureau": "bureau, agence",
+      "reported": "signalé, rapporté",
+      "recorded": "enregistré",
+      "decades": "décennies",
+      "saw": "a vu, a enregistré",
+      "overall": "global, général",
+      "mainly": "principalement",
+      "slowdown": "ralentissement",
+      "immigration": "immigration",
+      "presidency": "présidence",
+      "arrivals": "arrivées",
+      "indirectly": "indirectement",
+      "surge": "forte hausse, envolée",
+      "rents": "loyers",
+      "hitting": "frappant, touchant",
+      "collaborative": "collaboratif",
+      "unavoidable": "inévitable",
+      "recovery": "reprise, redressement",
+      "prospects": "perspectives",
+      "gains": "gains, hausses",
+      "finish": "clôture, fin",
+      "tokyo": "Tokyo",
+      "posted": "affiché, enregistré",
+      "seoul": "Séoul",
+      "congressional": "du Congrès",
+      "asml": "ASML",
+      "microchips": "puces électroniques",
+      "taken": "pris",
+      "sale": "vente",
+      "introduced": "introduit, lancé",
+      "critical": "critique, stratégique",
+      "rival": "concurrent",
+      "electronic": "électronique",
+      "components": "composants",
+      "monitors": "surveille",
+      "benefiting": "bénéficiant",
+      "switzerland": "Suisse",
+      "pragmatic": "pragmatique",
+      "adjustments": "ajustements",
+      "neutrality": "neutralité",
+      "swiss": "suisse",
+      "proposal": "proposition",
+      "ballot": "scrutin, vote",
+      "box": "urne",
+      "eased": "assoupli, allégé",
+      "arms": "armes, armements",
+      "worried": "inquiet",
+      "alpine": "alpin",
+      "realising": "réalisant, prenant conscience",
+      "vulnerability": "vulnérabilité",
+      "hybrid": "hybride",
+      "neighbours": "voisins",
+      "frustration": "frustration",
+      "indecision": "indécision",
+      "southern": "du sud, méridional",
+      "sarthe": "Sarthe",
+      "struggles": "difficultés, lutte",
+      "closures": "fermetures",
+      "lasted": "a duré",
+      "minutes": "minutes",
+      "slides": "chutes, baisses",
+      "recover": "récupérer, rebondir",
+      "jobs": "emplois",
+      "built": "construit",
+      "twenty": "vingt",
+      "blow": "coup dur",
+      "shutdown": "fermeture, arrêt",
+      "packaging": "emballage, conditionnement",
+      "pusterla": "Pusterla",
+      "mayet": "Mayet",
+      "burnham's": "de Burnham",
+      "pages": "pages",
+      "friday": "vendredi",
+      "ten-year": "dix ans, décennal",
+      "secret": "secret",
+      "fifa": "FIFA",
+      "gianni": "Gianni",
+      "infantino": "Infantino",
+      "philippine": "philippin",
+      "impeaches": "met en accusation",
+      "bars": "interdit, bloque",
+      "ally": "allié",
+      "sworn": "assermenté, juré",
+      "bongbong": "Bongbong",
+      "marcos": "Marcos",
+      "reshuffles": "remanie",
+      "cards": "cartes",
+      "singer": "chanteur",
+      "william": "William",
+      "sheller": "Sheller",
+      "known": "connu",
+      "song": "chanson",
+      "homme": "homme",
+      "heureux": "heureux",
+      "dies": "décède, meurt",
+      "thursday": "jeudi",
+      "johanna": "Johanna",
+      "hand": "main",
+      "facebook": "Facebook",
+      "arab": "arabe",
+      "citizens": "citoyens",
+      "inauguration": "investiture, inauguration",
+      "racist": "raciste",
+      "punitive": "punitif",
+      "raids": "raids, incursions",
+      "far-right": "extrême droite",
+      "multiplying": "se multipliant",
+      "occupied": "occupé",
+      "netanyahu's": "de Netanyahou",
+      "incitement": "incitation",
+      "hatred": "haine",
+      "patrick": "Patrick",
+      "drahi": "Drahi",
+      "control": "contrôle",
+      "indebted": "endetté",
+      "cable": "câble",
+      "operator": "opérateur",
+      "optimum": "Optimum",
+      "french-israeli": "franco-israélien",
+      "billionaire": "milliardaire",
+      "creditors": "créanciers",
+      "internet": "internet",
+      "television": "télévision",
+      "provider": "fournisseur",
+      "forced": "forcé, contraint",
+      "copa": "Copa",
+      "del": "del",
+      "rey": "Rey",
+      "easy": "facile",
+      "avila": "Ávila",
+      "thanks": "grâce à, remerciements",
+      "denzel": "Denzel",
+      "dumfries": "Dumfries",
+      "carlos": "Carlos",
+      "espi": "Espi",
+      "vinicius": "Vinícius",
+      "comfortably": "confortablement",
+      "fourth-tier": "quatrième division",
+      "merengues": "merengues",
+      "seasons": "saisons",
+      "eager": "désireux, impatient",
+      "ever": "jamais, toujours",
+      "crimean": "de Crimée",
+      "bridge": "pont",
+      "occupation": "occupation",
+      "halted": "interrompu, stoppé",
+      "necessary": "nécessaire",
+      "moscow-installed": "installé par Moscou",
+      "governor": "gouverneur"
+     },
+     "expr": {
+      "customs tariffs": "barrières douanières",
+      "supply chain": "chaîne d'approvisionnement",
+      "export controls": "contrôles aux exportations",
+      "net migration": "solde migratoire",
+      "purchasing power": "pouvoir d'achat",
+      "stock markets": "marchés actions",
+      "at the ballot box": "dans les urnes",
+      "under fire": "sur le grill / sous le feu des critiques",
+      "hand over": "céder le contrôle / transmettre",
+      "last 16": "huitièmes de finale",
+      "at work": "à pied d'œuvre",
+      "bar from holding public office": "rendre inéligible",
+      "pass away": "s'éteindre / mourir",
+      "sworn enemy": "ennemi juré"
+     }
+    }
    }
   }
  }
