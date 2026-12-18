@@ -1,11 +1,323 @@
 {
- "maj": "2026-12-17T09:22:36.797Z",
+ "maj": "2026-12-18T01:30:24.514Z",
  "docs": {
   "actu/fil": {
-   "ts": 1797499356797,
+   "ts": 1797557059664,
    "data": {
-    "maj": "jeudi 17 décembre, 16 h 10 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "monde-h80fgr",
+      "ajout": "2026-12-18T06:38",
+      "heure": "6 h 38",
+      "categorie": "Monde",
+      "titre": "Cuba : des dirigeants du régime communiste ont demandé l'aide des États-Unis pour fuir",
+      "resume": "Un responsable américain a affirmé jeudi à l'AFP que plusieurs membres du gouvernement cubain avaient demandé de l'aide des États-Unis pour quitter l'île, alors que grandit la menace d'une intervention américaine contre La Havane. Si Donald Trump a tempéré ces rumeurs d'un potentiel renversement du régime communiste,…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-cuba-dirigeants-cubains-demande-aide-etats-unis-fuir-miguel-diaz-canel-marco-rubio-donald-trump-intervention"
+      }
+     },
+     {
+      "id": "monde-kkoehj",
+      "ajout": "2026-12-18T05:50",
+      "heure": "5 h 50",
+      "categorie": "Monde",
+      "titre": "Le Congrès américain interdit l’importation de voitures chinoises",
+      "resume": "Les voitures importées de Chine sont déjà, dans les faits, exclues du marché américain en raison des droits de douane prohibitifs imposés par les Etats-Unis",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
+      }
+     },
+     {
+      "id": "monde-y1nw5m",
+      "ajout": "2026-12-18T05:47",
+      "heure": "5 h 47",
+      "categorie": "Monde",
+      "titre": "Ce serait \"super\" : Donald Trump enthousiaste à l'idée d'un ticket Vance-Rubio pour 2028",
+      "resume": "Le président américain Donald Trump a accueilli jeudi favorablement l'idée d'une candidature commune de son vice-président J.D. Vance et de son chef de la diplomatie Marco Rubio à la présidentielle 2028. Il n'a cependant pas précisé qui il préférerait voir candidat à la présidence et qui à la vice-présidence.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-etats-unis-donald-trump-presidentielle-2028-ticket-vance-rubio"
+      }
+     },
+     {
+      "id": "monde-1oxj3a5",
+      "ajout": "2026-12-18T05:01",
+      "heure": "5 h 01",
+      "categorie": "Monde",
+      "titre": "Les Etats-Unis enregistrent un solde migratoire négatif pour la première fois depuis « des décennies »",
+      "resume": "Dans son rapport, le bureau du recensement américain relève que 17 Etats, ainsi que la capitale, Washington, ont perdu en population entre 2025 et 2026, notamment en raison de la baisse de la migration internationale sous l’effet de la politique de Donald Trump.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html"
+      }
+     },
+     {
+      "id": "monde-ii2xs9",
+      "ajout": "2026-12-18T04:45",
+      "heure": "4 h 45",
+      "categorie": "Monde",
+      "titre": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
+      "resume": "En Tunisie, entre 2000 et 3000 personnes ont répondu à l'appel de la centrale syndicale l'UGTT et neuf organisations de la société civile pour commémorer le 16ème anniversaire de la révolution mais aussi exprimer une colère face au manque de dialogue avec les autorités et l'absence de perspectives pour la situation…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir"
+      }
+     },
+     {
+      "id": "monde-2gzrn3",
+      "ajout": "2026-12-18T04:44",
+      "heure": "4 h 44",
+      "categorie": "Monde",
+      "titre": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
+      "resume": "Après le grand défilé militaire organisé à Ouagadougou pour le 66e anniversaire de l’indépendance, des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile balistique intercontinental RS-28 Sarmat, surnommé \"Satan 2\". C’est en réalité une intox qui utilise des clichés générés par…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie"
+      }
+     },
+     {
+      "id": "conomie-1fwe3sf",
+      "ajout": "2026-12-18T04:43",
+      "heure": "4 h 43",
+      "categorie": "Économie",
+      "titre": "SNCF : la grève sur la ligne L, en banlieue ouest de Paris, reconduite jusqu’à lundi",
+      "resume": "Selon les principaux syndicats, le transfert des cheminots de cette ligne de la SNCF vers une nouvelle entreprise, seule candidate à l’appel d’offres, sert à dégrader les conditions de travail au profit de la rentabilité.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html"
+      }
+     },
+     {
+      "id": "monde-1qnf984",
+      "ajout": "2026-12-18T04:06",
+      "heure": "4 h 06",
+      "categorie": "Monde",
+      "titre": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
+      "resume": "Le chef d’état-major cubain, Roberto Legra Sotolongo, a fait état, devant le Parlement de l’île, d’« un niveau accru d’activités de reconnaissance de toutes sortes contre Cuba » par les Etats-Unis depuis février 2026, en particulier à l’aide de drones et d’avions espions.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html"
+      }
+     },
+     {
+      "id": "monde-cuktg6",
+      "ajout": "2026-12-18T04:03",
+      "heure": "4 h 03",
+      "categorie": "Monde",
+      "titre": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
+      "resume": "Le Premier ministre britannique Andy Burnham a annoncé jeudi vouloir remplacer la Chambre des lords, chambre haute du Royaume-Uni, par un Sénat élu. Le point d'orgue de plusieurs décennies de réformes. Cinq choses à savoir sur ce corps du Parlement britannique, institué en 1801 dans sa forme actuelle.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir"
+      }
+     },
+     {
+      "id": "france-9z1c8k",
+      "ajout": "2026-12-18T03:50",
+      "heure": "3 h 50",
+      "categorie": "France",
+      "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de…",
+      "resume": "Le président républicain avait bloqué le texte mercredi soir juste avant son entrée en vigueur, affirmant qu'il \"porterait préjudice aux victimes\" de Jeffrey Epstein et jugeant cette loi \"manifestement anticonstitutionnelle\".",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-wzh8fx",
+      "ajout": "2026-12-18T03:41",
+      "heure": "3 h 41",
+      "categorie": "Monde",
+      "titre": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+      "resume": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposition, régulièrement visée par des procédures judiciaires. Les avocats de Tidjane…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition"
+      }
+     },
+     {
+      "id": "france-16zq9xi",
+      "ajout": "2026-12-18T03:25",
+      "heure": "3 h 25",
+      "categorie": "France",
+      "titre": "Le Conseil constitutionnel valide la loi instaurant une présomption d'usage légal des armes par les forces de l'ordre",
+      "resume": "Adopté définitivement le 20 novembre, le texte avait été déféré au Conseil constitutionnel par des parlementaires de gauche. Les Sages l'ont validé en émettant deux réserves.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "conomie-x694z5",
+      "ajout": "2026-12-18T02:51",
+      "heure": "2 h 51",
+      "categorie": "Économie",
+      "titre": "Paris-Toulouse : des « dégâts très importants » sur 200 kilomètres de voies sur la ligne Intercités, selon la SNCF",
+      "resume": "Trois enquêtes ont été ordonnées, selon le ministère des transports, pour connaître les raisons du déraillement d’une rame d’essai sur la ligne Paris-Toulouse, le 10 décembre. « Je ne dispose pas à ce jour des conclusions », a affirmé le PDG de la SNCF, Jean Castex.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html"
+      }
+     },
+     {
+      "id": "monde-1a5phka",
+      "ajout": "2026-12-18T02:40",
+      "heure": "2 h 40",
+      "categorie": "Monde",
+      "titre": "Royaume-Uni : le « plan à dix ans » d’Andy Burnham, entre choc constitutionnel et amélioration de la vie quotidienne",
+      "resume": "Le premier ministre britannique a présenté jeudi son programme décennal pour « redresser la Grande-Bretagne », qui passerait aussi bien par une suppression de la Chambre des lords que par des investissements publics massifs. Mais la faisabilité de son plan, dans un contexte économique dégradé, est déjà mise en doute.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/royaume-uni-le-plan-a-dix-ans-d-andy-burnham-entre-choc-constitutionnel-et-amelioration-de-la-vie-quotidienne_6822616_3210.html"
+      }
+     },
+     {
+      "id": "monde-m3zuyd",
+      "ajout": "2026-12-18T01:50",
+      "heure": "1 h 50",
+      "categorie": "Monde",
+      "titre": "VIDEO Affaire Epstein : les députés s’opposent au veto de Donald Trump",
+      "resume": "Le Sénat doit désormais voter pour l’annulation de ce veto, à la majorité des deux tiers, pour la valider, et alors donner automatiquement force de loi au texte.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/video/2026/12/17/affaire-epstein-la-chambre-des-representants-s-est-opposee-au-veto-de-donald-trump_6822613_3210.html"
+      }
+     },
+     {
+      "id": "france-1bvwldu",
+      "ajout": "2026-12-18T01:39",
+      "heure": "1 h 39",
+      "categorie": "France",
+      "titre": "Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les…",
+      "resume": "Le pourvoi formé par Marine Le Pen contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du FN sera bien examiné le 4 mars, car la Cour de cassation n'a pas transmis de question prioritaire de constitutionnalité au Conseil constitutionnel. Au lendemain de cette décision, franceinfo a organisé un…",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/onvousrepond-course-a-la-presidentielle-pourvoi-en-cassation-decision-du-conseil-constitutionnel-notre-journaliste-a-repondu-a-vos-questions-sur-les-prochaines-etapes-pour-marine-le-pen_8333844.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "conomie-umkugy",
+      "ajout": "2026-12-18T00:19",
+      "heure": "0 h 19",
+      "categorie": "Économie",
+      "titre": "« Le Parisien » : un plan stratégique attendu début 2027, après 35 millions d’euros de pertes en 2026",
+      "resume": "A l’exception du quotidien économique « Les Echos », les médias du groupe LVMH affichent des pertes financières importantes.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/17/le-parisien-un-plan-strategique-attendu-debut-2027-apres-35-millions-d-euros-de-pertes-en-2026_6822599_3234.html"
+      }
+     },
+     {
+      "id": "conomie-1olgi38",
+      "ajout": "2026-12-17T23:59",
+      "heure": "23 h 59",
+      "categorie": "Économie",
+      "titre": "Nvidia : au Congrès, le ministre du commerce, Howard Lutnick, se défend de « laxisme »",
+      "resume": "A l’ouverture de son audition sur le scandale Nvidia au Congrès, Howard Lutnick s’est défendu d’avoir été « laxiste » en matière de sécurité nationale. Son rôle est central dans ce dossier, car son ministère est chargé de l’application des restrictions aux exportations.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html"
+      }
+     },
+     {
+      "id": "science-18qv5ly",
+      "ajout": "2026-12-17T23:20",
+      "heure": "23 h 20",
+      "categorie": "Science",
+      "titre": "La « fin » d’Anna’s Archive, l’un des plus gros sites de téléchargement illégal de livres et de documents",
+      "resume": "Le portail rassemblait des centaines de millions d’ouvrages et de fichiers textes de toutes sortes, du roman à l’étude scientifique. Il a été désactivé mercredi à la suite d’une « action des autorités », sans que l’on sache lesquelles.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html"
+      }
+     },
+     {
+      "id": "science-1yv43tg",
+      "ajout": "2026-12-17T23:00",
+      "heure": "23 h 00",
+      "categorie": "Science",
+      "titre": "Jacqueline Bloch, la physicienne qui habille la lumière de matière",
+      "resume": "La directrice de recherche au CNRS, qui reçoit jeudi la médaille d’or de l’organisme, s’est spécialisée dans les polaritons, de curieux objets microscopiques.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/17/jacqueline-bloch-la-physicienne-qui-habille-la-lumiere-de-matiere_6822576_1650684.html"
+      }
+     },
+     {
+      "id": "asie-1kbtofk",
+      "ajout": "2026-12-17T17:36",
+      "heure": "17 h 36",
+      "categorie": "Asie",
+      "titre": "Philippines: le Sénat vote la destitution et l'inéligibilité de la vice-présidente Sara Duterte",
+      "resume": "Le Sénat philippin a voté, jeudi 17 décembre, en faveur de la destitution et de l'inéligibilité de la vice-présidente, Sara Duterte, anéantissant ses espoirs pour la présidentielle de 2028. Jugée coupable d'enrichissement inexpliqué à l'issue d'un procès qu'elle a dénoncé comme politique, la fille de l'ancien…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte"
+      }
+     },
+     {
+      "id": "science-9r0ll4",
+      "ajout": "2026-12-17T17:30",
+      "heure": "17 h 30",
+      "categorie": "Science",
+      "titre": "« Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! »",
+      "resume": "Afin d’atteindre l’objectif de 80 % de couverture vaccinale fixé pour 2030 contre les HPV, responsables de plus de 7 000 cas de cancer en France chaque année, il est nécessaire de refonder la santé scolaire, appelle, dans une tribune au « Monde », l’hématologiste David Smadja.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html"
+      }
+     },
+     {
+      "id": "asie-1ef5we5",
+      "ajout": "2026-12-17T17:04",
+      "heure": "17 h 04",
+      "categorie": "Asie",
+      "titre": "Comment la Chine étend son influence en formant les futurs chefs militaires africains",
+      "resume": "Chaque année, la Chine propose quelque 2 000 places dans ses académies militaires à des ressortissants d’une quarantaine de pays africains. Une stratégie d’influence à long terme qui accompagne la percée des industriels chinois de l’armement sur le continent. Pékin diffuse aussi sa propre conception des rapports entre…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-comment-la-chine-%C3%A9tend-son-influence-en-formant-les-futurs-chefs-militaires-africains"
+      }
+     },
+     {
+      "id": "france-qpxu7e",
+      "ajout": "2026-12-17T16:41",
+      "heure": "16 h 41",
+      "categorie": "France",
+      "titre": "Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque",
+      "resume": "La famille Mulliez a revendu la marque Pimkie à des repreneurs en 2023. \"Cash Investigation\" révèle les dessous de cette vente totalement confidentielle, et très particulière puisqu’il s’agit d’une vente dite \"à prix négatif\". Les Mulliez ont donné de l’argent aux acheteurs pour qu’ils reprennent leur entreprise en…",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]"
+      }
+     },
      {
       "id": "monde-179snw5",
       "ajout": "2026-12-17T16:03",
@@ -212,318 +524,6 @@
       "source": {
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
-      }
-     },
-     {
-      "id": "conomie-1392jj8",
-      "ajout": "2026-12-17T12:25",
-      "heure": "12 h 25",
-      "categorie": "Économie",
-      "titre": "« La France sous dépendances » : une bataille pour la souveraineté économique, de l’automobile à l’IA",
-      "resume": "La France cherche à relocaliser son industrie mais reste très dépendante de l'étranger pour les médicaments, les semi-conducteurs et l'IA. Cette situation fragilise la maîtrise de ses approvisionnements essentiels.",
-      "enjeu": "La dépendance envers les importations de puces, de technologies et de composants, notamment d'Asie, rend les entreprises vulnérables aux ruptures logistiques. La réussite de la réindustrialisation déterminera la souveraineté économique et la compétitivité de la France dans le commerce mondial.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/17/la-souverainete-economique-nouvel-imperatif-de-la-france-pour-contrer-le-recul-du-multilateralisme_6822505_3234.html"
-      }
-     },
-     {
-      "id": "france-1vhpj1r",
-      "ajout": "2026-12-17T12:04",
-      "heure": "12 h 04",
-      "categorie": "France",
-      "titre": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah à partir de 11h30 aux Invalides",
-      "resume": "L'hommage national à Ginette Kolinka est organisé aux Invalides sous l'autorité du chef de l'État. La famille a confirmé sa présence, malgré la controverse causée par la participation d'élus du Rassemblement national.",
-      "enjeu": "L'événement met à l'épreuve l'unité républicaine lors des grands rendez-vous de recueillement national en France. La gestion de ces cérémonies reste scrutée car elle reflète l'état des relations entre les partis politiques et les institutions.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-1uyg0gk",
-      "ajout": "2026-12-17T12:00",
-      "heure": "12 h 00",
-      "categorie": "Monde",
-      "titre": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
-      "resume": "Des documents révèlent une sévère pollution radioactive autour de mines de cobalt en République démocratique du Congo. Les niveaux mesurés près de certains sites miniers atteignent ceux constatés aux abords de Tchernobyl.",
-      "enjeu": "Le cobalt est un minerai stratégique indispensable aux batteries, à la tech mondiale et à la transition énergétique. Cette pollution menace les populations locales et pourrait forcer les multinationales et acheteurs internationaux à revoir la conformité éthique de leurs approvisionnements.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html"
-      }
-     },
-     {
-      "id": "conomie-uswtsw",
-      "ajout": "2026-12-17T12:00",
-      "heure": "12 h 00",
-      "categorie": "Économie",
-      "titre": "Les dirigeants de la LFP auditionnés par le Sénat sur les conditions de l’appel d’offres remporté par BeIN Sports",
-      "resume": "Le Sénat a auditionné les dirigeants de la Ligue de football professionnel sur l'attribution des droits TV de la Ligue 1 à BeIN Sports. Des parlementaires s'interrogent sur les conditions et la rapidité du processus retenu.",
-      "enjeu": "Les droits de retransmission sont la principale ressource financière du football français, qui dépend désormais d'accords avec des diffuseurs internationaux comme BeIN Sports. Ce contrôle parlementaire pourrait pousser la ligue à plus de transparence dans ses futures négociations commerciales.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/sport/article/2026/12/17/les-dirigeants-de-la-lfp-auditionnes-par-le-senat-sur-les-conditions-de-l-appel-d-offres-remporte-par-bein-sports_6822503_3242.html"
-      }
-     },
-     {
-      "id": "conomie-sng1ok",
-      "ajout": "2026-12-17T08:04",
-      "heure": "8 h 04",
-      "categorie": "Économie",
-      "titre": "Contre Vincent Bolloré, jugé pour corruption au Togo, la lourde charge du Parquet national financier",
-      "resume": "Le Parquet national financier a requis quatre ans de prison avec sursis et cinq ans d'interdiction de gérer contre Vincent Bolloré. L'homme d'affaires comparaît à Paris pour corruption d'agent public étranger et complicité d'abus de confiance au Togo. La décision finale du tribunal est attendue à l'issue du procès.",
-      "enjeu": "Les règles anti-corruption pèsent lourd sur la gouvernance des multinationales et la réputation des grands patrons. Si les réquisitions sont suivies, cela pourrait restreindre le rôle de Vincent Bolloré dans les affaires et inciter les groupes internationaux à durcir leurs contrôles éthiques.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html"
-      }
-     },
-     {
-      "id": "monde-1r0puu3",
-      "ajout": "2026-12-17T07:08",
-      "heure": "7 h 08",
-      "categorie": "Monde",
-      "titre": "Au Soudan du Sud, des combats violents font plusieurs morts et provoquent des déplacements de population",
-      "resume": "Dans l'est du Soudan du Sud, des milices antigouvernementales ont lancé des attaques contre l'armée fédérale et la communauté murle dans la région du Grand Pibor. Ces affrontements ont causé plusieurs morts et provoqué des déplacements de population. Les autorités locales n'ont pas encore établi de bilan précis.",
-      "enjeu": "L'insécurité chronique et les conflits armés menacent la stabilité régionale et freinent le développement économique de l'Afrique de l'Est. Si les violences se poursuivent, les flux de réfugiés pourraient s'intensifier et fragiliser davantage la situation humanitaire.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/17/au-soudan-du-sud-des-combats-violents-font-plusieurs-morts-et-provoquent-des-deplacements-de-population_6822292_3212.html"
-      }
-     },
-     {
-      "id": "monde-80bswj",
-      "ajout": "2026-12-17T06:41",
-      "heure": "6 h 41",
-      "categorie": "Monde",
-      "titre": "Google paie un milliard de dollars pour solder les poursuites sur l'IA destinée aux jeunes",
-      "resume": "Google a accepté de verser un milliard de dollars pour mettre fin aux poursuites de l'agence américaine de protection des consommateurs. L'autorité reprochait au groupe d'avoir imposé des outils d'intelligence artificielle par défaut aux élèves dans son moteur de recherche. Les établissements scolaires et les parents pourront désormais utiliser une version sans ces résumés générés par IA.",
-      "enjeu": "La régulation des technologies et de la protection des mineurs crée de nouvelles contraintes de conformité pour les géants du numérique. Cet accord financier pourrait pousser d'autres régulateurs dans le monde à exiger des restrictions similaires sur le déploiement de l'intelligence artificielle.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-google-paie-un-milliard-de-dollars-solder-poursuites-ftc-ia-jeunes-ecoles-eleves"
-      }
-     },
-     {
-      "id": "monde-1krj3oa",
-      "ajout": "2026-12-17T06:15",
-      "heure": "6 h 15",
-      "categorie": "Monde",
-      "titre": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
-      "resume": "Les services de renseignement canadiens affirment que plusieurs fusillades récentes contre des commerces juifs, des synagogues et le consulat américain à Toronto suivent des méthodes iraniennes. Ils indiquent également avoir déjoué des projets d'attaques meurtrières coordonnés par Téhéran. Les autorités canadiennes surveillent de près ces menaces.",
-      "enjeu": "Les accusations d'ingérence étrangère accentuent les risques géopolitiques et peuvent détériorer les relations diplomatiques mondiales. Cette situation risque d'entraîner des mesures de sécurité renforcées et de nouvelles sanctions internationales contre l'Iran.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain"
-      }
-     },
-     {
-      "id": "monde-1q21bv0",
-      "ajout": "2026-12-17T06:07",
-      "heure": "6 h 07",
-      "categorie": "Monde",
-      "titre": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE",
-      "resume": "L'économiste espagnol Pablo Hernandez de Cos a été officiellement nommé à la présidence de la Banque centrale européenne. Actuel directeur de la Banque des règlements internationaux, il succédera à Christine Lagarde le 8 février 2027. Son mandat débutera ainsi au terme de celui de l'actuelle présidente.",
-      "enjeu": "La Banque centrale européenne pilote la politique monétaire et les taux d'intérêt de la zone euro, ce qui influence les marchés financiers mondiaux et le commerce international. Le profil du nouveau président sera scruté de près par les investisseurs pour anticiper sa future gestion de l'inflation.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
-      }
-     },
-     {
-      "id": "monde-3oi4k1",
-      "ajout": "2026-12-17T05:39",
-      "heure": "5 h 39",
-      "categorie": "Monde",
-      "titre": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
-      "resume": "Le sommet du G20 s'est achevé sur une déclaration finale sans mention du climat ni du conflit en Ukraine. En parallèle, des rumeurs affirmant que Donald Trump avait insulté Emmanuel Macron et Andy Burnham ont circulé sur les réseaux sociaux. Ces vidéos virales se sont révélées trompeuses après vérification.",
-      "enjeu": "La désinformation et les polémiques virales peuvent parasiter les relations diplomatiques lors des grands sommets économiques mondiaux. Ces frictions médiatiques compliquent la lisibilité des engagements pris par les grandes puissances sur le commerce et le climat.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham"
-      }
-     },
-     {
-      "id": "monde-1g0leoq",
-      "ajout": "2026-12-17T05:34",
-      "heure": "5 h 34",
-      "categorie": "Monde",
-      "titre": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à…",
-      "resume": "Le renseignement canadien attribue à l'Iran des attaques perpétrées contre des sites communautaires juifs et le consulat des États-Unis. Face à ces accusations, le premier ministre canadien Mark Carney a publiquement averti que le pays assurerait sa défense. Ottawa dénonce des actions hostiles menées sur son territoire.",
-      "enjeu": "Une crise diplomatique ouverte entre le Canada et l'Iran peut accentuer les tensions sécuritaires en Amérique du Nord et affecter la coopération internationale. Une réponse musclée du gouvernement canadien pourrait se traduire par des sanctions bilatérales ou des expulsions diplomatiques.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html"
-      }
-     },
-     {
-      "id": "monde-nibcxr",
-      "ajout": "2026-12-17T05:15",
-      "heure": "5 h 15",
-      "categorie": "Monde",
-      "titre": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
-      "resume": "Les dirigeants européens ont formalisé la nomination de Pablo Hernandez de Cos pour diriger la BCE à partir de début 2027. Ils ont également validé l'arrivée de la Française Laurence Boone et de l'Allemand Markus au directoire de l'institution. Cette nouvelle équipe succédera à celle menée par Christine Lagarde.",
-      "enjeu": "Le renouvellement de l'équipe dirigeante de la BCE oriente la stabilité financière de la zone euro, partenaire commercial majeur de l'Asie. Les choix de ces dirigeants auront un impact direct sur la valeur de l'euro et sur le coût du crédit pour les entreprises.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce"
-      }
-     },
-     {
-      "id": "monde-1xwb1v2",
-      "ajout": "2026-12-17T05:00",
-      "heure": "5 h 00",
-      "categorie": "Monde",
-      "titre": "L’ONU face à une crise inédite, faute de successeur désigné à Antonio Guterres",
-      "resume": "Le Conseil de sécurité des Nations unies a échoué pour la onzième fois à désigner le successeur d'Antonio Guterres. Le mandat de l'actuel secrétaire général s'achève le 31 décembre, laissant planer une incertitude totale sur la direction future. L'ONU traverse ainsi une crise diplomatique sans précédent.",
-      "enjeu": "Le blocage de la gouvernance à l'ONU montre la polarisation des grandes puissances et affaiblit le multilatéralisme nécessaire au commerce mondial. L'absence de consensus au Conseil de sécurité pourrait créer une vacance inédite à la tête de l'organisation internationale.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html"
-      }
-     },
-     {
-      "id": "france-1qexhen",
-      "ajout": "2026-12-17T04:52",
-      "heure": "4 h 52",
-      "categorie": "France",
-      "titre": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue…",
-      "resume": "Le ministre Sébastien Lecornu a déclenché deux nouveaux recours à l'article 49.3 pour faire passer les budgets de l'État et de la Sécurité sociale pour 2027. Ces textes doivent encore faire face aux motions de censure déposées par l'opposition de gauche. L'adoption définitive dépendra du rejet de ces motions au Parlement.",
-      "enjeu": "L'adoption des lois de finances fixe le cadre fiscal et les dépenses publiques de la deuxième économie européenne. L'utilisation d'outils constitutionnels d'urgence montre de fortes tensions parlementaires qui pourraient alimenter l'incertitude politique en France.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-1jgad8p",
-      "ajout": "2026-12-17T04:44",
-      "heure": "4 h 44",
-      "categorie": "Monde",
-      "titre": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
-      "resume": "Le président Abdelmadjid Tebboune a fait savoir que l'Algérie ne postulerait pas pour recevoir la Coupe d'Afrique des nations 2028 ni la prochaine édition féminine. Le pays avait déjà abandonné ses projets d'accueil pour les tournois de 2025 et 2027. Cette décision confirme le retrait d'Alger de la course à l'organisation de ces compétitions.",
-      "enjeu": "L'organisation de grands événements sportifs génère des retombées économiques et des flux touristiques pour les pays hôtes. Ce retrait modifie la concurrence entre les pays africains pour attirer ces investissements d'infrastructures.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate"
-      }
-     },
-     {
-      "id": "monde-1i3brz0",
-      "ajout": "2026-12-17T04:20",
-      "heure": "4 h 20",
-      "categorie": "Monde",
-      "titre": "Au Sénégal, des travailleurs des JOJ protestent pour dénoncer des salaires impayés",
-      "resume": "Des centaines de travailleurs des Jeux olympiques de la jeunesse au Sénégal manifestent pour obtenir leurs rémunérations. Ils réclament au comité organisateur le paiement du mois de novembre ainsi que leurs indemnités de fin de contrat. Le mouvement intervient environ un mois après la conclusion de la compétition.",
-      "enjeu": "La gestion des coûts et des rémunérations lors d'événements internationaux influe sur le climat social et la crédibilité des organisateurs. Ces tensions salariales peuvent compliquer la clôture comptable du comité et impacter l'image du pays auprès des partenaires internationaux.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s"
-      }
-     },
-     {
-      "id": "france-114dr4r",
-      "ajout": "2026-12-17T03:56",
-      "heure": "3 h 56",
-      "categorie": "France",
-      "titre": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka,…",
-      "resume": "Marine Le Pen et le Rassemblement national refusent de se mettre en retrait lors de l'hommage à Ginette Kolinka. Le parti souhaite affirmer sa place dans les cérémonies officielles pour éviter d'être jugé illégitime. Cette présence continue néanmoins de provoquer des débats sur son ancrage républicain.",
-      "enjeu": "Les choix de positionnement des partis politiques modifient les dynamiques électorales dans les grandes démocraties occidentales. Ces stratégies visent à rassurer l'opinion et les observateurs institutionnels en vue des prochaines échéances électorales.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-qnafin",
-      "ajout": "2026-12-17T03:45",
-      "heure": "3 h 45",
-      "categorie": "Monde",
-      "titre": "Au Brésil, la semaine de travail de cinq jours entre en vigueur",
-      "resume": "Le Brésil applique désormais la semaine de travail de cinq jours pour 15 millions de salariés, leur garantissant deux jours de repos sans perte de revenu. Cette réforme est née de la mobilisation en ligne d'un employé de pharmacie en 2023. Elle transforme en profondeur l'organisation du travail dans le pays.",
-      "enjeu": "La réduction du temps de travail dans une grande économie émergente modifie le coût du travail et la productivité des entreprises. Cela pourrait influencer la consommation intérieure au Brésil ainsi que la compétitivité de ses exportations.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html"
-      }
-     },
-     {
-      "id": "france-jbnjzz",
-      "ajout": "2026-12-17T03:37",
-      "heure": "3 h 37",
-      "categorie": "France",
-      "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne…",
-      "resume": "La Cour de cassation étudiera le 4 mars le recours de Marine Le Pen contre sa condamnation en appel pour détournement de fonds publics européens. Les questions prioritaires de constitutionnalité soulevées par sa défense ont été examinées par la juridiction. L'issue de cette audience déterminera la validité juridique de sa peine.",
-      "enjeu": "Les procédures judiciaires visant des responsables politiques de premier plan peuvent bousculer le calendrier électoral et la vie politique d'un pays. La décision de la plus haute juridiction précisera le cadre juridique entourant l'usage des fonds européens.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-wkim8p",
-      "ajout": "2026-12-17T02:52",
-      "heure": "2 h 52",
-      "categorie": "France",
-      "titre": "Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à…",
-      "resume": "Deux ans après sa condamnation à deux ans de prison ferme pour un accident de la route en février 2023, Pierre Palmade a pris la parole. L'humoriste s'est exprimé dans un entretien vidéo mené par Mireille Dumas. Des extraits de cet échange ont été relayés à la télévision.",
-      "enjeu": "Cette actualité judiciaire et médiatique relève du suivi de faits divers en France, sans impact économique ou commercial direct.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-hlbv2z",
-      "ajout": "2026-12-17T02:30",
-      "heure": "2 h 30",
-      "categorie": "Économie",
-      "titre": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
-      "resume": "L'Oréal et EssilorLuxottica vont acquérir chacun 12 % de la marque de luxe Giorgio Armani, suivant les dispositions testamentaires du créateur. Les héritiers de Giorgio Armani conserveront de leur côté 3 % des parts. L'opération a été officialisée par la fondation du couturier italien.",
-      "enjeu": "L'entrée de groupes mondiaux au capital d'Armani consolide les liens dans l'industrie mondiale du luxe, un secteur très dépendant de la demande des consommateurs asiatiques. Cette réorganisation prépare l'avenir commercial de la maison italienne face aux géants du marché.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/16/l-oreal-et-essilorluxottica-entrent-au-capital-d-armani_6822271_3234.html"
-      }
-     },
-     {
-      "id": "conomie-2gzhqg",
-      "ajout": "2026-12-17T02:00",
-      "heure": "2 h 00",
-      "categorie": "Économie",
-      "titre": "Quatre ans de prison avec sursis requis contre Vincent Bolloré pour corruption au Togo",
-      "resume": "Quatre ans de prison avec sursis ont été requis contre Vincent Bolloré pour des faits de corruption au Togo entre 2009 et 2011. La justice lui reproche d'avoir financé la communication du président togolais en échange d'avantages pour gérer le port de Lomé. Le procès de l'homme d'affaires touche à sa fin à Paris.",
-      "enjeu": "Les poursuites pour corruption internationale exposent les entreprises à des risques judiciaires majeurs sur les marchés émergents et les infrastructures portuaires stratégiques. Le verdict final fixera les conséquences concrètes pour la gouvernance du groupe Bolloré.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html"
-      }
-     },
-     {
-      "id": "science-1thhg2w",
-      "ajout": "2026-12-17T02:00",
-      "heure": "2 h 00",
-      "categorie": "Science",
-      "titre": "Chez les néandertaliens, des techniques de boucherie différentes pour la viande humaine et celle de renne",
-      "resume": "Des analyses menées sur le site des Pradelles en Charente révèlent que les néandertaliens découpaient la viande humaine différemment de celle des rennes il y a 60 000 ans. Les animaux étaient débités en bandes pour être conservés, tandis que les restes humains montrent des marques de découpe distinctes. Ces résultats précisent les comportements de ces hominidés.",
-      "enjeu": "Cette découverte apporte un éclairage scientifique sur l'évolution humaine et l'archéologie, sans lien avec l'économie ou les marchés financiers.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/16/chez-les-neandertaliens-des-techniques-de-boucherie-differentes-pour-la-viande-humaine-et-celle-de-renne_6822266_1650684.html"
-      }
-     },
-     {
-      "id": "science-oy37kb",
-      "ajout": "2026-12-17T00:05",
-      "heure": "0 h 05",
-      "categorie": "Science",
-      "titre": "Maladie des langes bleus : le mystère de la couche qui vire à l’indigo, résolu après six décennies",
-      "resume": "Des chercheurs ont enfin découvert l'origine génétique de la maladie des langes bleus après plus de soixante ans d'interrogations. Cette pathologie rare colore les couches des bébés en bleu et entraîne des dépôts calciques dans leurs reins. Cette avancée permet d'expliquer le mécanisme biologique de cette maladie familiale.",
-      "enjeu": "L'identification d'anomalies génétiques rares fait progresser la recherche biomédicale et peut ouvrir la voie à des thérapies innovantes pour l'industrie de la santé.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html"
       }
      }
     ],
@@ -3522,10 +3522,446 @@
    }
   },
   "foot/derniere": {
-   "ts": 1797498629246,
+   "ts": 1797557059664,
    "data": {
-    "maj": "jeudi 17 décembre, 16 h 10 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "ligue 1-1j2ks68",
+      "date": "2026-12-18",
+      "cat": "Ligue 1",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Une sanction, mais pas là où le club l'attendait : privé d'un point par la DNCG, le secteur sportif de l'OM paye à nouveau les pots cassés",
+      "resume": "En levant les restrictions sur la masse salariale de l'OM, la DNCG a reconnu jeudi que la trajectoire financière du club était positive, mais elle a aussi retiré un point à l'équipe et c'est un coup dur pour le deuxième de Ligue 1, qui ne s'attendait pas à cette sanction sportive.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Une-sanction-mais-pas-la-ou-le-club-l-attendait-prive-d-un-point-par-la-dncg-le-secteur-sportif-de-l-om-paye-a-nouveau-les-pots-casses/1751722#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-1msbyed",
+      "date": "2026-12-18",
+      "cat": "Coach",
+      "clubs": [
+       "Monaco"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Nous avons atteint l'objectif fixé par le club » : Filipe Luis satisfait de la qualification et de la première place obtenue par Monaco…",
+      "resume": "Filipe Luis, l'entraîneur de Monaco, estime que le contrat est rempli pour son équipe, qui s'est largement imposée ce jeudi contre Lincoln Red Imps (6-0) en Ligue Conférence et a conclu la phase de ligue à la première place.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-nous-avons-atteint-l-objectif-fixe-par-le-club-filipe-luis-satisfait-de-la-qualification-et-de-la-premiere-place-obtenue-par-monaco-en-ligue-conference/1751721#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-c4tkil",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Frais de scolarité pour ses enfants, appartement, véhicule... Le projet de compte en banque caché de la FIFA pour Gianni Infantino",
+      "resume": "Gianni Infantino, via deux avocats très proches, avait pour projet, l'an dernier, de faire ouvrir un compte distinct, appartenant à la FIFA et financé par celle-ci, mais géré par ses proches, afin de prendre en charge ses dépenses personnelles. Certains membres de la FIFA sont intervenus et ont…",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Frais-de-scolarite-pour-ses-enfants-appartement-vehicule-le-projet-de-compte-en-banque-cache-de-la-fifa-pour-gianni-infantino/1751655#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-xyg4qn",
+      "date": "2026-12-18",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Droits TV de la Ligue 1 : des explications qui n'ont pas complètement convaincu",
+      "resume": "Les trois représentants de la Ligue et de sa filiale LFP Média ont répondu pendant deux heures, jeudi, aux questions de la commission culture du Sénat sur l'attribution des droits de la L1 à BeIN Sports.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Droits-tv-de-la-ligue-1-des-explications-qui-n-ont-pas-completement-convaincu/1751717#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1yaq0j",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Monaco 1er, Fribourg, l'Atalanta et Brighton directement en huitièmes, Getafe et Hearts dans le top 24 : le bilan après la phase de ligue…",
+      "resume": "La phase de ligue de Ligue Conférence s'est achevée jeudi soir avec la balade de Monaco face aux Lincoln Red Imps (6-0). Voici le classement, les qualifiés pour les huitièmes de finale, pour les 16es de finale ainsi que les éliminés.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Monaco-1er-fribourg-l-atalanta-et-brighton-directement-en-huitiemes-getafe-et-hearts-dans-le-top-24-le-bilan-apres-la-phase-de-ligue-de-ligue-conference/1751715#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-ugmbll",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Belmokhtar : « Une sensation indescriptible »",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Ligue-conference-monaco-belmokhtar-une-sensation-indescriptible/20247903#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1epxzph",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Benfica et Porto rejoignent les quarts de finale de la Coupe du Portugal sans convaincre",
+      "resume": "Benfica et Porto se sont qualifiés pour les quarts de finale de la Coupe du Portugal ce jeudi soir. Mais ils n'ont pas été resplendissants.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Benfica-et-porto-rejoignent-les-quarts-de-finale-de-la-coupe-du-portugal-sans-convaincre/1751714#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1kntbgd",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Lassé par son faible temps de jeu, Endrick ne se projette plus au Real Madrid : « Je veux partir »",
+      "resume": "Alors que son temps de jeu est très réduit, l'attaquant du Real Madrid Endrick souhaite partir cet hiver. Il l'a annoncé ce jeudi après la victoire en Coupe du Roi.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Lasse-par-son-faible-temps-de-jeu-endrick-ne-se-projette-plus-au-real-madrid-je-veux-partir/1751713#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-15sdzb4",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Idumbo : « J'ai pu montrer mes qualités »",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Ligue-conference-monaco-idumbo-j-ai-pu-montrer-mes-qualites/20247902#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-nkkg86",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Liverpool",
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Everton-Manchester City et Liverpool-Crystal Palace en demi-finales de la League Cup",
+      "resume": "Le tirage au sort des demi-finales de la Coupe de la Ligue anglaise n'a pas abouti à un choc City-Liverpool, ni à un derby Everton-Liverpool.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Everton-manchester-city-et-liverpool-crystal-palace-en-demi-finales-de-la-league-cup/1751712#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-ca07pl",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Netflix obtient les droits exclusifs aux États-Unis pour la retransmission en anglais et en espagnol des éditions 2030 et 2034 de la Coupe…",
+      "resume": "Alors que Fox a annoncé la semaine dernière ne plus être le diffuseur des Coupes du monde pour 2030 et 2034, Netflix va lui succéder sur le marché nord-américain.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Netflix-obtient-les-droits-exclusifs-aux-etats-unis-pour-la-retransmission-en-anglais-et-en-espagnol-des-editions-2030-et-2034-de-la-coupe-du-monde/1751709#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ldc-prbly2",
+      "date": "2026-12-18",
+      "cat": "LDC",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Real Madrid",
+      "resume": "Le Real Madrid est un club de football espagnol fondé en 1902. L'équipe de la \"Maison Blanche\", surnommée \"Merengue\" en raison de la couleur blanche du maillot, évolue dans le stade Santiago-Bernabeu. Le Real est le club le plus titré de l'histoire en Ligue des champions avec 14 sacres. A son…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/real-madrid_DN-202304140701.html"
+      }
+     },
+     {
+      "id": "europe-dmcyxd",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Ligue Conférence: les quatre adversaires potentiels de Monaco en huitièmes de finale",
+      "resume": "Directement qualifiée pour les 8es de finale de la Ligue Conférence à la faveur de sa première place, l'AS Monaco, qui a surclassé Lincoln Red Imps 6-0 jeudi soir, peut hériter de l'Ajax Amsterdam au prochain tour. Voici ses quatre adversaires potentiels pour une place en quarts.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/europa-conference-league/ligue-conference-les-quatre-adversaires-potentiels-de-monaco-en-huitiemes-de-finale_AN-202612171065.html"
+      }
+     },
+     {
+      "id": "mercato-1ac6jr4",
+      "date": "2026-12-18",
+      "cat": "Mercato",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Mercato: \"Je veux quitter le Real\", la grande annonce d’Endrick",
+      "resume": "Au terme de la qualification du Real Madrid pour les 8es de finale de la Coupe du Roi sur la pelouse d’Avila (3-1), Endrick a fait passer un message clair: il souhaite partir du Real Madrid au plus tôt face à son maigre temps de jeu.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-je-veux-quitter-le-real-la-grande-annonce-d-endrick_AN-202612171063.html"
+      }
+     },
+     {
+      "id": "blessure-8cbqgo",
+      "date": "2026-12-18",
+      "cat": "Blessure",
+      "clubs": [
+       "PSG",
+       "Barça"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Dembélé quasi fantomatique... peut-on lui donner le bénéfice du doute (pour la 3e fois) ?",
+      "resume": "Va-t-il refaire le coup, une troisième fois. Pas toujours en vu sur ses premières parties de saison au PSG depuis 2024, Ousmane Dembélé a pris la (très) bonne habitude de bien terminer ses saisons. Sa forme étincelante dans les sprints finaux a été capitale dans les succès européens du club…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/video-dembele-quasi-fantomatique-peut-on-lui-donner-le-benefice-du-doute-pour-la-3e-fois_VN-202612171064.html"
+      }
+     },
+     {
+      "id": "europe-ggb1ra",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Un individu au profil inquiétant perché sur un poteau: récit de six heures d’angoisse au centre d’entraînement du Bayern",
+      "resume": "Un homme de 26 ans, qui pourrait être sujet à des troubles mentaux, s'est hissé en haut d'un poteau de projecteur du centre d'entraînement du Bayern Munich ce jeudi. Après avoir exigé d'échanger avec Joshua Kimmich, il n'a accepté de descendre que six heures plus tard, malgré un énorme dispositif…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/bundesliga/un-individu-au-profil-inquietant-perche-sur-un-poteau-recit-de-six-heures-d-angoisse-au-centre-d-entrainement-du-bayern_AN-202612171054.html"
+      }
+     },
+     {
+      "id": "ldc-cqcouk",
+      "date": "2026-12-18",
+      "cat": "LDC",
+      "clubs": [
+       "PSG",
+       "Bayern"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Bayern Munich",
+      "resume": "Le FC Bayern Munich situé en Allemagne est un club de football participant à des compétitions nationales et internationales dont le palmarès est l’un des plus prestigieux d’Europe. En 2013, le club bavarois a réalisé un triplé historique dans l'histoire du sport Allemand : coupe, championnat et…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/bayern-de-munich_DN-201307180413.html"
+      }
+     },
+     {
+      "id": "europe-8dcfd3",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Monaco-Lincoln Red Imps: l'ASM se balade et accroche la première place de la Ligue Conference",
+      "resume": "L'AS Monaco a fait le boulot et s'est baladé face au petit poucet Lincoln Red Imps, jeudi soir, lors de la dernière journée de Ligue Conference. Les Monégasques l'ont emporté 6-0 et terminent donc à la première place de la phase de ligue. Ils s'assurent de recevoir au match retour jusqu'à la…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/europa-conference-league/direct-monaco-lincoln-red-imps-suivez-le-match-de-la-derniere-journee-de-ligue-conference-en-live_LS-202612170547.html"
+      }
+     },
+     {
+      "id": "mercato-aw4t4",
+      "date": "2026-12-18",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Arsenal"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Mercato: Leipzig ferme la porte à un départ d'Antonio Nusa, évoqué au PSG",
+      "resume": "Alors que son nom circule du côté du PSG et d'Arsenal, Antonio Nusa devrait finir la saison au RB Leipzig, selon l'état-major du club allemand.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-leipzig-ferme-la-porte-a-un-depart-d-antonio-nusa-evoque-au-psg_AV-202612171040.html"
+      }
+     },
+     {
+      "id": "europe-1gfq4rc",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Avila-Real Madrid: sans forcer son talent, le Real Madrid de Vinicius file en 8es de finale de la Coupe du Roi",
+      "resume": "Le Real Madrid se qualifie pour les 8es de finale de la Coupe du Roi après sa victoire 3-1 sur la pelouse du Real Avila (4e division). Dumfries, Espi et Vinicius sont les buteurs ce soir d'une rencontre assez terne.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/copa-del-rey/direct-avila-real-madrid-suivez-le-16e-de-finale-de-coupe-du-roi-en-live_LS-202612170853.html"
+      }
+     },
+     {
+      "id": "mercato-3zxnr6",
+      "date": "2026-12-18",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Droits TV : nouvelle humiliation en vue pour la L1",
+      "resume": "Alors que plusieurs championnats européens rencontrent des difficultés à valoriser leurs droits télévisés, le football écossais s’apprête à réaliser une belle opération financière. Selon les (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4756038546098506472-droits-tv-nouvelle-humiliation-en-vue-pour-la-l1"
+      }
+     },
+     {
+      "id": "europe-zdq11f",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "« Je veux quitter le Real Madrid » : Endrick lâche une bombe sur son avenir",
+      "resume": "Après la victoire du Real Madrid face à Avila ce jeudi en Coupe (1-3), Endrick a exprimé publiquement son souhait de quitter les Merengues cet hiver.Depuis plusieurs semaines, l’avenir d’Endrick (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a208220396480298873-je-veux-quitter-le-real-madrid-endrick-lache-une-bombe-sur-son-avenir"
+      }
+     },
+     {
+      "id": "blessure-1qe5p9b",
+      "date": "2026-12-18",
+      "cat": "Blessure",
+      "clubs": [
+       "Milan"
+      ],
+      "fiab": "Rumeur",
+      "titre": "AC Milan : Rabiot explique son gros début de saison",
+      "resume": "Blessé depuis le 6 décembre et absent jusqu’à la fin de l’année, Adrien Rabiot manque grandement à l’AC Milan, où il s’est imposé comme le meilleur joueur de la première partie de saison. Avec 6 buts (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a935305321098994298-ac-milan-rabiot-explique-son-gros-debut-de-saison"
+      }
+     },
+     {
+      "id": "europe-3887qw",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Ligue Europa Conférence : Monaco connait ses adversaires potentiels en 1/8es de finale",
+      "resume": "L’AS Monaco a achevé la phase de ligue à la première place en Ligue Conférence, avec 16 points sur 18 possibles. Les Monégasques connaissent désormais leurs quatre adversaires potentiels en 1/8es de (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3486242709217066471-c4-monaco-connait-ses-adversaires-potentiels-en-1-8es-de-finale"
+      }
+     },
+     {
+      "id": "europe-1c21lje",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Netflix frappe un énorme coup en s’offrant les Coupes du monde 2030 et 2034 aux États-Unis",
+      "resume": "Netflix poursuit son offensive dans le monde du sport et vient de conclure un accord majeur avec la FIFA. La plateforme américaine a officialisé, e ce jeudi soir, l’acquisition des droits de diffusion (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5913701643491310388-netflix-frappe-un-enorme-coup-en-soffrant-les-coupes-du-monde-2030-et-2034-aux-etats-unis"
+      }
+     },
+     {
+      "id": "europe-g44kdq",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : Carlos Espí entre dans l’histoire avec un ratio de buts tout simplement hallucinant !",
+      "resume": "Carlos Espí réalise une performance statistique exceptionnelle dans le championnat espagnol. En effet, l’attaquant affiche actuellement le meilleur ratio de buts par minute de l’histoire du football (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4306779131551546856-real-madrid-carlos-espi-entre-dans-lhistoire-avec-un-ratio-de-buts-tout-simplement-hallucinant"
+      }
+     },
+     {
+      "id": "blessure-y3vl1v",
+      "date": "2026-12-18",
+      "cat": "Blessure",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Premier League : 386 M€ jetés par les fenêtres… la facture astronomique des blessures dévoilée",
+      "resume": "Les pépins physiques coûtent une fortune aux cadors anglais. D’après une étude relayée par The Sun, les clubs de Premier League ont versé 386 millions d’euros de salaires à des joueurs blessés la (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a7154018108694243922-premier-league-386-meur-jetes-par-les-fenetres-la-facture-astronomique-des-blessures-devoilee"
+      }
+     },
+     {
+      "id": "europe-qnwozs",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco"
+      ],
+      "fiab": "Rumeur",
+      "titre": "C4 : les clubs qualifiés pour les 1/8es et les barrages",
+      "resume": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6897997997221659744-c4-les-clubs-qualifies-pour-les-1-8es-et-les-barrages"
+      }
+     },
+     {
+      "id": "europe-1gf7x9v",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco"
+      ],
+      "fiab": "Rumeur",
+      "titre": "C4 : Monaco cartonne Lincoln et termine premier de la phase de ligue",
+      "resume": "Carton plein pour Monaco en Ligue Conférence. Les joueurs de Filipe Luis se sont imposés sans bouleverser les prévisions ce jeudi soir face à Lincoln, modeste club de Gibraltar (6-0). Edan Diop a (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a1519528656418211940-c4-monaco-cartonne-lincoln-et-termine-premier-de-la-phase-de-ligue"
+      }
+     },
+     {
+      "id": "europe-17z9i9r",
+      "date": "2026-12-18",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Coupe du Roi : sans Mbappé, le Real Madrid fait le job face à Avila",
+      "resume": "Ce jeudi soir, les 16es de finale de la Coupe du Roi se poursuivaient avec une affiche pour le moins déséquilibrée entre le Real Madrid et le Real Avila, pensionnaire de 4e division espagnol. Privés (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2159350463022528445-coupe-du-roi-sans-mbappe-le-real-madrid-fait-le-job-face-a-avila"
+      }
+     },
      {
       "id": "europe-1vpbyy3",
       "date": "2026-12-17",
@@ -3958,471 +4394,15 @@
        "titre": "L'Équipe — Football",
        "url": "https://www.lequipe.fr/Football/Actualites/Psg-f-olga-carmona-serieusement-touchee-a-une-cheville/1751442#at_medium=RSS_feeds"
       }
-     },
-     {
-      "id": "europe-7hcddn",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Une quête presque éternelle et le début d'une dynastie : ce PSG version Luis Enrique est insatiable",
-      "resume": "Il faudra, un jour prochain, dans pas trop longtemps sans doute, que l'on trouve un surnom à cette génération parisienne-là. Les « Invincibles » étant déjà pris, il faudra trouver autre chose qui décrive précisément ce que les supporters parisiens voient et ressentent depuis trois ans. Cette équipe…",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Une-quete-presque-eternelle-et-le-debut-d-une-dynastie-ce-psg-version-luis-enrique-est-insatiable/1751438#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-st605l",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Naples"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Naples prend la porte dès les huitièmes de finale de la Coupe d'Italie face à la Fiorentina",
-      "resume": "En crise de résultats ces dernières semaines, Naples s'est un peu plus enfoncé dans le doute en tombant à domicile face à la Fiorentina (1-1, 4-5 aux t.a.b.) dès les huitièmes de finale de la Coupe d'Italie.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Naples-prend-la-porte-des-les-huitiemes-de-finale-de-la-coupe-d-italie-face-a-la-fiorentina/1751436#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-umzse9",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Officiel",
-      "titre": "Le Brésil apporte officiellement son soutien à Gianni Infantino, candidat à la présidence de la FIFA face à Philippe Diallo",
-      "resume": "Près d'un mois après que les dix membres de la Conmebol ont apporté leur « soutien ferme » et « à l'unanimité » au président de la FIFA, Gianni Infantino, candidat à sa réélection le 18 mars 2027, face notamment à Philippe Diallo, le Brésil s'est de son côté positionné officiellement en faveur de…",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Le-bresil-apporte-officiellement-son-soutien-a-gianni-infantino-candidat-a-la-presidence-de-la-fifa-face-a-philippe-diallo/1751431#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-3udsa4",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "OL"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Egurrola : « L'OL Lyonnes va tout chercher »",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Video/Ligue-des-champions-f-egurrola-l-ol-lyonnes-va-tout-chercher/20247827#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-6qh5r1",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Une soirée frustrante contre le Mamelodi Sundowns pour ne pas dire plus : Ousmane Dembélé est-il vraiment la solution à droite ?",
-      "resume": "De nouveau aligné à droite au PSG, où sa complémentarité avec Achraf Hakimi a ressurgi par séquences mercredi contre le Mamelodi Sundowns (2-0), Ousmane Dembélé a peiné et paye les absences longue durée de Khvitcha Kvaratskhelia et Désiré Doué.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Une-soiree-frustrante-contre-le-mamelodi-sundowns-pour-ne-pas-dire-plus-ousmane-dembele-est-il-vraiment-la-solution-a-droite/1751427#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-x8hjok",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Liverpool"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Liverpool régale face à Bournemouth et rallie les demi-finales de la Coupe de la Ligue",
-      "resume": "Grâce à un doublé de Victor Muñoz et des jeunes inspirés, Liverpool s'est qualifié mercredi pour les demi-finales de la Coupe de la Ligue après s'être imposé face à Bournemouth (4-2) à Anfield. Crystal Palace, vainqueur de Sunderland (1-0), sera également en demies.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Liverpool-regale-face-a-bournemouth-et-rallie-les-demi-finales-de-la-coupe-de-la-ligue/1751425#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ldc-1atfgtx",
-      "date": "2026-12-17",
-      "cat": "LDC",
-      "clubs": [
-       "PSG",
-       "OL",
-       "Juventus"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Ligue des champions : OL Lyonnes boucle la phase de ligue en tête, le PSG et le Paris FC qualifiés en play-offs",
-      "resume": "En s'imposant sans trembler à domicile face aux Suédoises de Häcken (2-0), OL Lyonnes conclut la phase de ligue à la première place. Dans le même temps, le PSG et le Paris FC ont assuré leur qualification en play-offs grâce à leurs succès respectifs contre la Juventus (1-0) et le Servette FC (1-0).",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Ligue-des-champions-ol-lyonnes-boucle-la-phase-de-ligue-en-tete-le-psg-et-le-paris-fc-qualifies-en-play-offs/1751423#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1elxc7a",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Naples"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Une bagarre dingue en Coupe d'Italie, McTominay termine la bouche en sang",
-      "resume": "Coups de tête, gifles et coups de poing... une violente bagarre a éclaté lors du match de Coupe d'Italie ce mercredi entre Naples et la Fiorentina. Scott McTominay a quitté le terrain le visage ensanglanté.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-d-italie/une-bagarre-dingue-en-coupe-d-italie-mc-tominay-termine-la-bouche-en-sang_AV-202612160910.html"
-      }
-     },
-     {
-      "id": "ldc-umnry7",
-      "date": "2026-12-17",
-      "cat": "LDC",
-      "clubs": [
-       "PSG",
-       "OL",
-       "Barcelone"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Ligue des champions féminine: OL Lyonnes en tête de la phase de groupe, le PSG et le Paris FC en barrages",
-      "resume": "OL Lyonnes a terminé en tête la première phase de la Ligue des champions féminine après avoir battu (2-0), à dix contre onze, les Suédoises de Häcken, mercredi au Groupama stadium, profitant de la défaite de Barcelone à Munich. Le PSG et le Paris FC poursuivent aussi l’aventure européenne.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/feminin/ligue-des-champions/ligue-des-champions-feminine-ol-lyonnes-en-tete-de-la-phase-de-groupe-le-psg-et-le-paris-fc-en-barrages_AD-202612160899.html"
-      }
-     },
-     {
-      "id": "mercato-1karm7w",
-      "date": "2026-12-17",
-      "cat": "Mercato",
-      "clubs": [
-       "Barça",
-       "Barcelone",
-       "Manchester City"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Mercato: \"Nous n'avons pas besoin de lui mais il s'intégrerait parfaitement\", Cubarsi ouvre la porte à un transfert de Haaland au Barça",
-      "resume": "Interrogé par la presse espagnole sur une éventuelle arrivée d'Erling Haaland à Barcelone, Pau Cubarsi a d'abord assuré que les Catalans n'avait \"pas besoin de lui\", avant de vanter les qualités de l'attaquant de Manchester City.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-nous-n-avons-pas-besoin-de-lui-mais-il-s-integrerait-parfaitement-cubarsi-ouvre-la-porte-a-un-transfert-de-haaland-au-barca_AV-202612160893.html"
-      }
-     },
-     {
-      "id": "europe-1qm0wb0",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Dortmund"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Erling Haaland",
-      "resume": "Erling Braut Haaland est né le 21 juillet 2000 à Leeds, ville où évoluait son père, lui aussi footballeur professionnel. Un des grands espoirs du football mondial, il évolue au poste d'attaquant au Borussia Dortmund.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/erling-haaland_DN-202108310509.html"
-      }
-     },
-     {
-      "id": "coach-1f9uycs",
-      "date": "2026-12-17",
-      "cat": "Coach",
-      "clubs": [
-       "Barça",
-       "Barcelone"
-      ],
-      "fiab": "Très fiable",
-      "titre": "FC Barcelone",
-      "resume": "Le FC Barcelone, ou Barça, est un club de football espagnol fondé en 1899, situé en Catalogne. L'équipe, surnommée Blaugrana, évolue au Camp Nou, stade de près de 100.000 places. A son palmarès, 26 titres de champion d'Espagne, 31 Coupes du roi, cinq Ligues des champions notamment. Xavi est…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/liga/fc-barcelone_DN-202304140698.html"
-      }
-     },
-     {
-      "id": "europe-1kas4qs",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Il faut savoir quitter la table quand le respect n’est plus servi\": l'étonnant message d'Abdoulaye Touré sur son départ du Havre",
-      "resume": "Parti du Havre l'été dernier après en avoir été le capitaine, Abdoulaye Touré a fini par prendre la parole ce mercredi sur Instagram.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ligue-1/il-faut-savoir-quitter-la-table-quand-le-respect-n-est-plus-servi-l-etonnant-message-d-abdoulaye-toure-sur-son-depart-du-havre_AV-202612160877.html"
-      }
-     },
-     {
-      "id": "mercato-dvw7zh",
-      "date": "2026-12-17",
-      "cat": "Mercato",
-      "clubs": [
-       "Monaco",
-       "Real Madrid"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Personne ne croyait en lui\": les confidences de Jardim sur les débuts de Mbappé à Monaco",
-      "resume": "Dans une interview accordée à Record, Leonardo Jardim s'est souvenu du jour où il a découvert le talent de Kylian Mbappé à Monaco. À l'époque, le technicien portugais assure qu'il avait dû insister pour prolonger et donner sa chance à la future superstar du Real Madrid.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/kylian-mbappe/personne-ne-croyait-en-lui-les-confidences-de-jardim-sur-les-debuts-de-mbappe-a-monaco_AV-202612160867.html"
-      }
-     },
-     {
-      "id": "ldc-obggml",
-      "date": "2026-12-17",
-      "cat": "LDC",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Vinicius Junior",
-      "resume": "Vinícius José Paixão de Oliveira Júnior, dit Vinicius Junior ou Vinicius, est un footballeur brésilien qui évolue actuellement au Real Madrid. Né le 12 juillet 2000, il quitte son club de Flamengo en 2018 pour rejoindre les Merengue, avec lesquels il remporte deux Ligue des champions et trois…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/liga/vinicius-junior_DN-202409300526.html"
-      }
-     },
-     {
-      "id": "mercato-1xx0y17",
-      "date": "2026-12-17",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Mercato: \"Luis Enrique l'adore\", pour Rothen, le PSG doit foncer sur Vinicius cet hiver",
-      "resume": "Orphelin de Désiré Doué et de Khvicha Kvaratskhelia pour de longs mois, le PSG aurait tout intérêt à se positionner sur Vinicius Junior, et ce dès cet hiver, selon Jérôme Rothen.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-luis-enrique-l-adore-pour-rothen-le-psg-doit-foncer-sur-vinicius-cet-hiver_AV-202612160850.html"
-      }
-     },
-     {
-      "id": "europe-1ygownx",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "PSG-Mamelodi Sundowns: un Paris intraitable remporte un trophée de plus",
-      "resume": "Le PSG a largement dominé les Mamelodi Sundowns ce mercredi lors de la finale de la Coupe intercontinentale et remporte, pour la deuxième année de suite, la compétition (2-0). Ferran Torres et Quentin Ndjantou ont été les buteurs.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-intercontinentale/direct-psg-mamelodi-sundowns-suivez-la-finale-de-la-coupe-intercontinentale-en-live_LS-202612160355.html"
-      }
-     },
-     {
-      "id": "europe-j2ysq8",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : João Neves vole au secours d’Ousmane Dembélé",
-      "resume": "En difficulté lors de ses dernières sorties sous le maillot du PSG, Ousmane Dembélé ne s’est pas plus rassuré face aux Sud-Africains de Mamelodi ce mercredi soir. Malgré le nouveau sacre de son équipe (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3129153099076702582-psg-joao-neves-vole-au-secours-dousmane-dembele"
-      }
-     },
-     {
-      "id": "europe-cxx8lq",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : Vitinha savoure la Coupe Intercontinentale et rend hommage à Luis Enrique",
-      "resume": "Au coup de sifflet final de cette victoire face à Mamelodi Sundowns (2-0), Vitinha affichait sa satisfaction après ce nouveau trophée remporté par le PSG. Le milieu portugais a savouré cette manière (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6619443622165807951-psg-vitinha-savoure-la-coupe-intercontinentale-et-rend-hommage-a-luis-enrique"
-      }
-     },
-     {
-      "id": "europe-34nxpa",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "«Il faut savoir quitter la table quand le respect n’est plus servi» : les adieux énigmatiques d’Abdoulaye Touré au Havre",
-      "resume": "Libre depuis la fin de son contrat au Havre cet été, Abdoulaye Touré a pris la parole ce mercredi dans un post Instagram pour le moins énigmatique. L’ancien capitaine havrais a laissé planer le doute (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8052213092837230795-il-faut-savoir-quitter-la-table-quand-le-respect-nest-plus-servi-les-adieux-enigmatiques-dabdoulaye-toure-au-havre"
-      }
-     },
-     {
-      "id": "europe-2aq22s",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : Warren Zaïre-Emery bat un record dans l’histoire du foot français",
-      "resume": "Warren Zaïre-Emery a encore enrichi son parcours avec le Paris Saint-Germain lors de la finale de la Coupe intercontinentale face aux Mamelodi Sundowns. Le milieu de terrain parisien a disputé sa 13e (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4740709882327514002-psg-warren-zaire-emery-bat-un-record-dans-lhistoire-du-foot-francais"
-      }
-     },
-     {
-      "id": "europe-ew8vkv",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Bagarre violente entre Viery et Scott McTominay, l’Écossais sort avec la bouche en sang",
-      "resume": "Ce mercredi, les huitièmes de finale de la Coupe d’Italie nous ont offert un joli duel entre le Napoli et la Fiorentina. Un match qui a vu la Viola s’imposer après une séance de tirs au but (1-1, 5-4 (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3291322398418337701-bagarre-violente-entre-viery-et-scott-mctominay-lecossais-sort-avec-la-bouche-en-sang"
-      }
-     },
-     {
-      "id": "europe-12hakio",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : João Neves donne le secret des finales parisiennes",
-      "resume": "Le Paris Saint-Germain a une nouvelle fois répondu présent dans un rendez-vous à fort enjeu. Vainqueurs des Mamelodi Sundowns (2-0) en finale de la Coupe intercontinentale, les hommes de Luis Enrique (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6595504098792157404-psg-joao-neves-donne-le-secret-des-finales-parisiennes"
-      }
-     },
-     {
-      "id": "europe-1rch5nk",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "PSG",
-       "Real Madrid",
-       "Barcelone"
-      ],
-      "fiab": "Rumeur",
-      "titre": "AC Milan, Real Madrid, FC Barcelone… le PSG est en train de rentrer dans la cour des très grands !",
-      "resume": "Avec un nouveau sacre en Coupe Intercontinentale, le PSG confirme son changement de dimension et rejoint les plus grands clubs de l’histoire dans les livres de records.Le Paris Saint-Germain ne se (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a9049326194157600696-ac-milan-real-madrid-fc-barcelone-le-psg-est-en-train-de-rentrer-dans-la-cours-des-tres-grands"
-      }
-     },
-     {
-      "id": "ldc-138imf1",
-      "date": "2026-12-17",
-      "cat": "LDC",
-      "clubs": [
-       "PSG",
-       "OL",
-       "Juventus"
-      ],
-      "fiab": "Rumeur",
-      "titre": "LdC (F) : le PSG fait plier la Juventus, l’OL Lyonnes et le Paris FC s’imposent aussi !",
-      "resume": "Carton plein pour les clubs français ce mercredi soir lors de la 6e et dernière journée de la phase de ligue de la Ligue des Champions féminine. Seul en tête au classement général avant le coup (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a204739910552899590-ldc-f-le-psg-fait-plier-la-juventus-lol-lyonnes-et-le-paris-fc-simposent-aussi"
-      }
-     },
-     {
-      "id": "mercato-t9w5f4",
-      "date": "2026-12-17",
-      "cat": "Mercato",
-      "clubs": [
-       "Liverpool",
-       "Manchester City"
-      ],
-      "fiab": "Rumeur",
-      "titre": "League Cup : Liverpool s’offre Bournemouth dans un festival de buts",
-      "resume": "Ce mercredi, les quarts de finale de la League Cup se sont poursuivis. Alors que Manchester City et Crystal Palace se sont qualifiés aux dépens de Bradford (5-0) et Sunderland (1-0), Liverpool et (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a7681770839970767577-league-cup-liverpool-soffre-bournemouth-dans-un-festival-de-buts"
-      }
-     },
-     {
-      "id": "europe-tv4ino",
-      "date": "2026-12-17",
-      "cat": "Europe",
-      "clubs": [
-       "Barcelone",
-       "Atlético"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Coupe du Roi : l’Atlético se qualifie en huitièmes grâce à un quadruplé d’Arnau Ortiz !",
-      "resume": "Au lendemain de la large qualification du FC Barcelone face à Saragosse, l’Atlético de Madrid a imité le rival catalan ce mercredi en seizième de finale de la Coupe du Roi en s’imposant sans trembler (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a1610058191899507557-coupe-du-roi-latletico-se-qualifie-en-huitiemes-grace-a-un-quadruple-darnau-ortiz"
-      }
-     },
-     {
-      "id": "coach-dnzjp",
-      "date": "2026-12-16",
-      "cat": "Coach",
-      "clubs": [
-       "Manchester City"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Enzo Maresca exigeant envers Rayan Cherki, décisif à quatre reprises contre Bratford avec Manchester City : « Il a bien joué aujourd'hui,…",
-      "resume": "Titularisé pour la première fois par Enzo Maresca mardi soir contre Bradford (5-0, D3) en quarts de finale de la Coupe de la Ligue, Rayan Cherki a été décisif sur quatre buts des siens. Pas de quoi contenter pour autant son entraîneur Enzo Maresca, qui espère le voir réitérer ce type de performance.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Enzo-maresca-exigeant-envers-rayan-cherki-decisif-a-quatre-reprises-contre-bratford-avec-manchester-city-il-a-bien-joue-aujourd-hui-mais-il-faut-le-faire-tous-les-jours/1751236#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-nh3hu",
-      "date": "2026-12-16",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "30 000 spectateurs pour la finale de la Coupe intercontinentale entre le PSG et Mamelodi Sundowns ?",
-      "resume": "Alors que 20 000 billets seulement avaient été vendus jusqu'à lundi, les organisateurs attendent près de 30 000 personnes pour la finale de la Coupe intercontinentale entre le PSG et Mamelodi Sundowns, ce mercredi soir (17 heures, en France) au stade Al Rayyan de Doha.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/30-000-spectateurs-pour-la-finale-de-la-coupe-intercontinentale-entre-le-psg-et-mamelodi-sundowns/1751234#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1lbbbfn",
-      "date": "2026-12-16",
-      "cat": "Europe",
-      "clubs": [
-       "Barcelone"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Lamine Yamal atteint les 250 M€, un nouveau record dans l'histoire de Transfermarkt",
-      "resume": "Avec une valeur marchande estimée à 250 millions d'euros par Transfermarkt, Lamine Yamal est devenu le premier joueur de l'histoire du site spécialisé à atteindre un tel montant. Une nouvelle marque symbolique pour l'ailier du FC Barcelone, dont la cote ne cesse de grimper depuis ses débuts…",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Lamine-yamal-atteint-les-250-m-et-8364-un-nouveau-record-dans-l-histoire-de-transfermarkt/1751232#at_medium=RSS_feeds"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1797498629246,
+   "ts": 1797557199285,
    "data": {
-    "maj": "jeudi 17 décembre, 16 h 10 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4430,20 +4410,30 @@
       "nom": "S&P 500",
       "quoi": "Les 500 plus grandes entreprises américaines. Ton ETF S&P 500 le copie.",
       "moteurs": "Résultats des grandes entreprises américaines, taux de la Fed, taux de change euro/dollar.",
-      "p1m": -5.97,
+      "p1m": -1.96,
       "p1a": null,
-      "note": "Indice de clôture du 16 décembre : 6 974,08 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,17 %. Sur un mois : −5,97 %."
+      "note": "Indice de clôture du 17 décembre : 7 196,60 $ (Yahoo Finance).",
+      "recent": "L'indice américain a enregistré un fort rebond de +3,19 % le 17 décembre pour clôturer à 7 196,60 $. Sa performance reste toutefois négative sur un mois avec une baisse cumulée de −1,96 %.",
+      "scenarios": {
+       "haussier": "si l'optimisme se confirme sur les grandes capitalisations américaines, l'indice pourrait effacer ses pertes du mois écoulé.",
+       "baissier": "si les craintes économiques ou démographiques aux États-Unis reprennent le dessus, l'indice pourrait reperdre ses gains récents.",
+       "surveiller": "l'évolution des politiques économiques et commerciales annoncées par Washington."
+      }
      },
      {
       "cle": "stoxx",
       "nom": "Stoxx Europe 600",
       "quoi": "600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.",
       "moteurs": "Économie européenne, taux de la BCE, banques et industrie.",
-      "p1m": -2.56,
-      "p1a": 9.36,
-      "note": "Indice de clôture du 17 décembre : 634,04 € (Yahoo Finance).",
-      "recent": "Dernière séance : +0,80 %. Sur un mois : −2,56 %."
+      "p1m": -5.02,
+      "p1a": null,
+      "note": "Indice de clôture du 16 décembre : 629,03 € (Yahoo Finance).",
+      "recent": "Le Stoxx Europe 600 a terminé la séance du 16 décembre en baisse de −0,89 % à 629,03 €. Sur l'ensemble du mois, l'indice européen affiche un repli marqué de −5,02 %.",
+      "scenarios": {
+       "haussier": "si la situation économique sur le continent se stabilise et soutient la consommation, l'indice pourrait amorcer un redressement.",
+       "baissier": "si la crise du logement et le ralentissement de la demande continuent de peser sur le climat des affaires, l'indice pourrait s'enfoncer davantage.",
+       "surveiller": "la publication des prochaines données sur l'activité économique européenne."
+      }
      },
      {
       "cle": "emerging",
@@ -4453,7 +4443,12 @@
       "p1m": -5.16,
       "p1a": null,
       "note": "Cours de clôture du 16 décembre : 55,85 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "Dernière séance : +1,93 %. Sur un mois : −5,16 %."
+      "recent": "L'ETF représentatif a progressé de +1,93 % le 16 décembre pour atteindre 55,85 $. Sur une période d'un mois, il conserve néanmoins une perte globale de −5,16 %.",
+      "scenarios": {
+       "haussier": "si le dynamisme des marchés asiatiques comme Tokyo ou Séoul se transmet aux places émergentes, le cours pourrait poursuivre son rebond.",
+       "baissier": "si l'instabilité politique régionale, comme aux Philippines, freine les flux de capitaux internationaux, le titre pourrait repartir à la baisse.",
+       "surveiller": "les flux d'investissements et les tensions géopolitiques en Asie."
+      }
      },
      {
       "cle": "nvidia",
@@ -4463,7 +4458,12 @@
       "p1m": -21.05,
       "p1a": null,
       "note": "Cours de clôture du 16 décembre : 123,28 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +3,41 %. Sur un mois : −21,05 %."
+      "recent": "Le cours a rebondi de +3,41 % le 16 décembre pour finir à 123,28 $, malgré une chute de −21,05 % sur le mois. L'entreprise est au cœur de l'actualité politique avec l'audition du ministre du Commerce américain au Congrès.",
+      "scenarios": {
+       "haussier": "si les auditions parlementaires écartent tout nouveau durcissement réglementaire contre ses ventes, le titre pourrait accentuer son redressement.",
+       "baissier": "si Washington impose de nouveaux contrôles drastiques sur ses exportations de processeurs avancés, la pression vendeuse pourrait reprendre.",
+       "surveiller": "les conclusions de l'enquête parlementaire américaine sur les exportations de puces."
+      }
      },
      {
       "cle": "amazon",
@@ -4473,7 +4473,12 @@
       "p1m": -2.89,
       "p1a": null,
       "note": "Cours de clôture du 16 décembre : 250,29 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −0,23 %. Sur un mois : −2,89 %."
+      "recent": "L'action a enregistré un léger repli de −0,23 % lors de la séance du 16 décembre, clôturant à 250,29 $. Sur un mois, le titre affiche un recul modéré de −2,89 %.",
+      "scenarios": {
+       "haussier": "si la confiance des consommateurs américains reste solide et stimule le commerce en ligne, le titre pourrait repartir vers le haut.",
+       "baissier": "si la baisse du solde migratoire et les tensions sur le pouvoir d'achat brident les dépenses des ménages, la valeur pourrait glisser.",
+       "surveiller": "les indicateurs de consommation des ménages américains."
+      }
      },
      {
       "cle": "mastercard",
@@ -4483,17 +4488,27 @@
       "p1m": -2.88,
       "p1a": null,
       "note": "Cours de clôture du 16 décembre : 642,64 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +0,43 %. Sur un mois : −2,88 %."
+      "recent": "Le titre a progressé de +0,43 % le 16 décembre pour finir à 642,64 $. Sur l'ensemble du mois, l'action enregistre une baisse de −2,88 %.",
+      "scenarios": {
+       "haussier": "si le volume des transactions financières internationales continue de croître, l'action pourrait retrouver une trajectoire positive.",
+       "baissier": "si le commerce transfrontalier et les dépenses de consommation ralentissent au niveau mondial, le titre pourrait subir des dégagements.",
+       "surveiller": "l'évolution globale des dépenses de consommation par carte bancaire."
+      }
      },
      {
       "cle": "airliquide",
       "nom": "Air Liquide",
       "quoi": "Le leader mondial des gaz industriels et médicaux.",
       "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
-      "p1m": -5.17,
-      "p1a": 24.99,
-      "note": "Cours de clôture du 17 décembre : 181,06 € (Yahoo Finance).",
-      "recent": "Dernière séance : −0,32 %. Sur un mois : −5,17 %."
+      "p1m": -6,
+      "p1a": null,
+      "note": "Cours de clôture du 16 décembre : 181,64 € (Yahoo Finance).",
+      "recent": "Le titre a reculé de −1,59 % le 16 décembre pour terminer à 181,64 €. La valeur accuse désormais une baisse de −6,00 % sur un mois.",
+      "scenarios": {
+       "haussier": "si la demande industrielle européenne redémarre et soutient les volumes de gaz, le cours pourrait se reprendre.",
+       "baissier": "si les difficultés économiques générales en Europe pèsent sur l'activité des usines clientes, l'action pourrait continuer de baisser.",
+       "surveiller": "l'activité manufacturière et les commandes industrielles en Europe."
+      }
      },
      {
       "cle": "meta",
@@ -4503,7 +4518,12 @@
       "p1m": 8.22,
       "p1a": null,
       "note": "Cours de clôture du 16 décembre : 677,91 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +3,07 %. Sur un mois : +8,22 %."
+      "recent": "L'action a gagné +3,07 % lors de la séance du 16 décembre à 677,91 $. C'est la ligne la plus performante sur un mois avec un gain notable de +8,22 %.",
+      "scenarios": {
+       "haussier": "si la dynamique forte observée sur les valeurs technologiques américaines perdure, le cours pourrait tester de nouveaux sommets.",
+       "baissier": "si les investisseurs décident de prendre leurs bénéfices après la récente hausse mensuelle, le titre pourrait consolider à la baisse.",
+       "surveiller": "le climat général du secteur numérique à Wall Street."
+      }
      },
      {
       "cle": "alphabet",
@@ -4513,17 +4533,27 @@
       "p1m": -6.25,
       "p1a": null,
       "note": "Cours de clôture du 16 décembre : 266,00 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,31 %. Sur un mois : −6,25 %."
+      "recent": "Le cours a progressé de +1,31 % le 16 décembre pour clôturer à 266,00 $. L'action reste cependant orientée à la baisse sur un mois, affichant un recul de −6,25 %.",
+      "scenarios": {
+       "haussier": "si les dépenses publicitaires numériques mondiales repartent à la hausse, le cours pourrait combler son retard du mois.",
+       "baissier": "si les pressions réglementaires sur les géants de la technologie s'accentuent, le titre pourrait retomber vers de plus bas niveaux.",
+       "surveiller": "les dépenses publicitaires globales des entreprises mondiales."
+      }
      },
      {
       "cle": "asml",
       "nom": "ASML",
       "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
       "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
-      "p1m": 3.28,
-      "p1a": 46.16,
-      "note": "Cours de clôture du 17 décembre : 1 277,40 € (Yahoo Finance).",
-      "recent": "Dernière séance : +4,19 %. Sur un mois : +3,28 %."
+      "p1m": -6.17,
+      "p1a": null,
+      "note": "Cours de clôture du 16 décembre : 1 226,00 € (Yahoo Finance).",
+      "recent": "Le spécialiste européen des machines pour semi-conducteurs a grimpé de +2,39 % le 16 décembre à 1 226,00 €. Sur un mois, la valeur accuse néanmoins une baisse de −6,17 %.",
+      "scenarios": {
+       "haussier": "si la forte reprise des valeurs de puces en Asie et aux États-Unis soutient les perspectives du secteur, le titre pourrait prolonger son rebond.",
+       "baissier": "si le débat politique américain sur les puces pousse à des restrictions d'équipements encore plus strictes, l'action pourrait faiblir.",
+       "surveiller": "les décisions gouvernementales sur les licences d'exportation de matériel de pointe."
+      }
      }
     ],
     "sources": [
@@ -4571,90 +4601,90 @@
    }
   },
   "marches/indices": {
-   "ts": 1797498629246,
+   "ts": 1797557059664,
    "data": {
-    "maj": "jeudi 17 décembre, 16 h 10 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 18 décembre, 8 h 24 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
-      "valeur": "8 038,06 €",
-      "variation": "+0,31 %",
-      "date": "2026-12-17",
-      "v": 0.31
+      "valeur": "8 012,95 €",
+      "variation": "−1,37 %",
+      "date": "2026-12-16",
+      "v": -1.37
      },
      {
       "nom": "Stoxx Europe 600",
-      "valeur": "634,04 €",
-      "variation": "+0,80 %",
-      "date": "2026-12-17",
-      "v": 0.8
+      "valeur": "629,03 €",
+      "variation": "−0,89 %",
+      "date": "2026-12-16",
+      "v": -0.89
      },
      {
       "nom": "S&P 500",
-      "valeur": "6 974,08 $",
-      "variation": "+1,17 %",
-      "date": "2026-12-16",
-      "v": 1.17
+      "valeur": "7 196,60 $",
+      "variation": "+3,19 %",
+      "date": "2026-12-17",
+      "v": 3.19
      },
      {
       "nom": "Nasdaq",
-      "valeur": "23 448,50 $",
-      "variation": "+1,48 %",
-      "date": "2026-12-16",
-      "v": 1.48
+      "valeur": "24 420,18 $",
+      "variation": "+4,14 %",
+      "date": "2026-12-17",
+      "v": 4.14
      },
      {
       "nom": "Dow Jones",
-      "valeur": "47 916,42 $",
-      "variation": "+0,43 %",
-      "date": "2026-12-16",
-      "v": 0.43
+      "valeur": "48 973,79 $",
+      "variation": "+2,21 %",
+      "date": "2026-12-17",
+      "v": 2.21
      },
      {
       "nom": "Nikkei (Tokyo)",
-      "valeur": "59 765,96 JPY",
-      "variation": "+2,99 %",
-      "date": "2026-12-17",
-      "v": 2.99
+      "valeur": "60 793,00 JPY",
+      "variation": "+4,76 %",
+      "date": "2026-12-18",
+      "v": 4.76
      },
      {
       "nom": "Kospi (Séoul)",
-      "valeur": "5 153,66 KRW",
-      "variation": "+2,26 %",
-      "date": "2026-12-17",
-      "v": 2.26
+      "valeur": "5 216,58 KRW",
+      "variation": "+3,51 %",
+      "date": "2026-12-18",
+      "v": 3.51
      },
      {
       "nom": "Jakarta (IHSG)",
-      "valeur": "5 061,28 IDR",
-      "variation": "−0,29 %",
-      "date": "2026-12-17",
-      "v": -0.29
+      "valeur": "5 076,00 IDR",
+      "variation": "−0,87 %",
+      "date": "2026-12-16",
+      "v": -0.87
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "86,12 $",
-      "variation": "−0,07 %",
-      "date": "2026-12-17",
-      "v": -0.07
+      "valeur": "87,18 $",
+      "variation": "+1,16 %",
+      "date": "2026-12-18",
+      "v": 1.16
      },
      {
       "nom": "Euro / dollar",
-      "valeur": "1,0703",
-      "variation": "−0,52 %",
-      "date": "2026-12-17",
-      "v": -0.52
+      "valeur": "1,0739",
+      "variation": "+0,63 %",
+      "date": "2026-12-18",
+      "v": 0.63
      }
     ]
    }
   },
   "agenda/evenements": {
-   "ts": 1797498629246,
+   "ts": 1797557059664,
    "data": {
     "__enc": 1,
-    "salt": "jKvAw3uMzQ2MPVwdgJ4ZkQ==",
-    "iv": "JMQELm1aqB49OEpL",
-    "ct": "TUeoVtaDpjCyOHeY/oWjpPfDoA7njwpGEgL3FSkKgrWAuMeQn/7qKCWVV07SH+HOilpWX3K/1fEO/LaVja931kUNDEdgveWBs7bJVek6cWEu40TU85IbaX92zl59ZpihW9C1Rgbt7XfJZ/INp26DqR3rH+AsO7FRa7v2kpIi46CWn0gQSFZQbNSHgAoDGKsIDf/yU10pFXZYhPVwEXidcyrXuJOXfd5uXdQIZgkj89lXkvQaVZyRL6lgBSbq7aLluxwKfkpmphemC33TFb2slYveDzw5LL6PtxA5X697c+LLI7IwFVF1a3FKb8CkZI0="
+    "salt": "HNNDGGWUKgl3TDMmVptEPw==",
+    "iv": "UfWubF1z/rv+cWD9",
+    "ct": "upQgbMJnDlpPQyI9U3JyPogscZKGc/WUA3ekDLdPUP2gwYZj9CQk5xfzAnysuAAQ/cMQn7WuoaukZBVBxNjIJyg+IxFmK0yYOyZaRbhA4pAdD1DJNnE8nnRPwLNwDx2mRiVbvecUYTX4M1mexk9j2DHZkZIq1H9naE71d+vJgRUmJROgJdqf1NFwkziZiX2JGbcsvoBqKizG9BUW95h0xYKI2zM3pzbwMeBESH7LFi/BkiDJz/Ale615F+k4XS8beIjez0SppgJENGVr5iBh5bAt7GMAxxiOZnjzSyZ7UCgZ2dqBPeq3xwKLMde9Qk4idQ=="
    }
   },
   "briefs/2026-12-12": {
@@ -5584,11 +5614,11 @@
    }
   },
   "paris/spot": {
-   "ts": 1797498858472,
+   "ts": 1797557349678,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "jeudi 17 décembre 2026 à 10:10",
+    "maj": "vendredi 18 décembre 2026 à 02:24",
     "sources": []
    }
   },
@@ -8127,6 +8157,165 @@
       "no-confidence motion": "motion de censure"
      }
     }
+   }
+  },
+  "briefs/2026-12-18": {
+   "ts": 1797557199285,
+   "data": {
+    "date": "2026-12-18",
+    "maj": "2026-12-18, 8 h (heure de Bandung, rédigé par Gemini)",
+    "actu": [
+     {
+      "categorie": "Amériques · Commerce international",
+      "titre": "Interdiction des voitures chinoises aux États-Unis",
+      "resume": "Le Congrès américain a voté l'interdiction de l'importation de véhicules en provenance de Chine. Dans les faits, ces automobiles étaient déjà quasiment exclues du territoire américain en raison de barrières douanières très élevées imposées précédemment par Washington. Cette décision politique formalise et renforce le blocage d'accès au marché américain pour les constructeurs chinois.",
+      "enjeu": "Cette mesure illustre le durcissement du protectionnisme entre les deux premières puissances économiques mondiales. Elle force les constructeurs asiatiques à réorienter leurs exportations vers d'autres régions comme l'Asie du Sud-Est ou l'Europe.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
+      }
+     },
+     {
+      "categorie": "États-Unis · Technologies & Régulation",
+      "titre": "Audition du ministre américain du Commerce sur Nvidia",
+      "resume": "Howard Lutnick, le ministre américain du Commerce, a été auditionné par les parlementaires du Congrès au sujet d'une polémique liée au fabricant de puces Nvidia. Le responsable gouvernemental s'est défendu de tout laxisme concernant le respect des règles de sécurité nationale. Son ministère joue un rôle clé dans ce dossier puisqu'il supervise directement l'application des contrôles aux exportations de technologies sensibles.",
+      "enjeu": "Les restrictions sur les semi-conducteurs ont un impact direct sur la chaîne d'approvisionnement technologique mondiale et sur les marchés asiatiques. Un durcissement des sanctions limiterait les ventes de processeurs avancés vers certains pays partenaires.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html"
+      }
+     },
+     {
+      "categorie": "Asie · Politique régionale",
+      "titre": "Destitution de la vice-présidente des Philippines",
+      "resume": "Le Sénat des Philippines a voté la destitution ainsi que l'inéligibilité de la vice-présidente Sara Duterte. Elle a été reconnue coupable d'enrichissement injustifié au terme d'une procédure qu'elle a qualifiée d'offensive politique à son encontre. Ce vote parlementaire bloque définitivement ses ambitions pour l'élection présidentielle de 2028 dans l'archipel.",
+      "enjeu": "Cette crise politique chez un voisin direct de l'Indonésie crée de l'incertitude institutionnelle au sein de la région ASEAN. Les investisseurs surveillent de près la stabilité politique de ces pays émergents pour évaluer les risques d'investissement.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte"
+      }
+     },
+     {
+      "categorie": "États-Unis · Démographie & Économie",
+      "titre": "Solde migratoire négatif pour les États-Unis",
+      "resume": "Le bureau du recensement américain a indiqué que le pays a enregistré un solde migratoire négatif, une situation inédite depuis plusieurs décennies. Le rapport précise que 17 États américains ainsi que la capitale Washington ont constaté un recul de leur population entre 2025 et 2026. Cette baisse globale est principalement attribuée au ralentissement de l'immigration internationale sous la présidence de Donald Trump.",
+      "enjeu": "La diminution des entrées de main-d'œuvre peut peser sur la croissance économique et aggraver les pénuries de travailleurs dans les entreprises américaines. Cela influence indirectement les coûts de production et les tensions salariales à moyen terme.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html"
+      }
+     },
+     {
+      "categorie": "Europe · Société & Économie",
+      "titre": "Tensions sur le marché du logement dans l'Union européenne",
+      "resume": "La crise liée au secteur du logement continue de s'accentuer sur l'ensemble du territoire de l'Union européenne. L'envolée continue des prix immobiliers et des loyers affecte lourdement le pouvoir d'achat des ménages européens. Face aux mouvements de contestation populaire qui se multiplient, les institutions communautaires tentent d'élaborer des solutions de concertation.",
+      "enjeu": "La hausse des dépenses contraintes en logement bride la consommation globale des ménages sur le continent européen. Cela complique les perspectives de reprise économique pour les entreprises dépendantes de la demande intérieure dans la région.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261217-crise-du-logement-en-europe-de-grandes-disparit%C3%A9s-au-sein-de-l-ue-qui-tente-de-r%C3%A9agir"
+      }
+     }
+    ],
+    "marches": {
+     "titre": "Forte hausse à Wall Street et en Asie",
+     "resume": "Les marchés actions ont affiché une solide progression lors de leurs dernières séances, portés par un net rebond à New York le 17 décembre. Le S&P 500 a bondi de +3,19 % pour terminer à 7 196,60 $, tandis que le Nasdaq a grimpé de +4,14 % à 24 420,18 $ et le Dow Jones de +2,21 % à 48 973,79 $. En Asie le 18 décembre, le Nikkei à Tokyo a enregistré une forte hausse de +4,76 % à 60 793,00 JPY, et le Kospi à Séoul a pris +3,51 % à 5 216,58 KRW. En Europe, lors de la séance antérieure du 16 décembre, le CAC 40 avait cédé −1,37 % à 8 012,95 € et le Stoxx Europe 600 avait reculé de −0,89 % à 629,03 €. À Jakarta, l'indice IHSG a terminé en repli de −0,87 % à 5 076,00 IDR le 16 décembre. Sur le marché des matières premières et des devises, le pétrole Brent avance de +1,16 % à 87,18 $ et l'euro s'établit à 1,0739 dollar (+0,63 %).",
+     "indices": [
+      {
+       "nom": "CAC 40",
+       "valeur": "8 012,95 €",
+       "variation": "−1,37 %",
+       "note": ""
+      },
+      {
+       "nom": "Stoxx Europe 600",
+       "valeur": "629,03 €",
+       "variation": "−0,89 %",
+       "note": "L'indice paneuropéen a terminé sa séance du 16 décembre dans le rouge à −0,89 %."
+      },
+      {
+       "nom": "S&P 500",
+       "valeur": "7 196,60 $",
+       "variation": "+3,19 %",
+       "note": "L'indice de référence américain signe une nette hausse de +3,19 % sur la séance du 17 décembre."
+      },
+      {
+       "nom": "Nasdaq",
+       "valeur": "24 420,18 $",
+       "variation": "+4,14 %",
+       "note": "L'indice technologique américain s'envole de +4,14 % grâce au dynamisme des valeurs de croissance."
+      },
+      {
+       "nom": "Dow Jones",
+       "valeur": "48 973,79 $",
+       "variation": "+2,21 %",
+       "note": ""
+      },
+      {
+       "nom": "Nikkei (Tokyo)",
+       "valeur": "60 793,00 JPY",
+       "variation": "+4,76 %",
+       "note": "La place boursière japonaise s'affiche en très forte progression de +4,76 % le 18 décembre."
+      },
+      {
+       "nom": "Kospi (Séoul)",
+       "valeur": "5 216,58 KRW",
+       "variation": "+3,51 %",
+       "note": ""
+      },
+      {
+       "nom": "Jakarta (IHSG)",
+       "valeur": "5 076,00 IDR",
+       "variation": "−0,87 %",
+       "note": "Le marché local indonésien a enregistré une baisse de −0,87 % lors de sa séance du 16 décembre."
+      },
+      {
+       "nom": "Pétrole Brent",
+       "valeur": "87,18 $",
+       "variation": "+1,16 %",
+       "note": ""
+      },
+      {
+       "nom": "Euro / dollar",
+       "valeur": "1,0739",
+       "variation": "+0,63 %",
+       "note": ""
+      }
+     ],
+     "aSuivre": {
+      "texte": "Il faudra surveiller les éventuelles déclarations officielles issues des auditions au Congrès américain concernant les restrictions d'exportation de semi-conducteurs. Ces décisions politiques peuvent impacter directement les valeurs de ton portefeuille exposées aux puces et au numérique, comme NVIDIA ou ASML. Les réactions des marchés asiatiques aux tensions commerciales globales restent également déterminantes.",
+      "scenarios": {
+       "hausse": "si les gouvernements maintiennent des politiques commerciales stables sans nouvelles barrières technologiques, alors les grandes entreprises technologiques et les indices mondiaux pourraient poursuivre leur rebond.",
+       "baisse": "si les tensions politiques et commerciales entre Washington et l'Asie s'intensifient autour des puces, alors les indices et les titres du secteur des semi-conducteurs pourraient repartir à la baisse."
+      }
+     },
+     "concept": {
+      "titre": "Les restrictions à l'exportation",
+      "texte": "Les restrictions à l'exportation désignent des mesures prises par un gouvernement pour interdire ou limiter la vente de certains biens à l'étranger. Ces règles sont souvent mises en place pour des motifs de sécurité nationale, pour protéger des technologies critiques ou pour affaiblir un concurrent économique. Par exemple, elles peuvent cibler des équipements industriels de pointe ou des composants électroniques comme les puces. L'audition du ministre américain Howard Lutnick sur l'application des contrôles visant Nvidia illustre parfaitement ce mécanisme : l'État surveille étroitement les ventes technologiques pour éviter qu'elles ne profitent à des puissances rivales."
+     },
+     "sources": [
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html"
+      },
+      {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html"
+      },
+      {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261217-philippines-le-s%C3%A9nat-vote-la-destitution-et-l-in%C3%A9ligibilit%C3%A9-de-la-vice-pr%C3%A9sidente-sara-duterte"
+      },
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html"
+      },
+      {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261217-crise-du-logement-en-europe-de-grandes-disparit%C3%A9s-au-sein-de-l-ue-qui-tente-de-r%C3%A9agir"
+      }
+     ]
+    },
+    "mensuel": null
    }
   }
  }
