@@ -1,19 +1,136 @@
 {
- "maj": "2026-12-20T01:24:17.512Z",
+ "maj": "2026-12-20T09:06:00.477Z",
  "docs": {
   "actu/fil": {
-   "ts": 1797729857512,
+   "ts": 1797757560477,
    "data": {
-    "maj": "dimanche 20 décembre, 8 h 19 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 20 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "monde-ifufvt",
+      "ajout": "2026-12-20T15:27",
+      "heure": "15 h 27",
+      "categorie": "Monde",
+      "titre": "L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommation de drogues et d’activités criminelles",
+      "resume": "L'Iran a interdit le jeu vidéo « GTA VI » en raison de scènes de nudité, de drogues et de crimes. Cependant, appliquer cette mesure sera complexe car le titre est facilement accessible en version numérique sur les boutiques en ligne.",
+      "enjeu": "Cette situation montre les limites des frontières physiques face au commerce numérique mondialisé. Pour l'industrie des jeux vidéo, bloquer des marchés peut freiner les ventes, mais le canal digital contourne souvent les régulations locales.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/20/l-iran-interdit-gta-vi-au-motif-des-scenes-de-nudite-de-consommation-de-drogues-et-d-activites-criminelles_6823721_4408996.html"
+      }
+     },
+     {
+      "id": "conomie-jh80qa",
+      "ajout": "2026-12-20T15:00",
+      "heure": "15 h 00",
+      "categorie": "Économie",
+      "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres…",
+      "resume": "Trente-deux économistes affirment dans une tribune que la dette publique française inquiète à tort. Selon eux, la panique entretenue autour d'une crise permet surtout aux investisseurs d'exiger des taux d'intérêt plus élevés sur les obligations d'État.",
+      "enjeu": "Comprendre le marché de la dette est capital pour un investisseur débutant : quand la peur monte, le rendement exigé sur les obligations grimpe, ce qui renchérit le coût des emprunts pour l'État.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html"
+      }
+     },
+     {
+      "id": "monde-123o1hv",
+      "ajout": "2026-12-20T13:00",
+      "heure": "13 h 00",
+      "categorie": "Monde",
+      "titre": "« Le Moyen-Orient a été en partie recomposé à partir d’enclaves assiégées »",
+      "resume": "Selon l'historien Jean-Pierre Filiu, les grandes puissances n'ont pas su anticiper les crises nées d'enclaves isolées comme Gaza, Idlib ou le nord du Yémen. Ces territoires sous blocus ont pourtant bouleversé les équilibres de tout le Moyen-Orient depuis 2023.",
+      "enjeu": "L'instabilité dans cette région stratégique perturbe régulièrement les routes maritimes et le commerce international, ce qui peut affecter directement les approvisionnements énergétiques mondiaux et asiatiques.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html"
+      }
+     },
+     {
+      "id": "monde-1vrg5u7",
+      "ajout": "2026-12-20T12:32",
+      "heure": "12 h 32",
+      "categorie": "Monde",
+      "titre": "La Jordanie exécute neuf condamnés à mort pour terrorisme",
+      "resume": "La Jordanie a exécuté neuf personnes condamnées à mort pour terrorisme, dont trois pour l'attaque d'une église en octobre. C'est la plus grande série de pendaisons dans le pays depuis presque dix ans.",
+      "enjeu": "Une poussée des tensions sécuritaires dans un pays pivot du Moyen-Orient peut inquiéter les partenaires régionaux et peser sur la confiance économique globale.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html"
+      }
+     },
+     {
+      "id": "monde-aeim8y",
+      "ajout": "2026-12-20T12:30",
+      "heure": "12 h 30",
+      "categorie": "Monde",
+      "titre": "A Washington, les cheerleaders seniors de la NBA s’éclatent : « Ce qu’on veut, c’est mettre le feu à la salle »",
+      "resume": "À Washington, la troupe des Wizdom fait danser des seniors sur les parquets de la NBA lors des matchs des Wizards. Malgré l'âge ou les pépins physiques, ces danseurs âgés rencontrent un franc succès auprès des spectateurs.",
+      "enjeu": "Au-delà du spectacle, le vieillissement de la population pousse les industries des loisirs à repenser leurs animations et leurs cibles commerciales.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/intimites/article/2026/12/20/a-washington-les-cheerleaders-seniors-de-la-nba-s-eclatent-ce-qu-on-veut-c-est-mettre-le-feu-a-la-salle_6823713_6190330.html"
+      }
+     },
+     {
+      "id": "monde-1t09l0e",
+      "ajout": "2026-12-20T12:00",
+      "heure": "12 h 00",
+      "categorie": "Monde",
+      "titre": "Dans l’espace, l’accélération de la « guerre des étoiles » : « Tout le monde montre ses muscles »",
+      "resume": "Les grandes puissances développent de plus en plus d'armes capables d'espionner ou de brouiller les satellites adverses dans l'espace. Ces technologies orbitales sont devenues des cibles stratégiques indispensables à la conduite des guerres modernes.",
+      "enjeu": "L'espace est vital pour le commerce mondial, le guidage des navires et les télécommunications ; une escalade militaire en orbite menacerait directement les flux logistiques internationaux.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/20/dans-l-espace-l-acceleration-de-la-guerre-des-etoiles-tout-le-monde-montre-ses-muscles_6823687_3210.html"
+      }
+     },
+     {
+      "id": "conomie-9c3boh",
+      "ajout": "2026-12-20T12:00",
+      "heure": "12 h 00",
+      "categorie": "Économie",
+      "titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+      "resume": "Les dirigeants de grandes entreprises françaises cherchent une figure politique d'orientation libérale pour la présidentielle de 2027. Après avoir considéré d'autres personnalités, les milieux économiques s'intéressent désormais au profil de David Lisnard.",
+      "enjeu": "Les marchés boursiers surveillent de près la politique, car les dirigeants d'entreprise recherchent la visibilité réglementaire et fiscale pour planifier leurs investissements à long terme.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
+      }
+     },
+     {
+      "id": "conomie-1vw0fly",
+      "ajout": "2026-12-20T12:00",
+      "heure": "12 h 00",
+      "categorie": "Économie",
+      "titre": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+      "resume": "Les plans lancés en France après la crise du Covid-19 pour relocaliser la production de médicaments affichent un bilan très mitigé. Le pays peine encore à retrouver son autonomie pour ses approvisionnements de santé essentiels.",
+      "enjeu": "Cette situation illustre la dépendance des pays occidentaux envers les usines situées en Asie, actrice majeure de la chaîne logistique pharmaceutique mondiale.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
+      }
+     },
+     {
+      "id": "science-t2ayx7",
+      "ajout": "2026-12-20T12:00",
+      "heure": "12 h 00",
+      "categorie": "Science",
+      "titre": "Chaînes télé pour chiens et chats, jeux sur tablette… Nos animaux peuvent-ils devenir accros aux écrans ?",
+      "resume": "Les écrans et les jeux sur tablette peuvent stimuler l'intelligence des chiens et des chats sans créer d'addiction. Cependant, les spécialistes rappellent qu'ils ne remplacent pas les stimulations réelles comme le jeu physique et les odeurs.",
+      "enjeu": "Le marché des animaux de compagnie innove continuellement avec des services technologiques, représentant un segment de consommation en forte croissance à l'international.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/m-perso/article/2026/12/20/chaines-tele-pour-chiens-et-chats-jeux-sur-tablette-nos-animaux-peuvent-ils-devenir-accros-aux-ecrans_6823684_4497916.html"
+      }
+     },
      {
       "id": "monde-18hpxye",
       "ajout": "2026-12-20T06:57",
       "heure": "6 h 57",
       "categorie": "Monde",
       "titre": "L'Ukraine rave encore : \"On voulait montrer cette soif de vivre\" en Ukraine",
-      "resume": "Après cinq ans de guerre en Ukraine, Mélina Huet et Assiya Hamza ont choisi de montrer la vie à travers de la scène underground et de la culture rave.",
-      "enjeu": "",
+      "resume": "Un reportage met en lumière la scène underground et la culture rave en Ukraine après cinq ans de conflit armé. Les créatrices ont voulu raconter l'énergie et la volonté de vivre de la jeunesse malgré les épreuves.",
+      "enjeu": "Ces initiatives révèlent la résilience du tissu social et créatif d'un pays en guerre, facteur important pour son futur redémarrage économique.",
       "source": {
        "titre": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-l-ukraine-rave-encore-on-voulait-montrer-cette-soif-de-vivre-en-ukraine"
@@ -25,8 +142,8 @@
       "heure": "6 h 40",
       "categorie": "Monde",
       "titre": "A table ! Le chef Nicolas Cloiseau présente ses bûches de Noël",
-      "resume": "Le chef de la Maison du Chocolat, Nicolas Cloiseau, présente ses dernières créations à quelques jours du réveillon de Noël !",
-      "enjeu": "",
+      "resume": "Le chef de la Maison du Chocolat, Nicolas Cloiseau, a dévoilé ses dernières créations de bûches pour les fêtes de Noël. Ces pâtisseries haut de gamme sont présentées juste avant le réveillon.",
+      "enjeu": "Les fêtes de fin d'année constituent une période de pic de consommation critique pour l'industrie agroalimentaire de luxe et le commerce de détail.",
       "source": {
        "titre": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-a-table-le-chef-nicolas-cloiseau-pr%C3%A9sente-ses-b%C3%BBches-de-no%C3%ABl"
@@ -38,8 +155,8 @@
       "heure": "4 h 30",
       "categorie": "Monde",
       "titre": "Le mandat de la Monusco prolongé d’un an",
-      "resume": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
-      "enjeu": "",
+      "resume": "L'Organisation des Nations unies a renouvelé pour une année supplémentaire la mission de ses Casques bleus en République démocratique du Congo. L'objectif reste d'assurer la sécurité dans ce pays d'Afrique centrale.",
+      "enjeu": "La stabilité de la RDC est essentielle pour les marchés mondiaux, le pays étant un fournisseur incontournable de minerais pour l'industrie technologique internationale.",
       "source": {
        "titre": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an"
@@ -51,8 +168,8 @@
       "heure": "4 h 25",
       "categorie": "Monde",
       "titre": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
-      "resume": "Plusieurs milliers de manifestants ont répondu à l'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de Benjamin Netanyahu ont été marquées par des violences contre la minorité arabe.",
-      "enjeu": "",
+      "resume": "À Tel-Aviv, des milliers de partisans de Benjamin Netanyahu sont descendus dans la rue pour dénoncer le gouvernement dirigé par Gadi Eisenkot. Ce mouvement intervient après plusieurs jours marqués par des tensions et des violences ciblant la minorité arabe.",
+      "enjeu": "Une instabilité politique prolongée peut freiner l'activité intérieure et affaiblir la perception du risque pour les entreprises opérant dans la zone.",
       "source": {
        "titre": "France 24",
        "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot"
@@ -64,8 +181,8 @@
       "heure": "4 h 24",
       "categorie": "Monde",
       "titre": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
-      "resume": "Des dizaines de milliards de dollars sont envoyés chaque année par les migrants vers les pays africains. Présentées comme le sixième continent de l'Afrique, les diasporas sont régulièrement désignées comme un moteur de développement économique. Mais leur potentiel est-il surestimé ? Pourquoi les transferts financiers…",
-      "enjeu": "",
+      "resume": "Les migrants africains transfèrent chaque année des dizaines de milliards de dollars vers leurs pays d'origine. Si ces fonds soutiennent directement les familles, des questions se posent sur leur capacité réelle à générer un développement économique pérenne.",
+      "enjeu": "Ces transferts financiers privés dépassent souvent l'aide internationale et constituent une manne de devises cruciale pour le pouvoir d'achat des économies émergentes.",
       "source": {
        "titre": "France 24",
        "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique"
@@ -77,8 +194,8 @@
       "heure": "4 h 19",
       "categorie": "Monde",
       "titre": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
-      "resume": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, son homologue cubain dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et menaces militaires.",
-      "enjeu": "",
+      "resume": "Cuba avertit les États-Unis contre tout projet d'intervention sur son territoire après des déclarations menaçantes de Donald Trump. Le pouvoir cubain accuse Washington d'orchestrer une guerre combinant sanctions économiques et pressions militaires.",
+      "enjeu": "Un durcissement des sanctions américaines complique les échanges commerciaux et peut influencer les flux maritimes et diplomatiques dans les Caraïbes.",
       "source": {
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html"
@@ -90,8 +207,8 @@
       "heure": "3 h 53",
       "categorie": "Monde",
       "titre": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
-      "resume": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la population vivent sous des tentes, dans le plus grand dénuement; une situation encore…",
-      "enjeu": "",
+      "resume": "Dans la bande de Gaza, la détresse humanitaire reste critique malgré le changement de gouvernement en Israël. Les trois quarts des habitants survivent sous des tentes sans ressources suffisantes, tandis que les bombardements se poursuivent.",
+      "enjeu": "L'enlisement de ce conflit maintient une prime de risque géopolitique élevée qui pèse sur l'économie et les échanges de tout le Moyen-Orient.",
       "source": {
        "titre": "France 24",
        "url": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e"
@@ -103,8 +220,8 @@
       "heure": "3 h 05",
       "categorie": "Monde",
       "titre": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Benyamin Nétanyahou contre le…",
-      "resume": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole. La police a annoncé l’interpellation de plus de vingt personnes et un bilan de vingt-neuf policiers blessés.",
-      "enjeu": "",
+      "resume": "Des affrontements ont éclaté à Tel-Aviv entre les forces de l'ordre et des manifestants mobilisés par Benyamin Nétanyahou contre le pouvoir en place. Les heurts ont causé des blessures à 29 policiers et conduit à plus de 20 interpellations.",
+      "enjeu": "Le blocage des grands axes urbains paralyse ponctuellement l'économie locale et traduit de profondes divisions politiques au sein du pays.",
       "source": {
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html"
@@ -116,8 +233,8 @@
       "heure": "2 h 50",
       "categorie": "Monde",
       "titre": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York…",
-      "resume": "Le président serbe par intérim, Aleksandar Cupic, a annoncé, samedi, à l’issue d’une réunion des plus hauts responsables gouvernementaux et des services de sécurité du pays, que Belgrade allait solliciter une assistance internationale, a rapporté Associated Press (AP).",
-      "enjeu": "",
+      "resume": "Les services de renseignement américains soupçonnent Moscou d'être responsable d'explosions mortelles survenues dans une usine en Serbie. Face à cet événement grave, les autorités de Belgrade prévoient de demander une aide internationale.",
+      "enjeu": "Si l'implication étrangère est confirmée, cela pourrait aggraver les frictions géopolitiques en Europe et déstabiliser davantage les chaînes d'approvisionnement industrielles.",
       "source": {
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html"
@@ -129,8 +246,8 @@
       "heure": "1 h 48",
       "categorie": "Monde",
       "titre": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
-      "resume": "« Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une attaque armée. Nous allons également accélérer la mise en place du pôle de sécurité maritime de la…",
-      "enjeu": "",
+      "resume": "L'Union européenne met sur pied un protocole d'urgence pour faire face aux attaques contre les cargos de commerce en mer Noire. Bruxelles souhaite renforcer la protection navale des États membres face aux actions hostiles sans attendre un conflit armé ouvert.",
+      "enjeu": "La sécurisation des corridors maritimes en mer Noire est indispensable pour le commerce mondial des matières premières, notamment pour l'approvisionnement céréalier vers l'Afrique et l'Asie.",
       "source": {
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
@@ -142,8 +259,8 @@
       "heure": "1 h 35",
       "categorie": "France",
       "titre": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
-      "resume": "Un peu plus de 5 000 personnes ont manifesté à Paris, dans le calme malgré quelques heurts en début de soirée. Les autorités avaient déployé un dispositif très imposant pour éviter de vivre un \"17 octobre bis\".",
-      "enjeu": "",
+      "resume": "Environ 5 000 personnes ont défilé à Paris sous une surveillance policière très stricte, dans un cortège globalement calme. La participation modeste a laissé aux manifestants le sentiment de ne pas avoir été entendus.",
+      "enjeu": "L'ampleur des mouvements sociaux sert d'indicateur du climat social français, un facteur surveillé par les investisseurs pour évaluer la stabilité du marché intérieur.",
       "source": {
        "titre": "franceinfo",
        "url": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]"
@@ -155,8 +272,8 @@
       "heure": "1 h 03",
       "categorie": "France",
       "titre": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de…",
-      "resume": "Le préjudice de ce piratage, révélé en novembre, a été réévalué à 220 millions d'euros, indique le parquet de Paris à l'Agence Radio France.",
-      "enjeu": "",
+      "resume": "La cyberattaque ayant visé le groupe bancaire Crédit Mutuel Arkéa a causé un dommage réévalué à 220 millions d'euros. Neuf suspects ont été mis en examen par la justice dans le cadre de cette enquête.",
+      "enjeu": "Le risque cyber est désormais un enjeu financier majeur pour les banques, forçant le secteur financier à débloquer des capitaux colossaux pour renforcer sa sécurité.",
       "source": {
        "titre": "franceinfo",
        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]"
@@ -168,8 +285,8 @@
       "heure": "0 h 15",
       "categorie": "France",
       "titre": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
-      "resume": "Le phénomène météorologique a fait au moins 11 morts dans le pays sud-américain.",
-      "enjeu": "",
+      "resume": "Des pluies diluviennes provoquées par le phénomène climatique El Niño ont dévasté l'ouest de l'Équateur, causant la mort d'au moins 11 personnes. Les dégâts matériels sont très importants dans la région.",
+      "enjeu": "Le phénomène El Niño impacte souvent les récoltes agricoles et le commerce mondial des matières premières en Amérique du Sud et en Asie-Pacifique, avec des risques de hausse des prix.",
       "source": {
        "titre": "franceinfo",
        "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]"
@@ -181,8 +298,8 @@
       "heure": "0 h 07",
       "categorie": "Monde",
       "titre": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement…",
-      "resume": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
-      "enjeu": "",
+      "resume": "La justice chilienne a suspendu l'activité de la grande mine de Los Bronces après une pollution au manganèse qui a paralysé des usines d'eau potable près de Santiago. Cette fermeture temporaire vise à protéger la population locale.",
+      "enjeu": "Le Chili étant le premier producteur de cuivre au monde, tout arrêt de mine majeure peut restreindre l'offre mondiale de ce métal très recherché en Asie pour l'électronique et la transition énergétique.",
       "source": {
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html"
@@ -194,8 +311,8 @@
       "heure": "0 h 00",
       "categorie": "Science",
       "titre": "Addiction à l’alcool : « Les études menées chez les femmes sont traitées par les revues scientifiques comme des anomalies »",
-      "resume": "La recherche médicale sur l’addiction à l’alcool reproduit des biais sexistes dénonce, dans une tribune au « Monde », l’addictologue Mickael Naassila, qui déplore l’absence de traitements adaptés aux femmes.",
-      "enjeu": "",
+      "resume": "Un addictologue critique le fait que la recherche sur l'alcoolisme délaisse les patientes, les études les considérant souvent comme des cas particuliers. Il réclame le développement de traitements médicaux réellement adaptés à la biologie féminine.",
+      "enjeu": "Une meilleure prise en compte des femmes dans les essais cliniques pourrait ouvrir de nouveaux segments de recherche et de développement pour les entreprises pharmaceutiques mondiales.",
       "source": {
        "titre": "Le Monde — Sciences",
        "url": "https://www.lemonde.fr/idees/article/2026/12/19/addiction-a-l-alcool-les-etudes-menees-chez-les-femmes-sont-traitees-par-les-revues-scientifiques-comme-des-anomalies_6823437_3232.html"
@@ -207,8 +324,8 @@
       "heure": "23 h 00",
       "categorie": "Économie",
       "titre": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
-      "resume": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grands établissements du pays, au motif qu’en posséder un dans son domicile profite aux finances du foyer.",
-      "enjeu": "",
+      "resume": "En Corée du Sud, les habitants se précipitent dans les agences des grandes banques pour récupérer leurs calendriers annuels. Une tradition populaire locale leur prête en effet le pouvoir d'attirer la chance et la fortune dans les maisons.",
+      "enjeu": "Ces coutumes culturelles renforcent la fréquentation des agences bancaires et illustrent les particularités des comportements des consommateurs sur les marchés financiers en Asie.",
       "source": {
        "titre": "Le Monde — Économie",
        "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html"
@@ -408,123 +525,6 @@
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html"
       }
-     },
-     {
-      "id": "monde-ysqqtu",
-      "ajout": "2026-12-19T14:00",
-      "heure": "14 h 00",
-      "categorie": "Monde",
-      "titre": "Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de…",
-      "resume": "Originaire d’Odessa, la photographe Daria Svertilova, 30 ans, documente depuis 2024 les stigmates de la guerre sur le parc national des limans de Touzly, dans le sud-ouest de l’Ukraine. Ses images donnent à voir les dégâts écologiques causés par le conflit dans cet espace naturel exceptionnel, symbole d’un pays dont…",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html"
-      }
-     },
-     {
-      "id": "monde-1a0xp4r",
-      "ajout": "2026-12-19T13:57",
-      "heure": "13 h 57",
-      "categorie": "Monde",
-      "titre": "Manifestations en direct : important dispositif de sécurité face à la crainte d'un nouveau 17 octobre",
-      "resume": "Près de 70 000 policiers et gendarmes sont déployés dans toute la France, samedi, pour l'acte de 10 de la mobilisation contre la vie chère. Les autorités craignent un \"désordre\" semblable au 17 octobre provoqué par les nombreux appels à manifester relayés sur les réseaux sociaux. Les cortèges ont été interdits en…",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre"
-      }
-     },
-     {
-      "id": "monde-azfmtk",
-      "ajout": "2026-12-19T13:15",
-      "heure": "13 h 15",
-      "categorie": "Monde",
-      "titre": "Plusieurs morts et disparus en Équateur, après les pluies et crues liées au phénomène El Niño",
-      "resume": "Au moins onze personnes sont mortes, vendredi, dans l'ouest de l'Équateur, et douze restent disparues après les crues et glissements de terrain provoqués par le phénomène El Niño, ont déclaré les autorités. Le pays, fortement touché depuis plusieurs mois par le phénomène climatique, a déclaré l'état d'urgence pour…",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o"
-      }
-     },
-     {
-      "id": "france-1ywjk3u",
-      "ajout": "2026-12-19T13:03",
-      "heure": "13 h 03",
-      "categorie": "France",
-      "titre": "\"Une réelle faiblesse\" : le contournement du veto de Donald Trump par le Congrès, signe de la perte d'influence du président américain sur…",
-      "resume": "Les élus républicains et démocrates ont décidé de faire fi du veto présidentiel pour faire passer une loi liée à l'affaire Epstein. Un événement rare dans la vie politique des Etats-Unis.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/une-reelle-faiblesse-le-contournement-du-veto-de-donald-trump-par-le-congres-signe-de-la-perte-d-influence-du-president-americain-sur-les-republicains_8334828.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-15vt87s",
-      "ajout": "2026-12-19T13:02",
-      "heure": "13 h 02",
-      "categorie": "France",
-      "titre": "Mobilisation du 19 décembre : des appels à manifester dans de nombreuses villes, 70 000 policiers et gendarmes déployés en France",
-      "resume": "Les manifestations sont interdites dans les centres-villes et \"à proximité des centres commerciaux\", a annoncé le ministre de l'Intérieur, Laurent Nuñez. Cette mesure répond aux inquiétudes des commerçants, qui craignent de nouvelles violences pour ce dernier week-end avant Noël.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-7th6py",
-      "ajout": "2026-12-19T13:01",
-      "heure": "13 h 01",
-      "categorie": "France",
-      "titre": "Visualisez la recrudescence de la grippe et du Covid-19 dans l’Hexagone, à quelques jours de Noël",
-      "resume": "Les régions de l'Hexagone ont toutes été placées en état d'alerte \"épidémie\" de grippe par Santé publique France mercredi. La tendance à la hausse se poursuit également pour la bronchiolite et le Covid-19.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-qmvaz7",
-      "ajout": "2026-12-19T12:30",
-      "heure": "12 h 30",
-      "categorie": "Économie",
-      "titre": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
-      "resume": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais d’une société civile immobilière.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
-      }
-     },
-     {
-      "id": "conomie-1wnwnmz",
-      "ajout": "2026-12-19T12:30",
-      "heure": "12 h 30",
-      "categorie": "Économie",
-      "titre": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
-      "resume": "Avec 523 875 habitants au 1ᵉʳ janvier 2025, Toulouse monte sur le podium des villes les plus peuplées du pays, selon les chiffres de l’Insee publiés jeudi. Un dynamisme démographique lourd d’enjeux, dont celui du logement.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
-      }
-     },
-     {
-      "id": "conomie-l4vfly",
-      "ajout": "2026-12-19T12:00",
-      "heure": "12 h 00",
-      "categorie": "Économie",
-      "titre": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
-      "resume": "Face aux menaces qui pèsent sur le modèle social français, la sociologue suggère, dans sa chronique au « Monde », de fusionner les cotisations sociales des entreprises et des salariés pour que les prestations universelles ne reposent pas uniquement sur les revenus du travail.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html"
-      }
      }
     ],
     "en": {
@@ -561,21 +561,6 @@
      "monde-41icmi": {
       "titre": "In Lebanon, the UN records withdrawal of a weakened UNIFIL, prompting fears of a \"security vacuum\" in the south",
       "resume": "The resolution adopted on Friday by the United Nations Security Council reduces the powers of the Interim Force deployed in Lebanon since 2006. However, it does not resolve the vital issue of its replacement, while the United States recently proposed, outside the UN framework, an \"Initiative for…",
-      "enjeu": ""
-     },
-     "monde-ysqqtu": {
-      "titre": "Drone debris, anti-tank hedgehogs, dolphin carcasses, abandoned flamingo nests… Inside the Tuzly Lagoons National Nature Park…",
-      "resume": "Originally from Odesa, 30-year-old photographer Daria Svertilova has documented the scars of war on the Tuzly Lagoons National Nature Park in south-western Ukraine since 2024. Her photographs show the environmental damage caused by the conflict in this unique natural area, a symbol of a nation whose…",
-      "enjeu": ""
-     },
-     "monde-1a0xp4r": {
-      "titre": "Protests live: large security presence amid fears of a repeat of 17 October",
-      "resume": "Nearly 70,000 police officers and gendarmes are deployed across France on Saturday for round 10 of protests against the rising cost of living. Authorities fear \"disorder\" similar to 17 October, driven by numerous calls to protest shared on social media. Marches have been banned in…",
-      "enjeu": ""
-     },
-     "monde-azfmtk": {
-      "titre": "Several dead and missing in Ecuador following rains and floods linked to El Niño",
-      "resume": "At least eleven people died on Friday in western Ecuador, and twelve remain missing after floods and landslides triggered by the El Niño weather pattern, authorities said. Heavily affected for several months by the climatic phenomenon, the country declared a state of emergency to…",
       "enjeu": ""
      },
      "monde-18hpxye": {
@@ -627,6 +612,56 @@
       "titre": "LIVE, war in Ukraine: After attack on merchant ships in the Black Sea, EU prepares an \"emergency protocol\"",
       "resume": "\"We are currently drafting an EU emergency protocol to coordinate responses and provide swift support to member states facing hostile acts that do not amount to an armed attack. We will also speed up the setup of the maritime security hub for the…",
       "enjeu": ""
+     },
+     "monde-ifufvt": {
+      "titre": "Iran bans 'GTA VI' over nudity, drug use and criminal acts",
+      "resume": "Iran has banned the video game 'GTA VI' because of scenes showing nudity, drugs, and crime. However, enforcing this ban will be hard because the game is easy to download digitally from online shops.",
+      "enjeu": "This situation shows the limits of physical borders against global digital trade. For the video game industry, blocked markets can slow sales, but digital channels often bypass local rules."
+     },
+     "conomie-jh80qa": {
+      "titre": "'By exploiting debt crisis fears, rentiers demand and get higher yields on bonds...'",
+      "resume": "Thirty-two economists state in an opinion piece that French public debt causes unnecessary worry. According to them, panic about a crisis mostly lets investors demand higher interest rates on government bonds.",
+      "enjeu": "Understanding the debt market is essential for beginner investors: when fear rises, the required bond yield increases, which makes borrowing more expensive for the state."
+     },
+     "monde-123o1hv": {
+      "titre": "'The Middle East has been partly reshaped around besieged enclaves'",
+      "resume": "According to historian Jean-Pierre Filiu, major powers failed to anticipate crises born in isolated enclaves like Gaza, Idlib, or northern Yemen. Yet these blockaded territories have upset the balance across the Middle East since 2023.",
+      "enjeu": "Instability in this strategic region regularly disrupts shipping lanes and international trade, which can directly affect world and Asian energy supplies."
+     },
+     "monde-1vrg5u7": {
+      "titre": "Jordan executes nine people sentenced to death for terrorism",
+      "resume": "Jordan has executed nine people on death row for terrorism, including three for an attack on a church in October. This is the largest group of hangings in the country for nearly ten years.",
+      "enjeu": "A surge in security tensions in a key Middle Eastern country can worry regional partners and hurt broader economic confidence."
+     },
+     "monde-aeim8y": {
+      "titre": "In Washington, senior NBA cheerleaders have a blast: 'We just want to fire up the crowd'",
+      "resume": "In Washington, the Wizdom dance troupe puts senior citizens on NBA courts during Wizards games. Despite their age or physical aches, these older dancers are a big hit with the fans.",
+      "enjeu": "Beyond entertainment, an ageing population pushes the leisure industry to rethink its shows and target markets."
+     },
+     "monde-1t09l0e": {
+      "titre": "In space, the 'Star Wars' race accelerates: 'Everyone is flexing their muscles'",
+      "resume": "Major powers are developing more weapons capable of spying on or jamming rival satellites in space. These orbital technologies have become essential strategic targets in modern warfare.",
+      "enjeu": "Space is vital for world trade, ship navigation, and telecoms; a military escalation in orbit would directly threaten international logistics flows."
+     },
+     "conomie-9c3boh": {
+      "titre": "2027 presidential election: from Édouard Philippe to David Lisnard, business leaders look for a champion",
+      "resume": "French corporate leaders are looking for a pro-business political figure for the 2027 presidential election. After considering other candidates, business circles are now looking closely at David Lisnard.",
+      "enjeu": "Stock markets follow politics closely because business leaders need clear tax and regulatory rules to plan long-term investments."
+     },
+     "conomie-1vw0fly": {
+      "titre": "In pharmaceuticals, the sovereignty promised by Emmanuel Macron is slow to arrive",
+      "resume": "Plans launched in France after the Covid-19 crisis to bring medicine manufacturing back home show very mixed results. The country still struggles to regain its independence for critical healthcare supplies.",
+      "enjeu": "This situation highlights how Western countries rely on factories in Asia, a key player in the global pharmaceutical supply chain."
+     },
+     "science-t2ayx7": {
+      "titre": "TV channels for dogs and cats, tablet games: can our pets get hooked on screens?",
+      "resume": "Screens and tablet games can stimulate the minds of dogs and cats without causing addiction. However, experts point out that they cannot replace real-world stimulation like physical play and scents.",
+      "enjeu": "The pet market is constantly innovating with tech services, making it a rapidly growing consumer sector worldwide."
+     },
+     "france-1jr1zky": {
+      "titre": "'I think we were invisible': in Paris, heavy police security and low turnout",
+      "resume": "Around 5,000 people marched through Paris under very tight police surveillance, in an event that remained mostly peaceful. The low turnout left protesters feeling that they had not been heard.",
+      "enjeu": "The size of protest movements reflects the social climate in France, a factor investors watch to evaluate domestic market stability."
      }
     },
     "gloss": {
@@ -3693,7 +3728,7 @@
      "hand over": "céder le contrôle / transmettre",
      "life sentence": "peine de prison à perpétuité",
      "opinion piece": "tribune (de presse)",
-     "supply chain": "chaîne d'approvisionnement",
+     "supply chain": "chaîne logistique",
      "cutting-edge": "de pointe",
      "district heating": "réseau de chaleur",
      "national mourning": "deuil national",
@@ -3853,15 +3888,470 @@
      "acting president": "président par intérim",
      "merchant ship": "navire marchand",
      "black sea": "mer Noire",
-     "emergency protocol": "protocole d'urgence"
+     "emergency protocol": "protocole d'urgence",
+     "copper mine": "mine de cuivre",
+     "drinking water": "eau potable",
+     "water treatment plant": "usine de traitement d'eau",
+     "merchant ships": "navires marchands",
+     "retail giant": "géant de la distribution",
+     "cyberattack": "cyberattaque",
+     "placed under formal investigation": "mis en examen",
+     "money laundering": "blanchiment d'argent",
+     "public debt": "dette publique",
+     "government bonds": "obligations d'État / souveraines",
+     "risk assets": "actifs risqués",
+     "operational risk": "risque opérationnel",
+     "death row": "couloir de la mort / condamnés à mort",
+     "fire up": "enflammer / mettre le feu à",
+     "flexing their muscles": "montrer ses muscles",
+     "turnout": "mobilisation / participation"
     }
    }
   },
   "foot/derniere": {
-   "ts": 1797729557734,
+   "ts": 1797757152803,
    "data": {
-    "maj": "dimanche 20 décembre, 8 h 19 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 20 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "mercato-uzvqbi",
+      "date": "2026-12-20",
+      "cat": "Mercato",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Appelez-le « Aurameyang » : vendu par l'OM, Aubameyang a conquis La Corogne à 37 ans",
+      "resume": "Quatre mois après son arrivée en provenance de l'OM, Pierre-Emerick Aubameyang est devenu la coqueluche de La Corogne grâce à son efficacité et sa personnalité. Acheté seulement 1,5 M€, c'est, à 37 ans, une des meilleures pioches du dernier mercato en Liga.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Pierre-emerick-aubameyang-a-conquis-la-corogne-pour-tout-ce-qu-il-degage-sur-et-en-dehors-du-terrain/1752046#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-atob5k",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Le PSG c'est au Parc » : les ultras parisiens ont fait leur choix pour le futur stade",
+      "resume": "Alors que le PSG devrait dévoiler son futur stade en 2027, les ultras du club ont profité du 32e de finale de la Coupe de France contre Milizac (6-0), samedi, pour brandir une banderole indiquant leur volonté de rester au Parc des Princes.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-le-psg-c-est-au-parc-les-ultras-parisiens-ont-fait-leur-choix-pour-le-futur-stade/1752226#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1uxkdvv",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Lens"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Un rappel à l'exigence » : que reste-t-il du sacre historique de Lens en Coupe de France à l'heure de remettre le trophée en jeu ?",
+      "resume": "Sept mois après son premier sacre en Coupe de France, l'un des plus grands moments de ses 120 ans d'histoire, le RC Lens remet en jeu, ce dimanche face à Reipertswiller (R1, 21 heures), un trophée qu'il a honoré tant qu'il a pu.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/-un-rappel-a-l-exigence-que-reste-t-il-du-sacre-historique-de-lens-en-coupe-de-france-a-l-heure-de-remettre-le-trophee-en-jeu/1752086#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1bbsalx",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Milan"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Gonçalo Ramos sifflé à domicile par les supporters de l'AC Milan lors du nul contre Côme",
+      "resume": "Sifflé par une partie des supporters de l'AC Milan lors du match nul contre Côme (1-1), samedi, Gonçalo Ramos traverse une période compliquée avec son nouveau club. Ruben Amorim a tenu à défendre son attaquant et à lui réaffirmer son soutien.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Goncalo-ramos-siffle-a-domicile-par-les-supporters-de-l-ac-milan-lors-du-nul-contre-come/1752223#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-tgjvyi",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Deportivo La Corogne - Real Madrid en Liga ?",
+      "resume": "Pour le compte de la dix-septième journée de Liga, le Real Madrid se déplace sur la pelouse du Deportivo La Corogne. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-deportivo-la-corogne-real-madrid-en-liga/1751470#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-lsrfr7",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Arsenal",
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Arsenal-Manchester United en Premier League ?",
+      "resume": "Pour le compte de la seizième journée de Premier League, le leader Arsenal reçoit un Manchester United en urgence de points. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-arsenal-manchester-united-en-premier-league/1751351#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-kxg0c",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Une victoire écrasante en Coupe de France contre Milizac sans ses cadres : le PSG a montré qu'il avait de la réserve",
+      "resume": "Avec son équipe B, le PSG a bouclé l'année sur une qualification facile contre Milizac (N2) samedi soir en Coupe de France (6-0), qui a mis en valeur les espoirs maison.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Une-victoire-ecrasante-en-coupe-de-france-contre-milizac-sans-ses-cadres-le-psg-a-montre-qu-il-avait-de-la-reserve/1752214#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "blessure-jzokub",
+      "date": "2026-12-20",
+      "cat": "Blessure",
+      "clubs": [
+       "Lille"
+      ],
+      "fiab": "Très fiable",
+      "titre": "David Le Frapper, à coeur ouvert pour son retour sur le banc de Valenciennes face à Lille en Coupe de France",
+      "resume": "Opéré en urgence du coeur le 19 novembre, l'entraîneur de Valenciennes David Le Frapper reprendra sa place sur le banc de touche dimanche après-midi (14 h 45) pour un derby du Nord contre Lille annoncé riche en émotions.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/David-le-frapper-a-coeur-ouvert-pour-son-retour-sur-le-banc-de-valenciennes-face-a-lille-en-coupe-de-france/1752155#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-24uj1i",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Ambiance surchauffée attendue, atmosphère digne d'un guêpier : le stade qui accueille Riviera FC-Monaco ressemble à un traquenard",
+      "resume": "Le match de Coupe de France Riviera FC-Monaco se jouera ce dimanche (17 h 30) au stade Charles-Ehrmann à Nice. Une enceinte vétuste qui a toutes les apparences d'un piège pour les Monégasques.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Web-ambiance-surchauffee-attendue-atmosphere-digne-d-un-guepier-le-stade-qui-accueille-le-32e-de-coupe-riviera-fc-monaco-ressemble-a-un-traquenard/1752070#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1ya85bi",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Lens"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Plus de 3 000 supporters pour un village de 850 habitants : le défi logistique des Alsaciens de Reipertswiller pour aller supporter leur…",
+      "resume": "Départ à l'aube, retour au lever du jour le lendemain : des milliers de supporters des amateurs alsaciens de Reipertswiller (R1) sont attendus à Lens, ce dimanche soir (21 heures), pour une affiche hors norme des 32es de finale de Coupe de France.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Plus-de-3-000-supporters-pour-un-village-de-850-habitants-le-defi-logistique-des-alsaciens-de-reipertswiller-pour-aller-supporter-leur-equipe-a-lens/1752093#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-r5gv5q",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Monaco",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Qui est Cédric Messina, président du Riviera FC et fils spirituel de Maurice Cohen dans le milieu des affaires niçois ?",
+      "resume": "Le principal dirigeant du Riviera FC (N2), qui affronte Monaco ce dimanche (17 h 30) en Coupe de France, est réputé à Nice pour sa capacité à impulser des projets. Et à peser sur l'économie locale.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Qui-est-cedric-messina-president-du-riviera-fc-et-fils-spirituel-de-maurice-cohen-dans-le-milieu-des-affaires-nicois/1752102#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-3rvfo",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "On a suivi la journée des joueurs de Milizac avant le match de leur vie face au PSG : « Ce n'est que du bonheur »",
+      "resume": "Bien que logiquement battue (0-6) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/On-a-suivi-la-journee-des-joueurs-de-milizac-avant-le-match-de-leur-vie-face-au-psg-ce-n-est-que-du-bonheur/1752207#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1uopdc0",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG",
+       "Milan"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Trois buts en Serie A et les sifflets de San Siro: les malheurs de Gonçalo Ramos à l'AC Milan",
+      "resume": "Parti l’été dernier du PSG pour devenir le nouveau numéro 9 de l’AC Milan, Gonçalo Ramos vit une adaptation compliquée en Italie. Samedi, San Siro a même fini par le siffler après ses nombreux ratés contre Côme (1-1).",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/serie-a/trois-buts-en-serie-a-et-les-sifflets-de-san-siro-les-malheurs-de-goncalo-ramos-a-l-ac-milan_AV-202612200115.html"
+      }
+     },
+     {
+      "id": "europe-1oyzknz",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Milan"
+      ],
+      "fiab": "Très fiable",
+      "titre": "AC Milan",
+      "resume": "L'AC Milan est un club de football italien évoluant en Serie A, situé à Milan et fondé en 1899. Ses joueurs sont surnommés les Rossoneri, littéralement les \"Rouges et Noirs\" en référence aux couleurs de leur maillot. L'équipe joue dans son stade de San Siro. Club légendaire des années 90, l'AC…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/serie-a/ac-milan_DN-202308300530.html"
+      }
+     },
+     {
+      "id": "europe-1moy9zb",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Coupe de France: à quelle heure et sur quelle chaîne TV suivre le tirage au sort des 16es de finale",
+      "resume": "Avant la trêve hivernale, place ce dimanche à la fin des 32es de finale de la Coupe de France mais aussi au tirage au sort des 16es de finale, en début de soirée.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-le-tirage-au-sort-des-16es-de-finale_AV-202612200112.html"
+      }
+     },
+     {
+      "id": "mercato-1cciyw5",
+      "date": "2026-12-20",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Coupe de France : \"Ça va être gravé à vie\", malgré la défaite face au PSG, la joie des joueurs de Milizac",
+      "resume": "Battus 6-0 par le PSG en 32e de finale de la Coupe de France, les joueurs de Saint-Pierre Milizac ont vécu un rêve éveillé face aux doubles champions d'Europe. Une soirée qu'ils ne sont pas prêts d'oublier, comme l'a confié le capitaine du club de National 2, Corentin Jacob.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/video-coupe-de-france-ca-va-etre-grave-a-vie-malgre-la-defaite-face-au-psg-la-joie-des-joueurs-de-milizac_VN-202612200102.html"
+      }
+     },
+     {
+      "id": "europe-1gy04t6",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Bordeaux: record d’affluence avec 30.000 spectateurs, come-back de Trémoulinas… le retour \"au-delà de la folie\" des Girondins au stade…",
+      "resume": "Exceptionnellement délocalisé au stade Chaban-Delmas, ancienne enceinte légendaire des Girondins, le match de Régional 1 entre Bordeaux et les Croisés de Bayonne (3-0) a attiré plus de 30.000 spectateurs dans une ambiance folle. Au-delà du record d’affluence pour un match amateur, cette affiche a…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/bordeaux-record-d-affluence-come-back-de-tremoulinas-le-retour-au-dela-de-la-folie-des-girondins-au-stade-chaban-delmas_AN-202612200098.html"
+      }
+     },
+     {
+      "id": "blessure-juozje",
+      "date": "2026-12-20",
+      "cat": "Blessure",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Coupe de France: \"C'est indescriptible\", l'émotion d'un joueur de Milizac, qui a affronté le PSG après avoir été opéré d'un cancer des…",
+      "resume": "Samedi, le 32e de finale de Coupe de France entre les amateurs de Milizac et le PSG (0-6) avait une saveur toute particulière pour Romain Toanen. Diagnostiqué d'un cancer des testicules en octobre, l'attaquant finistérien a vécu un grand moment en entrant en jeu, alors qu'il débutera une…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-c-est-indescriptible-l-emotion-d-un-joueur-de-milizac-qui-a-affronte-le-psg-apres-avoir-ete-opere-d-un-cancer-des-testicules_AV-202612200097.html"
+      }
+     },
+     {
+      "id": "europe-1lm4fb3",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Milizac 0-6 PSG : \"Je suis surpris de leur niveau\", confie Luis Enrique",
+      "resume": "Le PSG s'est imposé face à Saint-Pierre de Milizac, club amateur de cinquième division (National 2), en 32es de finale de la Coupe de France samedi soir. Les Bretons, bien que valeureux, n'ont pas su inquiéter les Parisiens qui se sont facilement imposés 6-0. Un match sérieux des hommes de Luis…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/video-milizac-0-6-psg-je-suis-surpris-de-leur-niveau-confie-luis-enrique_VN-202612200093.html"
+      }
+     },
+     {
+      "id": "europe-1ntw5bx",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "\"Je ne pensais pas dire un jour que c’est magnifique de perdre 6-0\": le gardien de Milizac raconte sa soirée \"magique\" face au PSG",
+      "resume": "Titouan Gueguen, gardien de Milizac, club de N2, a raconté à chaud dans l’After sur RMC le match des 32e de finale de la Coupe de France face au PSG perdu 6-0 samedi soir à Brest. Avec des étoiles plein les yeux malgré la défaite.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/je-ne-pensais-pas-dire-un-jour-que-c-est-magnifique-de-perdre-6-0-le-gardien-de-milizac-raconte-sa-soiree-magique-face-au-psg_AV-202612200073.html"
+      }
+     },
+     {
+      "id": "europe-tjypzq",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Deportivo - Real Madrid : à quelle heure et sur quelle chaîne regarder le match de Liga en direct ?",
+      "resume": "Le Real Madrid n’a pas dit son dernier mot dans la course au titre ! Revigorés par leur large succès face à Osasuna, les Merengues se déplacent sur la pelouse du Deportivo La Corogne avec l’ambition de poursuivre sur leur lancée. Voici toutes les informations pour suivre cette rencontre en direct.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/deportivo-real-madrid-a-quelle-heure-et-sur-quelle-chaine-regarder-le-match-de-liga-en-direct_AN-202612200002.html"
+      }
+     },
+     {
+      "id": "mercato-1yv8kf7",
+      "date": "2026-12-20",
+      "cat": "Mercato",
+      "clubs": [
+       "Arsenal",
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Arsenal - Manchester United : à quelle heure et sur quelle chaîne TV regarder le match de Premier League en direct ?",
+      "resume": "Deux monuments du football anglais aux trajectoires diamétralement opposées s’apprêtent à croiser le fer ! Solidement installés en tête de la Premier League, les Gunners accueillent un Manchester United englué dans la zone de relégation et en pleine crise. Voici toutes les informations pour suivre…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/arsenal-manchester-united-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-match-de-premier-league-en-direct_AN-202612200011.html"
+      }
+     },
+     {
+      "id": "europe-1m4vgb8",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Officiel",
+      "titre": "PSG : Dro Fernández a envoyé un nouveau message fort à Luis Enrique",
+      "resume": "Titulaire face à Milizac, Dro Fernández a signé une nouvelle prestation convaincante, ponctuée de deux passes décisives. Encore en quête de temps de jeu, le jeune Espagnol répond présent à chaque fois (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5478078717610955681-psg-dro-fernandez-a-envoye-un-nouveau-message-fort-a-luis-enrique"
+      }
+     },
+     {
+      "id": "europe-1pfrl24",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Arsenal",
+       "Manchester United"
+      ],
+      "fiab": "Rumeur",
+      "titre": "« Ils auraient dû obtenir beaucoup mieux » : Mikel Arteta défend Manchester United",
+      "resume": "Avant le choc de la 16e journée de Premier League entre Arsenal, seul leader du championnat, et un Manchester United en perdition à la 19e place, Mikel Arteta a refusé d’enterrer les Red Devils en (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2164191589000367502-ils-auraient-du-obtenir-beaucoup-mieux-mikel-arteta-defend-manchester-united"
+      }
+     },
+     {
+      "id": "ligue 1-179qmly",
+      "date": "2026-12-20",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Marseille",
+       "OM",
+       "Lyon"
+      ],
+      "fiab": "Rumeur",
+      "titre": "OM : le groupe pour le match de Coupe de France contre Castanet avec Emerson",
+      "resume": "Sur une dynamique enthousiasmante, deuxième de Ligue 1 et vainqueur du choc face à Lyon dimanche dernier, l’Olympique de Marseille se déplace à Toulouse ce dimanche (14h45) pour affronter l’US (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3281136772002128565-om-le-groupe-pour-le-match-de-coupe-de-france-contre-castanet-avec-emerson"
+      }
+     },
+     {
+      "id": "europe-1ff4l6q",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "PSG : les ultras parisiens ont tranché pour le futur stade",
+      "resume": "Les ultras parisiens n’ont pas l’intention de laisser l’avenir du Parc des Princes se décider sans faire entendre leur voix. Samedi soir, à l’occasion du 32e de finale de Coupe de France face à (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3746490705265017660-psg-les-ultras-parisiens-ont-tranche-pour-le-futur-stade"
+      }
+     },
+     {
+      "id": "europe-17ug347",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Barcelone"
+      ],
+      "fiab": "Rumeur",
+      "titre": "FC Barcelone : la machine à scorer Raphinha n’en finit plus de choquer !",
+      "resume": "Auteur d’un nouveau doublé samedi soir, Raphinha continue de faire trembler les compteurs sous le maillot du FC Barcelone. Avec désormais 43 buts inscrits en 2026, le Brésilien vient de dépasser (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4925692724442329760-fc-barcelone-la-machine-a-scorer-raphinha-nen-finit-plus-de-choquer"
+      }
+     },
+     {
+      "id": "europe-16cqv9c",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "PSG : les mots forts de Luis Enrique sur Milizac",
+      "resume": "Large vainqueur des amateurs de Milizac (N2) ce samedi soir à Brest (6-0) en 32es de finale de la Coupe de France, le PSG a bouclé son année 2026 avec sérieux. En conférence de presse, Luis Enrique (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4322615092726081740-psg-les-mots-forts-de-luis-enrique-sur-milizac"
+      }
+     },
+     {
+      "id": "europe-4qfogr",
+      "date": "2026-12-20",
+      "cat": "Europe",
+      "clubs": [
+       "Barça"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Le Barça risque de perdre l’un des attaquants les plus prometteurs de La Masia",
+      "resume": "Le Valence CF s’intéresse de près à l’un des attaquants les plus prometteurs de La Masia. Selon les informations de la presse espagnole, le club ché souhaiterait recruter le jeune buteur de 18 ans, (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4542086975875406543-le-barca-risque-de-perdre-lun-des-attaquants-les-plus-prometteurs-de-la-masia"
+      }
+     },
      {
       "id": "europe-1wboq7b",
       "date": "2026-12-20",
@@ -4310,439 +4800,15 @@
        "titre": "Foot Mercato",
        "url": "https://www.footmercato.net/a1998279019230517698-barca-gerard-martin-prend-un-carton-rouge-pour-un-coup-de-pied-violent"
       }
-     },
-     {
-      "id": "mercato-77zyzu",
-      "date": "2026-12-19",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "14 matches en 45 jours pour Crystal Palace : Thomas Frank en colère contre le calendrier de son équipe",
-      "resume": "Avec 14 matches en 45 jours, Crystal Palace s'apprête à vivre un enchaînement de rencontre intense. Irrité par ce calendrier qu'il juge dangereux pour la santé de ses joueurs, Thomas Frank réclame l'intervention de la Premier League et demande le report de deux rencontres.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/14-matches-en-45-jours-pour-crystal-palace-thomas-frank-en-colere-contre-le-calendrier-de-son-equipe/1752015#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-b913k1",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "PSG, Bleues, affaire Diallo-Hamraoui... César Mavacala, le mauvais génie du football féminin français devenu fantôme",
-      "resume": "Visé par un mandat d'arrêt en janvier 2025, César Mavacala, l'ex-compagnon de Kadidiatou Diani, a semé la zizanie dans le vestiaire du PSG et de l'équipe de France en marge de l'affaire Diallo-Hamraoui. Il a disparu, laissant derrière lui des dettes et de profondes rancoeurs.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Grand-recit-psg-bleues-affaire-diallo-hamraoui-cesar-mavacala-le-mauvais-genie-du-football-feminin-francais-devenu-fantome/1751821#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-r56arx",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Officiel",
-      "titre": "La Fédération italienne a confirmé son soutien à Philippe Diallo pour la présidence de la FIFA",
-      "resume": "La Fédération italienne de football a confirmé son soutien à Philippe Diallo dans la course à la présidence de la FIFA. Dans un communiqué, la FIGC a affirmé que le nouveau président, Adriano Galliani, avait échangé avec le Français.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/La-federation-italienne-a-confirme-son-soutien-a-philippe-diallo-pour-la-presidence-de-la-fifa/1752013#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-udf79n",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "Inter"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Thomas Müller et les Vancouver Whitecaps ont remporté leur première MLS Cup",
-      "resume": "Portés par Thomas Müller, les Vancouver Whitecaps ont décroché la première MLS Cup de leur histoire en dominant New England (1-0), dans la nuit de vendredi à samedi. Une consécration devant leur public, un an après leur défaite en finale face à l'Inter Miami de Lionel Messi.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Thomas-muller-et-les-vancouver-whitecaps-ont-remporte-leur-premiere-mls-cup/1752007#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-elsye2",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "À quelle heure et sur quelle chaîne voir Milizac - PSG en Coupe de France ?",
-      "resume": "Pour le compte des 32es de finale, le PSG défie la Saint-Pierre de Milizac (N2) ce samedi (21 heures). Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-milizac-psg-en-coupe-de-france/1751467#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-m2ky2x",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "Barcelone"
-      ],
-      "fiab": "Très fiable",
-      "titre": "À quelle heure et sur quelle chaîne voir Barcelone - Real Sociedad en Liga ?",
-      "resume": "Pour le compte de la 17e journée de Liga, le FC Barcelone reçoit la Real Sociedad ce samedi (21 heures). Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-barcelone-real-sociedad-en-liga/1751255#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1bb144m",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "« On a été longtemps convaincus que notre vivier national suffisait » : comment la France entend dénicher le nouveau Michael Olise",
-      "resume": "En retard dans la détection des joueurs binationaux évoluant à l'étranger, la FFF a décidé de faire évoluer son modèle en développant un outil data et en chargeant un observateur de scruter les Championnats en quête de Français passés sous les radars à la Michael Olise.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/-on-a-ete-longtemps-convaincus-que-notre-vivier-national-suffisait-comment-la-france-entend-denicher-le-nouveau-michael-olise/1751830#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1joc04e",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "Liverpool",
-       "Tottenham"
-      ],
-      "fiab": "Très fiable",
-      "titre": "À quelle heure et sur quelle chaîne voir Liverpool - Tottenham en Premier League ?",
-      "resume": "Pour le compte de la seizième journée de Premier League, Liverpool reçoit Tottenham ce samedi (18h30). Retrouvez ici toutes les informations concernant la rencontre.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-liverpool-tottenham-en-premier-league/1751125#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-14vt77r",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Entre Cosne et Auxerre, les adversaires d'un week-end partagent bien plus qu'un simple partenariat",
-      "resume": "Pour son premier 32e de finale de Coupe de France ce samedi (18 heures), Cosne-Cours-sur-Loire « reçoit » Auxerre à l'Abbé-Deschamps, dans ce match mettant aux prises deux clubs partenaires.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Entre-cosne-et-auxerre-les-adversaires-d-un-week-end-partagent-bien-plus-qu-un-simple-partenariat/1751932#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-8mebmg",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Amitié entre présidents, passages d'anciennes gloires et partenariat : Milizac, plus qu'un simple voisin pour Brest",
-      "resume": "Pour la première fois de son histoire, le club du nord Finistère dispute les 32es de la Coupe de France, face au PSG samedi (21 heures), soutenu par le Stade Brestois, un voisin dont il est très proche.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Amitie-entre-presidents-passages-d-anciennes-gloires-et-partenariat-milizac-plus-qu-un-simple-voisin-pour-brest/1751954#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1uwubby",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Le boucher, le pompier et le lycéen : à la rencontre de trois Sampoutaires en mission face à l'Estac en Coupe de France",
-      "resume": "À Saint-Paul-en-Jarez (Loire), qui affronte Troyes ce samedi (18 heures) en 32es de finale de Coupe de France, le gardien Matthias Louat, le défenseur André Ele Ada et le milieu Rémy Giffey vont mettre leurs occupations ou métiers de côté pour tenter de créer l'exploit.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Le-boucher-le-pompier-et-le-lyceen-a-la-rencontre-de-trois-sampoutaires-en-mission-face-a-l-estac-en-coupe-de-france/1751923#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-14aw1e6",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Bienvenue à Saint-Paul-en-Jarez, prochain adversaire de Troyes en Coupe de France",
-      "resume": "Saint-Paul-en-Jarez, le « Petit Poucet » de la Coupe de France qui évolue en Régionale 3, le huitième échelon, reçoit Troyes au stade Geoffroy-Guichard de Saint-Étienne, au terme de plusieurs semaines vécues « à 200 à l'heure ».",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Bienvenue-a-saint-paul-en-jarez-prochain-adversaire-de-troyes-en-coupe-de-france/1751913#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1ax99i5",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "OM: le projet du futur centre d'entraînement à Trets contesté par des agriculteurs",
-      "resume": "Une cinquantaine de personnes s'est mobilisée ce vendredi à Trets (Bouches-du-Rhône) - où pourrait être construit le futur centre d'entraînement de l'OM - pour protester contre un projet d'urbanisation de terres agricoles.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/om-le-projet-du-futur-centre-d-entrainement-a-trets-conteste-par-des-agriculteurs_AV-202612190153.html"
-      }
-     },
-     {
-      "id": "mercato-1hj74qk",
-      "date": "2026-12-19",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Barcelone",
-       "Dortmund"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Ousmane Dembélé",
-      "resume": "Ousmane Dembélé est un footballeur international français né à Vernon en 1997. Jeune surdoué formé en Normandie et au stade rennais, il explose à Dortmund avant de rejoindre le FC Barcelone pour pallier le départ de Neymar au PSG, c'est à l'époque le deuxième plus gros transfert de l'histoire du…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ousmane-dembele_DN-202210100814.html"
-      }
-     },
-     {
-      "id": "europe-14ruona",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Milizac-PSG: \"Dembélé a peur de m'affronter\", le chambrage de Corentin Jacob, défenseur qui l'a côtoyé chez les jeunes, avant la Coupe de…",
-      "resume": "À quelques heures d'affronter le PSG en 32e de finale de la Coupe de France ce samedi (21h), Corentin Jacob, défenseur central de Saint-Pierre Milizac, était invité de \"Rothen s'enflamme\" sur RMC. Il en a profité pour évoquer sa relation avec Ousmane Dembélé, croisé dans les équipes de jeunes.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/milizac-psg-dembele-a-peur-de-m-affronter-le-chambrage-de-corentin-jacob-defenseur-qui-l-a-cotoye-chez-les-jeunes-avant-la-coupe-de-france_AV-202612190136.html"
-      }
-     },
-     {
-      "id": "europe-1pk0zfa",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "OM"
-      ],
-      "fiab": "Officiel",
-      "titre": "Le risque d'une défaite sur tapis vert pour l'OM? Le Levski Sofia conteste toujours le résultat du match devant l'UEFA",
-      "resume": "Sanctionné par l'UEFA, mais beaucoup moins que l'OM, après les violents affrontements au Vélodrome, le Levski Sofia réfléchit à saisir le TAS. Surtout, le club bulgare annonce dans un communiqué contester le résultat du match.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/europa-league/le-risque-d-une-defaite-sur-tapis-vert-pour-l-om-le-levski-sofia-conteste-toujours-le-resultat-du-match-devant-l-uefa_AV-202612190130.html"
-      }
-     },
-     {
-      "id": "europe-11htkm2",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "DIRECT. L'OM sanctionné par l'UEFA: toutes les infos et réactions après les mesures exemplaires décidées en Ligue Europa",
-      "resume": "L'Olympique de Marseille a été lourdement sanctionné par l'UEFA ce vendredi après les violences du match de Ligue Europa contre le Levski Sofia, le 26 novembre au Vélodrome. Sanctionné d'un huis clos total et d'une interdiction de déplacement de ses supporters jusqu'à la fin de la saison…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/direct-l-om-sanctionne-par-l-uefa-toutes-les-infos-et-reactions-apres-les-mesures-exemplaires-decidees-en-ligue-europa_LN-202612180547.html"
-      }
-     },
-     {
-      "id": "europe-10vqad3",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Un 36e trophée pour Thomas Müller: Vancouver remporte la MLS Cup",
-      "resume": "Les Vancouver Whitecaps ont remporté vendredi la MLS Cup pour la première fois de leur histoire, grâce à une victoire 1-0 en finale contre le New England Revolution.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/major-league-soccer/un-36e-trophee-pour-thomas-muller-vancouver-remporte-la-mls-cup_AN-202612190112.html"
-      }
-     },
-     {
-      "id": "coach-1q0jmv9",
-      "date": "2026-12-19",
-      "cat": "Coach",
-      "clubs": [
-       "OL"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Jouer sur la notion de Petit Poucet, c’est faire offense à mes joueurs\": comment Jérémy Berthod prépare Limonest à son match face à Annecy",
-      "resume": "Entraîneur du FC Limonest (N1), Jérémy Berthod aborde le 32e de finale de Coupe de France face à Annecy (Ligue 2), ce samedi (15h30), avec ambition. L'ancien latéral gauche de l'OL ne veut faire aucun complexe.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/jouer-sur-la-notion-de-petit-poucet-c-est-faire-offense-a-mes-joueurs-comment-jeremy-berthod-prepare-limonest-a-son-match-face-a-annecy_AV-202612190024.html"
-      }
-     },
-     {
-      "id": "blessure-81vogo",
-      "date": "2026-12-19",
-      "cat": "Blessure",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Perte de confiance, blessure et frustration: Lucas Chevalier, près d'un an de galère avant de retrouver le terrain",
-      "resume": "Depuis son dernier match à Auxerre, le 23 janvier, le gardien du PSG Lucas Chevalier a enchaîné les coups durs et ne voit pas de bonnes nouvelles arriver. A 25 ans, il vient de vivre une année de galère, avant de retrouver, enfin, le terrain, samedi face à Milizac.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/perte-de-confiance-blessure-et-frustration-lucas-chevalier-pres-d-un-an-de-galere-avant-de-retrouver-le-terrain_AV-202612190044.html"
-      }
-     },
-     {
-      "id": "europe-1p6qgkw",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "Barcelone"
-      ],
-      "fiab": "Très fiable",
-      "titre": "FC Barcelone - Real Sociedad : à quelle heure et sur quelle chaîne TV suivre le match de Liga en direct ?",
-      "resume": "Qui pourra stopper le FC Barcelone ? Irrésistibles ces dernières semaines, les Blaugranas restent sur dix victoires consécutives toutes compétitions confondues. En déplacement au Camp Nou, la Real Sociedad tentera de mettre fin à cette impressionnante série. Voici toutes les informations pour…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/liga/fc-barcelone-real-sociedad-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-le-match-de-liga-en-direct_AN-202612190005.html"
-      }
-     },
-     {
-      "id": "europe-kq5xng",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "Liverpool",
-       "Tottenham"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Liverpool - Tottenham : à quelle heure et sur quelle chaîne regarder le match de Premier League en direct ?",
-      "resume": "Liverpool et Tottenham sont attendus au tournant en Premier League ! Freinés par Leeds United lors de la dernière journée, les Reds accueillent des Spurs en quête de rachat après leur défaite face à Hull City. Voici toutes les informations pour suivre cette rencontre en direct.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/liverpool-tottenham-a-quelle-heure-et-sur-quelle-chaine-regarder-le-match-de-premier-league-en-direct_AN-202612190017.html"
-      }
-     },
-     {
-      "id": "europe-1xqmw7c",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Humiliation à Versailles, but gag contre son camp, Nantes a vécu une soirée cauchemardesque en Coupe de France",
-      "resume": "Giflé par Versailles hier lors des 32es de finale de la Coupe de France (3-0), le FC Nantes a connu une terrible soirée, illustrée par l’erreur de son gardien Maxime Dupé.Sur le papier, Nantes faisait (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6694833962187942144-humiliation-a-versailles-but-gag-contre-son-camp-nantes-a-vecu-une-soiree-cauchemardesque-en-coupe-de-france"
-      }
-     },
-     {
-      "id": "europe-s50ba5",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "LOSC"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Le LOSC réintègre Ethan Mbappé dans son groupe pour la Coupe de France",
-      "resume": "Fin de la mise à l’écart pour Ethan Mbappé au LOSC. Sanctionné et privé du déplacement à Lorient le week-end dernier (défaite 0-2) en raison d’un manque d’implication à l’entraînement, le jeune milieu (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5626915593064019528-le-losc-reintegre-ethan-mbappe-dans-son-groupe-pour-la-coupe-de-france"
-      }
-     },
-     {
-      "id": "mercato-1s8qiwc",
-      "date": "2026-12-19",
-      "cat": "Mercato",
-      "clubs": [
-       "Bayern"
-      ],
-      "fiab": "Rumeur",
-      "titre": "MLS : Thomas Müller décroche son 36e trophée et offre une première MLS Cup à Vancouver",
-      "resume": "Un nouveau sacre historique et une ligne de plus au palmarès vertigineux de Thomas Müller. À 37 ans, l’ancien attaquant du Bayern Munich a décroché ce vendredi le 36e trophée de sa carrière en menant (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5476640916284217445-mls-thomas-muller-decroche-son-36e-trophee-et-offre-une-premiere-mls-cup-a-vancouver"
-      }
-     },
-     {
-      "id": "europe-1e3vgyx",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Ligue Europa : le Levski Sofia veut faire perdre l’OM sur tapis vert !",
-      "resume": "À la suite des sanctions prononcées par l’UEFA, le Levski réfléchit lui aussi à saisir le TAS et souhaite même contester le résultat de la rencontre (1-0 pour l’OM). Une audience à l’UEFA est déjà (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6108660503835880283-ligue-europa-le-levski-sofia-veut-faire-perdre-lom-sur-tapis-vert"
-      }
-     },
-     {
-      "id": "europe-6cjlmv",
-      "date": "2026-12-19",
-      "cat": "Europe",
-      "clubs": [
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "OM : privé de ses fans, le Vélodrome va pourtant accueillir les supporters d’Anderlecht",
-      "resume": "C’est une décision qui risque d’ajouter de l’huile sur le feu du côté de la Canebière. Alors que l’Olympique de Marseille, actuellement 24e de la phase de ligue en Ligue Europa, traverse une période (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6807063334872703080-om-prive-de-ses-fans-le-velodrome-va-pourtant-accueillir-les-supporters-danderlecht"
-      }
-     },
-     {
-      "id": "mercato-f3r0rx",
-      "date": "2026-12-19",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Ousmane Dembélé va retrouver un ancien coéquipier de l’équipe de France face à Milizac",
-      "resume": "Au-delà des traditionnelles confrontations entre amateurs et professionnels, la Coupe de France offre aussi parfois de jolies retrouvailles. Ce sera peut-être le cas samedi soir lors du match entre le (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6341625241627866697-ousmane-dembele-va-retrouver-un-ancien-coequipier-de-lequipe-de-france-face-a-milizac"
-      }
-     },
-     {
-      "id": "ligue 1-15a0fma",
-      "date": "2026-12-19",
-      "cat": "Ligue 1",
-      "clubs": [
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Ligue 1 : « Ce point va nous manquer pour être champion », la sanction de l’OM fait parler",
-      "resume": "Sanctionné d’un retrait d’un point par la DNCG ce jeudi, l’Olympique de Marseille conserve tout de même sa deuxième place au classement de la Ligue 1. Si certains supporters marseillais préfèrent (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5060864766454608806-ligue-1-ce-point-va-nous-manquer-pour-etre-champion-la-sanction-de-lom-fait-parler"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1797729557734,
+   "ts": 1797757258196,
    "data": {
-    "maj": "dimanche 20 décembre, 8 h 19 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 20 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4753,7 +4819,12 @@
       "p1m": -0.3,
       "p1a": null,
       "note": "Indice de clôture du 18 décembre : 7 301,33 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,46 %. Sur un mois : −0,30 %."
+      "recent": "Le S&P 500 a gagné +1,46 % lors de la séance du 18 décembre pour se situer à 7 301,33 $. Sur l'ensemble du mois écoulé, la variation de l'indice reste légèrement négative avec -0,30 %.",
+      "scenarios": {
+       "haussier": "si le dynamisme des valeurs technologiques et de croissance se maintient sur le marché américain, l'indice pourrait effacer ses pertes mensuelles.",
+       "baissier": "si les inquiétudes sur la croissance mondiale et les taux refont surface, l'indice pourrait replonger sous ses récents niveaux d'équilibre.",
+       "surveiller": "la tenue des volumes de fin d'année et l'évolution des rendements obligataires américains."
+      }
      },
      {
       "cle": "stoxx",
@@ -4763,7 +4834,12 @@
       "p1m": -0.05,
       "p1a": 9.97,
       "note": "Indice de clôture du 18 décembre : 643,73 € (Yahoo Finance).",
-      "recent": "Dernière séance : +1,13 %. Sur un mois : −0,05 %."
+      "recent": "Le Stoxx Europe 600 s'est apprécié de +1,13 % le 18 décembre, clôturant à 643,73 €. L'indice affiche une hausse de +9,97 % sur un an mais reste en repli marginal de -0,05 % sur un mois.",
+      "scenarios": {
+       "haussier": "si les craintes sur la soutenabilité des dettes souveraines s'apaisent en Europe, les valeurs de la zone pourraient consolider leur progression annuelle.",
+       "baissier": "si les incertitudes entourant la sécurité maritime ou les coûts d'approvisionnement pèsent sur l'industrie européenne, l'indice pourrait caler.",
+       "surveiller": "l'évolution des négociations de l'UE sur les protocoles maritimes d'urgence."
+      }
      },
      {
       "cle": "emerging",
@@ -4773,7 +4849,12 @@
       "p1m": -1.43,
       "p1a": null,
       "note": "Cours de clôture du 18 décembre : 57,05 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "Dernière séance : −0,83 %. Sur un mois : −1,43 %."
+      "recent": "Le tracker représentatif des marchés émergents a reculé de -0,83 % le 18 décembre pour clôturer à 57,05 $. Sur l'horizon d'un mois, la performance ressort en baisse de -1,43 %.",
+      "scenarios": {
+       "haussier": "si l'élan constaté sur certaines places locales comme Jakarta (+2,57 %) s'étend aux autres pays en développement, un rebond technique est envisageable.",
+       "baissier": "si la fermeté du dollar américain face aux autres devises perdure, la pression sur les capitaux émergents pourrait s'accentuer.",
+       "surveiller": "la trajectoire du dollar américain face aux devises émergentes."
+      }
      },
      {
       "cle": "nvidia",
@@ -4783,7 +4864,12 @@
       "p1m": -6.45,
       "p1a": null,
       "note": "Cours de clôture du 18 décembre : 141,22 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +2,50 %. Sur un mois : −6,45 %."
+      "recent": "Le titre a rebondi de +2,50 % lors de la dernière séance pour atteindre 141,22 $. Il conserve toutefois un retard significatif sur un mois avec une baisse cumulée de -6,45 %.",
+      "scenarios": {
+       "haussier": "si les flux acheteurs sur les concepteurs de semi-conducteurs se confirment à Wall Street, le cours pourrait combler une partie de son recul mensuel.",
+       "baissier": "si des prises de bénéfices interviennent après ce rebond, la valeur pourrait tester à nouveau ses plus bas récents.",
+       "surveiller": "les niveaux de dépenses des géants du cloud dans l'infrastructure de calcul."
+      }
      },
      {
       "cle": "amazon",
@@ -4793,7 +4879,12 @@
       "p1m": -1.25,
       "p1a": null,
       "note": "Cours de clôture du 18 décembre : 264,38 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,91 %. Sur un mois : −1,25 %."
+      "recent": "Amazon a terminé sa dernière séance sur une progression de +1,91 % à 264,38 $. Sur une base mensuelle, la valeur s'affiche encore en repli de -1,25 %.",
+      "scenarios": {
+       "haussier": "si la consommation de fin d'année et la dynamique du cloud soutiennent les anticipations de résultats, l'action pourrait basculer en territoire positif sur un mois.",
+       "baissier": "si les tensions sur la logistique internationale pèsent sur les marges du commerce de détail, le cours pourrait fléchir.",
+       "surveiller": "le déroulement et la fluidité des livraisons pour les fêtes de fin d'année."
+      }
      },
      {
       "cle": "mastercard",
@@ -4803,7 +4894,12 @@
       "p1m": 1.78,
       "p1a": null,
       "note": "Cours de clôture du 18 décembre : 654,80 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,40 %. Sur un mois : +1,78 %."
+      "recent": "MasterCard a enregistré une hausse de +1,40 % le 18 décembre pour atteindre 654,80 $. Le titre maintient une dynamique constructive avec une performance de +1,78 % sur un mois.",
+      "scenarios": {
+       "haussier": "si les volumes de paiements transfrontaliers et la consommation globale restent vigoureux, le titre pourrait poursuivre sa marche en avant.",
+       "baissier": "si les craintes liées aux cyberattaques affectant le système financier refroidissent les investisseurs, une consolidation peut survenir.",
+       "surveiller": "la robustesse des volumes de transactions électroniques mondiales."
+      }
      },
      {
       "cle": "airliquide",
@@ -4813,7 +4909,12 @@
       "p1m": -3.98,
       "p1a": 25.48,
       "note": "Cours de clôture du 18 décembre : 182,18 € (Yahoo Finance).",
-      "recent": "Dernière séance : +0,41 %. Sur un mois : −3,98 %."
+      "recent": "Le titre a légèrement progressé de +0,41 % le 18 décembre pour s'établir à 182,18 €. L'action affiche une belle performance annuelle de +25,48 %, malgré un repli de -3,98 % sur le dernier mois.",
+      "scenarios": {
+       "haussier": "si la demande en gaz industriels pour la transition énergétique et l'électronique repart de l'avant, le cours pourrait reprendre sa trajectoire haussière de fond.",
+       "baissier": "si les incertitudes industrielles en Europe continuent de peser sur la production, le titre pourrait prolonger sa correction mensuelle.",
+       "surveiller": "l'évolution des coûts de l'énergie et la demande industrielle en Europe."
+      }
      },
      {
       "cle": "meta",
@@ -4823,7 +4924,12 @@
       "p1m": 15.59,
       "p1a": null,
       "note": "Cours de clôture du 18 décembre : 712,46 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +1,23 %. Sur un mois : +15,59 %."
+      "recent": "Meta Platforms a grimpé de +1,23 % lors de la séance du 18 décembre, terminant à 712,46 $. L'action demeure particulièrement dynamique avec un gain soutenu de +15,59 % sur un mois glissant.",
+      "scenarios": {
+       "haussier": "si l'engagement sur les plateformes numériques et les recettes publicitaires restent élevés, la valeur pourrait maintenir son momentum positif.",
+       "baissier": "si des investisseurs choisissent de matérialiser leurs plus-values après cette forte progression mensuelle, un reflux temporaire est possible.",
+       "surveiller": "la dynamique des dépenses publicitaires des annonceurs internationaux."
+      }
      },
      {
       "cle": "alphabet",
@@ -4833,7 +4939,12 @@
       "p1m": 0.02,
       "p1a": null,
       "note": "Cours de clôture du 18 décembre : 282,49 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +0,92 %. Sur un mois : +0,02 %."
+      "recent": "L'action Alphabet a progressé de +0,92 % pour clôturer à 282,49 $ lors de la dernière séance. Sur un mois, le cours montre une parfaite stabilité avec une variation de +0,02 %.",
+      "scenarios": {
+       "haussier": "si les perspectives d'intégration de l'intelligence artificielle et du cloud séduisent le marché, le titre pourrait s'extraire de sa phase d'hésitation.",
+       "baissier": "si le durcissement concurrentiel ou réglementaire limite la rentabilité des services numériques, l'action pourrait glisser sous ses cours actuels.",
+       "surveiller": "les développements touchant au déploiement des outils de recherche et d'IA."
+      }
      },
      {
       "cle": "asml",
@@ -4843,7 +4954,12 @@
       "p1m": 4.9,
       "p1a": 48.16,
       "note": "Cours de clôture du 18 décembre : 1 322,60 € (Yahoo Finance).",
-      "recent": "Dernière séance : +1,82 %. Sur un mois : +4,90 %."
+      "recent": "Le groupe néerlandais a avancé de +1,82 % le 18 décembre pour finir à 1 322,60 €. Le titre enregistre des gains très solides avec +4,90 % sur un mois et +48,16 % sur un an.",
+      "scenarios": {
+       "haussier": "si les commandes d'équipements de lithographie avancée se maintiennent à un rythme élevé au niveau mondial, la valeur continuera de progresser.",
+       "baissier": "si des restrictions commerciales ou des perturbations dans la chaîne d'approvisionnement en matières premières surviennent, le titre pourrait marquer une pause.",
+       "surveiller": "les annonces sur les livraisons d'équipements aux fonderies de puces en Asie."
+      }
      }
     ],
     "sources": [
@@ -4891,9 +5007,9 @@
    }
   },
   "marches/indices": {
-   "ts": 1797729557734,
+   "ts": 1797757152803,
    "data": {
-    "maj": "dimanche 20 décembre, 8 h 19 (heure de Bandung, mise à jour automatique)",
+    "maj": "dimanche 20 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
@@ -4953,10 +5069,10 @@
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "90,02 $",
-      "variation": "+0,40 %",
+      "valeur": "87,80 $",
+      "variation": "−2,07 %",
       "date": "2026-12-18",
-      "v": 0.4
+      "v": -2.07
      },
      {
       "nom": "Euro / dollar",
@@ -4969,12 +5085,12 @@
    }
   },
   "agenda/evenements": {
-   "ts": 1797729557734,
+   "ts": 1797757152803,
    "data": {
     "__enc": 1,
-    "salt": "zCWsaNdSo/QVV51DArY0Tg==",
-    "iv": "ee8yVjkktgnK+d/y",
-    "ct": "O0BDtYiuyWF+JNVrQEkJPlHD4MUESp8MuVmjLd0nPg5Z01BOIcBb6KnKFpowZg6s9YXai7evra31c0gN/yJIplSOgkWl0vw1vHFjoG212cBt3bpMBPBQ6z/Xc5DwgvbugGcgStJT3o8ik4E6X3zHKeVfUezSe8CGIVgT4o3wTppjex0S83onmBgSf8g6pO5mxhqYvhmBKQPTo3anYd5tkaV5yUgLBUYXjX/HJEUIwD2QGbgD6gHp5zCUEU8o5vTJJY+VmaHOAzlu43dLG03HoiB+oagR/Rn/M2KoB5Z7DewVBwqaPHtM6cpZUJ2kvg7mrA=="
+    "salt": "YWrbI6lmAiZfWJY3G7NExA==",
+    "iv": "0VEma9bw9rk8H6yw",
+    "ct": "f2OV2b22l6r0t+0X1Umz9SBebGtXRg8Mz6mSWXd2fOr/Qq5iJbiw5pYCXyru+DJlXbCmiNUL+Lvwliy3wsMNOpv3gdxw/EheZv40MSNrIOhTnd9ncGVeZuLw6sDHaEMZU11YYu2L8GOE1AKFD1Wt7bKn/55QKKCbsnCOspTNldBV6ILVUAvdcJs="
    }
   },
   "briefs/2026-12-12": {
@@ -5904,11 +6020,11 @@
    }
   },
   "paris/spot": {
-   "ts": 1797729781612,
+   "ts": 1797757392915,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "dimanche 20 décembre 2026 à 02:19",
+    "maj": "dimanche 20 décembre 2026 à 09:59",
     "sources": []
    }
   },
@@ -9262,6 +9378,234 @@
       "social media": "réseaux sociaux",
       "state of emergency": "état d'urgence",
       "profit-taking": "prises de bénéfices"
+     }
+    }
+   }
+  },
+  "briefs/2026-12-20": {
+   "ts": 1797757560477,
+   "data": {
+    "date": "2026-12-20",
+    "maj": "2026-12-20, 15 h (heure de Bandung, rédigé par Gemini)",
+    "actu": [
+     {
+      "categorie": "Amérique latine · Matières premières",
+      "titre": "Arrêt d'une mine de cuivre majeure au Chili",
+      "resume": "La justice chilienne a ordonné la suspension des opérations à la mine de cuivre de Los Bronces, située près de Santiago. Cette décision fait suite à un déversement polluant ayant provoqué un excès de manganèse dans l'eau. Six usines de traitement d'eau potable ont dû être arrêtées en raison de cet incident.",
+      "enjeu": "Le cuivre est un métal industriel clé pour le commerce international et l'électronique mondiale, ce qui peut perturber les chaînes d'approvisionnement industrielles mondiales si l'arrêt se prolonge.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html"
+      }
+     },
+     {
+      "categorie": "Europe · Commerce maritime",
+      "titre": "L'UE prépare un protocole d'urgence en mer Noire",
+      "resume": "À la suite d'attaques contre des navires marchands en mer Noire, l'Union européenne élabore un protocole d'intervention d'urgence. Ce dispositif vise à soutenir rapidement les pays membres face à des actes hostiles hors cadre d'attaque armée directe. Bruxelles prévoit également d'accélérer l'installation de son pôle de sécurité maritime.",
+      "enjeu": "La sécurisation des routes maritimes est vitale pour la fluidité des flux commerciaux internationaux et le coût du fret à l'échelle globale.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
+      }
+     },
+     {
+      "categorie": "Asie-Pacifique · Cybersécurité",
+      "titre": "Pénuries chez un géant de la distribution australien",
+      "resume": "La chaîne de supermarchés australienne Woolworths subit des perturbations majeures deux semaines après avoir été la cible d'une cyberattaque. Son site de commerce en ligne demeure inaccessible et ses opérations logistiques sont lourdement désorganisées. Dans les magasins du pays, les rayons font face à des manques de produits visibles pour les clients.",
+      "enjeu": "Cet événement illustre la vulnérabilité opérationnelle des réseaux de distribution modernes en Asie-Pacifique face aux cyberrisques.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-australie-des-p%C3%A9nuries-chez-la-cha%C3%AEne-de-supermarch%C3%A9s-woolworth-apr%C3%A8s-une-cyberattaque"
+      }
+     },
+     {
+      "categorie": "France · Finance & Sécurité",
+      "titre": "Préjudice de 220 millions d'euros chez Arkéa",
+      "resume": "Le parquet de Paris a réévalué à 220 millions d'euros le préjudice résultant du piratage de la banque Crédit Mutuel Arkéa. Cette attaque informatique avait été initialement révélée au cours du mois de novembre. Neuf personnes ont d'ores et déjà été mises en examen pour association de malfaiteurs et blanchiment aggravé.",
+      "enjeu": "L'ampleur financière de ce piratage rappelle l'importance des investissements dans la sécurité des infrastructures bancaires et des systèmes de paiement.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "categorie": "Europe · Économie",
+      "titre": "Débat sur la dette publique en France",
+      "resume": "Trente-deux économistes ont publié une tribune au sujet de la gestion de l'endettement public français. Ils estiment que la peur d'une crise de la dette est instrumentalisée pour réclamer de meilleurs rendements sur les obligations souveraines. Selon eux, l'inquiétude irrationnelle est plus problématique que le niveau réel de la dette du pays.",
+      "enjeu": "Les tensions sur les rendements des titres souverains européens peuvent influencer le coût du crédit pour les entreprises et les marchés obligataires.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html"
+      }
+     }
+    ],
+    "marches": {
+     "titre": "Séance positive en Asie et en Occident, détente sur le pétrole",
+     "resume": "La dernière séance boursière du 18 décembre a été marquée par une progression générale des indices actions occidentaux. À New York, le S&P 500 a pris +1,46 % à 7 301,33 $, tandis que le Nasdaq a grimpé de +1,92 % à 24 888,18 $ et le Dow Jones de +1,23 % à 49 574,63 $. En Europe, le CAC 40 a gagné +0,99 % à 8 154,31 € et le Stoxx Europe 600 a terminé en hausse de +1,13 % à 643,73 €. En Asie, l'indice de Jakarta (IHSG) s'est particulièrement distingué avec un bond de +2,57 % à 5 191,50 IDR, pendant que le Nikkei a progressé de +1,20 % à 60 482,35 JPY et que le Kospi reculait légèrement de -0,06 % à 5 150,48 KRW. Sur le marché des matières premières, le baril de pétrole Brent s'est replié de -2,07 % à 87,80 $. Enfin, sur le marché des devises le 19 décembre, l'euro cédait -0,58 % face au dollar américain pour s'établir à 1,0669.",
+     "indices": [
+      {
+       "nom": "CAC 40",
+       "valeur": "8 154,31 €",
+       "variation": "+0,99 %",
+       "note": "L'indice parisien a progressé de +0,99 % pour finir à 8 154,31 € le 18 décembre."
+      },
+      {
+       "nom": "Stoxx Europe 600",
+       "valeur": "643,73 €",
+       "variation": "+1,13 %",
+       "note": "L'indice européen a affiché une hausse de +1,13 % à 643,73 € lors de sa dernière séance."
+      },
+      {
+       "nom": "S&P 500",
+       "valeur": "7 301,33 $",
+       "variation": "+1,46 %",
+       "note": "L'indice américain s'est adjugé +1,46 % pour s'établir à 7 301,33 $."
+      },
+      {
+       "nom": "Nasdaq",
+       "valeur": "24 888,18 $",
+       "variation": "+1,92 %",
+       "note": "L'indice technologique a mené la hausse à Wall Street avec un gain de +1,92 % à 24 888,18 $."
+      },
+      {
+       "nom": "Dow Jones",
+       "valeur": "49 574,63 $",
+       "variation": "+1,23 %",
+       "note": "L'indice historique américain a terminé en hausse de +1,23 % à 49 574,63 $."
+      },
+      {
+       "nom": "Nikkei (Tokyo)",
+       "valeur": "60 482,35 JPY",
+       "variation": "+1,20 %",
+       "note": "La place tokyoïte a terminé en progression de +1,20 % à 60 482,35 JPY."
+      },
+      {
+       "nom": "Kospi (Séoul)",
+       "valeur": "5 150,48 KRW",
+       "variation": "−0,06 %",
+       "note": "L'indice sud-coréen a fini quasiment stable, en léger repli de -0,06 % à 5 150,48 KRW."
+      },
+      {
+       "nom": "Jakarta (IHSG)",
+       "valeur": "5 191,50 IDR",
+       "variation": "+2,57 %",
+       "note": "La bourse indonésienne a fortement progressé avec un gain de +2,57 % à 5 191,50 IDR."
+      },
+      {
+       "nom": "Pétrole Brent",
+       "valeur": "87,80 $",
+       "variation": "−2,07 %",
+       "note": "Le cours du baril a reculé de -2,07 % pour clôturer à 87,80 $."
+      },
+      {
+       "nom": "Euro / dollar",
+       "valeur": "1,0669",
+       "variation": "−0,58 %",
+       "note": "L'euro s'est replié de -0,58 % face au dollar pour coter à 1,0669 le 19 décembre."
+      }
+     ],
+     "aSuivre": {
+      "texte": "Les investisseurs surveilleront la réaction des chaînes logistiques maritimes et des matières premières suite aux tensions en mer Noire et à l'arrêt de mines clés. Ces éléments logistiques et industriels sont déterminants pour la valorisation des grandes entreprises de biens et de technologie en portefeuille.",
+      "scenarios": {
+       "hausse": "si la détente sur les cours de l'énergie se confirme et que les voies maritimes restent sécurisées, alors l'appétit pour les actifs risqués mondiaux pourrait se poursuivre.",
+       "baisse": "si de nouvelles ruptures dans les chaînes d'approvisionnement ou des attaques cyber perturbent l'activité économique réelle, alors la volatilité pourrait reprendre sur les indices boursiers."
+      }
+     },
+     "concept": {
+      "titre": "Le risque opérationnel et cyber",
+      "texte": "Le risque opérationnel désigne les pertes financières directes ou indirectes résultant de défaillances internes, de pannes ou d'événements extérieurs accidentels ou malveillants. Dans une économie numérisée et mondialisée, les cyberattaques constituent une facette majeure de ce risque. Elles peuvent paralyser des réseaux entiers de vente et engendrer des coûts colossaux pour restaurer les opérations. Par exemple, la chaîne Woolworths en Australie voit ses magasins désorganisés et son site bloqué après un piratage, tandis que Crédit Mutuel Arkéa fait face à un préjudice chiffré à 220 millions d'euros. Comprendre ce risque permet d'évaluer la résilience concrète des entreprises cotées face aux chocs technologiques."
+     },
+     "sources": [
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html"
+      },
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
+      },
+      {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-australie-des-p%C3%A9nuries-chez-la-cha%C3%AEne-de-supermarch%C3%A9s-woolworth-apr%C3%A8s-une-cyberattaque"
+      },
+      {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]"
+      },
+      {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html"
+      }
+     ]
+    },
+    "mensuel": null,
+    "en": {
+     "actu": [
+      {
+       "titre": "Major copper mine halted in Chile",
+       "resume": "The Chilean justice system ordered the suspension of operations at the Los Bronces copper mine, located near Santiago. This decision follows a polluting spill that caused an excess of manganese in the water. Six drinking water treatment plants had to be shut down because of this incident.",
+       "enjeu": "Copper is a key industrial metal for international trade and global electronics. This could disrupt global industrial supply chains if the shutdown continues."
+      },
+      {
+       "titre": "The EU prepares an emergency protocol in the Black Sea",
+       "resume": "Following attacks against merchant ships in the Black Sea, the European Union is preparing an emergency response protocol. This system aims to support member states quickly when facing hostile acts outside of a direct armed attack. Brussels also plans to speed up the launch of its maritime security hub.",
+       "enjeu": "Securing maritime routes is vital for smooth international trade flows and global freight costs."
+      },
+      {
+       "titre": "Shortages at an Australian retail giant",
+       "resume": "Australian supermarket chain Woolworths is suffering major disruptions two weeks after being the target of a cyberattack. Its e-commerce website remains down and its logistics operations are heavily disrupted. In stores across the country, shelves face shortages that customers can clearly see.",
+       "enjeu": "This event shows the operational vulnerability of modern retail networks in the Asia-Pacific region against cyber risks."
+      },
+      {
+       "titre": "220 million euro loss at Arkéa",
+       "resume": "The Paris prosecutor's office increased its estimate of the losses from the Crédit Mutuel Arkéa bank hack to 220 million euros. This cyberattack was first revealed during the month of November. Nine people have already been placed under formal investigation for criminal conspiracy and aggravated money laundering.",
+       "enjeu": "The financial scale of this hack is a reminder of how important it is to invest in the security of banking infrastructure and payment systems."
+      },
+      {
+       "titre": "Debate on public debt in France",
+       "resume": "Thirty-two economists published an opinion piece about the management of French public debt. They believe that fear of a debt crisis is used to demand higher yields on government bonds. According to them, irrational worry is a bigger problem than the actual level of the country's debt.",
+       "enjeu": "Tensions over European sovereign bond yields can affect the cost of borrowing for businesses and the bond markets."
+      }
+     ],
+     "marches": {
+      "titre": "Positive session in Asia and the West, oil prices ease",
+      "resume": "The last trading session on 18 December saw a general rise in Western equity indices. In New York, the S&P 500 gained +1.46% to $7,301.33, while the Nasdaq rose +1.92% to $24,888.18 and the Dow Jones added +1.23% to $49,574.63. In Europe, the CAC 40 climbed +0.99% to €8,154.31 and the Stoxx Europe 600 ended up +1.13% at €643.73. In Asia, the Jakarta index (IHSG) stood out with a jump of +2.57% to IDR 5,191.50, while the Nikkei gained +1.20% to JPY 60,482.35 and the Kospi fell slightly by -0.06% to KRW 5,150.48. In the commodities market, a barrel of Brent crude oil dropped -2.07% to $87.80. Finally, in the foreign exchange market on 19 December, the euro slipped -0.58% against the US dollar to 1.0669.",
+      "aSuivre": {
+       "texte": "Investors will watch how maritime supply chains and raw materials react to tensions in the Black Sea and the closure of key mines. These logistics and industrial factors are crucial for the valuation of large goods and tech companies in portfolios.",
+       "scenarios": {
+        "hausse": "if the drop in energy prices is confirmed and sea lanes remain secure, then the appetite for global risk assets could continue.",
+        "baisse": "if new disruptions in supply chains or cyberattacks hurt real economic activity, then volatility could return to stock indices."
+       }
+      },
+      "concept": {
+       "titre": "Operational and cyber risk",
+       "texte": "Operational risk refers to direct or indirect financial losses caused by internal failures, breakdowns, or external accidental or criminal events. In a digital and global economy, cyberattacks are a major part of this risk. They can freeze entire retail networks and create huge costs to restore operations. For example, the Woolworths chain in Australia has disordered shops and a blocked website after a hack, while Crédit Mutuel Arkéa faces losses estimated at 220 million euros. Understanding this risk helps evaluate the real resilience of listed companies against technological shocks."
+      }
+     },
+     "mensuel": null,
+     "gloss": {},
+     "expr": {
+      "copper mine": "mine de cuivre",
+      "drinking water": "eau potable",
+      "water treatment plant": "usine de traitement d'eau",
+      "supply chains": "chaînes d'approvisionnement",
+      "merchant ships": "navires marchands",
+      "retail giant": "géant de la distribution",
+      "cyberattack": "cyberattaque",
+      "placed under formal investigation": "mis en examen",
+      "money laundering": "blanchiment d'argent",
+      "public debt": "dette publique",
+      "government bonds": "obligations d'État / souveraines",
+      "trading session": "séance boursière",
+      "crude oil": "pétrole brut",
+      "foreign exchange market": "marché des devises",
+      "risk assets": "actifs risqués",
+      "operational risk": "risque opérationnel",
+      "death row": "couloir de la mort / condamnés à mort",
+      "fire up": "enflammer / mettre le feu à",
+      "flexing their muscles": "montrer ses muscles",
+      "supply chain": "chaîne logistique",
+      "turnout": "mobilisation / participation"
      }
     }
    }
