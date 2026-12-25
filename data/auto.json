@@ -1,11 +1,310 @@
 {
- "maj": "2026-12-24T09:26:13.337Z",
+ "maj": "2026-12-25T01:38:42.468Z",
  "docs": {
   "actu/fil": {
-   "ts": 1798104373337,
+   "ts": 1798162088187,
    "data": {
-    "maj": "jeudi 24 décembre, 16 h 11 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 25 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "asie-aeykuq",
+      "ajout": "2026-12-25T07:36",
+      "heure": "7 h 36",
+      "categorie": "Asie",
+      "titre": "Népal: des milliers de disparus de la catastrophe déclarés mort par les autorités",
+      "resume": "Suite aux violentes inondations qui ont frappé le Népal en août dernier, le gouvernement a modifié ce jeudi 24 décembre 2026 ses textes de loi pour déclarer officiellement mortes les personnes disparues. Cette mesure devrait permettre aux familles des victimes de recevoir des aides et régler des questions de…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261225-n%C3%A9pal-des-milliers-de-disparus-de-la-catastrophe-d%C3%A9clar%C3%A9s-mort-par-les-autorit%C3%A9sa"
+      }
+     },
+     {
+      "id": "asie-169z1vq",
+      "ajout": "2026-12-25T06:36",
+      "heure": "6 h 36",
+      "categorie": "Asie",
+      "titre": "Thaïlande: trois militants pro-démocratie emprisonnés pour crime de lèse-majesté",
+      "resume": "Un tribunal thaïlandais a reconnu, jeudi 24 décembre, trois figures d'un mouvement réclamant une réforme de la monarchie en 2020, coupables de lèse-majesté. Ils ont été condamnés à deux ans de prison.",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-tha%C3%AFlande-trois-militants-pro-d%C3%A9mocratie-emprisonn%C3%A9s-pour-crime-de-l%C3%A8se-majest%C3%A9"
+      }
+     },
+     {
+      "id": "monde-1uqaz47",
+      "ajout": "2026-12-25T05:36",
+      "heure": "5 h 36",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-feu provisoire globalement…",
+      "resume": "La Russie ne pourra pas « voler » Noël aux Ukrainiens, a affirmé Volodymyr Zelensky qui a fait état d’une situation globalement « calme » à l’occasion de la trêve de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que l’accord était « respecté par…",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html"
+      }
+     },
+     {
+      "id": "monde-j8jo81",
+      "ajout": "2026-12-25T04:25",
+      "heure": "4 h 25",
+      "categorie": "Monde",
+      "titre": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+      "resume": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre dans le but de faire passer certaines…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko"
+      }
+     },
+     {
+      "id": "france-dzkpdw",
+      "ajout": "2026-12-25T04:09",
+      "heure": "4 h 09",
+      "categorie": "France",
+      "titre": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de…",
+      "resume": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "conomie-9jmxrr",
+      "ajout": "2026-12-25T03:12",
+      "heure": "3 h 12",
+      "categorie": "Économie",
+      "titre": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+      "resume": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"
+      }
+     },
+     {
+      "id": "monde-1dbukep",
+      "ajout": "2026-12-25T02:53",
+      "heure": "2 h 53",
+      "categorie": "Monde",
+      "titre": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+      "resume": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression sur l'île communiste.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
+      }
+     },
+     {
+      "id": "france-1ejabif",
+      "ajout": "2026-12-25T02:53",
+      "heure": "2 h 53",
+      "categorie": "France",
+      "titre": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
+      "resume": "Un homme s'en est pris aux deux bébés de son ancienne compagne après de longs mois d’absence, selon une source proche de l'enquête à franceinfo. Il a été interpellé sur place après avoir été roué de coups.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "asie-js19w4",
+      "ajout": "2026-12-25T02:45",
+      "heure": "2 h 45",
+      "categorie": "Asie",
+      "titre": "Hong Kong: la préoccupante situation de l'ex-patron de presse Jimmy Lai",
+      "resume": "Mercredi 23 décembre 2026, les États-Unis ont de nouveau demandé à la Chine un geste en faveur d'une libération pour l'ancien propriétaire de médias Jimmy Lai, condamné à 20 ans de prison pour collusion avec l'étranger, et qui serait hospitalisé. Son sort importe à tous ceux qui souffrent du changement d'atmosphère…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-hong-kong-la-pr%C3%A9occupante-situation-de-l-ex-patron-de-presse-jimmy-lai"
+      }
+     },
+     {
+      "id": "monde-p6kr64",
+      "ajout": "2026-12-25T02:39",
+      "heure": "2 h 39",
+      "categorie": "Monde",
+      "titre": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+      "resume": "Déjà interrogé il y a quelques jours sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut-être « plus vite ».",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html"
+      }
+     },
+     {
+      "id": "monde-1diudtr",
+      "ajout": "2026-12-25T02:34",
+      "heure": "2 h 34",
+      "categorie": "Monde",
+      "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+      "resume": "La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu'\"elle est respectée par les deux parties\" malgré quelques \"violations mineures\". Des transgressions également relevées du côté ukrainien.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve"
+      }
+     },
+     {
+      "id": "monde-1kcdke9",
+      "ajout": "2026-12-25T02:23",
+      "heure": "2 h 23",
+      "categorie": "Monde",
+      "titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
+      "resume": "Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute sur un possible veto à cette loi, adoptée lundi par le Congrès.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html"
+      }
+     },
+     {
+      "id": "monde-9dcrs0",
+      "ajout": "2026-12-25T02:13",
+      "heure": "2 h 13",
+      "categorie": "Monde",
+      "titre": "Des célébrations de Noël plus festives à Bethléem",
+      "resume": "La ville de Bethléem a donné jeudi le coup d'envoi des célébrations de Noël dans l'espoir de jours meilleurs après plusieurs années marquées par la guerre. \"Il y a des pèlerins étrangers, en petit nombre, mais l'essentiel des touristes sont des gens de la région\", estime Stéphane Amar, correspondant de France 24, qui…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em"
+      }
+     },
+     {
+      "id": "monde-s064da",
+      "ajout": "2026-12-25T01:08",
+      "heure": "1 h 08",
+      "categorie": "Monde",
+      "titre": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
+      "resume": "🇳🇬 Le Nigeria ferme partiellement sa frontière avec le Niger. Abuja ne veut plus accueillir de réfugiés arabes Mahamid, cette communauté expulsée du Niger qui l'accuse de soutenir des groupes djihadistes armés.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid"
+      }
+     },
+     {
+      "id": "conomie-sgzv20",
+      "ajout": "2026-12-25T01:00",
+      "heure": "1 h 00",
+      "categorie": "Économie",
+      "titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+      "resume": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html"
+      }
+     },
+     {
+      "id": "monde-10n2w50",
+      "ajout": "2026-12-25T00:30",
+      "heure": "0 h 30",
+      "categorie": "Monde",
+      "titre": "Anne Carson, Prix Nobel de littérature 2026 : « Je crois que je suis fondamentalement une personne qui aime divertir les autres »",
+      "resume": "L’écrivaine et poète canadienne se fait rare dans les médias depuis sa consécration par l’Académie suédoise. Elle a néanmoins répondu à trois questions de Tiphaine Samoyault, feuilletoniste au « Monde des livres ».",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/livres/article/2026/12/24/anne-carson-prix-nobel-de-litterature-2026-je-crois-que-je-suis-fondamentalement-une-personne-qui-aime-divertir-les-autres_6825119_3260.html"
+      }
+     },
+     {
+      "id": "monde-1fkonq7",
+      "ajout": "2026-12-25T00:29",
+      "heure": "0 h 29",
+      "categorie": "Monde",
+      "titre": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
+      "resume": "Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html"
+      }
+     },
+     {
+      "id": "monde-14c59h2",
+      "ajout": "2026-12-25T00:27",
+      "heure": "0 h 27",
+      "categorie": "Monde",
+      "titre": "La mère Noël est-elle une icône féministe ?",
+      "resume": "À l'origine cantonnée aux côtés de son mari le Père Noël, la mère Noël a vécu de nombreuses vies depuis sa création, jusqu'à s'émanciper de la tutelle de ce dernier. Alors, le personnage est-il une icône féministe ?",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-m%C3%A8re-no%C3%ABl-est-elle-ic%C3%B4ne-f%C3%A9ministe-f%C3%A9minisme-femmes-culture-prime"
+      }
+     },
+     {
+      "id": "asie-6606op",
+      "ajout": "2026-12-24T23:36",
+      "heure": "23 h 36",
+      "categorie": "Asie",
+      "titre": "La Thaïlande réclame l'aide de Moscou pour retrouver ses ressortissants engagés dans l'armée russe en Ukraine",
+      "resume": "Le ministre des Affraires étrangères thaïlandais a déclaré mercredi 23 décembre 2026 que des citoyens thaïlandais ont été trompés pour rejoindre l'armée russe dans sa guerre en Ukraine. Sihasak Phuangketkeow a rencontré à Bangkok l’ambassadeur de Russie, pour demander l'aide de Moscou dans ses recherches pour…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-la-tha%C3%AFlande-r%C3%A9clame-l-aide-de-moscou-pour-retrouver-ses-ressortissants-engag%C3%A9s-dans-l-arm%C3%A9e-russe-en-ukraine"
+      }
+     },
+     {
+      "id": "science-w3kj5f",
+      "ajout": "2026-12-24T23:22",
+      "heure": "23 h 22",
+      "categorie": "Science",
+      "titre": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
+      "resume": "« Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe », a plaisanté l’un de leurs collègues avant la sortie des astronautes dans le vide spatial, jeudi. Mais le blocage d’un dispositif de fixation a empêché d’avancer comme espéré pour résoudre une panne qui, selon la NASA, ne remet pas en cause la sécurité…",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html"
+      }
+     },
+     {
+      "id": "france-co84ca",
+      "ajout": "2026-12-24T23:08",
+      "heure": "23 h 08",
+      "categorie": "France",
+      "titre": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
+      "resume": "Ce médicament est très attendu par les patients atteints d'un cancer du pancréas métastatique, car il a montré des résultats inédits en doublant la durée médiane de survie des malades.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "conomie-a448fn",
+      "ajout": "2026-12-24T22:14",
+      "heure": "22 h 14",
+      "categorie": "Économie",
+      "titre": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+      "resume": "Depuis cinq ans, la part de la dette publique aux mains de détenteurs dits « non résidents » ne cesse de grimper. Elle a retrouvé au troisième trimestre son niveau de 2016, et se rapproche de son sommet de 2010, selon les données diffusées mercredi par l’Agence France Trésor.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
+      }
+     },
+     {
+      "id": "conomie-y4nlbu",
+      "ajout": "2026-12-24T21:00",
+      "heure": "21 h 00",
+      "categorie": "Économie",
+      "titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
+      "resume": "La ville helvétique n’a pas réussi à démocratiser les paiements en bitcoin. Mais elle a attiré de nombreuses entreprises liées à la blockchain et lancé une cryptomonnaie locale qui permet de soutenir les petits commerçants et suscite l’intérêt d’autres villes.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html"
+      }
+     },
      {
       "id": "conomie-75jfe3",
       "ajout": "2026-12-24T16:00",
@@ -225,305 +524,6 @@
       "source": {
        "titre": "Le Monde — Sciences",
        "url": "https://www.lemonde.fr/idees/article/2026/12/24/l-appetit-des-puissances-spatiales-menace-la-lune-pourtant-un-bien-commun-de-l-humanite_6825047_3232.html"
-      }
-     },
-     {
-      "id": "conomie-gpjhr5",
-      "ajout": "2026-12-24T11:00",
-      "heure": "11 h 00",
-      "categorie": "Économie",
-      "titre": "Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille",
-      "resume": "Le programme de HBO est boycotté par des fans de la saga à cause des positions de l’autrice, J. K. Rowling, contre les femmes trans, tandis que le choix d’un acteur noir pour interpréter le personnage de Severus Rogue ulcère une partie des internautes.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html"
-      }
-     },
-     {
-      "id": "asie-1xufflp",
-      "ajout": "2026-12-24T10:43",
-      "heure": "10 h 43",
-      "categorie": "Asie",
-      "titre": "Chine: une explosion dans une usine chimique entraîne l'évacuation de plusieurs localités",
-      "resume": "Au moins cinq personnes sont portées disparues, jeudi 24 décembre, après une explosion dans une usine chimique dans le nord de la Chine, qui a provoqué un « important incendie », a indiqué un média d’État, révisant un bilan précédent faisant état de deux morts. Plus d’un millier de riverains ont été évacués par…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-une-explosion-dans-une-usine-chimique-entra%C3%AEne-l-%C3%A9vacuation-de-plusieurs-localit%C3%A9s"
-      }
-     },
-     {
-      "id": "asie-gz3lpm",
-      "ajout": "2026-12-24T10:39",
-      "heure": "10 h 39",
-      "categorie": "Asie",
-      "titre": "Chine: un rapport dénonce le transfert forcé de centaines de milliers d'agriculteurs tibétains",
-      "resume": "En Chine, un nouveau rapport met en lumière les risques de travail forcé qu’encourent les paysans du Tibet. Après avoir révélé l’ampleur des camps d’internement des Ouïghours et de la politique chinoise de répression dans le Xinjiang, l’anthropologue allemand Adrian Zenz publie cette fois ses recherches sur un système…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-chine-un-rapport-d%C3%A9nonce-le-transfert-forc%C3%A9-de-centaines-de-milliers-d-agriculteurs-tib%C3%A9tains"
-      }
-     },
-     {
-      "id": "monde-o37kk2",
-      "ajout": "2026-12-24T06:50",
-      "heure": "6 h 50",
-      "categorie": "Monde",
-      "titre": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev",
-      "resume": "La première trêve de Noël de 48 heures entre l'Ukraine et la Russie a débuté pour la période du 24 au 26 décembre. Cet arrêt des combats fait partie d'une série de trois pauses convenues avec l'appui de Washington. Volodymyr Zelensky a affirmé que Kiev ferait tout le nécessaire pour maintenir ce cessez-le-feu.",
-      "enjeu": "Cette pause temporaire peut faire baisser un peu la pression sur les marchés de l'énergie et des matières premières. La suite dépendra du respect effectif du cessez-le-feu sur le terrain après ces deux jours.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html"
-      }
-     },
-     {
-      "id": "conomie-qzmckn",
-      "ajout": "2026-12-24T06:33",
-      "heure": "6 h 33",
-      "categorie": "Économie",
-      "titre": "RER B : le trafic restera partiellement interrompu jusqu’à la fin de la semaine après l’incendie à Massy-Palaiseau",
-      "resume": "À la suite d'un incendie à Massy-Palaiseau, le trafic du RER B reste interrompu entre Antony et Le Guichet jusqu'à la fin de la semaine. Sur les autres sections, environ deux tiers des trains roulent au centre, et trois quarts au nord vers l'aéroport.",
-      "enjeu": "Les perturbations sur cet axe majeur vers l'aéroport Paris-Charles-de-Gaulle compliquent les flux logistiques et de passagers pendant les fêtes. La reprise normale de l'activité économique dépendra de la rapidité des réparations complexes.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/24/rer-b-le-trafic-restera-partiellement-interrompu-jusqu-a-la-fin-de-la-semaine-apres-l-incendie-a-massy-palaiseau_6824932_3234.html"
-      }
-     },
-     {
-      "id": "monde-1vyhjf6",
-      "ajout": "2026-12-24T05:42",
-      "heure": "5 h 42",
-      "categorie": "Monde",
-      "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
-      "resume": "Après une série de frappes russes ayant causé au moins douze morts et privé d'électricité 330 000 foyers à Kiev, une première trêve de 48 heures a débuté mercredi soir. Moscou a prévenu qu'elle riposterait de façon massive et immédiate si le cessez-le-feu était brisé.",
-      "enjeu": "Les coupures d'électricité et les menaces de représailles soulignent la grande précarité de l'infrastructure ukrainienne. Si la trêve est rompue, de nouvelles frappes massives risquent d'aggraver les tensions géopolitiques globales.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky"
-      }
-     },
-     {
-      "id": "monde-1ls41bs",
-      "ajout": "2026-12-24T05:29",
-      "heure": "5 h 29",
-      "categorie": "Monde",
-      "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
-      "resume": "Les États-Unis et la Chine ont convenu de prolonger leur trêve sur les droits de douane jusqu'au mois de juillet. Selon le secrétaire américain au Trésor, Scott Bessent, cette décision a pour objectif d'éviter de perturber l'économie pendant la reconstruction d'industries critiques.",
-      "enjeu": "Pour le commerce international et l'Asie, ce répit évite une flambée brutale des coûts douaniers sur les chaînes de valeur mondiales. Les marchés vont surveiller si cette période permettra de négocier un compromis plus durable d'ici l'été.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html"
-      }
-     },
-     {
-      "id": "france-1mqqar5",
-      "ajout": "2026-12-24T05:29",
-      "heure": "5 h 29",
-      "categorie": "France",
-      "titre": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
-      "resume": "Une trêve de deux jours pour Noël est entrée en vigueur entre la Russie et l'Ukraine, juste après une journée de bombardements intenses. Les observateurs européens affichent leur prudence quant au respect effectif de ces engagements par Moscou.",
-      "enjeu": "La crédibilité de cet arrêt des hostilités est essentielle pour évaluer la possibilité de négociations futures plus larges. En cas d'incident, l'incertitude géopolitique restera très forte sur les marchés européens.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-ebwkim",
-      "ajout": "2026-12-24T05:07",
-      "heure": "5 h 07",
-      "categorie": "Monde",
-      "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
-      "resume": "Washington et Pékin prolongent jusqu'au 10 juillet la trêve sur leurs droits de douane réciproques afin de limiter les perturbations économiques. L'annonce a été faite par le Trésor américain, bien que des tensions politiques subsistent au Congrès.",
-      "enjeu": "Cette décision offre un soulagement temporaire aux entreprises engagées dans les échanges transpacifiques et asiatiques. Toutefois, les tensions politiques persistantes entre Washington et Pékin laissent planer le risque de nouveaux blocages à l'expiration du délai.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet"
-      }
-     },
-     {
-      "id": "monde-xiw5ow",
-      "ajout": "2026-12-24T04:44",
-      "heure": "4 h 44",
-      "categorie": "Monde",
-      "titre": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
-      "resume": "Le Kenya a officiellement annoncé la fin de la première épidémie d'Ebola sur son territoire après 42 jours sans nouveau cas hospitalisé. Cette vague a provoqué la mort de deux personnes.",
-      "enjeu": "La fin de cette épidémie limite les risques de restrictions sanitaires et de ralentissement des échanges en Afrique de l'Est. Cela permet au Kenya de stabiliser son activité commerciale et ses liaisons régionales.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol"
-      }
-     },
-     {
-      "id": "france-139i56f",
-      "ajout": "2026-12-24T04:24",
-      "heure": "4 h 24",
-      "categorie": "France",
-      "titre": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
-      "resume": "À Pantin, un homme a défenestré les deux jumelles de trois mois de son ancienne compagne, les laissant dans un état critique. L'individu a ensuite été grièvement blessé par des habitants du quartier avant d'être hospitalisé.",
-      "enjeu": "Ce drame relance le débat sur les violences intrafamiliales et l'ordre public local. L'enquête judiciaire devra faire toute la lumière sur le déroulement des faits.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-gt09v5",
-      "ajout": "2026-12-24T04:09",
-      "heure": "4 h 09",
-      "categorie": "Monde",
-      "titre": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
-      "resume": "L'Assemblée générale de l'ONU a officialisé la nomination de la diplomate guyanienne Catherine Pollard au poste de secrétaire générale par intérim. Elle exercera ses fonctions du 1er janvier jusqu'au 28 février 2027, à la suite du blocage du Conseil de sécurité sur un titulaire permanent.",
-      "enjeu": "Une direction par intérim peut ralentir la prise de décisions stratégiques au sommet de l'ONU face aux crises internationales. La diplomatie mondiale devra trouver un consensus pour désigner un responsable permanent d'ici début 2027.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres"
-      }
-     },
-     {
-      "id": "monde-19daarl",
-      "ajout": "2026-12-24T04:04",
-      "heure": "4 h 04",
-      "categorie": "Monde",
-      "titre": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
-      "resume": "Faute d'accord sur un dirigeant permanent, l'Assemblée générale de l'ONU a désigné Catherine Pollard comme secrétaire générale par intérim. Cette diplomate de Guyane était auparavant chargée de la gestion de l'organisation.",
-      "enjeu": "Cette nomination temporaire montre les divisions actuelles entre grandes puissances au sein des institutions mondiales. Cela pourrait compliquer la coordination internationale sur les grands dossiers économiques et sécuritaires.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html"
-      }
-     },
-     {
-      "id": "monde-1dzvxwp",
-      "ajout": "2026-12-24T03:51",
-      "heure": "3 h 51",
-      "categorie": "Monde",
-      "titre": "Afrique du Sud : six morts et 11 blessés frappés par la foudre lors d’un match de football",
-      "resume": "En Afrique du Sud, la foudre a tué six personnes et en a blessé onze autres pendant un match de football. Le pays traverse une météo estivale très instable, marquée par de fortes chaleurs et de violents orages.",
-      "enjeu": "Ces accidents météorologiques illustrent les risques posés par les épisodes climatiques extrêmes sur les populations et les infrastructures locales. Les autorités devront sans doute renforcer les mesures d'alerte lors des événements publics.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/23/afrique-du-sud-six-morts-et-11-blesses-frappes-par-la-foudre-lors-d-un-match-de-football_6824923_3212.html"
-      }
-     },
-     {
-      "id": "france-am88g3",
-      "ajout": "2026-12-24T03:21",
-      "heure": "3 h 21",
-      "categorie": "France",
-      "titre": "Mort de Clint Eastwood : retour sur la carrière d'une légende du cinéma",
-      "resume": "L'acteur et réalisateur américain Clint Eastwood est décédé, laissant derrière lui une immense carrière cinématographique. Découvert dans les westerns de Sergio Leone, il entretenait des liens forts avec la France, où il avait été décoré.",
-      "enjeu": "La disparition de cette figure marque la fin d'une ère pour l'industrie du divertissement et du cinéma mondial. Le secteur va désormais célébrer son héritage culturel et commercial.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-retour-sur-la-carriere-d-une-legende-du-cinema_8342009.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-ziskal",
-      "ajout": "2026-12-24T02:03",
-      "heure": "2 h 03",
-      "categorie": "Monde",
-      "titre": "TCHAD : la protection des enfants reste un défi majeur",
-      "resume": "Une association de femmes avocates dénonce le manque de justice pour les enfants victimes de violences au Tchad. Après avoir mené des enquêtes dans quatre villes, le collectif a formellement interpellé les autorités.",
-      "enjeu": "L'insécurité juridique et sociale fragilise le capital humain et le développement à long terme du pays. Une meilleure réponse des autorités tchadiennes est attendue pour répondre aux attentes de la société civile.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur"
-      }
-     },
-     {
-      "id": "asie-1h2i4ym",
-      "ajout": "2026-12-24T02:02",
-      "heure": "2 h 02",
-      "categorie": "Asie",
-      "titre": "Bangladesh: l'ex-Première ministre Sheikh Hasina annonce prévoir son retour dans le pays samedi",
-      "resume": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, exilée en Inde, prévoit de rentrer dans son pays le 26 décembre. Elle a pourtant été condamnée à mort par contumace, selon les déclarations de son conseiller.",
-      "enjeu": "Ce retour d'une figure politique condamnée risque de raviver les tensions intérieures et l'instabilité politique au Bangladesh. Pour les partenaires régionaux en Asie, cela peut peser sur le climat des affaires et les investissements.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261223-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-annonce-pr%C3%A9voir-son-retour-dans-le-pays-samedi"
-      }
-     },
-     {
-      "id": "monde-1jqule1",
-      "ajout": "2026-12-24T01:58",
-      "heure": "1 h 58",
-      "categorie": "Monde",
-      "titre": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
-      "resume": "En Tanzanie, de violentes inondations liées au phénomène El Niño ont causé au moins huit morts et onze disparitions. Ces pluies intenses s'ajoutent à un précédent bilan de sept décès enregistrés à Dar es-Salaam.",
-      "enjeu": "Les intempéries répétées perturbent les réseaux de transport et l'économie locale en Tanzanie, notamment autour des grands ports. La gestion de ces crues climatiques sera déterminante pour limiter les pertes matérielles.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html"
-      }
-     },
-     {
-      "id": "monde-15s4rnb",
-      "ajout": "2026-12-24T01:23",
-      "heure": "1 h 23",
-      "categorie": "Monde",
-      "titre": "Malawi : les mines artisanales, nouvel espoir de l'économie",
-      "resume": "Au Malawi, des milliers de personnes abandonnent l'agriculture pour se tourner vers les mines artisanales d'or. Confronté à un manque de devises étrangères, le gouvernement espère tirer des revenus de cette activité.",
-      "enjeu": "L'or artisanal représente une rentrée d'argent vitale pour un pays manquant de devises étrangères. Si le secteur se structure, il pourrait modifier les flux de commerce de matières premières de la région.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie"
-      }
-     },
-     {
-      "id": "france-1a161d1",
-      "ajout": "2026-12-24T01:05",
-      "heure": "1 h 05",
-      "categorie": "France",
-      "titre": "\"Les temps sont durs\" : quand les appels à la solidarité familiale remplacent les listes de cadeaux pour Noël",
-      "resume": "Face à la hausse continue du coût de la vie, de plus en plus de familles françaises demandent une aide pour leurs factures à la place des cadeaux traditionnels de Noël. Cette solidarité permet de couvrir les dépenses de base, malgré la gêne de formuler une telle demande.",
-      "enjeu": "Cette tendance reflète l'impact direct de l'inflation sur le budget des ménages et sur la consommation de fin d'année. Pour les commerces de détail, cela peut signifier un recul des ventes de biens non essentiels.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-les-temps-sont-durs-quand-les-appels-a-la-solidarite-familiale-remplacent-les-listes-de-cadeaux-pour-noel_8325303.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-1p4sjoe",
-      "ajout": "2026-12-24T01:00",
-      "heure": "1 h 00",
-      "categorie": "Économie",
-      "titre": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
-      "resume": "Les élections professionnelles dans la fonction publique ont enregistré une hausse de la participation tout en confirmant la CGT en tête. Ce scrutin met en lumière une forte colère parmi les agents publics.",
-      "enjeu": "Un mécontentement syndical persistant peut annoncer des mouvements sociaux qui pèseront sur le fonctionnement des services publics français. Le gouvernement devra négocier avec des organisations fermement mobilisées.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html"
-      }
-     },
-     {
-      "id": "science-1ridhqz",
-      "ajout": "2026-12-23T23:00",
-      "heure": "23 h 00",
-      "categorie": "Science",
-      "titre": "Une superlune sera visible cette nuit en France : nos explications sur les différents « types » de lune qui existent",
-      "resume": "Une superlune sera observable dans la nuit du 23 au 24 décembre depuis la France. L'occasion permet de revenir sur les explications scientifiques relatives à la couleur et à la taille apparente de la pleine lune.",
-      "enjeu": "Ce phénomène astronomique populaire stimule la vulgarisation scientifique et attire l'attention du public. Il n'a toutefois pas de conséquence sur les flux économiques ou financiers.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html"
-      }
-     },
-     {
-      "id": "conomie-1m01f08",
-      "ajout": "2026-12-23T22:00",
-      "heure": "22 h 00",
-      "categorie": "Économie",
-      "titre": "Ouigo Train classique, l’arme ultra-low cost de la SNCF pour arracher des clients à la voiture et aux voyages en bus",
-      "resume": "La SNCF utilise son service Ouigo Train classique pour attirer les clients des autocars et des voitures grâce à des billets vendus entre 10 et 59 euros. Ces trajets économiques s'appuient sur du matériel ferroviaire ancien pour réduire les prix.",
-      "enjeu": "Le développement de cette offre low cost accentue la concurrence directe avec le transport routier et l'automobile. Cela pourrait modifier les habitudes de déplacement des voyageurs à petit budget en France.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/23/ouigo-train-classique-l-arme-ultra-low-cost-de-la-sncf-pour-arracher-des-clients-a-la-voiture-et-aux-voyages-en-bus_6824884_3234.html"
       }
      }
     ],
@@ -3949,10 +3949,441 @@
    }
   },
   "foot/derniere": {
-   "ts": 1798103476950,
+   "ts": 1798162088187,
    "data": {
-    "maj": "jeudi 24 décembre, 16 h 11 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 25 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "ligue 1-1k749la",
+      "date": "2026-12-25",
+      "cat": "Ligue 1",
+      "clubs": [
+       "PSG",
+       "OM",
+       "Lens"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Courrier, droits TV et politique : la querelle sans fin dans la gouvernance du football français",
+      "resume": "Dans un courrier diffusé mercredi, l'OM, Lens, le Paris FC et Rennes ont demandé des éclaircissements sur l'attribution des droits TV de la Ligue 1. Beaucoup de dirigeants y voient surtout un nouvel épisode politique d'une lutte d'influence entre ces clubs et le PSG, soupçonné de régenter le foot…",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Courrier-droits-tv-et-politique-la-querelle-sans-fin-dans-la-gouvernance-du-football-francais/1753123#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-z3wqzl",
+      "date": "2026-12-25",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Kvaratskhelia, Drogba, Payet... Le onze des meilleures recrues hivernales de l'histoire de la Ligue 1",
+      "resume": "À l'approche du mercato hivernal, c'est l'occasion de proposer le onze type des meilleures recrues hivernales depuis la création de cette fenêtre spéciale de janvier, lors de la saison 1997-1998.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Kvaratskhelia-drogba-payet-quels-joueurs-composent-le-onze-des-meilleures-recrues-hivernales-de-l-histoire-de-la-ligue-1/1753077#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-7et1lx",
+      "date": "2026-12-25",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "7 matches en 48 heures : le film de notre marathon de Charléty à Bollaert",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Coupe-de-france-32es-de-finale-sept-matches-en-48-heures-le-film-de-notre-marathon-de-charlety-a-bollaert/20248256#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1wk6yio",
+      "date": "2026-12-25",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Série « Les esthètes oubliés » (4/5) - Vision, invention et discrétion : Michael Laudrup, le meneur qui brillait sans éclipser",
+      "resume": "Vainqueur de multiples titres mais absent lors de l'Euro 1992 gagné par le Danemark, loué par ses pairs mais jamais vraiment vu comme le meilleur joueur de son époque, Michael Laudrup était un créateur de génie à qui il a sans doute manqué un grand moment pour entrer dans la légende.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Vision-invention-et-discretion-michael-laudrup-le-meneur-qui-brillait-sans-eclipser/1750396#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-t4ai5v",
+      "date": "2026-12-25",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "La bascule, une saison pour devenir pro",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/serie/la-bascule-une-saison-pour-devenir-pro/#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1xn76cl",
+      "date": "2026-12-25",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Pas assez d’Argentins parmi les 100 meilleurs footballeurs de l’année? La presse argentine déçue par un classement du Guardian",
+      "resume": "Comme tous les ans, le site britannique du Guardian établit le classement des 100 meilleurs joueurs de l’année. Déjà sacré Ballon d’or 2026, Harry Kane trône en première place. Mais c’est le faible nombre de joueurs de l'Argentine, finaliste de la Coupe du monde, qui fait réagir les médias…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/equipe-argentine/pas-assez-d-argentins-parmi-les-100-meilleurs-footballeurs-de-l-annee-la-presse-argentine-decue-par-un-classement-du-guardian_AV-202612240539.html"
+      }
+     },
+     {
+      "id": "europe-h7inr9",
+      "date": "2026-12-25",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "“La Coupe de France, ça se joue dans son stade”: la déception des fans de Concarneau après la délocalisation du choc face au PSG à Guingamp",
+      "resume": "La délocalisation du 16e de finale de Coupe de France entre l'US Concarneau (L3) et le Paris Saint-Germain au stade de Roudourou à Guingamp, le 9 janvier prochain, suscite l'incompréhension pour les supporters finistériens. Si le club justifie ce choix par des impératifs de sécurité et de capacité…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/la-coupe-de-france-ca-se-joue-dans-son-stade-la-deception-des-fans-de-concarneau-apres-la-delocalisation-du-choc-face-au-psg-a-guingamp_AN-202612240478.html"
+      }
+     },
+     {
+      "id": "europe-1oof0v2",
+      "date": "2026-12-25",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "« Il a appris à choisir ses duels » : comment les divisions anglaises ont forgé Harry Kane",
+      "resume": "Sacré Ballon d’Or 2026, Harry Kane a connu un parcours singulier avant de s’imposer parmi les meilleurs attaquants de l’histoire du football. À 33 ans, le buteur a connu un parcours loin d’être simple (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2709067779599565689-il-a-appris-a-choisir-ses-duels-comment-les-divisions-anglaises-ont-forge-harry-kane"
+      }
+     },
+     {
+      "id": "coach-1a2s9qk",
+      "date": "2026-12-24",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
+      "resume": "En quête d'un successeur à Eusebio Di Francesco, Lecce aurait jeté son dévolu sur Leonardo Bonucci, sans expérience en tant qu'entraîneur principal. L'ancien défenseur central devra néanmoins renoncer à son rôle d'assistant avec l'Italie, dernier obstacle à sa nomination.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1hu4peo",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Le profil en chiffres d'Endrick",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Liga-real-madrid-le-profil-en-chiffres-d-endrick/20248254#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-18hmzzj",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Ils ont coupé le son (2/5) - Éric Carrière, les vignes comme refuge : « On m'écoutait de moins en moins »",
+      "resume": "Consultant vedette de Canal+ pendant douze ans, l'international français a choisi de quitter la télé en 2022. Désormais, sa vie s'écrit dans les vignes, plus sur les pelouses.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Medias/Article/Ils-ont-coupe-le-son-2-5-eric-carriere-les-vignes-comme-refuge-on-m-ecoutait-de-moins-en-moins/1752928#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-teb2mq",
+      "date": "2026-12-24",
+      "cat": "Mercato",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Nous avons besoin de guerriers capables d'être performants dès maintenant » : Mauricio Pochettino dévoile ses critères avant le mercato…",
+      "resume": "Interrogé par Sky Sports, Mauricio Pochettino, l'entraîneur argentin de Manchester United, a indiqué qu'il recherchait pour le mercato des « guerriers », qui seraient « opérationnels » dès la reprise, car les Red Devils sont derniers de la Premier League.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-nous-avons-besoin-de-guerriers-capables-d-etre-performants-des-maintenant-mauricio-pochettino-devoile-ses-criteres-avant-le-mercato-hivernal-pour-manchester-united/1753109#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "blessure-2evyla",
+      "date": "2026-12-24",
+      "cat": "Blessure",
+      "clubs": [
+       "Bayern"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Jamal Musiala, une polémique qui enfle pour le milieu du Bayern, entre maladie neurologique et blessures musculaires à répétition",
+      "resume": "L'état de santé de Jamal Musiala, le milieu offensif international du Bayern Munich, victime d'un dysfonctionnement neurologique, suscite toujours autant d'interrogations. Un retour à la compétition n'est pas envisagé avant février au plus tôt.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Jamal-musiala-une-polemique-qui-enfle-pour-le-milieu-du-bayern-entre-maladie-neurologique-et-blessures-musculaires-a-repetition/1753032#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "blessure-oz63j0",
+      "date": "2026-12-24",
+      "cat": "Blessure",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Le Havre : Ahmed Touba a été opéré d'une appendicite et sera absent plusieurs semaines",
+      "resume": "Le défenseur du Havre Ahmed Touba, en vacances en Grèce, a été hospitalisé dans la nuit de mercredi à jeudi avant d'être opéré de l'appendicite. Il devrait manquer quatre semaines de compétition.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Le-havre-ahmed-touba-a-ete-opere-d-une-appendicite-et-sera-absent-plusieurs-semaines/1753097#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-yxk1yl",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Sur les traces du premier Ballon d'Or de l'histoire, Stanley Matthews, le « sorcier du dribble »",
+      "resume": "Premier lauréat de l'histoire voilà soixante-dix ans, l'attaquant anglais Stanley Matthews a subjugué ses contemporains par un style inimitable et une longévité hors du commun.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/France-Football/Article/Grand-recit-sur-les-traces-du-premier-ballon-d-or-de-l-histoire-stanley-matthews-le-sorcier-du-dribble/1753037#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-qr9edt",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "LFP: Gallot, Negroni, Gerlinger... Plusieurs dirigeants candidats pour les deux postes vacants du conseil d'administration",
+      "resume": "Après la démission de Nasser Al-Khelaïfi et le départ de Waldermar Kita du conseil d'administration de la Ligue de Football Professionnel (LFP), deux sièges sont à pourvoir. Plusieurs candidats se dégagent pour occuper ces places le 8 janvier prochain.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/lfp-gallot-negroni-gerlinger-plusieurs-dirigeants-candidats-pour-les-deux-postes-vacants-du-conseil-d-administration_AV-202612240440.html"
+      }
+     },
+     {
+      "id": "europe-dfv8zt",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "\"Aller en équipe de France par copinage, c’est impossible\", Guillaume Restes met les choses au clair sur sa place chez les Bleus",
+      "resume": "Le gardien de Toulouse Guillaume Restes est revenu dans un entretien accordé à L'Équipe sur les rumeurs qui laissaient penser qu'il était le \"chouchou\" de Fabien Barthez. Le portier de 21 ans estime qu'il mérite sa place au sein de l'équipe de France.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/equipe-de-france/aller-en-equipe-de-france-par-copinage-c-est-impossible-guillaume-restes-met-les-choses-au-clair-sur-sa-place-chez-les-bleus_AV-202612240397.html"
+      }
+     },
+     {
+      "id": "mercato-1a8vi52",
+      "date": "2026-12-24",
+      "cat": "Mercato",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Mercato: Pochettino demande des \"guerriers\" pour sauver Manchester United",
+      "resume": "Dans un entretien à Sky Sports ce jeudi, Mauricio Pochettino a émis le souhait de recruter des \"guerriers\" lors du mercato hivernal afin de sauver Manchester United. L'Argentin veut des joueurs déjà prêts pour la seconde partie de saison.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pochettino-demande-des-guerriers-pour-sauver-manchester-united_AV-202612240396.html"
+      }
+     },
+     {
+      "id": "europe-iuweiz",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Manchester United",
+      "resume": "Manchester United, club de football anglais, est la 2ème marque sportive mondiale en terme de revenus. Son antre, Old Trafford, a vu évolué les plus grands joueurs : David Beckham, Eric Cantona ou encore Cristiano Ronaldo ont porté le maillot des Red Devils.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/manchester-united_DN-201307070186.html"
+      }
+     },
+     {
+      "id": "europe-1ialh60",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "\"Et si nous étions dans une simulation?\": les folles théories du complot auxquelles croit Chicharito",
+      "resume": "Dans une vidéo postée sur les réseaux sociaux, Javier Hernandez (Chicharito) a présenté cinq théories du complot qu'il estime que tout le monde devrait connaître et auxquelles il croit. Parmi elles, l'ancien attaquant de Manchester United est persuadé qu'il vit dans une simulation et est contrôlé…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/et-si-nous-etions-dans-une-simulation-les-folles-theories-du-complot-auxquelles-croit-chicharito_AV-202612240358.html"
+      }
+     },
+     {
+      "id": "mercato-i7i3m5",
+      "date": "2026-12-24",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Olise, Baldé, Camara...Quelles sont les rumeurs du mercato de ce 24 décembre ?",
+      "resume": "Les 5 infos Mercato de ce 24 décembre.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/video-olise-balde-camara-quelles-sont-les-rumeurs-du-mercato-de-ce-24-decembre_VN-202612240345.html"
+      }
+     },
+     {
+      "id": "europe-5a2i1n",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [
+       "OM",
+       "Liverpool"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Incarcéré pour agression, Joey Barton placé à l'isolement après la découverte d'un téléphone et de cannabis dans sa cellule",
+      "resume": "Joey Barton, incarcéré dans la prison de Liverpool depuis le mois de mars, passera Noël à l'isolement. L'ancien joueur de l'OM a été trouvé en possession d'un téléphone portable quelques jours après avoir été surpris avec du cannabis révèle le Daily Mail.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/incarcere-pour-agression-joey-barton-place-a-l-isolement-apres-la-decouverte-d-un-telephone-et-de-cannabis-dans-sa-cellule_AV-202612240324.html"
+      }
+     },
+     {
+      "id": "mercato-nhh52",
+      "date": "2026-12-24",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "JT Foot Mercato : un énorme indice dévoilé sur l’avenir de Michael Olise",
+      "resume": "Au programme de ce JT Foot Mercato : on en sait davantage sur l’avenir de Michael Olise, Vinícius Júnior pourrait filer en prêt en janvier, et les autres actualités de la journée.",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a1855919457462360476-jt-foot-mercato-un-enorme-indice-devoile-sur-lavenir-de-michael-olise"
+      }
+     },
+     {
+      "id": "europe-knppkk",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [
+       "Liverpool"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Liverpool : comment Jürgen Klopp a reboosté Florian Wirtz",
+      "resume": "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison. Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8029306213378719173-liverpool-comment-jurgen-klopp-a-rebooste-florian-wirtz"
+      }
+     },
+     {
+      "id": "mercato-e5p0zw",
+      "date": "2026-12-24",
+      "cat": "Mercato",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Manchester United : Mauricio Pochettino met un gros coup de pression pour le mercato",
+      "resume": "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2969452423358185408-manchester-united-mauricio-pochettino-met-un-gros-coup-de-pression-pour-le-mercato"
+      }
+     },
+     {
+      "id": "europe-1nkwdtp",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [
+       "Liverpool"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Liverpool : Andoni Iraola se prononce sur l’avenir de Rio Ngumoha",
+      "resume": "Considéré comme l’un des plus grands espoirs du football anglais, Rio Ngumoha suscite quelques inquiétudes du côté de Liverpool. Alors que son contrat expire en juin 2028, le jeune ailier de 18 ans (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6400571988800037798-liverpool-andoni-iraola-se-prononce-sur-lavenir-de-rio-ngumoha"
+      }
+     },
+     {
+      "id": "europe-ig5np6",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "L’ancien Valenciennois Ilyes Hamache vers Villarreal",
+      "resume": "Passé par Wasquehal puis Valenciennes avant de rejoindre Schalke 04 en 2024, Ilyes Hamache évolue aujourd’hui au SC Cambuur, en première division néerlandaise. L’ailier gauche de 23 ans a inscrit 7 (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8429569061930143417-lancien-valenciennois-ilyes-hamache-vers-villarreal"
+      }
+     },
+     {
+      "id": "mercato-1fc6gn9",
+      "date": "2026-12-24",
+      "cat": "Mercato",
+      "clubs": [
+       "Marseille",
+       "OM"
+      ],
+      "fiab": "Rumeur",
+      "titre": "L’ancien de l’OM Aman Moegne, 15 ans, devrait signer pro à Côme",
+      "resume": "Passé par l’académie de l’Olympique de Marseille, Aman Moegne fait aujourd’hui les beaux jours du Burel FC. Le milieu offensif de 15 ans est surclassé avec les U17 Nationaux de son club, avec qui il a (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5720960892732818359-lom-veut-faire-revenir-aman-moegne-15-ans-qui-va-signer-pro-a-come"
+      }
+     },
+     {
+      "id": "europe-2w1nq3",
+      "date": "2026-12-24",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Mondial 2030 : l’Espagne commence à craindre le pire face au Maroc",
+      "resume": "Depuis plusieurs semaines, l’Espagne multiplie les pressions sur la FIFA pour obtenir l’organisation de la finale de la Coupe du monde 2030, avec des prises de position parfois offensives à l’égard du (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6535216317285103065-mondial-2030-lespagne-commence-a-craindre-le-pire-face-au-maroc"
+      }
+     },
+     {
+      "id": "coach-13guip5",
+      "date": "2026-12-24",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Lecce veut confier son banc à Leonardo Bonucci",
+      "resume": "Retraité des terrains depuis 2024, Leonardo Bonucci pourrait bientôt faire ses grands débuts en tant qu’entraîneur principal. Selon les informations de La Gazzetta dello Sport, Lecce a approché (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a7731890880252192275-lecce-veut-confier-son-banc-a-leonardo-bonucci"
+      }
+     },
+     {
+      "id": "ligue 1-b4igny",
+      "date": "2026-12-24",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Buzz sur les réseaux sociaux, de la L1 à la R3 : Billy Ketkeophomphone nous raconte tout",
+      "resume": "Ancien joueur de Strasbourg, Tours ou Angers, Billy Ketkeophomphone a vu son nom faire le tour des réseaux sociaux cette semaine après avoir été mis en lumière par un créateur de contenus. Mais (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8878002927835337894-buzz-sur-les-reseaux-sociaux-de-la-l1-a-la-r3-billy-ketkeophomphone-nous-raconte-tout"
+      }
+     },
      {
       "id": "mercato-gn5maf",
       "date": "2026-12-24",
@@ -4364,459 +4795,15 @@
        "titre": "L'Équipe — Football",
        "url": "https://www.lequipe.fr/Football/Actualites/Le-defenseur-du-psg-lucas-digne-a-ete-victime-d-un-cambriolage/1752975#at_medium=RSS_feeds"
       }
-     },
-     {
-      "id": "mercato-1ri077x",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "L'ancien du Stade Rennais Afonso Figueiredo plongé dans un coma artificiel après un arrêt cardiaque survenu à l'entraînement",
-      "resume": "L'ancien défenseur du Stade Rennais Afonso Figueiredo, aujourd'hui entraîneur adjoint du FC Foz au Portugal, a été victime d'un arrêt cardiaque lors d'un entraînement. Plongé dans un coma artificiel, le Portugais de 33 ans présente désormais des signes encourageants de rétablissement.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/L-ancien-du-stade-rennais-afonso-figueiredo-plonge-dans-un-coma-artificiel-apres-un-arret-cardiaque-survenu-a-l-entrainement/1752966#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1k82kmq",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "L'Olympiakos rejoint dans les dernières secondes par l'AEK Athènes et freiné dans la course au titre",
-      "resume": "L'Olympiakos a été accroché par l'AEK Athènes (1-1), ce mercredi, lors de la dernière rencontre de Super League avant la trêve de Noël. Un résultat qui laisse le club du Pirée à six points du leader, le Panathinaïkos.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/L-olympiakos-rejoint-dans-les-dernieres-secondes-par-l-aek-athenes-et-freine-dans-la-course-au-titre/1752962#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-u9j8ad",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Mercato : Paphos a fait une offre pour l'attaquant de Lorient Mohamed Bamba",
-      "resume": "Le club chypriote Paphos a formulé une offre de prêt avec option d'achat à Lorient pour son attaquant ivoirien Mohamed Bamba.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Mercato-paphos-a-fait-une-offre-pour-l-attaquant-de-lorient-mohamed-bamba/1752960#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-n4f4ig",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Gianni Infantino omniprésent, Philippe Diallo plus discret : pour l'instant, la campagne pour la présidence de la FIFA est à deux vitesses",
-      "resume": "Alors que le président sortant, Gianni Infantino, multiplie les voyages tout autour du globe dans le cadre de sa campagne à la présidence de la FIFA, son adversaire, le patron de la FFF Philippe Diallo, s'est bien moins déplacé.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Gianni-infantino-omnipresent-philippe-diallo-plus-discret-pour-l-instant-la-campagne-pour-la-presidence-de-la-fifa-est-a-deux-vitesses/1752940#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1t1b1r8",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Le football marocain en deuil: un joueur de première division est mort dans un accident de voiture",
-      "resume": "Hilal Ferdaoussi, joueur professionnel en première division marocaine au FUS Rabat, est mort dans un accident de la circulation à 27 ans.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/le-football-marocain-en-deuil-un-joueur-de-premiere-division-est-mort-dans-un-accident-de-voiture_AN-202612230671.html"
-      }
-     },
-     {
-      "id": "europe-1neo6ds",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Lille",
-       "Real Madrid",
-       "Chelsea"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Eden Hazard",
-      "resume": "Maître à jouer des Diables Rouges, Eden Hazard a pris une nouvelle dimension depuis qu’il a quitté Lille pour Chelsea. Transféré pour 100 millions d'euros à une année de la fin de son contrat vers le Real Madrid, il a eu beaucoup plus de mal à s'imposer dans la capitale espagnole. Avec la Belgique,…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/eden-hazard_DN-201501260354.html"
-      }
-     },
-     {
-      "id": "europe-16suf0z",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Lille"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Il m'a mis une claque\": Eden Hazard revient sur l'affaire de la gifle à Lille",
-      "resume": "Eden Hazard est revenu, dans l'émission The Bridge, sur ses premiers débuts dans le vestiaire des professionnels à Lille. Le Belge a raconté l'affaire de la gifle qu'il a reçu après une remarque à Franck Béria.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/il-m-a-mis-une-claque-eden-hazard-revient-sur-l-affaire-de-la-giffle-a-lille_AV-202612230651.html"
-      }
-     },
-     {
-      "id": "europe-e3giz0",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Au moins 25.000 euros dérobés: Lucas Digne victime d'un cambriolage par trois individus",
-      "resume": "Le domicile de Lucas Digne a été cambriolé dans la nuit du mardi 22 au mercredi 23 décembre décembre. Un suspect a été interpellé, deux autres sont parvenus à prendre la fuite.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/au-moins-25-000-euros-derobes-lucas-digne-victime-d-un-cambriolage-par-trois-individus_AV-202612230637.html"
-      }
-     },
-     {
-      "id": "blessure-gxsu7d",
-      "date": "2026-12-24",
-      "cat": "Blessure",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "La foudre tue six personnes pendant un match de football en Afrique du Sud",
-      "resume": "La foudre a tué six personnes et en a blessé 11 autres alors qu'elles jouaient au football mercredi dans un village du nord de l'Afrique du Sud, ont annoncé les autorités locales.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/la-foudre-tue-six-personnes-pendant-un-match-de-football-en-afrique-du-sud_AD-202612230629.html"
-      }
-     },
-     {
-      "id": "mercato-17iy69p",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [
-       "Rennes"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Arrêt cardiaque, coma artificiel: un ex-défenseur du Stade Rennais hospitalisé après un entraînement",
-      "resume": "L'ancien joueur de Rennes, Afonso Figueiredo, a été victime d'un arrêt cardiaque durant un entraînement du FC Foz (Portugal), dont il est aujourd'hui le coach adjoint. L'ex-arrière gauche de 33 ans a été conduit à l'hôpital et plongé dans un coma artificiel, mais montre des signes encourageants.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/arret-cardiaque-coma-artificiel-un-ex-defenseur-du-stade-rennais-hospitalise-apres-un-entrainement_AV-202612230581.html"
-      }
-     },
-     {
-      "id": "europe-2o84hf",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid",
-       "Manchester United",
-       "Juventus"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Cristiano Ronaldo",
-      "resume": "Cristiano Ronaldo dos Santos Aveiro, plus souvent appelé Ronaldo ou Cristiano Ronaldo et surnommé CR7, est né le 5 février 1985 à Funchal à Madère. A l'été 2021, il est retourné jouer au club où il s'était révélé, Manchester United, avant de faire les beaux jours du Real Madrid et de la Juventus…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/cristiano-ronaldo_DN-202108310501.html"
-      }
-     },
-     {
-      "id": "europe-si3cbm",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "992e but et un nouveau trophée: la chasse aux records continue pour Cristiano Ronaldo en Arabie saoudite",
-      "resume": "En finale de la Supercoupe d'Arabie saoudite, Cristiano Ronaldo a inscrit un but important pour mener son équipe vers le titre. Il en profite également pour se rapprocher du mythique cap des 1.000 buts.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/saudi-pro-league/992e-but-et-un-nouveau-trophee-la-chasse-aux-records-continue-pour-cristiano-ronaldo-en-arabie-saoudite_AV-202612230579.html"
-      }
-     },
-     {
-      "id": "mercato-5befmg",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Prêt cassé et suspension: un joueur de Bolton inculpé pour viol",
-      "resume": "Prêté par Bolton (Championship) à Bromley en troisième division anglaise, le latéral gauche britannique Richard Taylor a été inculpé pour viol. Son club a coupé court à son prêt et l'a suspendu \"à titre conservatoire\" pendant la durée de la procédure pénale.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/championship/pret-casse-et-suspension-un-joueur-de-bolton-inculpe-pour-viol_AV-202612230540.html"
-      }
-     },
-     {
-      "id": "blessure-1qyi1cl",
-      "date": "2026-12-24",
-      "cat": "Blessure",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Afrique du Sud : six personnes tuées par la foudre lors d’un match de football",
-      "resume": "Un drame s’est produit mercredi en Afrique du Sud. Six personnes ont été tuées et onze autres blessées, après avoir été frappées par la foudre alors qu’elles jouaient au football dans le village de (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a7348849759318096696-afrique-du-sud-six-personnes-tuees-par-la-foudre-lors-dun-match-de-football"
-      }
-     },
-     {
-      "id": "coach-1qp6ijm",
-      "date": "2026-12-24",
-      "cat": "Coach",
-      "clubs": [
-       "Atlético"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Atlético : la réaction touchante de Diego Simeone après 15 ans sur le banc",
-      "resume": "C’est une longévité devenue rarissime dans le football moderne. En effet, le 23 décembre 2011, Diego Simeone prenait place sur le banc de l’Atlético Madrid. Quinze ans et 825 matchs plus tard, « El (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8975714078792148769-atletico-la-reaction-touchante-de-diego-simeone-apres-15-ans-sur-le-banc"
-      }
-     },
-     {
-      "id": "europe-5el7y4",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Dortmund",
-       "Arsenal"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Arsenal va rappeler Ethan Nwaneri",
-      "resume": "L’expérience d’Ethan Nwaneri n’aura pas fait long feu au Borussia Dortmund. En une demi-saison de présence, le milieu de terrain ne compte que 17 apparitions toutes compétitions confondues pour 534 (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5421331145047407641-arsenal-va-rappeler-ethan-nwaneri"
-      }
-     },
-     {
-      "id": "europe-zxb8f8",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Maroc : Hilal Ferdaoussi décède tragiquement à l’âge de 27 ans",
-      "resume": "Le football marocain est en deuil ce mercredi soir. Hilal Ferdaoussi, joueur du FUS de Rabat, a tragiquement perdu la vie à l’âge de 27 ans, victime d’un accident de la route. Une terrible nouvelle (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a1540091448088059352-maroc-hilal-ferdaoussi-decede-tragiquement-a-lage-de-27-ans"
-      }
-     },
-     {
-      "id": "europe-169jmxl",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : 2027 ou l’année de tous les dangers pour Maghnes Akliouche",
-      "resume": "Recruté pour 50 millions d’euros, Maghnes Akliouche peine encore à répondre aux attentes du PSG. Mais avec la confiance de Luis Enrique et la longue absence de Kvaratskhelia et Doué, 2027 pourrait (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a7029718596078143455-psg-2027-ou-lannee-de-tous-les-dangers-pour-maghnes-akliouche"
-      }
-     },
-     {
-      "id": "blessure-gosf1m",
-      "date": "2026-12-24",
-      "cat": "Blessure",
-      "clubs": [
-       "Bayern"
-      ],
-      "fiab": "Rumeur",
-      "titre": "« Presque surréaliste » : Laimer hallucine devant la situation du Bayern Munich",
-      "resume": "Konrad Laimer fait partie de la longue liste des joueurs blessés du Bayern Munich. Absent depuis fin novembre et une blessure à sa cheville droite qui a nécessité une opération, le joueur autrichien (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8989254479244310561-presque-surrealiste-laimer-hallucine-devant-la-situation-du-bayern-munich"
-      }
-     },
-     {
-      "id": "europe-1lvmo0u",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Pays-Bas : l’étonnante révélation sur l’état d’esprit des joueurs au Mondial 2026",
-      "resume": "Éliminés par le Maroc aux tirs au but en seizièmes de finale de la Coupe du monde 2026, les Pays-Bas n’abordaient visiblement pas cette rencontre avec une confiance absolue. Ce mercredi, dans une (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8546965177886457755-pays-bas-letonnante-revelation-sur-letat-desprit-des-joueurs-au-mondial-2026"
-      }
-     },
-     {
-      "id": "europe-1dj8mhx",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Le PSG réagit au cambriolage de Lucas Digne",
-      "resume": "Dans la nuit de mardi à ce mercredi, le domicile de Lucas Digne - situé dans les Hauts-de-Seine - a été cambriolé. En effet, trois individus encagoulés se sont introduits par effraction, peu avant 2 (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a912813993752319566-le-psg-reagit-au-cambriolage-de-lucas-digne"
-      }
-     },
-     {
-      "id": "europe-183016m",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Barça",
-       "Barcelone"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Le Barça force pour réaliser un nouveau coup à la Hamza Abdelkarim",
-      "resume": "Après avoir bouclé l’arrivée de Hamza Abdelkarim la saison dernière, le FC Barcelone souhaite réitérer cette opération avec un autre grand espoir du football africain. Le club catalan accélère pour (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4626982658556014239-le-barca-force-pour-realiser-un-nouveau-coup-a-la-hamza-abdelkarim"
-      }
-     },
-     {
-      "id": "mercato-49hb8r",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Ulisses Garcia sur l’OM : «c’est fou à vivre et j’en profite au maximum»",
-      "resume": "Ulisses Garcia est revenu dans les petits papiers de l’OM cette saison. Après un prêt plutôt convaincant du côté de Sassuolo lors de la seconde partie du dernier exercice, le latéral gauche s’est (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4823956368049524690-ulisses-garcia-sur-lom-cest-fou-a-vivre-et-jen-profite-au-maximum"
-      }
-     },
-     {
-      "id": "blessure-5fev9c",
-      "date": "2026-12-23",
-      "cat": "Blessure",
-      "clubs": [
-       "Liverpool"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Liverpool: Iraola pas très rassurant concernant le retour d'Ekitiké avec les Reds",
-      "resume": "Éloigné des terrains depuis avril à cause d'une blessure au tendon d'Achille, Hugo Ekitiké n'est pas près de reprendre le chemin de l'entraînement, a prévenu Andoni Iraola. L'entraîneur espagnol de Liverpool a annoncé que la guérison de l'avant-centre français est plus longue que prévue.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/liverpool-iraola-pas-tres-rassurant-concernant-le-retour-d-ekitike-avec-les-reds_AV-202612230498.html"
-      }
-     },
-     {
-      "id": "europe-39vlze",
-      "date": "2026-12-23",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Aleksander Ceferin s'interroge sur l'exclusion de la Russie de toutes compétitions internationales : « Nous alimentons une haine entre les…",
-      "resume": "Interrogé par un média slovène, Aleksander Ceferin, le président de l'UEFA, a remis en cause l'exclusion de la Russie des compétitions internationales de football.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Aleksander-ceferin-s-interroge-sur-l-exclusion-de-la-russie-de-toutes-competitions-internationales-nous-alimentons-une-haine-entre-les-nations/1752844#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-12bt6v4",
-      "date": "2026-12-23",
-      "cat": "Coach",
-      "clubs": [
-       "Inter",
-       "Milan"
-      ],
-      "fiab": "Très fiable",
-      "titre": "« J'ai toujours dû partir avec un handicap » : Gennaro Gattuso parle de son parcours et des critiques après la victoire de la Lazio Rome en…",
-      "resume": "Au soir de la victoire de la Lazio Rome sur la pelouse de l'Inter Milan (2-1), mardi, en Supercoupe d'Italie, Gennaro Gattuso a savouré son premier trophée avec le club romain. L'entraîneur de 48 ans en a également profité pour revenir sur son parcours, les critiques qu'il a essuyées et les…",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/-j-ai-toujours-du-partir-avec-un-handicap-gennaro-gattuso-parle-de-son-parcours-et-des-critiques-apres-la-victoire-de-la-lazio-rome-en-supercoupe/1752840#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-7cq48k",
-      "date": "2026-12-23",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Un adjoint de Thomas Tuchel sans expérience de n°1 aux portes de la Premier League : qui est Anthony Barry, pressenti pour devenir…",
-      "resume": "Adjoint de Thomas Tuchel avec la sélection anglaise depuis octobre 2024, Anthony Barry est en passe de devenir le nouvel entraîneur d'Ipswich Town en Premier League, révèle « The Athletic ». Il n'a pourtant jamais été l'entraîneur principal d'une équipe professionnelle.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Un-adjoint-de-thomas-tuchel-sans-experience-de-n-1-aux-portes-de-la-premier-league-qui-est-anthony-barry-pressenti-pour-devenir-l-entraineur-d-ipswich-town/1752835#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ldc-uv94x4",
-      "date": "2026-12-23",
-      "cat": "LDC",
-      "clubs": [
-       "Manchester City",
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Manchester City",
-      "resume": "Manchester City est un club de football anglais évoluant en Premier League, fondé en 1894 et qui se situe dans la ville de Manchester, au nord de l'Angleterre. Les joueurs de l'équipe sont surnommés les Cityzens ou les Skyblues, en référence à la couleur de leur maillot (bleu ciel). Voisin et rival…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city_DN-202304160353.html"
-      }
-     },
-     {
-      "id": "europe-1jhew61",
-      "date": "2026-12-23",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Fin du Big 6, baisse du niveau technique... La Premier League 2026-2027 est-elle l’une des plus faibles de l’histoire?",
-      "resume": "Entre les possibles relégations sportives et financières des deux clubs mancuniens et des performances sportives qui ne sont pas au niveau du \"meilleur championnat du monde\", la Premier League connaît un certain passage à vide cette saison.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/fin-du-big-6-baisse-du-niveau-technique-la-premier-league-2026-2027-est-elle-l-une-des-plus-faibles-de-l-histoire_AV-202612230246.html"
-      }
-     },
-     {
-      "id": "mercato-4koasg",
-      "date": "2026-12-23",
-      "cat": "Mercato",
-      "clubs": [
-       "OM",
-       "Juventus"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Mercato: la Juventus a deux joueurs de l'OM dans le viseur",
-      "resume": "Selon la Gazzetta dello Sport, la Juventus lorgne l'effectif de l'OM pour se renforcer lors du mercato d'hiver avec deux joueurs dans le viseur, dont l'arrière gauche Emerson avec lequel des contacts ont déjà été pris.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-la-juventus-a-deux-joueurs-de-l-om-dans-le-viseur_AV-202612230160.html"
-      }
-     },
-     {
-      "id": "ldc-prbly2",
-      "date": "2026-12-23",
-      "cat": "LDC",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Real Madrid",
-      "resume": "Le Real Madrid est un club de football espagnol fondé en 1902. L'équipe de la \"Maison Blanche\", surnommée \"Merengue\" en raison de la couleur blanche du maillot, évolue dans le stade Santiago-Bernabeu. Le Real est le club le plus titré de l'histoire en Ligue des champions avec 14 sacres. A son…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/liga/real-madrid_DN-202304140701.html"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1798103476950,
+   "ts": 1798162088187,
    "data": {
-    "maj": "jeudi 24 décembre, 16 h 11 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 25 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4824,20 +4811,20 @@
       "nom": "S&P 500",
       "quoi": "Les 500 plus grandes entreprises américaines. Ton ETF S&P 500 le copie.",
       "moteurs": "Résultats des grandes entreprises américaines, taux de la Fed, taux de change euro/dollar.",
-      "p1m": 1.95,
+      "p1m": 3.19,
       "p1a": null,
-      "note": "Indice de clôture du 23 décembre : 7 378,44 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +0,82 %. Sur un mois : +1,95 %."
+      "note": "Indice de clôture du 24 décembre : 7 430,93 $ (Yahoo Finance).",
+      "recent": "Dernière séance : +0,71 %. Sur un mois : +3,19 %."
      },
      {
       "cle": "stoxx",
       "nom": "Stoxx Europe 600",
       "quoi": "600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.",
       "moteurs": "Économie européenne, taux de la BCE, banques et industrie.",
-      "p1m": 3.85,
-      "p1a": 11.61,
-      "note": "Indice de clôture du 24 décembre : 657,07 € (Yahoo Finance).",
-      "recent": "Dernière séance : +0,00 %. Sur un mois : +3,85 %."
+      "p1m": 4.09,
+      "p1a": 11.87,
+      "note": "Indice de clôture du 24 décembre : 658,61 € (Yahoo Finance).",
+      "recent": "Dernière séance : +0,23 %. Sur un mois : +4,09 %."
      },
      {
       "cle": "emerging",
@@ -4884,10 +4871,10 @@
       "nom": "Air Liquide",
       "quoi": "Le leader mondial des gaz industriels et médicaux.",
       "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
-      "p1m": -1.45,
-      "p1a": 27.45,
-      "note": "Cours de clôture du 24 décembre : 185,40 € (Yahoo Finance).",
-      "recent": "Dernière séance : +0,28 %. Sur un mois : −1,45 %."
+      "p1m": -1.48,
+      "p1a": null,
+      "note": "Cours de clôture du 23 décembre : 184,88 € (Yahoo Finance).",
+      "recent": "Dernière séance : +0,45 %. Sur un mois : −1,48 %."
      },
      {
       "cle": "meta",
@@ -4914,10 +4901,10 @@
       "nom": "ASML",
       "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
       "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
-      "p1m": 6.38,
-      "p1a": 42.14,
-      "note": "Cours de clôture du 24 décembre : 1 277,80 € (Yahoo Finance).",
-      "recent": "Dernière séance : +1,24 %. Sur un mois : +6,38 %."
+      "p1m": -0.79,
+      "p1a": null,
+      "note": "Cours de clôture du 23 décembre : 1 262,20 € (Yahoo Finance).",
+      "recent": "Dernière séance : +0,65 %. Sur un mois : −0,79 %."
      }
     ],
     "sources": [
@@ -4965,58 +4952,58 @@
    }
   },
   "marches/indices": {
-   "ts": 1798103476950,
+   "ts": 1798162088187,
    "data": {
-    "maj": "jeudi 24 décembre, 16 h 11 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 25 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
-      "valeur": "8 377,19 €",
-      "variation": "+0,26 %",
-      "date": "2026-12-24",
-      "v": 0.26
+      "valeur": "8 355,68 €",
+      "variation": "+1,07 %",
+      "date": "2026-12-23",
+      "v": 1.07
      },
      {
       "nom": "Stoxx Europe 600",
-      "valeur": "657,07 €",
-      "variation": "+0,00 %",
+      "valeur": "658,61 €",
+      "variation": "+0,23 %",
       "date": "2026-12-24",
-      "v": 0
+      "v": 0.23
      },
      {
       "nom": "S&P 500",
-      "valeur": "7 378,44 $",
-      "variation": "+0,82 %",
-      "date": "2026-12-23",
-      "v": 0.82
+      "valeur": "7 430,93 $",
+      "variation": "+0,71 %",
+      "date": "2026-12-24",
+      "v": 0.71
      },
      {
       "nom": "Nasdaq",
-      "valeur": "25 028,96 $",
-      "variation": "+1,14 %",
-      "date": "2026-12-23",
-      "v": 1.14
+      "valeur": "25 187,15 $",
+      "variation": "+0,63 %",
+      "date": "2026-12-24",
+      "v": 0.63
      },
      {
       "nom": "Dow Jones",
-      "valeur": "50 106,46 $",
-      "variation": "+0,65 %",
-      "date": "2026-12-23",
-      "v": 0.65
+      "valeur": "50 539,15 $",
+      "variation": "+0,86 %",
+      "date": "2026-12-24",
+      "v": 0.86
      },
      {
       "nom": "Nikkei (Tokyo)",
-      "valeur": "60 615,39 JPY",
-      "variation": "+0,70 %",
-      "date": "2026-12-24",
-      "v": 0.7
+      "valeur": "60 427,84 JPY",
+      "variation": "+0,38 %",
+      "date": "2026-12-25",
+      "v": 0.38
      },
      {
       "nom": "Kospi (Séoul)",
-      "valeur": "5 246,43 KRW",
-      "variation": "+0,44 %",
-      "date": "2026-12-24",
-      "v": 0.44
+      "valeur": "5 223,44 KRW",
+      "variation": "+0,97 %",
+      "date": "2026-12-23",
+      "v": 0.97
      },
      {
       "nom": "Jakarta (IHSG)",
@@ -5027,28 +5014,28 @@
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "87,96 $",
-      "variation": "−2,97 %",
+      "valeur": "88,22 $",
+      "variation": "−2,68 %",
       "date": "2026-12-24",
-      "v": -2.97
+      "v": -2.68
      },
      {
       "nom": "Euro / dollar",
-      "valeur": "1,0679",
-      "variation": "−0,22 %",
-      "date": "2026-12-24",
-      "v": -0.22
+      "valeur": "1,0707",
+      "variation": "+0,30 %",
+      "date": "2026-12-25",
+      "v": 0.3
      }
     ]
    }
   },
   "agenda/evenements": {
-   "ts": 1798103476950,
+   "ts": 1798162088187,
    "data": {
     "__enc": 1,
-    "salt": "B640UjGcaltey+f7oAcR4A==",
-    "iv": "BAUZ02avwp2YwBv5",
-    "ct": "uZUmqS2FoH5myTAzcSzKO3jV9+G3e5IKLtq/U8lax6Zb+I8JtW5Q90gADR/iXQ+HrsQ+AK0W8EQpeYRiD6rLsnKb7TwfYCzkqro61NJbFM0h9tdlbnMvBU2yy1c6tWbL4ldnR6B1DizsG6RVab5AKH9ul1JYtuLMg8n3RMLX7Bwh/3iHf8k="
+    "salt": "hI46Sffz9GBcGEOTpvLgXw==",
+    "iv": "IM8RZfbzALZ8iipo",
+    "ct": "+mqdZtRRvtLHdc+2faurPsPC7hiaICjwgrGVt9Ae81Dglk5Pe8RDvvmqTCCPabytjfbxNsZvhP8NrkKhLFneH0rwoK4Xl2M0d4FGKTdFsMnVFokj5cGpVi8IoKTJ2NBLepzCF1urUem1hglIVK/gPFrKtQMbRQxwYFMWeqL98NAzQ3bFv+Eg2A=="
    }
   },
   "briefs/2026-12-12": {
@@ -5978,11 +5965,11 @@
    }
   },
   "paris/spot": {
-   "ts": 1798103705285,
+   "ts": 1798162346530,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "jeudi 24 décembre 2026 à 10:11",
+    "maj": "vendredi 25 décembre 2026 à 02:28",
     "sources": []
    }
   },
