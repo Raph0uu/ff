@@ -1,11 +1,219 @@
 {
- "maj": "2026-12-26T01:43:47.136Z",
+ "maj": "2026-12-26T09:09:50.342Z",
  "docs": {
   "actu/fil": {
-   "ts": 1798248362037,
+   "ts": 1798275593528,
    "data": {
-    "maj": "samedi 26 décembre, 8 h 26 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 26 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "monde-2o4qod",
+      "ajout": "2026-12-26T15:48",
+      "heure": "15 h 48",
+      "categorie": "Monde",
+      "titre": "Des glissements de terrain causés par El Nino font 17 morts en Equateur",
+      "resume": "Au moins 17 personnes ont été tuées dans des glissements de terrain provoqués par de fortes pluies dans le nord de l'Équateur. Le pays est confronté à d'importantes inondations et subit de plein fouet les effets du phénomène El Niño, qui provoque des évènements climatiques extrêmes.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur"
+      }
+     },
+     {
+      "id": "monde-19yy4ps",
+      "ajout": "2026-12-26T15:38",
+      "heure": "15 h 38",
+      "categorie": "Monde",
+      "titre": "TAS, bismillah et slopaganda : les mots qui ont marqué l'année 2026",
+      "resume": "De l'accent français à couper au couteau d'Emmanuel Macron à l'obsession du maxxing, en passant par les mégafeux de l’été et les slogans de la gen Z, retour sur dix mots et expressions qui se sont invités dans notre langage en 2026.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-tas-bismillah-slopaganda-mots-annee-2026-retro"
+      }
+     },
+     {
+      "id": "monde-oo5d5m",
+      "ajout": "2026-12-26T15:17",
+      "heure": "15 h 17",
+      "categorie": "Monde",
+      "titre": "🔴 Ukraine en direct : Kiev ciblée par des missiles balistiques russes après la fin de la trêve de Noël",
+      "resume": "",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261226-ukraine-en-direct-kiev-cibl%C3%A9e-frappes-russes-apr%C3%A8s-tr%C3%AAve-no%C3%ABl"
+      }
+     },
+     {
+      "id": "monde-8nzpqc",
+      "ajout": "2026-12-26T15:00",
+      "heure": "15 h 00",
+      "categorie": "Monde",
+      "titre": "Santé mentale noire : briser les tabous",
+      "resume": "Pourquoi certaines blessures familiales se transmettent-elles de génération en génération ? Comment le racisme et l'héritage colonial affectent-ils la santé mentale des personnes afrodescendantes ? Dans cet épisode de Pas 2 Quartier \"Au micro\", Ségolène Malterre reçoit Madou Soumare, infirmier en psychiatrie et auteur…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/pas-2-quartier-au-micro/20261226-sant%C3%A9-mentale-noire-briser-les-tabous"
+      }
+     },
+     {
+      "id": "monde-1xsbkhc",
+      "ajout": "2026-12-26T14:45",
+      "heure": "14 h 45",
+      "categorie": "Monde",
+      "titre": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
+      "resume": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html"
+      }
+     },
+     {
+      "id": "monde-10vbtup",
+      "ajout": "2026-12-26T14:34",
+      "heure": "14 h 34",
+      "categorie": "Monde",
+      "titre": "En Inde, une explosion meurtrière dans une mine illégale dans l’Etat du Meghalaya fait au moins huit morts",
+      "resume": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html"
+      }
+     },
+     {
+      "id": "monde-ymran2",
+      "ajout": "2026-12-26T14:31",
+      "heure": "14 h 31",
+      "categorie": "Monde",
+      "titre": "Tchad : 56 militaires morts et 145 blessés lors d'une attaque de Boko Haram",
+      "resume": "Au moins 56 soldats de l'armée tchadienne ont été tués et 145 blessés lors d'une attaque de Boko Haram, jeudi 24 décembre, dans la région du lac Tchad, dans un contexte de recrudescence des attaques jihadistes dans la région.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram"
+      }
+     },
+     {
+      "id": "france-k08hf3",
+      "ajout": "2026-12-26T13:56",
+      "heure": "13 h 56",
+      "categorie": "France",
+      "titre": "Au moins 17 morts en Equateur dans des glissements de terrain liés au phénomène El Niño",
+      "resume": "Les glissements de terrain ont détruit des maisons et enseveli leurs habitants dans le nord-ouest du pays, où de fortes pluies s'abattent depuis jeudi.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "france-19wb6v5",
+      "ajout": "2026-12-26T13:01",
+      "heure": "13 h 01",
+      "categorie": "France",
+      "titre": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à…",
+      "resume": "Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "france-120uiby",
+      "ajout": "2026-12-26T13:00",
+      "heure": "13 h 00",
+      "categorie": "France",
+      "titre": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "resume": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébastien.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-p9vxic",
+      "ajout": "2026-12-26T12:25",
+      "heure": "12 h 25",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
+      "resume": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
+      }
+     },
+     {
+      "id": "conomie-1elt9e9",
+      "ajout": "2026-12-26T12:01",
+      "heure": "12 h 01",
+      "categorie": "Économie",
+      "titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+      "resume": "Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de ceux des fonds classiques.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html"
+      }
+     },
+     {
+      "id": "monde-1fvecca",
+      "ajout": "2026-12-26T12:00",
+      "heure": "12 h 00",
+      "categorie": "Monde",
+      "titre": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+      "resume": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais vendues comme de précieux vestiges métalliques, délestés de toute interdiction légale.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html"
+      }
+     },
+     {
+      "id": "monde-1bwsrpk",
+      "ajout": "2026-12-26T12:00",
+      "heure": "12 h 00",
+      "categorie": "Monde",
+      "titre": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+      "resume": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documentation, le pays espère que ces crimes contre la nature ne resteront pas impunis.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html"
+      }
+     },
+     {
+      "id": "conomie-1xu79tb",
+      "ajout": "2026-12-26T12:00",
+      "heure": "12 h 00",
+      "categorie": "Économie",
+      "titre": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne…",
+      "resume": "Avec des tarifs à la pompe qui se sont envolés depuis la guerre en Iran, la distance pour se rendre au travail vient rogner les fiches de paie et freine l’accès à l’emploi.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html"
+      }
+     },
+     {
+      "id": "asie-12kfznc",
+      "ajout": "2026-12-26T09:27",
+      "heure": "9 h 27",
+      "categorie": "Asie",
+      "titre": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces",
+      "resume": "La Chine et les États-Unis prolongent leur trêve commerciale, mais maintiennent leur bras de fer autour des puces électroniques. Vendredi 25 décembre, Pékin a promis des « mesures de rétorsion » si Washington restreignait davantage les exportations de semi-conducteurs vers la Chine. Le gouvernement chinois met en…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces"
+      }
+     },
      {
       "id": "monde-1i4v9me",
       "ajout": "2026-12-26T07:08",
@@ -316,214 +524,6 @@
       "source": {
        "titre": "Le Monde — Sciences",
        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html"
-      }
-     },
-     {
-      "id": "monde-1r35a9o",
-      "ajout": "2026-12-25T15:25",
-      "heure": "15 h 25",
-      "categorie": "Monde",
-      "titre": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
-      "resume": "Pékin demande aux États-Unis de renoncer à leurs menaces militaires visant Cuba. Cette réaction fait suite aux propos de Donald Trump, qui a annoncé qu'il trancherait prochainement sur l'opportunité d'une opération armée sur l'île.",
-      "enjeu": "Les tensions entre Washington et Pékin autour de Cuba accentuent les risques géopolitiques mondiaux. Une escalade militaire pourrait déstabiliser le commerce maritime et durcir les rivalités économiques entre les deux superpuissances.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html"
-      }
-     },
-     {
-      "id": "monde-16y8s7u",
-      "ajout": "2026-12-25T15:13",
-      "heure": "15 h 13",
-      "categorie": "Monde",
-      "titre": "Cuba : la Chine met en garde Washington contre toute intervention militaire",
-      "resume": "La Chine s'oppose fermement aux menaces d'action militaire des États-Unis contre Cuba. Pékin réaffirme son soutien à la souveraineté de l'île et réclame la levée immédiate des sanctions et du blocus imposés par Washington.",
-      "enjeu": "L'opposition frontale de la Chine aux pressions américaines illustre la rivalité croissante des deux puissances pour l'influence internationale. Cela pourrait peser sur les relations commerciales bilatérales et les flux maritimes dans la région caraïbe.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire"
-      }
-     },
-     {
-      "id": "science-qapip2",
-      "ajout": "2026-12-25T15:00",
-      "heure": "15 h 00",
-      "categorie": "Science",
-      "titre": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
-      "resume": "Pour aider les lycéens à préparer le baccalauréat malgré les récents blocages d'établissements, des sorties pédagogiques sont proposées à Paris. La galerie de minéralogie permet par exemple de réviser les sciences de la vie et de la Terre.",
-      "enjeu": "Cette actualité éducative locale n'a pas de conséquence directe sur l'économie ou les marchés financiers.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html"
-      }
-     },
-     {
-      "id": "monde-hgpcar",
-      "ajout": "2026-12-25T14:30",
-      "heure": "14 h 30",
-      "categorie": "Monde",
-      "titre": "En Ouganda, des œufs en poudre pour lutter contre la malnutrition",
-      "resume": "En Ouganda, deux millions d'enfants souffrent de retards de croissance dus à la sous-nutrition. Pour traiter cette urgence, le gouvernement et l'Unicef distribuent désormais des œufs en poudre dans la région de Toro.",
-      "enjeu": "La lutte contre la malnutrition améliore le capital humain et soutient le développement économique à long terme en Afrique de l'Est. Si le programme réussit, il pourrait stimuler les importations et la production agroalimentaire de produits déshydratés.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/25/en-ouganda-des-ufs-en-poudre-pour-lutter-contre-la-malnutrition_6825239_3210.html"
-      }
-     },
-     {
-      "id": "france-ijnkjv",
-      "ajout": "2026-12-25T14:08",
-      "heure": "14 h 08",
-      "categorie": "France",
-      "titre": "Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
-      "resume": "Une patiente atteinte d'un cancer du pancréas a finalement obtenu l'accès au médicament Rasonque après avoir lancé une pétition. Elle dénonçait les lourdeurs administratives qui ralentissent la mise à disposition des traitements graves en France.",
-      "enjeu": "Les délais administratifs pour autoriser les thérapies innovantes représentent un défi majeur pour l'industrie pharmaceutique et les patients. Une accélération de ces processus peut modifier les perspectives financières des groupes de santé en Europe.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-18391b1",
-      "ajout": "2026-12-25T14:00",
-      "heure": "14 h 00",
-      "categorie": "Monde",
-      "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-      "resume": "Les tensions militaires au Moyen-Orient et les perturbations dans le détroit d'Ormuz ont fait flamber les cours du brut. Cette situation a permis aux grandes maisons de négoce d'enregistrer des gains et des bonus records.",
-      "enjeu": "Le détroit d'Ormuz est une route maritime cruciale pour les flux pétroliers à destination de l'Asie, notamment l'Indonésie. Des blocages entraînent une hausse des prix de l'énergie et dopent les bénéfices des négociants en matières premières.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
-      }
-     },
-     {
-      "id": "monde-1o5cp77",
-      "ajout": "2026-12-25T13:17",
-      "heure": "13 h 17",
-      "categorie": "Monde",
-      "titre": "Guerre en Ukraine en direct : au moins quatre blessés à Zaporijjia en 24 heures malgré la trêve",
-      "resume": "Malgré l'annonce d'une trêve pour les fêtes de fin d'année, des frappes ont touché le sud-est de l'Ukraine. Selon les autorités locales, au moins quatre personnes ont été blessées dans la région de Zaporijjia en 24 heures.",
-      "enjeu": "L'échec des trêves maintient une forte instabilité sur les cours mondiaux de l'énergie et des céréales. Les marchés financiers surveillent ces risques qui continuent de peser sur le commerce international.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones"
-      }
-     },
-     {
-      "id": "france-19x6ani",
-      "ajout": "2026-12-25T12:58",
-      "heure": "12 h 58",
-      "categorie": "France",
-      "titre": "Vous recevez ou offrez des objets connectés à Noël ? Voici sept conseils pour limiter les risques de cyberattaques",
-      "resume": "À l'occasion des fêtes, des recommandations de sécurité sont diffusées pour protéger les objets connectés offerts à Noël. L'utilisation de mots de passe robustes et de la double authentification permet de réduire les risques de piratage.",
-      "enjeu": "La prolifération d'appareils connectés vulnérables pose un risque grandissant pour la sécurité économique et la protection des données. La cybersécurité devient un secteur d'investissement essentiel pour les entreprises technologiques mondiales.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/vous-recevez-ou-offrez-des-objets-connectes-a-noel-voici-sept-conseils-pour-limiter-les-risques-de-cyberattaques_8340368.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-1vx84iz",
-      "ajout": "2026-12-25T12:57",
-      "heure": "12 h 57",
-      "categorie": "France",
-      "titre": "\"Quelque chose de spectaculaire et positif va se produire\" : comment l'éventualité d'une intervention des Etats-Unis à Cuba a pris de…",
-      "resume": "L'armée américaine mène actuellement des manœuvres militaires dans la zone des Caraïbes. Parallèlement, Donald Trump affirme qu'une évolution majeure et positive surviendra prochainement concernant la situation politique à Cuba.",
-      "enjeu": "Une intervention militaire américaine dans les Caraïbes perturberait les voies maritimes et la stabilité géopolitique régionale. Les marchés surveillent attentivement le risque d'une hausse soudaine des tensions politiques internationales.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-qlh228",
-      "ajout": "2026-12-25T12:56",
-      "heure": "12 h 56",
-      "categorie": "France",
-      "titre": "\"Harry Potter\", \"A l'est d'Eden\", \"Lucky Luke\" : pourquoi l'adaptation d'œuvres littéraires en séries a autant la cote ?",
-      "resume": "Les plateformes multiplient les séries adaptées de romans célèbres comme Harry Potter ou Lucky Luke. Ce format permet d'exploiter des succès éditoriaux déjà établis tout en captant durablement l'attention des abonnés.",
-      "enjeu": "Ce modèle permet aux géants du divertissement de rentabiliser des franchises mondialement connues et de limiter les risques commerciaux. Ces stratégies influencent directement les revenus du secteur mondial des médias et du streaming.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/series/harry-potter-a-l-est-d-eden-lucky-luke-pourquoi-l-adaptation-d-uvres-litteraires-en-series-a-autant-la-cote_8318034.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-xdfhb4",
-      "ajout": "2026-12-25T12:54",
-      "heure": "12 h 54",
-      "categorie": "Monde",
-      "titre": "EN DIRECT, guerre en Ukraine : l’état-major ukrainien fait état de 101 affrontements au cours des dernières vingt-quatre heures, en dépit…",
-      "resume": "Les affrontements se poursuivent sur le front ukrainien malgré l'annonce d'un cessez-le-feu temporaire pour Noël. Des tirs d'artillerie et des attaques de drones ont fait plusieurs blessés dans les régions de Zaporijia et Kherson.",
-      "enjeu": "La poursuite des combats compromet toute stabilisation des flux de matières premières en provenance d'Europe de l'Est. La persistance de cette guerre entretient l'incertitude sur les coûts du fret et de l'énergie au niveau mondial.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html"
-      }
-     },
-     {
-      "id": "monde-1u3tof1",
-      "ajout": "2026-12-25T12:39",
-      "heure": "12 h 39",
-      "categorie": "Monde",
-      "titre": "En images : Inde, Mexique, Russie... Les pères Noël à travers le monde",
-      "resume": "À l'approche des fêtes de fin d'année, des animations mettant en scène le père Noël ont été organisées dans le monde entier. Des rassemblements festifs ont eu lieu dans les rues en Allemagne, en Grèce ou encore en Égypte.",
-      "enjeu": "Cette information culturelle et saisonnière n'exerce aucun impact direct sur l'économie de marché ni sur les échanges internationaux.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261225-en-images-inde-mexique-russie-f%C3%AAtes-p%C3%A8res-no%C3%ABl-travers-monde"
-      }
-     },
-     {
-      "id": "monde-1yt37pg",
-      "ajout": "2026-12-25T12:33",
-      "heure": "12 h 33",
-      "categorie": "Monde",
-      "titre": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-      "resume": "De violentes pluies associées à un système d'évacuation saturé ont provoqué des inondations mortelles à Kinshasa, en République démocratique du Congo. Le bilan s'élève à au moins 115 morts et des milliers de logements inondés.",
-      "enjeu": "Ces catastrophes soulignent le déficit d'infrastructures en Afrique centrale, ce qui ralentit l'activité économique locale. La reconstruction de ces réseaux urbains exigera des investissements publics et des aides d'urgence importants.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html"
-      }
-     },
-     {
-      "id": "monde-fvle70",
-      "ajout": "2026-12-25T10:03",
-      "heure": "10 h 03",
-      "categorie": "Monde",
-      "titre": "Le pape Léon XIV prie pour \"la paix de Noël\" avant sa bénédiction",
-      "resume": "Le pape a prononcé sa bénédiction de Noël dans un climat international assombri par les guerres en Ukraine et au Proche-Orient. Il a exprimé le souhait d'un retour durable de la paix dans ces régions troublées.",
-      "enjeu": "Ces appels moraux n'ont pas d'effet financier direct, mais ils rappellent que les tensions au Proche-Orient et en Europe de l'Est restent le risque géopolitique numéro un pour le commerce mondial.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261225-le-pape-prie-pour-la-paix-de-no%C3%ABl-avant-sa-b%C3%A9n%C3%A9diction"
-      }
-     },
-     {
-      "id": "asie-aeykuq",
-      "ajout": "2026-12-25T07:36",
-      "heure": "7 h 36",
-      "categorie": "Asie",
-      "titre": "Népal: des milliers de disparus de la catastrophe déclarés mort par les autorités",
-      "resume": "Le gouvernement népalais a modifié la loi pour déclarer officiellement décédées les personnes disparues lors des inondations d'août dernier. Cette démarche vise à débloquer rapidement les aides financières et successorales pour les familles.",
-      "enjeu": "Cette décision juridique permet de débloquer les indemnisations et de stabiliser la situation financière des ménages sinistrés. À terme, la résilience face aux catastrophes climatiques devient un enjeu central pour le développement de l'Asie du Sud.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261225-n%C3%A9pal-des-milliers-de-disparus-de-la-catastrophe-d%C3%A9clar%C3%A9s-mort-par-les-autorit%C3%A9sa"
-      }
-     },
-     {
-      "id": "asie-169z1vq",
-      "ajout": "2026-12-25T06:36",
-      "heure": "6 h 36",
-      "categorie": "Asie",
-      "titre": "Thaïlande: trois militants pro-démocratie emprisonnés pour crime de lèse-majesté",
-      "resume": "Trois figures des manifestations pro-démocratie de 2020 ont été condamnées à deux ans de prison en Thaïlande. La justice leur reproche d'avoir enfreint la loi stricte réprimant le crime de lèse-majesté.",
-      "enjeu": "La sévérité judiciaire en Thaïlande reflète des tensions politiques internes qui peuvent inquiéter les investisseurs étrangers. La stabilité institutionnelle du pays reste un facteur clé pour son attractivité commerciale au sein de l'Asie du Sud-Est.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-tha%C3%AFlande-trois-militants-pro-d%C3%A9mocratie-emprisonn%C3%A9s-pour-crime-de-l%C3%A8se-majest%C3%A9"
       }
      }
     ],
@@ -3928,10 +3928,217 @@
    }
   },
   "foot/derniere": {
-   "ts": 1798248362037,
+   "ts": 1798275593528,
    "data": {
-    "maj": "samedi 26 décembre, 8 h 26 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 26 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "coach-gblkot",
+      "date": "2026-12-26",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Pascal Jansen remplace Giovanni Van Bronckhorst au poste d'entraîneur du Feyenoord Rotterdam",
+      "resume": "Le Feyenoord Rotterdam a officialisé la nomination de Pascal Jensen au poste d'entraîneur à la place de Giovanni Van Bronckhorst.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Pascal-jansen-remplace-giovanni-van-bronckhorst-au-poste-d-entraineur-du-feyenoord-rotterdam/1753241#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-n0g2m6",
+      "date": "2026-12-26",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Comparez votre équipe type de la Ligue 1 de l'année 2026 avec celle de « L'Équipe »",
+      "resume": "Poste par poste, à partir de la présélection établie par nos rédactions, vous avez pu composer votre équipe type de la Ligue 1 pour l'année 2026. C'est maintenant le moment de comparer vos choix avec ceux de « L'Équipe ».",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Comparez-votre-equipe-type-de-la-ligue-1-de-l-annee-2026-avec-celle-de-l-equipe/1753185#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-f2x2g5",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "66 buts en 10 matches... Le Boxing Day qui fait date",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Video/Premier-league-66-buts-en-10-matches-le-boxing-day-qui-fait-date/20247882#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-23y5ap",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Newcastle-Manchester City en Premier League ?",
+      "resume": "Pour le compte de la 17e journée de Premier League, Newcastle reçoit Manchester City samedi. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-newcastle-manchester-city-en-premier-league/1752716#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-wiqvrv",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [
+       "Liverpool"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Hull City-Liverpool en Premier League ?",
+      "resume": "Pour le compte de la 17e journée de Premier League en plein Boxing Day, Hull City reçoit Liverpool samedi. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-hull-city-liverpool-en-premier-league/1752715#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-10v8hct",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Aston Villa-Leeds en Premier League ?",
+      "resume": "Pour le compte de la dix-septième journée de Premier League, Aston Villa et Leeds ouvriront le célèbre Boxing Day en Angleterre. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-aston-villa-leeds-en-premier-league/1752713#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-dlf1tr",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir les matches du Boxing Day en Premier League ?",
+      "resume": "Cette année, sept rencontres se joueront lors du Boxing Day de Premier League. Certaines rencontres pourraient sensiblement faire bouger le classement. Retrouvez ici le programme des rencontres de ce samedi.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-les-matches-du-boxing-day-en-premier-league/1752714#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-19ozk2r",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Plus de repos, moins d'incertitudes, pas d'affiches : en Angleterre, le Boxing Day évolue avec son temps",
+      "resume": "Cette année, le Boxing Day revient à l'essentiel, avec plusieurs matches programmés le 26 décembre. Mais, en partie sous la pression de certains managers, la Premier League limite les déplacements entre clubs et garantit trois jours de repos entre chaque match.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Plus-de-repos-moins-d-incertitudes-pas-d-affiches-en-angleterre-le-boxing-day-evolue-avec-son-temps/1753107#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-18nivgm",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Premier League: Thierno Barry utilise ChatGPT pour se fixer des objectifs",
+      "resume": "Thierno Barry est l'homme providentiel d'Everton cette saison. Avec 7 réalisations sous le maillot des Toffees, le Français s'affirme comme l'un des meilleurs attaquants de Premier League. Lors d'une interview accordée au journal L'Equipe, il a révélé utiliser ChatGPT pour se fixer des objectifs.…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/premier-league-thierno-barry-utilise-chat-gpt-pour-se-fixer-des-objectifs_AV-202612260049.html"
+      }
+     },
+     {
+      "id": "mercato-zpcc8r",
+      "date": "2026-12-26",
+      "cat": "Mercato",
+      "clubs": [
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Newcastle - Manchester City : à quelle heure et sur quelle chaîne TV regarder le match de Premier League en direct ?",
+      "resume": "Le Boxing Day s’annonce bouillant à St James’ Park ! Revigoré par son large succès face à Brentford, Newcastle s’apprête à défier un Manchester City désireux de poursuivre sa marche en avant dans la course au titre. Voici toutes les informations pour suivre ce choc de Premier League en direct.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/newcastle-manchester-city-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-le-match-de-premier-league-en-direct_AN-202612260008.html"
+      }
+     },
+     {
+      "id": "europe-1gt7gno",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "FIFA : la mésaventure à 100 000 dollars de la femme d’un dirigeant",
+      "resume": "Mauvaise surprise en marge de la finale de la Coupe du Monde 2026 pour Emily McCall. Selon NBC News, cette cadre du marketing sportif chez Visa, également épouse de Ross McCall, directeur des (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4538213290423394976-fifa-la-mesaventure-a-100-000-dollars-de-la-femme-dun-dirigeant"
+      }
+     },
+     {
+      "id": "mercato-1ao2hw6",
+      "date": "2026-12-26",
+      "cat": "Mercato",
+      "clubs": [
+       "Barcelone",
+       "Manchester United"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Mercato : une cible de Mauricio Pochettino tend la perche à Manchester United",
+      "resume": "En quête de renforts offensifs cet hiver, Mauricio Pochettino apprécie particulièrement le profil de Roberto Fernández. Interrogé sur l’intérêt de Manchester United, le buteur de l’Espanyol Barcelone (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6662038761255381235-mercato-une-cible-de-mauricio-pochettino-tend-la-perche-a-manchester-united"
+      }
+     },
+     {
+      "id": "coach-1w3jscp",
+      "date": "2026-12-26",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Lazio : ça se bouscule au portillon pour la sensation Reda Belahyane",
+      "resume": "Longtemps laissé en marge sous les précédents entraîneurs, Reda Belahyane incarne la métamorphose de la Lazio cette saison. Visiblement libéré par Gennaro Gattuso, le milieu de terrain s’est imposé (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8849721094454969136-lazio-ca-se-bouscule-au-portillon-pour-la-sensation-reda-belahyane"
+      }
+     },
+     {
+      "id": "mercato-xt5ni2",
+      "date": "2026-12-26",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : Vinicius Jr ouvre aussi la porte à un départ dès cet hiver, le PSG cité !",
+      "resume": "Moins incontournable au Real Madrid depuis l’arrivée de José Mourinho, Vinicius Jr n’exclut plus d’étudier les offres dès cet hiver. Son entourage s’active déjà en coulisses, alors que le PSG et (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4498260279383671009-real-madrid-vinicius-jr-ouvre-aussi-la-porte-a-un-depart-des-cet-hiver-le-psg-cite"
+      }
+     },
+     {
+      "id": "europe-1u9trtc",
+      "date": "2026-12-26",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Espagne : Luis de la Fuente a encore une grande ambition",
+      "resume": "Championne du monde pour la deuxième fois de son histoire l’été dernier, l’Espagne termine l’année 2026 avec le sentiment du devoir accompli. À l’occasion des fêtes de Noël, Luis de la Fuente a (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4716103403995216321-espagne-luis-de-la-fuente-a-encore-une-grande-ambition"
+      }
+     },
      {
       "id": "europe-1a9g82w",
       "date": "2026-12-26",
@@ -4280,6 +4487,19 @@
       }
      },
      {
+      "id": "mercato-q8vn7z",
+      "date": "2026-12-25",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "DIRECT. Mercato: Buendia prolonge à Aston Villa",
+      "resume": "Suivez, sur RMC Sport, toutes les infos autour du mercato. Le marché des transferts ouvrira le 1er janvier prochain et sera clôturé le 1er février.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-24-decembre-2026_LN-202612240112.html"
+      }
+     },
+     {
       "id": "europe-1uhlw3y",
       "date": "2026-12-25",
       "cat": "Europe",
@@ -4546,238 +4766,15 @@
        "titre": "Foot Mercato",
        "url": "https://www.footmercato.net/a2709067779599565689-il-a-appris-a-choisir-ses-duels-comment-les-divisions-anglaises-ont-forge-harry-kane"
       }
-     },
-     {
-      "id": "coach-1a2s9qk",
-      "date": "2026-12-24",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Sans expérience en tant qu'entraîneur principal, Leonardo Bonucci en pole pour s'asseoir sur le banc de Lecce en Serie A",
-      "resume": "En quête d'un successeur à Eusebio Di Francesco, Lecce aurait jeté son dévolu sur Leonardo Bonucci, sans expérience en tant qu'entraîneur principal. L'ancien défenseur central devra néanmoins renoncer à son rôle d'assistant avec l'Italie, dernier obstacle à sa nomination.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Sans-experience-en-tant-qu-entraineur-principal-leonardo-bonucci-en-pole-pour-s-asseoir-sur-le-banc-de-lecce-en-serie-a/1753119#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1hu4peo",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Le profil en chiffres d'Endrick",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Video/Liga-real-madrid-le-profil-en-chiffres-d-endrick/20248254#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-18hmzzj",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Ils ont coupé le son (2/5) - Éric Carrière, les vignes comme refuge : « On m'écoutait de moins en moins »",
-      "resume": "Consultant vedette de Canal+ pendant douze ans, l'international français a choisi de quitter la télé en 2022. Désormais, sa vie s'écrit dans les vignes, plus sur les pelouses.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Medias/Article/Ils-ont-coupe-le-son-2-5-eric-carriere-les-vignes-comme-refuge-on-m-ecoutait-de-moins-en-moins/1752928#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-teb2mq",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "« Nous avons besoin de guerriers capables d'être performants dès maintenant » : Mauricio Pochettino dévoile ses critères avant le mercato…",
-      "resume": "Interrogé par Sky Sports, Mauricio Pochettino, l'entraîneur argentin de Manchester United, a indiqué qu'il recherchait pour le mercato des « guerriers », qui seraient « opérationnels » dès la reprise, car les Red Devils sont derniers de la Premier League.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/-nous-avons-besoin-de-guerriers-capables-d-etre-performants-des-maintenant-mauricio-pochettino-devoile-ses-criteres-avant-le-mercato-hivernal-pour-manchester-united/1753109#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "blessure-2evyla",
-      "date": "2026-12-24",
-      "cat": "Blessure",
-      "clubs": [
-       "Bayern"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Jamal Musiala, une polémique qui enfle pour le milieu du Bayern, entre maladie neurologique et blessures musculaires à répétition",
-      "resume": "L'état de santé de Jamal Musiala, le milieu offensif international du Bayern Munich, victime d'un dysfonctionnement neurologique, suscite toujours autant d'interrogations. Un retour à la compétition n'est pas envisagé avant février au plus tôt.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Jamal-musiala-une-polemique-qui-enfle-pour-le-milieu-du-bayern-entre-maladie-neurologique-et-blessures-musculaires-a-repetition/1753032#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "blessure-oz63j0",
-      "date": "2026-12-24",
-      "cat": "Blessure",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Le Havre : Ahmed Touba a été opéré d'une appendicite et sera absent plusieurs semaines",
-      "resume": "Le défenseur du Havre Ahmed Touba, en vacances en Grèce, a été hospitalisé dans la nuit de mercredi à jeudi avant d'être opéré de l'appendicite. Il devrait manquer quatre semaines de compétition.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Le-havre-ahmed-touba-a-ete-opere-d-une-appendicite-et-sera-absent-plusieurs-semaines/1753097#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-yxk1yl",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Sur les traces du premier Ballon d'Or de l'histoire, Stanley Matthews, le « sorcier du dribble »",
-      "resume": "Premier lauréat de l'histoire voilà soixante-dix ans, l'attaquant anglais Stanley Matthews a subjugué ses contemporains par un style inimitable et une longévité hors du commun.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/France-Football/Article/Grand-recit-sur-les-traces-du-premier-ballon-d-or-de-l-histoire-stanley-matthews-le-sorcier-du-dribble/1753037#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-qr9edt",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "LFP: Gallot, Negroni, Gerlinger... Plusieurs dirigeants candidats pour les deux postes vacants du conseil d'administration",
-      "resume": "Après la démission de Nasser Al-Khelaïfi et le départ de Waldermar Kita du conseil d'administration de la Ligue de Football Professionnel (LFP), deux sièges sont à pourvoir. Plusieurs candidats se dégagent pour occuper ces places le 8 janvier prochain.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ligue-1/lfp-gallot-negroni-gerlinger-plusieurs-dirigeants-candidats-pour-les-deux-postes-vacants-du-conseil-d-administration_AV-202612240440.html"
-      }
-     },
-     {
-      "id": "europe-dfv8zt",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "\"Aller en équipe de France par copinage, c’est impossible\", Guillaume Restes met les choses au clair sur sa place chez les Bleus",
-      "resume": "Le gardien de Toulouse Guillaume Restes est revenu dans un entretien accordé à L'Équipe sur les rumeurs qui laissaient penser qu'il était le \"chouchou\" de Fabien Barthez. Le portier de 21 ans estime qu'il mérite sa place au sein de l'équipe de France.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/equipe-de-france/aller-en-equipe-de-france-par-copinage-c-est-impossible-guillaume-restes-met-les-choses-au-clair-sur-sa-place-chez-les-bleus_AV-202612240397.html"
-      }
-     },
-     {
-      "id": "mercato-1a8vi52",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Mercato: Pochettino demande des \"guerriers\" pour sauver Manchester United",
-      "resume": "Dans un entretien à Sky Sports ce jeudi, Mauricio Pochettino a émis le souhait de recruter des \"guerriers\" lors du mercato hivernal afin de sauver Manchester United. L'Argentin veut des joueurs déjà prêts pour la seconde partie de saison.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-pochettino-demande-des-guerriers-pour-sauver-manchester-united_AV-202612240396.html"
-      }
-     },
-     {
-      "id": "europe-iuweiz",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Manchester United",
-      "resume": "Manchester United, club de football anglais, est la 2ème marque sportive mondiale en terme de revenus. Son antre, Old Trafford, a vu évolué les plus grands joueurs : David Beckham, Eric Cantona ou encore Cristiano Ronaldo ont porté le maillot des Red Devils.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/manchester-united_DN-201307070186.html"
-      }
-     },
-     {
-      "id": "europe-1ialh60",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Et si nous étions dans une simulation?\": les folles théories du complot auxquelles croit Chicharito",
-      "resume": "Dans une vidéo postée sur les réseaux sociaux, Javier Hernandez (Chicharito) a présenté cinq théories du complot qu'il estime que tout le monde devrait connaître et auxquelles il croit. Parmi elles, l'ancien attaquant de Manchester United est persuadé qu'il vit dans une simulation et est contrôlé…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/et-si-nous-etions-dans-une-simulation-les-folles-theories-du-complot-auxquelles-croit-chicharito_AV-202612240358.html"
-      }
-     },
-     {
-      "id": "mercato-i7i3m5",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Olise, Baldé, Camara...Quelles sont les rumeurs du mercato de ce 24 décembre ?",
-      "resume": "Les 5 infos Mercato de ce 24 décembre.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/video-olise-balde-camara-quelles-sont-les-rumeurs-du-mercato-de-ce-24-decembre_VN-202612240345.html"
-      }
-     },
-     {
-      "id": "europe-5a2i1n",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "OM",
-       "Liverpool"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Incarcéré pour agression, Joey Barton placé à l'isolement après la découverte d'un téléphone et de cannabis dans sa cellule",
-      "resume": "Joey Barton, incarcéré dans la prison de Liverpool depuis le mois de mars, passera Noël à l'isolement. L'ancien joueur de l'OM a été trouvé en possession d'un téléphone portable quelques jours après avoir été surpris avec du cannabis révèle le Daily Mail.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/incarcere-pour-agression-joey-barton-place-a-l-isolement-apres-la-decouverte-d-un-telephone-et-de-cannabis-dans-sa-cellule_AV-202612240324.html"
-      }
-     },
-     {
-      "id": "mercato-nhh52",
-      "date": "2026-12-24",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "JT Foot Mercato : un énorme indice dévoilé sur l’avenir de Michael Olise",
-      "resume": "Au programme de ce JT Foot Mercato : on en sait davantage sur l’avenir de Michael Olise, Vinícius Júnior pourrait filer en prêt en janvier, et les autres actualités de la journée.",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a1855919457462360476-jt-foot-mercato-un-enorme-indice-devoile-sur-lavenir-de-michael-olise"
-      }
-     },
-     {
-      "id": "europe-knppkk",
-      "date": "2026-12-24",
-      "cat": "Europe",
-      "clubs": [
-       "Liverpool"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Liverpool : comment Jürgen Klopp a reboosté Florian Wirtz",
-      "resume": "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison. Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8029306213378719173-liverpool-comment-jurgen-klopp-a-rebooste-florian-wirtz"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1798248362037,
+   "ts": 1798275593528,
    "data": {
-    "maj": "samedi 26 décembre, 8 h 26 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 26 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4926,9 +4923,9 @@
    }
   },
   "marches/indices": {
-   "ts": 1798248362037,
+   "ts": 1798275593528,
    "data": {
-    "maj": "samedi 26 décembre, 8 h 26 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 26 décembre, 15 h 59 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
@@ -4967,10 +4964,10 @@
      },
      {
       "nom": "Nikkei (Tokyo)",
-      "valeur": "60 615,39 JPY",
-      "variation": "+0,70 %",
-      "date": "2026-12-24",
-      "v": 0.7
+      "valeur": "60 245,04 JPY",
+      "variation": "−0,61 %",
+      "date": "2026-12-25",
+      "v": -0.61
      },
      {
       "nom": "Kospi (Séoul)",
@@ -5004,12 +5001,12 @@
    }
   },
   "agenda/evenements": {
-   "ts": 1798248362037,
+   "ts": 1798275593528,
    "data": {
     "__enc": 1,
-    "salt": "9Fe5Xc6cHH74jAJtD+8gHQ==",
-    "iv": "akScgRt9V4Ene9rr",
-    "ct": "3yM/4O5GIfaQ6Whxi3TSPA18hl+bRA8Z8tFu4GYRc2DJ8QL3Z6WqFNe0hV8OwD8eVaOrxeS+rriIvFVVfWnWd2L8JEl/YJ08nxTOe715P/cnYkh9VhOuf4F9NBNR38zVHuU1kudNhCZoBO/bzVb7gR9ByHYCw8+dxUlQLBMsjejO7t4TotI="
+    "salt": "biP2V5KYxLXF75vUM24etQ==",
+    "iv": "pOO9CeSHpoywwTR6",
+    "ct": "Q5KDgRbt05FCvMmiY2XY9l66vi+6x7XIClSekGlqDeZFGX+vN+sVWTBdYfi9M89NiiK5eEm1dNR9oDsMqlW/m0Rxdc0FTfNNxyzeOlv75Sit/W2NqutHpwVBVcZduSYfBArM7zbRhG3DP/6AVx0gzuFeR0a9U8ffUS99C9XJ6DGwtv2Jh3WC"
    }
   },
   "briefs/2026-12-12": {
@@ -5939,11 +5936,11 @@
    }
   },
   "paris/spot": {
-   "ts": 1798248885720,
+   "ts": 1798275816510,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "samedi 26 décembre 2026 à 02:26",
+    "maj": "samedi 26 décembre 2026 à 09:59",
     "sources": []
    }
   },
