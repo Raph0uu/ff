@@ -1,11 +1,336 @@
 {
- "maj": "2026-12-28T09:39:55.014Z",
+ "maj": "2026-12-29T02:28:22.750Z",
  "docs": {
   "actu/fil": {
-   "ts": 1798450795014,
+   "ts": 1798511302750,
    "data": {
-    "maj": "lundi 28 décembre, 16 h 27 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 29 décembre, 9 h 08 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "monde-1thx16j",
+      "ajout": "2026-12-29T07:46",
+      "heure": "7 h 46",
+      "categorie": "Monde",
+      "titre": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
+      "resume": "Les États-Unis ont frappé des cibles militaires dans le port de La Havane à Cuba, suscitant de vives réactions à l'international. Alors que l'ONU, la Chine, l'Iran et la Russie condamnent une \"violation\" et une \"agression\", l'Union européenne a appelé lundi à la retenue, à l'instar du Canada, de la France et de…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne"
+      }
+     },
+     {
+      "id": "asie-1xw6ifg",
+      "ajout": "2026-12-29T06:00",
+      "heure": "6 h 00",
+      "categorie": "Asie",
+      "titre": "Indonésie: à Bornéo, les habitants inquiets par les feux de forêt",
+      "resume": "Les incendies qui ravagent l'Indonésie depuis plusieurs mois ont brûlé au moins 3,5 millions d'hectares. C'est le dernier bilan de l'organisme de surveillance Nusantara Atlas qui parle de situation inédite. La saison des feux dans le pays a été particulièrement intense, notamment à Bornéo. Les habitants tentent…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261228-indon%C3%A9sie-%C3%A0-born%C3%A9o-les-habitants-inquiets-par-les-feux-de-for%C3%AAt"
+      }
+     },
+     {
+      "id": "monde-14ev2eu",
+      "ajout": "2026-12-29T05:39",
+      "heure": "5 h 39",
+      "categorie": "Monde",
+      "titre": "USA / Cuba : le retour d'un bras de fer historique",
+      "resume": "145 km, c’est la distance qui sépare Cuba des côtes de Floride. Et pourtant, ces deux pays s’opposent depuis près de 70 ans. Avec les frappes américaines de ce lundi et l’annonce par La Havane de la rupture de ses relations diplomatiques avec Washington, cette confrontation historique franchit aujourd’hui un nouveau…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique"
+      }
+     },
+     {
+      "id": "monde-1zown7",
+      "ajout": "2026-12-29T05:21",
+      "heure": "5 h 21",
+      "categorie": "Monde",
+      "titre": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
+      "resume": "La présidente mexicaine Claudia Sheinbaum a exigé lundi le respect \"sans condition\" de la souveraineté de Cuba et appelé au dialogue après les frappes américaines dans la nuit contre La Havane. \"La position du Mexique est restée la même depuis des mois, le pays a envoyé du pétrole comme aide humanitaire à Cuba\",…",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue"
+      }
+     },
+     {
+      "id": "monde-qkvgxe",
+      "ajout": "2026-12-29T04:46",
+      "heure": "4 h 46",
+      "categorie": "Monde",
+      "titre": "\"Ce n'est pas vraiment une surprise\" : témoignage et images de Cuba, après les frappes américaines",
+      "resume": "Dans la nuit du 27 au 28 décembre, des frappes américaines ont touché une installation militaire à La Havane, à Cuba. La rédaction des Observateurs s'est entretenue avec un habitant de la capitale cubaine et fait le point sur les images diffusées à la suite du bombardement.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines"
+      }
+     },
+     {
+      "id": "monde-emzfw2",
+      "ajout": "2026-12-29T04:05",
+      "heure": "4 h 05",
+      "categorie": "Monde",
+      "titre": "Après les frappes états-uniennes à Cuba, la guerre des fausses images en ligne",
+      "resume": "Dans la foulée des frappes conduites par les États-Unis à La Havane, la capitale cubaine, dans la nuit du 27 au 28 décembre, de fausses images ont commencé à circuler sur les réseaux sociaux. Décryptage avec la rédaction des Observateurs.",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne"
+      }
+     },
+     {
+      "id": "conomie-vni78r",
+      "ajout": "2026-12-29T04:00",
+      "heure": "4 h 00",
+      "categorie": "Économie",
+      "titre": "Les brèves critiques « essais » du « Monde des livres » : Christian Baudelot, Elie During, Sébastien Malaprade, Rahul Markovits, Montaigne…",
+      "resume": "Comme chaque semaine, notre sélection de parutions récentes, au-delà des titres phares.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-essais-du-monde-des-livres-christian-baudelot-elie-during-sebastien-malaprade-rahul-markovits-montaigne_6826094_3260.html"
+      }
+     },
+     {
+      "id": "monde-5q53nn",
+      "ajout": "2026-12-29T03:49",
+      "heure": "3 h 49",
+      "categorie": "Monde",
+      "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+      "resume": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé lundi que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Selon la Défense civile, \"des milliers de personnes sont toujours portées disparues\".",
+      "enjeu": "",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+      }
+     },
+     {
+      "id": "monde-5d811c",
+      "ajout": "2026-12-29T03:28",
+      "heure": "3 h 28",
+      "categorie": "Monde",
+      "titre": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
+      "resume": "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles et de DCA (défense contre avion). Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civile cubaine.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html"
+      }
+     },
+     {
+      "id": "conomie-1anbj3b",
+      "ajout": "2026-12-29T03:04",
+      "heure": "3 h 04",
+      "categorie": "Économie",
+      "titre": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+      "resume": "L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
+      }
+     },
+     {
+      "id": "conomie-fx3hv8",
+      "ajout": "2026-12-29T03:03",
+      "heure": "3 h 03",
+      "categorie": "Économie",
+      "titre": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
+      "resume": "La plus haute juridiction administrative a rejeté, lundi 28 décembre, les recours déposés par l’UNSA-Fonction publique contre des décrets de juillet 2025 venus étendre les compétences des préfets.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html"
+      }
+     },
+     {
+      "id": "monde-zeubl7",
+      "ajout": "2026-12-29T02:40",
+      "heure": "2 h 40",
+      "categorie": "Monde",
+      "titre": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
+      "resume": "Le président américain a justifié les frappes aériennes contre La Havane, en assurant que les Cubains étaient en train de se munir de nouveaux armements dans l’objectif de mener des actions contre les Etats-Unis, sans apporter de preuves. Chuck Schumer, le leader des démocrates au Sénat, a dénoncé un « aventurisme…",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html"
+      }
+     },
+     {
+      "id": "monde-ssymeb",
+      "ajout": "2026-12-29T02:39",
+      "heure": "2 h 39",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre »,…",
+      "resume": "Le chef de l’Etat cubain s’est exprimé à la télévision cubaine avant de rejoindre une manifestation devant l’ambassade américaine à La Havane. Lors d’une conférence de presse, Donald Trump a justifié les bombardements de lundi matin sur La Havane et envisagé de « ne pas en rester là ».",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html"
+      }
+     },
+     {
+      "id": "france-3v6xm7",
+      "ajout": "2026-12-29T02:26",
+      "heure": "2 h 26",
+      "categorie": "France",
+      "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la…",
+      "resume": "Cette mesure concerne les foyers où les parents gagnent au moins 30 000 euros de revenu par part, et représenterait environ 60 millions d'euros d'économie selon le gouvernement.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-vh1fnn",
+      "ajout": "2026-12-29T02:00",
+      "heure": "2 h 00",
+      "categorie": "Monde",
+      "titre": "Frappe américaine contre Cuba : la chronologie de la montée en tension sous Donald Trump",
+      "resume": "Washington a lancé, dans la nuit du 27 au 28 décembre, une attaque contre le port de La Havane, la dernière étape en date dans la dégradation des relations entre les deux Etats.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/frappe-americaine-contre-cuba-la-chronologie-de-la-montee-en-tension-sous-donald-trump_6826088_4355770.html"
+      }
+     },
+     {
+      "id": "asie-h8exqx",
+      "ajout": "2026-12-29T01:24",
+      "heure": "1 h 24",
+      "categorie": "Asie",
+      "titre": "Puces Nvidia: l'entreprise Megaspeed International inculpée à Singapour",
+      "resume": "Septième société poursuivie dans la vaste enquête singapourienne sur les puces Nvidia, Megaspeed International est accusée d'avoir participé au transfert illégal de 576 serveurs, d'une valeur de près de 162 millions de dollars. Washington soupçonne l'entreprise d'avoir contourné ses restrictions au profit de la Chine.…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-puces-nvidia-l-entreprise-megaspeed-international-inculp%C3%A9e-%C3%A0-singapour"
+      }
+     },
+     {
+      "id": "monde-2uscb0",
+      "ajout": "2026-12-29T01:16",
+      "heure": "1 h 16",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième…",
+      "resume": "Sur sa chaîne Telegram, le président ukrainien écrit lundi soir que la Russie prévoit « d’envoyer 70 missiles » sur « les infrastructures énergétiques, les infrastructures critiques et en approvisionnement en eau ».",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html"
+      }
+     },
+     {
+      "id": "france-r6j4xg",
+      "ajout": "2026-12-29T00:16",
+      "heure": "0 h 16",
+      "categorie": "France",
+      "titre": "Raisons de sécurité ou volonté de renverser le régime… Pourquoi les Etats-Unis ont-ils attaqué Cuba ?",
+      "resume": "Après des semaines de menaces et d'intimidations, Washington a mené une première frappe \"de précision\" contre son voisin, ennemi de longue date. Une installation militaire a notamment été détruite.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "france-deu48c",
+      "ajout": "2026-12-29T00:00",
+      "heure": "0 h 00",
+      "categorie": "France",
+      "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
+      "resume": "L'incident, inédit depuis la Seconde Guerre mondiale, avait été largement condamné par l'Otan et les pays de l'Union européenne. Le président finlandais a de nouveau souligné lundi la \"gravité\" de l'intrusion aérienne et prévenu son homologue russe \"qu'une telle situation ne devait plus jamais se reproduire\".",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "science-1pioc5c",
+      "ajout": "2026-12-29T00:00",
+      "heure": "0 h 00",
+      "categorie": "Science",
+      "titre": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
+      "resume": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re)découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les personnalités qui ont laissé leur empreinte sur l’année écoulée.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html"
+      }
+     },
+     {
+      "id": "asie-midfud",
+      "ajout": "2026-12-28T23:31",
+      "heure": "23 h 31",
+      "categorie": "Asie",
+      "titre": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»",
+      "resume": "Refoulée lundi 28 décembre à la frontière indienne, l'ex-Première ministre Sheikh Hasina a échoué à regagner le Bangladesh, où elle a été condamnée à mort pour la répression sanglante du soulèvement de l'été 2024, qui a fait 1 400 morts. Mais la « Bégum de fer », en exil depuis plus de deux ans et dont le parti, la…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle"
+      }
+     },
+     {
+      "id": "conomie-1nfaby8",
+      "ajout": "2026-12-28T22:30",
+      "heure": "22 h 30",
+      "categorie": "Économie",
+      "titre": "« Il importe, en tant qu’investisseur, de se questionner sur le rôle, la finalité et l’impact de notre investissement au sein de la société…",
+      "resume": "L’ouverture des marchés américains vingt-trois heures sur vingt-quatre, cinq jours sur sept, éloigne encore un peu plus la finance mondiale de pratiques vertueuses, regrette Elisabeth Gressieux, experte en éthique des affaires, dans une tribune au « Monde »",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/28/il-importe-en-tant-qu-investisseur-de-se-questionner-sur-le-role-la-finalite-et-l-impact-de-notre-investissement-au-sein-de-la-societe_6826066_3232.html"
+      }
+     },
+     {
+      "id": "science-if2pu8",
+      "ajout": "2026-12-28T21:58",
+      "heure": "21 h 58",
+      "categorie": "Science",
+      "titre": "Chaque hiver, pendant plus de trente ans, une femme entrait dans un état proche de l’hibernation. Que révèle son cerveau ?",
+      "resume": "La température corporelle de cette Néerlandaise chutait jusqu’à 31 °C à cette période de l’année, tandis que ses gestes et ses pensées ralentissaient considérablement. L’examen post-mortem de son cerveau apporte un éclairage inattendu sur cette énigme neurobiologique.",
+      "enjeu": "",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/28/chaque-hiver-pendant-plus-de-trente-ans-une-femme-entrait-dans-un-etat-proche-de-l-hibernation-que-revele-son-cerveau_6826064_6579630.html"
+      }
+     },
+     {
+      "id": "france-1v3h3r4",
+      "ajout": "2026-12-28T21:30",
+      "heure": "21 h 30",
+      "categorie": "France",
+      "titre": "Disparition de Joy Valentin : un corps, \"très probablement\" celui de l'adolescente, a été retrouvé lors de fouilles dans le canal de la…",
+      "resume": "Pour des raisons encore inconnues, l'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre. Un corps a été repêché lundi dans le canal de la Marne au Rhin lors de fouilles.",
+      "enjeu": "",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "asie-11x55f1",
+      "ajout": "2026-12-28T20:30",
+      "heure": "20 h 30",
+      "categorie": "Asie",
+      "titre": "Taïwan: vives inquiétudes après que Donald Trump a désigné l'île comme faisant partie de la Chine",
+      "resume": "Le président américain Donald Trump vient une nouvelle fois de désigner Taïwan comme synonyme de la Chine dimanche 27 décembre sur son réseau Truth Social, dans une publication pour s’opposer à la restriction des exportations de puces électroniques américaines. C’est la deuxième fois depuis son entrevue avec Xi…",
+      "enjeu": "",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-ta%C3%AFwan-vives-inqui%C3%A9tudes-apr%C3%A8s-que-donald-trump-a-d%C3%A9sign%C3%A9-l-%C3%AEle-comme-faisant-partie-de-la-chine"
+      }
+     },
      {
       "id": "monde-1vuipi8",
       "ajout": "2026-12-28T16:21",
@@ -200,331 +525,6 @@
        "titre": "Le Monde — Économie",
        "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html"
       }
-     },
-     {
-      "id": "conomie-1px4skb",
-      "ajout": "2026-12-28T12:00",
-      "heure": "12 h 00",
-      "categorie": "Économie",
-      "titre": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
-      "resume": "Promulgué le 23 décembre, le Farm Bill promeut l’exportation de plusieurs produits américains, en grande partie des fromages, sous des noms protégés en Europe, tels que le brie, le camembert ou le parmesan.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html"
-      }
-     },
-     {
-      "id": "france-1eisqbt",
-      "ajout": "2026-12-28T11:55",
-      "heure": "11 h 55",
-      "categorie": "France",
-      "titre": "\"Une ligne peu éloignée de celle de Benyamin Nétanyahou\" : quelle est la politique militaire de Gadi Eisenkot au Liban après la mort du…",
-      "resume": "Depuis vingt ans, le nouveau Premier ministre israélien défend \"un usage disproportionné de la force\" à l'égard du Hezbollah dans les villages libanais \"qui servent de base à des tirs contre Israël\".",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/proche-orient/liban/une-ligne-peu-eloignee-de-celle-de-benyamin-netanyahou-quelle-est-la-politique-militaire-de-gadi-eisenkot-au-liban-apres-la-mort-du-chef-militaire-du-hezbollah_8345843.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "asie-5es5en",
-      "ajout": "2026-12-28T10:27",
-      "heure": "10 h 27",
-      "categorie": "Asie",
-      "titre": "DIRECT - Interdite de territoire au Bangladesh, l'ex-Première ministre Sheikh Hasina promet de revenir «le mois prochain»",
-      "resume": "L'ex-Première ministre du Bangladesh dit s'être vu refuser l'entrée sur le territoire ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'exposait à une arrestation immédiate à son arrivée. Sheikh Hasina a affirmé vouloir retenter de traverser la frontière « le mois…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina"
-      }
-     },
-     {
-      "id": "monde-s70rz1",
-      "ajout": "2026-12-28T08:08",
-      "heure": "8 h 08",
-      "categorie": "Monde",
-      "titre": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
-      "resume": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html"
-      }
-     },
-     {
-      "id": "monde-uajczz",
-      "ajout": "2026-12-28T08:00",
-      "heure": "8 h 00",
-      "categorie": "Monde",
-      "titre": "En Haïti, deux ex-présidents et la veuve de Jovenel Moïse écartés de la course présidentielle",
-      "resume": "Le conseil électoral provisoire d'Haïti a validé dimanche 19 des 31 candidatures à la présidentielle de juillet 2027. Parmi les candidatures rejetées, celles des ex-présidents Michel Martelly et Jocelerme Privert ainsi que celle de Martine Moïse, veuve de l'ex-président assassiné Jovenel Moïse, l'ont été pour des…",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle"
-      }
-     },
-     {
-      "id": "monde-faq6oi",
-      "ajout": "2026-12-28T06:16",
-      "heure": "6 h 16",
-      "categorie": "Monde",
-      "titre": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
-      "resume": "Donald Trump a annoncé dimanche qu'il ne signerait pas le projet de loi, voté à la quasi-unanimité par le Congrès, qui durcit les restrictions sur les exportations de puces destinées à l'intelligence artificielle, mais qu'il le laisserait entrer en vigueur sans y opposer son veto. Le président américain juge le texte…",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine"
-      }
-     },
-     {
-      "id": "monde-1t8qne9",
-      "ajout": "2026-12-28T06:15",
-      "heure": "6 h 15",
-      "categorie": "Monde",
-      "titre": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
-      "resume": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission des affaires étrangères du Sénat. Les Etats-Unis ont repositionné, dernièrement, une vingtaine d’avions ravitailleurs…",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html"
-      }
-     },
-     {
-      "id": "monde-j3btxf",
-      "ajout": "2026-12-28T05:19",
-      "heure": "5 h 19",
-      "categorie": "Monde",
-      "titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Mykolaïv, dans le sud du pays, s’alourdit à deux morts et quatre blessés",
-      "resume": "Une femme de 74 ans, blessée lors de l’attaque menée dimanche contre cette ville, est morte à l’hôpital, a annoncé l’administration militaire régionale.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-mykolaiv-dans-le-sud-du-pays-s-alourdit-a-deux-morts-et-quatre-blesses_6825724_3210.html"
-      }
-     },
-     {
-      "id": "monde-1gxows",
-      "ajout": "2026-12-28T04:36",
-      "heure": "4 h 36",
-      "categorie": "Monde",
-      "titre": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
-      "resume": "À Yaoundé, une bousculade a éclaté aux abords du stade militaire avant le concert du rappeur Tiakola. Le bilan officiel est de 21 morts et 31 blessés, certains sont dans un état critique. Des défaillances d'organisation sont dénoncées.",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert"
-      }
-     },
-     {
-      "id": "monde-rmk1z8",
-      "ajout": "2026-12-28T04:19",
-      "heure": "4 h 19",
-      "categorie": "Monde",
-      "titre": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires",
-      "resume": "Novice en politique, le professeur de chimie a remporté 86,6 % des voix selon des résultats préliminaires, annoncés par la Liste étudiante. La participation, estimée aux alentours de 33 % à la sortie des urnes, a été faible.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html"
-      }
-     },
-     {
-      "id": "monde-1cn8k45",
-      "ajout": "2026-12-28T04:16",
-      "heure": "4 h 16",
-      "categorie": "Monde",
-      "titre": "Guerre en Ukraine : la russie frappe Kiev en plein jour, au moins un mort",
-      "resume": "Une frappe aérienne russe a tué une personne dans la capitale ukrainienne dimanche, en plein jour, ont annoncé les autorités municipales. L'Ukraine a, elle, visé une usine fabriquant des composants pour l'armée russe avec ses missiles balistiques.",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
-      }
-     },
-     {
-      "id": "monde-cdbi3",
-      "ajout": "2026-12-28T03:41",
-      "heure": "3 h 41",
-      "categorie": "Monde",
-      "titre": "Présidentielle en Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic",
-      "resume": "",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident"
-      }
-     },
-     {
-      "id": "monde-1mufru9",
-      "ajout": "2026-12-28T03:06",
-      "heure": "3 h 06",
-      "categorie": "Monde",
-      "titre": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
-      "resume": "Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale après les funérailles de Bilal Abou Issa, tué samedi dans une frappe israélienne.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html"
-      }
-     },
-     {
-      "id": "france-1uenlz9",
-      "ajout": "2026-12-28T02:31",
-      "heure": "2 h 31",
-      "categorie": "France",
-      "titre": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
-      "resume": "Une petite fille de 7 ans est morte ce dimanche 27 décembre à La Grande-Motte. Elle aurait chuté d’un manège. La personne chargée de la sécurité a été placée en garde à vue, tout comme le propriétaire du manège.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-2n6qe5",
-      "ajout": "2026-12-28T01:09",
-      "heure": "1 h 09",
-      "categorie": "Économie",
-      "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
-      "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html"
-      }
-     },
-     {
-      "id": "asie-3aexjp",
-      "ajout": "2026-12-28T01:09",
-      "heure": "1 h 09",
-      "categorie": "Asie",
-      "titre": "Bangladesh: à la frontière, des soutiens en nombre pour le retour de Sheikh Hasina et la sécurité renforcée",
-      "resume": "En Inde, les préparatifs s'accélèrent au poste-frontière de Petrapole, où l'ex-Première ministre prévoit de rentrer lundi 28 décembre. La femme politique veut revenir après plus de deux ans d'exil en Inde, où elle s'était réfugiée depuis le soulèvement étudiant d'août 2024. Un dispositif maximal est déployé des deux…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-bangladesh-%C3%A0-la-fronti%C3%A8re-des-soutiens-en-nombre-pour-le-retour-de-sheikh-hasina-et-la-s%C3%A9curit%C3%A9-renforc%C3%A9e"
-      }
-     },
-     {
-      "id": "conomie-12e0s0t",
-      "ajout": "2026-12-28T01:00",
-      "heure": "1 h 00",
-      "categorie": "Économie",
-      "titre": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-      "resume": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le creusement des inégalités.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
-      }
-     },
-     {
-      "id": "asie-1tb2n5o",
-      "ajout": "2026-12-28T00:57",
-      "heure": "0 h 57",
-      "categorie": "Asie",
-      "titre": "Chine: une cyberattaque dopée à l'IA vise plus d'une cinquantaine de sociétés",
-      "resume": "Plus d'une cinquantaine de sociétés établies en Chine ont été victimes d'une vague de cyberattaque assistée par des outils d'intelligence artificielle. C'est la première vague de cyberattaque dopée à l'IA ciblant la Chine continentale. Pour certaines entreprises, les pertes provoquées par ce piratage de masse sont…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-chine-une-cyberattaque-dop%C3%A9e-%C3%A0-l-ia-vise-plus-d-une-cinquantaine-de-soci%C3%A9t%C3%A9s"
-      }
-     },
-     {
-      "id": "france-rrtfey",
-      "ajout": "2026-12-28T00:15",
-      "heure": "0 h 15",
-      "categorie": "France",
-      "titre": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
-      "resume": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-s4yf5c",
-      "ajout": "2026-12-28T00:13",
-      "heure": "0 h 13",
-      "categorie": "France",
-      "titre": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
-      "resume": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pleine nuit\".",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "science-trjfsz",
-      "ajout": "2026-12-27T23:00",
-      "heure": "23 h 00",
-      "categorie": "Science",
-      "titre": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
-      "resume": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout dire.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html"
-      }
-     },
-     {
-      "id": "france-1vqsgvi",
-      "ajout": "2026-12-27T22:01",
-      "heure": "22 h 01",
-      "categorie": "France",
-      "titre": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
-      "resume": "Une vague de températures froides s'imposera en cette fin d'année 2026, avec de la neige \"possible\" à l'aube du jour de l'An, sur les hauteurs et les côtes de la Manche.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-clu17d",
-      "ajout": "2026-12-27T20:00",
-      "heure": "20 h 00",
-      "categorie": "Économie",
-      "titre": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
-      "resume": "Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son hub de Séoul-Incheon, l’un des plus fréquentés au monde.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html"
-      }
-     },
-     {
-      "id": "conomie-1an74dp",
-      "ajout": "2026-12-27T17:42",
-      "heure": "17 h 42",
-      "categorie": "Économie",
-      "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
-      "resume": "Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html"
-      }
-     },
-     {
-      "id": "asie-1bp8law",
-      "ajout": "2026-12-27T12:42",
-      "heure": "12 h 42",
-      "categorie": "Asie",
-      "titre": "Le Japon paralysé par une tempête de neige, plus de 200 vols annulés",
-      "resume": "Des tempêtes de neige frappent le nord et l’ouest du Japon en cette période de vacances de fin d’année. Depuis samedi 26 décembre, plus de 200 vols ont été annulés, et des centaines de liaisons ferroviaires ont été suspendues. Les fortes chutes de neige se poursuivent aujourd’hui avant une atténuation progressive à…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-le-japon-paralys%C3%A9-par-une-temp%C3%AAte-de-neige-plus-de-200-vols-annul%C3%A9s"
-      }
      }
     ],
     "en": {
@@ -577,6 +577,56 @@
       "titre": "The United States launched \"a precision strike\" against Cuba, Donald Trump announces",
       "resume": "If Cuba retaliates, \"a far more powerful and severe attack will be imposed upon them\", added the US president, who specified that the strike \"destroyed the military facility and shipyard in the port of Havana\".",
       "enjeu": ""
+     },
+     "monde-1thx16j": {
+      "titre": "Donald Trump's strikes on Cuba condemned worldwide, many calls for dialogue",
+      "resume": "The United States hit military targets in the port of Havana in Cuba, sparking strong international reactions. While the UN, China, Iran, and Russia condemn a \"violation\" and an \"aggression\", the European Union called for restraint on Monday, alongside Canada, France, and...",
+      "enjeu": ""
+     },
+     "asie-1xw6ifg": {
+      "titre": "Indonesia: in Borneo, residents worried by wildfires",
+      "resume": "Fires that have ravaged Indonesia for several months have burnt at least 3.5 million hectares. This is the latest report from the monitoring body Nusantara Atlas, which calls the situation unprecedented. The fire season in the country was particularly intense, especially in Borneo. Residents are trying...",
+      "enjeu": ""
+     },
+     "monde-14ev2eu": {
+      "titre": "US / Cuba: the return of a historic standoff",
+      "resume": "Cuba is 145 km away from the Florida coast. Yet these two countries have opposed each other for nearly 70 years. With Monday's US strikes and Havana's announcement that it has cut diplomatic ties with Washington, this historic confrontation now reaches a new...",
+      "enjeu": ""
+     },
+     "monde-1zown7": {
+      "titre": "Mexico's president leaves her \"non-intervention\" stance and calls for dialogue",
+      "resume": "Mexican President Claudia Sheinbaum demanded \"unconditional\" respect for Cuba's sovereignty on Monday and called for dialogue after overnight US strikes against Havana. \"Mexico's position has remained the same for months, the country sent oil as humanitarian aid to Cuba\",...",
+      "enjeu": ""
+     },
+     "monde-qkvgxe": {
+      "titre": "\"It is not really a surprise\": witness account and images from Cuba after the US strikes",
+      "resume": "Overnight on 27 to 28 December, US strikes hit a military site in Havana, Cuba. The Observers editorial team spoke with a resident of the Cuban capital and looked closely at the images shared after the bombing.",
+      "enjeu": ""
+     },
+     "monde-emzfw2": {
+      "titre": "After the US strikes in Cuba, the online battle of fake images",
+      "resume": "Following the strikes carried out by the United States in Havana, the Cuban capital, overnight on 27 to 28 December, fake images began circulating on social media. Analysis with the Observers editorial team.",
+      "enjeu": ""
+     },
+     "conomie-vni78r": {
+      "titre": "Brief non-fiction reviews from \"Le Monde des livres\": Christian Baudelot, Elie During, Sébastien Malaprade, Rahul Markovits, Montaigne...",
+      "resume": "Like every week, here is our selection of recent releases, beyond the leading titles.",
+      "enjeu": ""
+     },
+     "monde-5q53nn": {
+      "titre": "Gaza: the war death toll has reached 75,000, according to the Ministry of Health",
+      "resume": "The Gaza Ministry of Health, run by Hamas, announced on Monday that 75,000 people had been killed in the Palestinian territory since the start of the war sparked by the 7 October 2023 attack. According to Civil Defence, \"thousands of people are still missing\".",
+      "enjeu": ""
+     },
+     "monde-5d811c": {
+      "titre": "With US strikes on Cuba, Donald Trump further disrupts global air traffic",
+      "resume": "Major global aviation authorities banned commercial airliners from flying over Cuban airspace on Monday morning, because of risks from missile fire and anti-aircraft weapons. This disrupts flight routes in the Caribbean and worsens the crisis in Cuban civil aviation.",
+      "enjeu": ""
+     },
+     "conomie-1anbj3b": {
+      "titre": "Bercy reports a new \"data theft\" after an intrusion into its land registry portal",
+      "resume": "Access to the \"cadastre.gouv.fr\" website has been cut off by ministry services since 24 December. The full scale of the stolen information and the number of people affected are still being assessed.",
+      "enjeu": ""
      }
     },
     "gloss": {
@@ -594,37 +644,27 @@
      "on": "sur",
      "by": "par",
      "after": "après",
-     "could": "pourrait",
      "and": "et",
      "are": "sont",
      "to": "pour",
      "it": "il",
      "its": "son",
      "international": "international",
-     "markets": "marchés",
-     "power": "énergie",
      "new": "nouveaux",
      "with": "à",
      "these": "ces",
      "major": "majeur",
-     "intelligence": "intelligence",
      "authorities": "autorités",
      "december": "décembre",
      "has": "a",
-     "across": "à travers",
      "united": "États-",
      "while": "tandis que",
      "at": "à",
      "will": "vont",
      "washington": "Washington",
-     "about": "concernant",
-     "key": "clé",
      "be": "être",
      "if": "si",
-     "strategic": "stratégiques",
      "that": "que",
-     "can": "peuvent",
-     "any": "aucun",
      "an": "un",
      "economy": "économie",
      "as": "comme",
@@ -632,125 +672,30 @@
      "more": "plus",
      "during": "durant",
      "least": "moins",
-     "injured": "blessés",
      "people": "personnes",
-     "security": "sécurité",
      "into": "dans",
-     "would": "pourrait",
-     "caused": "causé",
-     "around": "autour de, environ",
-     "how": "comment",
      "one": "un, l'un",
-     "regional": "régional",
      "president": "président",
-     "whether": "si",
-     "east": "Orient",
-     "she": "elle",
      "killed": "tué",
      "severe": "grave, sévère",
      "strikes": "frappes",
      "them": "eux, leur",
-     "africa": "Afrique",
      "according": "selon",
-     "beijing": "Pékin",
      "american": "américain",
      "but": "mais",
-     "ukraine": "Ukraine",
-     "ai": "IA, intelligence artificielle",
-     "lead": "mener, avantage",
-     "rivalry": "rivalité, concurrence",
-     "creates": "crée, génère",
      "high": "élevé, haut",
-     "vital": "vital, crucial",
-     "protect": "protéger",
-     "competition": "concurrence",
-     "using": "utilisant",
-     "investment": "investissement",
-     "best": "meilleur",
-     "trips": "déplacements",
      "le": "le",
-     "christmas": "Noël",
      "season": "saison",
-     "fear": "peur",
-     "paris": "Paris",
-     "th": "e",
-     "review": "bilan",
      "save": "sauver",
-     "intervention": "intervention",
-     "possible": "possible",
-     "tragedies": "tragédies",
-     "places": "lieux",
-     "tougher": "plus strict",
-     "standards": "normes",
-     "operators": "opérateurs",
-     "open": "ouvert",
-     "direct": "direct",
-     "impacts": "impacts",
-     "does": "fait",
-     "lot": "beaucoup",
-     "good": "bien",
-     "pro-market": "pro-marché",
-     "gamble": "pari risqué",
-     "appeals": "séduit",
-     "disappointed": "déçu",
-     "lr": "LR",
-     "lisnard": "Lisnard",
-     "supporters": "partisans",
-     "present": "présent",
-     "speech": "discours",
-     "resonated": "a fait écho",
      "stance": "position",
-     "generally": "généralement",
-     "focuses": "se concentre",
-     "cutting": "réduction",
-     "taxes": "impôts",
-     "deregulation": "déréglementation",
-     "interests": "intérêts",
-     "leaders": "dirigeants",
      "live": "en direct",
      "war": "guerre",
-     "eve": "veille",
-     "g": "G",
-     "miami": "Miami",
-     "vladimir": "Vladimir",
-     "poutine": "Poutine",
-     "expected": "attendu",
-     "attend": "participer",
-     "video": "vidéo",
-     "link": "visioconférence",
      "organised": "organisé",
-     "invited": "invité",
-     "ukrainian": "ukrainien",
-     "asked": "demandé",
-     "firmly": "fermement",
      "strike": "grève",
-     "rer": "RER",
-     "transilien": "Transilien",
-     "lines": "lignes",
-     "l": "L",
-     "j": "J",
      "traffic": "trafic",
-     "disrupted": "perturbé",
      "monday": "lundi",
-     "le-de-france": "Île-de-France",
-     "employees": "salariés",
-     "protesting": "protestant contre",
-     "opening": "ouverture",
-     "rail": "ferroviaire",
-     "competing": "concurrent",
      "risks": "risques",
-     "disrupting": "perturbant",
-     "employee": "salarié",
-     "mobility": "mobilité",
-     "short": "court",
-     "tone": "ton, climat",
      "gaza": "Gaza",
-     "israeli": "israélien",
-     "ya": "ya",
-     "r": "r",
-     "promised": "promis",
-     "restore": "rétablir, restaurer",
-     "past": "passé",
      "benjamin": "Benjamin",
      "netanyahu": "Netanyahu",
      "pledged": "s'est engagé",
@@ -3579,7 +3524,112 @@
      "powerful": "puissant",
      "upon": "sur",
      "specified": "spécifié",
-     "shipyard": "chantier naval"
+     "shipyard": "chantier naval",
+     "many": "beaucoup",
+     "sparking": "suscitant",
+     "reactions": "réactions",
+     "iran": "Iran",
+     "russia": "Russie",
+     "condemn": "condamner",
+     "european": "européen",
+     "union": "union",
+     "called": "appelé à",
+     "restraint": "retenue",
+     "canada": "Canada",
+     "borneo": "Bornéo",
+     "wildfires": "feux de forêt",
+     "fires": "incendies",
+     "have": "avoir",
+     "ravaged": "ravagé",
+     "several": "plusieurs",
+     "burnt": "brûlé",
+     "hectares": "hectares",
+     "latest": "dernier",
+     "report": "rapport",
+     "body": "organisme",
+     "nusantara": "Nusantara",
+     "atlas": "atlas",
+     "trying": "tentant de",
+     "nearly": "près de",
+     "monday's": "de lundi",
+     "ties": "liens",
+     "confrontation": "affrontement",
+     "reaches": "atteint",
+     "mexico's": "du Mexique",
+     "non-intervention": "non-intervention",
+     "mexican": "mexicain",
+     "claudia": "Claudia",
+     "sheinbaum": "Sheinbaum",
+     "unconditional": "inconditionnel",
+     "cuba's": "de Cuba",
+     "position": "position",
+     "remained": "est resté",
+     "aid": "aide financière",
+     "surprise": "surprise",
+     "witness": "témoin",
+     "account": "compte-rendu",
+     "site": "site",
+     "observers": "observateurs",
+     "editorial": "éditorial",
+     "spoke": "s'est exprimé",
+     "resident": "résident",
+     "looked": "a semblé",
+     "bombing": "bombardement",
+     "battle": "bataille",
+     "fake": "faux",
+     "following": "suite à",
+     "carried": "mené",
+     "out": "effectué",
+     "circulating": "en circulation",
+     "social": "social",
+     "media": "médias",
+     "analysis": "analyse",
+     "non-fiction": "essai documentaire",
+     "reviews": "critiques",
+     "des": "des",
+     "livres": "livres",
+     "christian": "Christian",
+     "baudelot": "Baudelot",
+     "elie": "Élie",
+     "malaprade": "Malaprade",
+     "rahul": "Rahul",
+     "markovits": "Markovits",
+     "montaigne": "Montaigne",
+     "every": "chaque",
+     "selection": "sélection",
+     "releases": "publications",
+     "titles": "titres",
+     "death": "décès",
+     "ministry": "ministère",
+     "been": "été",
+     "palestinian": "palestinien",
+     "sparked": "a déclenché",
+     "civil": "civil",
+     "defence": "défense",
+     "still": "toujours",
+     "aviation": "aviation",
+     "banned": "interdit",
+     "commercial": "commercial",
+     "airliners": "avions de ligne",
+     "flying": "voler",
+     "airspace": "espace aérien",
+     "anti-aircraft": "antiaérien",
+     "weapons": "armes",
+     "worsens": "s'aggrave",
+     "bercy": "Bercy",
+     "theft": "vol",
+     "intrusion": "intrusion",
+     "land": "foncier",
+     "registry": "registre",
+     "cadastre": "cadastre",
+     "gouv": "gouv",
+     "fr": "fr",
+     "website": "site web",
+     "scale": "ampleur",
+     "number": "nombre",
+     "affected": "touché",
+     "being": "étant",
+     "assessed": "évalué"
     },
     "expr": {
      "data centre": "centre de données",
@@ -3693,7 +3743,7 @@
      "defence strategy": "stratégie de défense",
      "stock markets": "marchés boursiers",
      "end-of-year holidays": "fêtes de fin d'année",
-     "death toll": "bilan des morts",
+     "death toll": "bilan des morts / nombre de victimes",
      "banknotes": "billets de banque",
      "single currency": "monnaie unique",
      "cash": "argent liquide / espèces",
@@ -3925,15 +3975,463 @@
      "party-militia": "parti-milice",
      "financial institution": "institution financière",
      "loan programme": "programme de prêts",
-     "living together": "vivre-ensemble"
+     "living together": "vivre-ensemble",
+     "call for restraint": "appeler à la retenue",
+     "cut diplomatic ties": "rompre les relations diplomatiques",
+     "anti-aircraft weapons": "défense contre avion / DCA",
+     "land registry": "cadastre / plan cadastral",
+     "air traffic": "trafic aérien",
+     "airspace": "espace aérien",
+     "civil aviation": "aviation civile",
+     "fire season": "saison des feux",
+     "humanitarian aid": "aide humanitaire",
+     "commercial airliner": "avion de ligne",
+     "military target": "cible militaire",
+     "flight route": "route aérienne"
     }
    }
   },
   "foot/derniere": {
-   "ts": 1798450070817,
+   "ts": 1798510125903,
    "data": {
-    "maj": "lundi 28 décembre, 16 h 27 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 29 décembre, 9 h 08 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "europe-q375l3",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Mamadou Sarr revient sur le penalty manqué de Brahim Diaz en finale de la CAN : « Il lui a fait une passe »",
+      "resume": "Dans un entretien accordé à Canal+ Afrique, l'international sénégalais Mamadou Sarr est revenu en profondeur sur la finale de la Coupe d'Afrique des nations 2025, remportée par son équipe face au Maroc (1-0, a.p.). Il a livré son analyse sur la panenka manquée de Brahim Diaz.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Mamadou-sarr-revient-sur-le-penalty-manque-de-brahim-diaz-en-finale-de-la-can-il-lui-a-fait-une-passe/1753637#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1eezrw8",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Quand Luis Enrique débarquait au PSG",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/explore/video/l-equipe-explore-serie-video-vous-ne-pouvez-pas-comprendre-episode-1-que-le-show-commence/20248373#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-1s10nqr",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Mercato : Angers met à l'essai Faitout Maouassa, libre de tout contrat",
+      "resume": "Sans club depuis son départ de Nancy cet été, Faitout Maouassa pourrait retrouver un club et cette fois-ci en Ligue 1. L'ancien Rennais est en effet mis à l'essai par Angers.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Mercato-angers-met-a-l-essai-faitout-maouassa-libre-de-tout-contrat/1753626#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-pdmhq7",
+      "date": "2026-12-29",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Bientôt sélectionneur de l'Algérie ? Après le Championnat brésilien, peut-être un nouveau challenge pour Leonardo Jardim",
+      "resume": "La Fédération algérienne (FAF) réfléchit sérieusement à déjà remplacer Brahim Hemdani, nommé sélectionneur des Fennecs début septembre. Parmi les noms cités, celui de Leonardo Jardim figure en tête de liste.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Bientot-selectionneur-de-l-algerie-apres-le-championnat-bresilien-peut-etre-un-nouveau-challenge-pour-l-ancien-entraineur-de-monaco-leonardo-jardim/1753573#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-11y33dc",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Formose Mendy, défenseur du FC Lorient, est prêté à Angers jusqu'à la fin de saison",
+      "resume": "En manque de temps de jeu au FC Lorient, Formose Mendy rejoint Angers pour la deuxième partie de la saison sous forme de prêt.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Formose-mendy-defenseur-du-fc-lorient-est-prete-a-angers-jusqu-a-la-fin-de-saison/1753613#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1q5unq1",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "Chelsea"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Sommé de s'excuser après son interview avec Zack Nani, Wesley Fofana pourrait quitter Chelsea",
+      "resume": "Xabi Alonso exige du Français qu'il formule des excuses au sujet de son interview accordée à Zack Nani, ce que le joueur refuse de faire. Il pourrait être incité à partir en janvier.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Somme-de-s-excuser-apres-son-interview-avec-zack-nani-wesley-fofana-pourrait-quitter-chelsea/1753611#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-1blp863",
+      "date": "2026-12-29",
+      "cat": "Coach",
+      "clubs": [
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Devenu second rôle à Manchester City, peu en confiance avec son entraîneur Enzo Maresca, Rayan Cherki s'interroge sur son avenir",
+      "resume": "La relation entre Enzo Maresca et le milieu international français de Manchester City Rayan Cherki, pourtant performant sur ses dernières apparitions, ne s'est visiblement pas soignée après les courtes vacances de Noël.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-9hpqtp",
+      "date": "2026-12-29",
+      "cat": "Ligue 1",
+      "clubs": [
+       "PSG",
+       "Marseille",
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "L'OM va retrouver les chemins de l'entraînement au complet, avant de se déplacer à Brest en Ligue 1",
+      "resume": "Deuxième de Ligue 1 derrière le PSG, Marseille reprend le fil de sa saison après la trêve hivernale, ce mardi. Bruno Genesio pourra compter sur tous ses éléments.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/L-om-va-retrouver-les-chemins-de-l-entrainement-au-complet-avant-de-se-deplacer-a-brest-en-ligue-1/1753594#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-fcpg0w",
+      "date": "2026-12-29",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Lyon",
+       "OL"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Avant d'affronter Le Mans en Ligue 1 et avec beaucoup d'absents, une reprise en public pour les joueurs de l'OL",
+      "resume": "Lyon a décidé d'ouvrir sa reprise au public, mardi au Groupama Training Center. Une première cette saison.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Avant-d-affronter-le-mans-en-ligue-1-et-avec-beaucoup-d-absents-une-reprise-en-public-pour-les-joueurs-de-l-ol/1753593#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-oifnyw",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "Naples"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Kevin De Bruyne vers un départ au PSV Eindhoven",
+      "resume": "Arrivé à Naples à l'été 2025, Kevin De Bruyne va selon toute vraisemblance quitter le club italien pour rejoindre le PSV Eindhoven. Les parties cherchent encore à trouver un accord définitif.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Kevin-de-bruyne-vers-un-depart-au-psv-eindhoven/1753589#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-cv0uc",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« C'est dangereux si De Lange se blesse » : l'OM et sa drôle de doublure Théo Vermot, qui n'a encore jamais joué un match chez les pros",
+      "resume": "Désireux de prolonger Jeffrey De Lange, l'OM ne semble pas avoir érigé la quête d'un second gardien en priorité hivernale. Le numéro 2 reste Théo Vermot, bientôt 30 ans et aucun match en pro au compteur, une situation insolite pour le cador de L1.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/-c-est-dangereux-si-de-lange-se-blesse-l-om-et-sa-drole-de-doublure-theo-vermot-qui-n-a-encore-jamais-joue-un-match-chez-les-pros/1753582#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-esy6da",
+      "date": "2026-12-29",
+      "cat": "Coach",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "La série documentaire « Luis Enrique : vous ne pouvez pas comprendre ! » disponible sur le site de L'Équipe",
+      "resume": "En ligne sur L'Équipe explore, le documentaire en trois épisodes, « Luis Enrique : vous ne pouvez pas comprendre ! », plonge en immersion dans le travail et l'intimité du coach espagnol lors de sa première saison sur le banc du PSG.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/La-serie-documentaire-luis-enrique-vous-ne-pouvez-pas-comprendre-disponible-sur-le-site-de-l-equipe/1753579#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-ntqldg",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "\"Dans ma tête ils se sont mis d'accord\": l'étonnante théorie d'un joueur sénégalais après la panenka ratée de Brahim Diaz en finale de la…",
+      "resume": "Mamadou Sarr est revenu sur la panenka ratée de Brahim Diaz en finale de la CAN 2025 au micro de Canal+ Sport Afrique. À l'image de Younès Belhanda sur RMC courant octobre, le défenseur sénégalais suspecte Brahim Diaz et Edouard Mendy de s'être mis d'accord pour rater cette tentative sur penalty.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/dans-ma-tete-ils-se-sont-mis-d-accord-l-etonnante-theorie-d-un-joueur-senegalais-apres-la-panenka-ratee-de-brahim-diaz-en-finale-de-la-can-2025_AV-202612280518.html"
+      }
+     },
+     {
+      "id": "mercato-3stgm3",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [
+       "Chelsea"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Chelsea: interview avec Zack Nani, huées des fans et agacement de Xabi Alonso… le bras de fer qui pousse Wesley Fofana vers la sortie",
+      "resume": "En difficulté à Chelsea, Wesley Fofana est désormais dans le viseur de son coach Xabi Alonso et d’une partie des supporters en raison d’un entretien récemment accordé au streameur Zack Nani. Les tensions actuelles pourraient entraîner le départ du défenseur français lors du mercato hivernal.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/chelsea-interview-avec-zack-nani-huees-des-fans-et-agacement-de-xabi-alonso-le-bras-de-fer-qui-pousse-wesley-fofana-vers-la-sortie_AV-202612280510.html"
+      }
+     },
+     {
+      "id": "coach-1f9uycs",
+      "date": "2026-12-29",
+      "cat": "Coach",
+      "clubs": [
+       "Barça",
+       "Barcelone"
+      ],
+      "fiab": "Très fiable",
+      "titre": "FC Barcelone",
+      "resume": "Le FC Barcelone, ou Barça, est un club de football espagnol fondé en 1899, situé en Catalogne. L'équipe, surnommée Blaugrana, évolue au Camp Nou, stade de près de 100.000 places. A son palmarès, 26 titres de champion d'Espagne, 31 Coupes du roi, cinq Ligues des champions notamment. Xavi est…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/fc-barcelone_DN-202304140698.html"
+      }
+     },
+     {
+      "id": "mercato-1lhwvak",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Barça",
+       "Barcelone"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Football: les U13 du PSG éliminent les pépites du Barça et s'offrent un chambrage XXL après la qualification",
+      "resume": "En quart de finale de LaLiga FC Futures, les jeunes U13 du Paris Saint-Germain ont éliminé le FC Barcelone (2-1). En fin de rencontre, l'ambiance entre les deux équipes est devenue électrique, les titis parisiens s'étant permis quelques provocations après leur belle qualification.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/football-les-u13-du-psg-s-offre-les-pepites-du-barca-et-s-offre-un-chambrage-xxl-apres-la-qualification_AV-202612280508.html"
+      }
+     },
+     {
+      "id": "mercato-2kjne5",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Juventus"
+      ],
+      "fiab": "Rumeur",
+      "titre": "\"Vraiment une top recrue\": l’After Foot emballé par la perspective de voir Kenan Yildiz rejoindre le PSG",
+      "resume": "Selon La Gazzetta dello Sport, le PSG s’activerait pour tenter de recruter Kenan Yildiz, le milieu offensif de la Juventus, afin de renforcer son secteur offensif lors du mercato d’hiver. Pour les membres de l’After Foot sur RMC, le Turc de 21 ans a le profil idoine pour venir compenser les longues…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/vraiment-une-top-recrue-l-after-foot-emballe-par-la-perspective-de-voir-kenan-yildiz-rejoindre-le-psg_AV-202612280501.html"
+      }
+     },
+     {
+      "id": "europe-ojs2ze",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "\"Neymar est le dernier crack né au Brésil\", Lula a-t-il raison ?",
+      "resume": "Le président de Brésil Lula a poussé un coup de gueule sur la formation au Brésil. \"On a pas de Mbappé ou de Dembele. Neymar est le dernier crack né au Brésil\" a-t-il regretté. Où sont passés les cracks brésiliens ? Kevin Diaz et Maxime Chanot en débattent dans l'After Foot.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/video-neymar-est-le-dernier-crack-ne-au-bresil-lula-a-t-il-raison_VN-202612280500.html"
+      }
+     },
+     {
+      "id": "ldc-1kd3fr8",
+      "date": "2026-12-29",
+      "cat": "LDC",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "La course aux 1000 buts de Ronaldo est-elle fantastique ou pathétique ?",
+      "resume": "Présent ce lundi à la cérémonie des Globe Soccer Awards, Cristiano Ronaldo a évoqué son objectif d'atteindre les 1000 buts qu'il mettra même au-dessus de sa première Ligue des champions. Fantastique ou pathétique ? Le débat fait rage dans l'After Foot entre Maxime Chanot et Kevin Diaz.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/video-la-course-au-1000-buts-de-ronaldo-est-elle-fantastique-ou-pathetique_VN-202612280488.html"
+      }
+     },
+     {
+      "id": "europe-19ghpvy",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "\"Un grand rendez-vous nous est volé\": les ultras de Concarneau boycottent l'affiche de Coupe de France face au PSG",
+      "resume": "Les Konk Kerne Fans 1911, principale association de supporters de l'US Concarneau, ne seront pas au stade de Roudourou pour assister au seizième de finale face au Paris Saint-Germain le 9 janvier. Agacés par la délocalisation à Guingamp ainsi que par les prix proposés pour assister à la rencontre,…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/un-grand-rendez-vous-nous-est-vole-les-ultras-de-concarneau-boycottent-l-affiche-de-coupe-de-france-face-au-psg_AV-202612280486.html"
+      }
+     },
+     {
+      "id": "europe-1b1q6ld",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Des jeunes du PSG provoquent un scandale dans un tournoi en Espagne",
+      "resume": "Le Paris Saint-Germain continue de faire parler dans le tournoi réservé aux jeunes de moins de 13 ans LaLiga FC Futures, organisé en Espagne. Après un excellent parcours en phase de poules, les jeunes (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2237946865552239229-des-jeunes-du-psg-provoquent-un-scandale-dans-un-tournoi-en-espagne"
+      }
+     },
+     {
+      "id": "europe-1l5v4h9",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "Lens"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Lens : la réponse cash d’Ismaëlo Ganiou sur son avenir",
+      "resume": "À 21 ans, Ismaëlo Ganiou est considéré comme l’un des meilleurs talents en devenir du RC Lens. Jeune défenseur central candidat aux Bleus, l’Artésien voit son nom être régulièrement cité dans le (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8100057713902349024-lens-la-reponse-cash-dismaelo-ganiou-sur-son-avenir"
+      }
+     },
+     {
+      "id": "europe-1tbd4us",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "Chelsea"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Chelsea : les tensions explosent avec Wesley Fofana, poussé vers la sortie cet hiver",
+      "resume": "Entre les tensions avec Xabi Alonso, la fracture avec les supporters et son refus de présenter des excuses, Wesley Fofana traverse une période particulièrement délicate à Chelsea. Les dirigeants (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4927390249818181144-chelsea-les-tensions-explosent-avec-wesley-fofana-pousse-vers-la-sortie-cet-hiver"
+      }
+     },
+     {
+      "id": "mercato-9ivhi",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Juventus"
+      ],
+      "fiab": "Rumeur",
+      "titre": "PSG : le prix réclamé par la Juventus pour Kenan Yildiz",
+      "resume": "Et si c’était lui ? Depuis hier, l’Italie ne parle que de ça : le PSG serait prêt à formuler une offre majeure à la Juventus Turin pour lui arracher son milieu offensif turc Kenan Yildiz. Côté (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a864821722944310063-psg-le-prix-reclame-par-la-juventus-pour-kenan-yildiz"
+      }
+     },
+     {
+      "id": "europe-cirzlg",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Officiel",
+      "titre": "Al-Qadsiah annonce le décès de l’épouse de Julián Quiñones",
+      "resume": "Terrible nouvelle pour Julián Quiñones. Le club saoudien d’Al-Qadsiah a publié ce lundi 28 décembre un message officiel pour annoncer le décès de l’épouse de son attaquant de 29 ans, Ana Gabriela. (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5126882603849558448-al-qadsiah-annonce-le-deces-de-lepouse-de-julian-quinones"
+      }
+     },
+     {
+      "id": "europe-yu3y6j",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Le Franco-Ivoirien Davy Gui agite le Besiktas et la Premier League",
+      "resume": "Parti de Dijon et de France à 19 ans après seulement 12 apparitions en National, Davy Gui est en train de se faire un nom au Portugal sous les couleurs d’Alverca. Après un premier exercice (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3860520930022946454-le-franco-ivoirien-davy-gui-agite-le-besiktas-et-la-premier-league"
+      }
+     },
+     {
+      "id": "europe-tzeqgo",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "QSI, Red Bull, City Football Group… la Serie A est le futur eldorado des multipropriétés",
+      "resume": "Selon nos informations, plusieurs fonds d’investissement et groupes internationaux multiplient les démarches pour racheter des clubs en Italie. Red Bull ou encore Black Knight Football Club (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8648136058868732325-qsi-red-bull-city-football-group-la-serie-a-est-le-futur-eldorado-des-multiproprietes"
+      }
+     },
+     {
+      "id": "europe-1vqvtjf",
+      "date": "2026-12-29",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "L’agent d’Endrick fait le point sur son avenir",
+      "resume": "L’avenir d’Endrick au Real Madrid continue d’alimenter les discussions. En marge de la cérémonie des Globe Soccer Awards, Giovanni Branchini, l’agent de l’attaquant brésilien, est revenu sur l’intérêt (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6765206841084159199-lagent-dendrick-fait-le-point-sur-son-avenir"
+      }
+     },
+     {
+      "id": "mercato-11jl4rp",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Angers annonce l’arrivée de Formose Mendy",
+      "resume": "Angers SCO tient son nouveau renfort défensif. Le club angevin a officialisé l’arrivée de Formose Mendy, prêté par le FC Lorient jusqu’à la fin de la saison. Âgé de 25 ans, le défenseur central (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a605656462642811423-angers-annonce-larrivee-de-formose-mendy"
+      }
+     },
+     {
+      "id": "mercato-bzqwvc",
+      "date": "2026-12-29",
+      "cat": "Mercato",
+      "clubs": [
+       "Atlético"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Strasbourg : une recrue estivale très proche de Boca Juniors",
+      "resume": "Le passage de Mateo Del Blanco en France pourrait déjà toucher à sa fin. Arrivé au RC Strasbourg à l’été 2026 en provenance du Club Atlético Unión de Santa Fe, le latéral gauche de 22 ans serait (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4470462671724636285-strasbourg-une-recrue-estivale-tres-proche-de-boca-juniors"
+      }
+     },
      {
       "id": "europe-12w8n3o",
       "date": "2026-12-28",
@@ -4365,472 +4863,15 @@
        "titre": "L'Équipe — Football",
        "url": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-pochettino-une-prestation-tres-professionnelle-et-solide/20248344#at_medium=RSS_feeds"
       }
-     },
-     {
-      "id": "europe-dwyz6l",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "PSG",
-       "Juventus"
-      ],
-      "fiab": "Très fiable",
-      "titre": "La Juventus Turin dément tout contact avec le PSG pour l'ailier gauche Kenan Yildiz",
-      "resume": "Une source interne au club italien dément auprès de « L'Équipe » l'existence, à l'heure actuelle, de négociations pour l'ailier gauche de la Juve.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/La-juventus-turin-dement-tout-contact-avec-le-psg-pour-l-ailier-gauche-kenan-yildiz/1753441#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1fjmls3",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Arsenal",
-       "Manchester City"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Arsenal incapable de s'imposer chez la lanterne rouge, Crystal Palace, qui gagne une place",
-      "resume": "Après le match nul concédé à Crystal Palace (1-1), les Gunners n'ont plus que quatre points d'avance sur Manchester City en tête du Championnat.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Arsenal-incapable-de-s-imposer-chez-la-lanterne-rouge-crystal-palace-qui-gagne-une-place/1753435#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-ghfq4s",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "« Nous ne voulons pas d'un nouveau stade, on veut de nouveaux actionnaires » : les supporters de Manchester United ont manifesté leur colère",
-      "resume": "À l'extérieur du stade, avant le match contre Nottingham Forest, dimanche, et à l'intérieur, un peu, avant le coup d'envoi, les fans de Manchester United ont encore manifesté leur hostilité envers les propriétaires du club.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/-nous-ne-voulons-pas-d-un-nouveau-stade-on-veut-de-nouveaux-actionnaires-les-supporters-de-manchester-united-ont-manifeste-leur-colere/1753426#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-15xu7a7",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Greenwood, Balerdi, Pavard, Aubameyang... Que deviennent les joueurs partis de l'OM l'été dernier ?",
-      "resume": "Contraint d'alléger sa masse salariale pour répondre aux exigences de la DNCG, l'Olympique de Marseille s'est séparé de onze joueurs, dont plusieurs de ses cadres, l'été dernier. Éparpillés aux quatre coins de l'Europe, ils ont depuis connu des fortunes diverses.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Greenwood-balerdi-pavard-aubameyang-que-deviennent-les-joueurs-partis-de-l-om-l-ete-dernier/1753369#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ldc-18filnp",
-      "date": "2026-12-28",
-      "cat": "LDC",
-      "clubs": [
-       "PSG",
-       "Arsenal"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Mikel Arteta sur la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
-      "resume": "Dans un entretien accordé à Sky Sports, le coach d'Arsenal Mikel Arteta est revenu sur la défaite de son équipe en finale de la Ligue des champions 2026 face au PSG (1-1, 4-3 aux t.a.b.).",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Mikel-arteta-sur-la-defaite-d-arsenal-face-au-psg-en-finale-de-ligue-des-champions-le-moment-le-plus-douloureux-que-j-ai-vecu/1753431#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-c0ots9",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Juventus",
-       "Naples"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Il était une fois Frosinone, le promu sans complexe qui rend fiers ses supporters, enthousiasme la Serie A et rêve de goûter à l'Europe",
-      "resume": "Sensation de l'automne en Serie A et actuel 7e, Frosinone rivalise avec la Juventus Turin, l'Atalanta Bergame et Naples. Voir le club du Latium, à peine promu, lutter pour l'Europe semble encore irréel aux yeux de ses habitants.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Il-etait-une-fois-frosinone-le-promu-sans-complexe-qui-rend-fiers-ses-supporters-enthousiasme-la-serie-a-et-reve-de-gouter-a-l-europe/1753325#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-xu8mg4",
-      "date": "2026-12-28",
-      "cat": "Coach",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Oliver Glasner dépité après la défaite de Nottingham Forest à Manchester United : « Je me déteste »",
-      "resume": "Oliver Glasner, l'entraîneur de Nottingham Forest, assumait une grande partie de la défaite de son équipe, ce dimanche contre Manchester United (0-2). Il se reproche notamment de ne pas avoir mieux géré les situations sur corner.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Oliver-glasner-depite-apres-la-defaite-de-nottingham-forest-a-manchester-united-je-me-deteste/1753423#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-s3xypb",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Arsenal",
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Vainqueur de Nottingham Forest, Manchester United quitte la dernière place et sort provisoirement de la zone rouge en Premier League",
-      "resume": "Manchester United s'est imposé ce dimanche face à Nottingham Forest grâce à deux buts de Youri Tielemans et Marcus Rashford (2-0). Les Red Devils abandonnent la dernière place et sortent même de la zone de relégation en attendant le match entre Crystal Palace et Arsenal ce dimanche (20 heures).",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Vainqueur-de-nottingham-forest-manchester-united-quitte-la-derniere-place-et-sort-provisoirement-de-la-zone-rouge-en-premier-league/1753419#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-1c3z1ju",
-      "date": "2026-12-28",
-      "cat": "Coach",
-      "clubs": [
-       "Chelsea"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Il doit essayer de s'excuser\": la demande de Xabi Alonso à Fofana, conspué par les supporters de Chelsea après une nouvelle erreur",
-      "resume": "Hué pour ses nombreuses erreurs et son interview controversée avec Zack Nani, Wesley Fofana devrait \"présenter ses excuses\", a insisté son coach Xabi Alonso ce dimanche. Le Français, qui traverse une période difficile marquée par des erreurs sur le terrain et des sorties médiatiques polémiques, a…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/il-doit-essayer-de-s-excuser-la-demande-de-xabi-alonso-a-fofana-conspue-par-les-supporters-de-chelsea-apres-une-nouvelle-erreur_AV-202612270278.html"
-      }
-     },
-     {
-      "id": "ldc-1gkec3u",
-      "date": "2026-12-28",
-      "cat": "LDC",
-      "clubs": [
-       "Chelsea"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Chelsea",
-      "resume": "Chelsea est un club de football anglais évoluant en Premier League, situé à Londres et fondé en 1905. Ses joueurs sont surnommés les Blues en raison de la couleur de leur maillot et jouent à Stamford Bridge. Todd Boehly a racheté le club à Roman Abramovitch. Chelsea a gagné, entre autres, six fois…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/chelsea_DN-202304160370.html"
-      }
-     },
-     {
-      "id": "europe-102eef2",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Arsenal",
-       "Manchester City"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Crystal Palace-Arsenal: la grosse contre-performance des Gunners qui relance la course au titre en Premier League",
-      "resume": "Arsenal a concédé le match nul sur la pelouse de Crystal Palace ce dimanche à l'occasion de la 17e journée de Premier League (1-1). Au classement, les Gunners manquent l'occasion de reprendre six points d'avance sur Manchester City. Crystal Palace quitte la place de dernier.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/direct-premier-league-suivez-en-live-le-derby-londonien-de-ce-boxing-day-entre-crystal-palace-et-arsenal_LS-202612270165.html"
-      }
-     },
-     {
-      "id": "mercato-lourb2",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Aucun respect\": la fronde des supporters de Concarneau après l'annonce des tarifs du match contre le PSG en Coupe de France",
-      "resume": "Concarneau s'apprête à recevoir le PSG en 16es de finale de la Coupe de France le 9 janvier prochain, au Stade du Roudourou à Guingamp. Mais les prix annoncés sont jugés bien trop élevés par les supporters bretons, qui vont pour certains entreprendre un déplacement de plus d'une heure et demie vers…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/aucun-respect-la-fronde-des-supporters-de-concarneau-apres-l-annonce-des-tarifs-du-match-contre-le-psg-en-coupe-de-france_AV-202612270226.html"
-      }
-     },
-     {
-      "id": "europe-4i91r",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Furieux contre son capitaine, un joueur de D1 irakienne lui arrache son brassard en plein match",
-      "resume": "Les dernières minutes du match de championnat irakien entre Karbala et Diala (1-1) ont été marquées par une scène devenue virale sur les réseaux sociaux. L'attaquant Austin Amutu a arraché le brassard de son capitaine après qu'il ne l'ait pas défendu auprès de l'arbitre.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/furieux-contre-son-capitaine-un-joueur-de-d1-irakienne-lui-arrache-son-brassard-en-plein-match_AN-202612270210.html"
-      }
-     },
-     {
-      "id": "mercato-7vvo7z",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "Marseille",
-       "OM",
-       "Monaco"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Mercato: un jeune attaquant de Liverpool évoqué dans le viseur de l'OM et de l'AS Monaco par la presse anglaise",
-      "resume": "Selon le Daily Mail, l'Olympique de Marseille et l'AS Monaco s'intéresseraient au jeune attaquant de Liverpool Jayden Danns et pourraient tenter de le faire venir en prêt dès ce mercato hivernal qui débute le 1er janvier prochain.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ligue-1/mercato-un-jeune-attaquant-de-liverpool-evoque-dans-le-viseur-de-l-om-et-de-l-as-monaco-par-la-presse-anglaise_AV-202612270205.html"
-      }
-     },
-     {
-      "id": "mercato-1ed1vmz",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Neuf minutes de plaisir: les 38 buts inscrits par Mbappé avec le Real Madrid en 2026 en vidéo",
-      "resume": "Avant de basculer en 2027, le Real Madrid offre aux fans de Kylian Mbappé une compilation de tous ses buts inscrits avec le maillot merengue en 2026. Neuf minutes de bonheur pour les inconditionnels du buteur français.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/kylian-mbappe/neuf-minutes-de-plaisir-les-38-buts-inscrits-par-mbappe-avec-le-real-madrid-en-2026-en-video_AV-202612270189.html"
-      }
-     },
-     {
-      "id": "ldc-prbly2",
-      "date": "2026-12-28",
-      "cat": "LDC",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Real Madrid",
-      "resume": "Le Real Madrid est un club de football espagnol fondé en 1902. L'équipe de la \"Maison Blanche\", surnommée \"Merengue\" en raison de la couleur blanche du maillot, évolue dans le stade Santiago-Bernabeu. Le Real est le club le plus titré de l'histoire en Ligue des champions avec 14 sacres. A son…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/liga/real-madrid_DN-202304140701.html"
-      }
-     },
-     {
-      "id": "mercato-1tga0zo",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Coupe de France : la colère des supporters de Concarneau avant le choc face au PSG",
-      "resume": "Ce qui devait être une grande fête du football commence à prendre une tout autre tournure du côté de Concarneau. Alors que le club breton s’apprête à défier le Paris Saint-Germain le 9 janvier (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a498950139405322663-coupe-de-france-la-colere-des-supporters-de-concarneau-avant-le-choc-face-au-psg"
-      }
-     },
-     {
-      "id": "europe-kidtpq",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester City"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Man City : une légende italienne vole au secours de Gianluigi Donnarumma",
-      "resume": "Dans le dur depuis plusieurs semaines avec Manchester City, Gianluigi Donnarumma traverse une période délicate outre-Manche. Auteur de plusieurs erreurs récemment, le portier italien voit son statut (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3552284441264323640-man-city-une-legende-italienne-vole-au-secours-de-gianluigi-donnarumma"
-      }
-     },
-     {
-      "id": "mercato-9lct54",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Juventus"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : la Juventus dément des discussions pour Yildiz",
-      "resume": "La rumeur Kenan Yildiz au PSG prend du plomb dans l’aile. Alors que la presse italienne évoquait ces dernières heures des discussions entre Luis Campos et la Juventus pour un transfert de l’ailier (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6784880106542047283-psg-la-juventus-dement-des-discussions-pour-yildiz"
-      }
-     },
-     {
-      "id": "mercato-1cb0ip3",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "Arsenal"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Arsenal : Mikel Arteta réclame des renforts dès cet hiver",
-      "resume": "À quelques jours de l’ouverture du mercato hivernal, Mikel Arteta a clairement envoyé un message à sa direction. Avant le duel face à Crystal Palace ce dimanche, l’entraîneur d’Arsenal a affirmé que (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6701950961219337896-arsenal-mikel-arteta-reclame-des-renforts-des-cet-hiver"
-      }
-     },
-     {
-      "id": "mercato-12lqa4g",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Juventus"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Juventus : les trois raisons de croire au transfert de Kenan Yildiz au PSG",
-      "resume": "Le PSG rêve de Kenan Yildiz, mais la Juventus ne compte pas brader son joyau. Plusieurs éléments permettent toutefois à Paris de croire en une issue favorable dans ce dossier XXL.Le Paris (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3881730784874863282-juventus-les-trois-raisons-de-croire-au-transfert-de-kenan-yildiz-au-psg"
-      }
-     },
-     {
-      "id": "europe-acg8i",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Arsenal"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Premier League : Arsenal accroché par Crystal Palace et perd de précieux points",
-      "resume": "En clôture de la 17e journée de Premier League, Arsenal se déplaçait ce dimanche sur la pelouse de Crystal Palace pour un duel entre le leader et la lanterne rouge du championnat anglais. Malgré une (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3485030502839614322-premier-league-arsenal-accroche-par-crystal-palace-et-perd-de-precieux-points"
-      }
-     },
-     {
-      "id": "europe-154kxmz",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Équipe de France : le post nostalgique de Paul Pogba sur l’incroyable génération 1993",
-      "resume": "Plus de treize ans après le sacre de l’équipe de France U20 lors de la Coupe du monde 2013 en Turquie, Paul Pogba et Florian Thauvin gardent visiblement de merveilleux souvenirs de cette génération (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3264501033309862455-equipe-de-france-le-post-nostalgique-de-paul-pogba-sur-lincroyable-generation-1993"
-      }
-     },
-     {
-      "id": "europe-1ad1kel",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Premier League : Manchester United succombe au retour en grâce de Marcus Rashford !",
-      "resume": "Après avoir traversé une période compliquée, Marcus Rashford semble enfin retrouver son meilleur niveau. Buteur face à Nottingham Forest, l’attaquant anglais pourrait bien représenter une solution (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a7638647764945537324-premier-league-manchester-united-succombe-au-retour-en-grace-de-marcus-rashford"
-      }
-     },
-     {
-      "id": "coach-qjlhdk",
-      "date": "2026-12-28",
-      "cat": "Coach",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Oliver Glasner après la défaite contre Manchester United : \"Je me déteste\"",
-      "resume": "Battu sur la pelouse de Manchester United ce dimanche (0-2), l’entraîneur de Nottingham Forest, Oliver Glasner, n’a pas cherché d’excuses à l’issue de la rencontre. Visiblement marqué par ce revers, (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4232112635492332927-oliver-glasner-apres-la-defaite-contre-manchester-united-je-me-deteste"
-      }
-     },
-     {
-      "id": "europe-1j9b1xc",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Chelsea"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Aston Villa : l’AS Roma se jette sur Alejandro Garnacho !",
-      "resume": "Son passage express à Aston Villa touche déjà à sa fin, et Alejandro Garnacho pourrait rebondir dès cet hiver en Serie A. De retour dans l’escarcelle de Chelsea, qui détient toujours ses droits, (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3663226606679070165-aston-villa-las-roma-se-jette-sur-alejandro-garnacho"
-      }
-     },
-     {
-      "id": "mercato-q8vn7z",
-      "date": "2026-12-27",
-      "cat": "Mercato",
-      "clubs": [
-       "Bayern"
-      ],
-      "fiab": "Très fiable",
-      "titre": "DIRECT. Mercato: le Bayern pense à Marcus Rashford",
-      "resume": "Suivez, sur RMC Sport, toutes les infos autour du mercato. Le marché des transferts ouvrira le 1er janvier prochain et sera clôturé le 1er février.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-24-decembre-2026_LN-202612240112.html"
-      }
-     },
-     {
-      "id": "europe-1axgtjc",
-      "date": "2026-12-27",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Manchester United-Nottingham Forest: par peur des supporters, les Red Devils sont arrivés avec quatre heures d'avance à Old Trafford",
-      "resume": "Pour éviter de nouvelles protestations de ses supporters qui pourraient bloquer le bus des joueurs, Manchester United a pris ses précautions. Les joueurs et le staff ont rejoint Old Trafford individuellement quatre heures avant le coup d'envoi contre Nottingham Forest.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/manchester-united-nottingham-forest-par-peur-des-supporters-les-red-devils-sont-arrives-avec-quatre-heures-d-avance-a-old-trafford_AV-202612270169.html"
-      }
-     },
-     {
-      "id": "coach-1hox5rx",
-      "date": "2026-12-27",
-      "cat": "Coach",
-      "clubs": [
-       "Manchester City"
-      ],
-      "fiab": "Rumeur",
-      "titre": "« On ne peut pas continuer à concéder des buts bêtes comme ça » : malgré la victoire de Manchester City à Newcastle, les erreurs à…",
-      "resume": "Comme face à Hull City (2-1), il y a quelques jours, Gianluigi Donnarumma a commis une nouvelle grossière erreur, samedi, à Newcastle, qui a coûté un but à son équipe mais pas la victoire (2-1). Son entraîneur envisage de lui accorder un peu de repos.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/-on-ne-peut-pas-continuer-a-conceder-des-buts-betes-comme-ca-malgre-la-victoire-de-manchester-city-a-newcastle-les-erreurs-a-repetition-de-gianluigi-donnarumma-font-debat/1753351#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-gsbgpg",
-      "date": "2026-12-27",
-      "cat": "Mercato",
-      "clubs": [
-       "Chelsea"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Unai Emery annonce qu'Alejandro Garnacho veut quitter Aston Villa",
-      "resume": "Alejandro Garnacho, prêté par Chelsea l'été dernier, ne joue plus à Aston Villa. Il aimerait rebondir ailleurs dès le mois de janvier.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Unai-emery-annonce-qu-alejandro-garnacho-veut-quitter-aston-villa/1753344#at_medium=RSS_feeds"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1798450070817,
+   "ts": 1798510125903,
    "data": {
-    "maj": "lundi 28 décembre, 16 h 27 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 29 décembre, 9 h 08 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4838,20 +4879,20 @@
       "nom": "S&P 500",
       "quoi": "Les 500 plus grandes entreprises américaines. Ton ETF S&P 500 le copie.",
       "moteurs": "Résultats des grandes entreprises américaines, taux de la Fed, taux de change euro/dollar.",
-      "p1m": 3.19,
+      "p1m": 1.66,
       "p1a": null,
-      "note": "Indice de clôture du 24 décembre : 7 430,93 $ (Yahoo Finance).",
-      "recent": "Dernière séance : +0,71 %. Sur un mois : +3,19 %."
+      "note": "Indice de clôture du 28 décembre : 7 418,97 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −0,16 %. Sur un mois : +1,66 %."
      },
      {
       "cle": "stoxx",
       "nom": "Stoxx Europe 600",
       "quoi": "600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.",
       "moteurs": "Économie européenne, taux de la BCE, banques et industrie.",
-      "p1m": 2.41,
+      "p1m": 2.74,
       "p1a": null,
-      "note": "Indice de clôture du 28 décembre : 659,35 € (Yahoo Finance).",
-      "recent": "Dernière séance : +0,35 %. Sur un mois : +2,41 %."
+      "note": "Indice de clôture du 28 décembre : 661,52 € (Yahoo Finance).",
+      "recent": "Dernière séance : +0,68 %. Sur un mois : +2,74 %."
      },
      {
       "cle": "emerging",
@@ -4898,10 +4939,10 @@
       "nom": "Air Liquide",
       "quoi": "Le leader mondial des gaz industriels et médicaux.",
       "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
-      "p1m": -2.74,
+      "p1m": -1.13,
       "p1a": null,
-      "note": "Cours de clôture du 28 décembre : 186,70 € (Yahoo Finance).",
-      "recent": "Dernière séance : +0,38 %. Sur un mois : −2,74 %."
+      "note": "Cours de clôture du 24 décembre : 186,00 € (Yahoo Finance).",
+      "recent": "Dernière séance : +0,61 %. Sur un mois : −1,13 %."
      },
      {
       "cle": "meta",
@@ -4928,10 +4969,10 @@
       "nom": "ASML",
       "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
       "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
-      "p1m": 4.84,
+      "p1m": 8.35,
       "p1a": null,
-      "note": "Cours de clôture du 28 décembre : 1 256,00 € (Yahoo Finance).",
-      "recent": "Dernière séance : −1,24 %. Sur un mois : +4,84 %."
+      "note": "Cours de clôture du 28 décembre : 1 298,00 € (Yahoo Finance).",
+      "recent": "Dernière séance : +2,06 %. Sur un mois : +8,35 %."
      }
     ],
     "sources": [
@@ -4979,90 +5020,90 @@
    }
   },
   "marches/indices": {
-   "ts": 1798450070817,
+   "ts": 1798510125903,
    "data": {
-    "maj": "lundi 28 décembre, 16 h 27 (heure de Bandung, mise à jour automatique)",
+    "maj": "mardi 29 décembre, 9 h 08 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
-      "valeur": "8 396,35 €",
-      "variation": "+0,17 %",
-      "date": "2026-12-28",
-      "v": 0.17
+      "valeur": "8 382,20 €",
+      "variation": "+0,32 %",
+      "date": "2026-12-24",
+      "v": 0.32
      },
      {
       "nom": "Stoxx Europe 600",
-      "valeur": "659,35 €",
-      "variation": "+0,35 %",
+      "valeur": "661,52 €",
+      "variation": "+0,68 %",
       "date": "2026-12-28",
-      "v": 0.35
+      "v": 0.68
      },
      {
       "nom": "S&P 500",
-      "valeur": "7 430,93 $",
-      "variation": "+0,71 %",
-      "date": "2026-12-24",
-      "v": 0.71
+      "valeur": "7 418,97 $",
+      "variation": "−0,16 %",
+      "date": "2026-12-28",
+      "v": -0.16
      },
      {
       "nom": "Nasdaq",
-      "valeur": "25 187,15 $",
-      "variation": "+0,63 %",
-      "date": "2026-12-24",
-      "v": 0.63
+      "valeur": "25 090,63 $",
+      "variation": "−0,38 %",
+      "date": "2026-12-28",
+      "v": -0.38
      },
      {
       "nom": "Dow Jones",
-      "valeur": "50 539,15 $",
-      "variation": "+0,86 %",
-      "date": "2026-12-24",
-      "v": 0.86
+      "valeur": "50 481,92 $",
+      "variation": "−0,11 %",
+      "date": "2026-12-28",
+      "v": -0.11
      },
      {
       "nom": "Nikkei (Tokyo)",
-      "valeur": "59 947,27 JPY",
-      "variation": "−0,49 %",
-      "date": "2026-12-28",
-      "v": -0.49
+      "valeur": "60 365,56 JPY",
+      "variation": "+0,20 %",
+      "date": "2026-12-29",
+      "v": 0.2
      },
      {
       "nom": "Kospi (Séoul)",
-      "valeur": "5 139,09 KRW",
-      "variation": "−2,05 %",
-      "date": "2026-12-28",
-      "v": -2.05
+      "valeur": "5 206,36 KRW",
+      "variation": "−0,76 %",
+      "date": "2026-12-29",
+      "v": -0.76
      },
      {
       "nom": "Jakarta (IHSG)",
-      "valeur": "5 173,86 IDR",
-      "variation": "−0,30 %",
-      "date": "2026-12-28",
-      "v": -0.3
+      "valeur": "5 189,21 IDR",
+      "variation": "+0,05 %",
+      "date": "2026-12-23",
+      "v": 0.05
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "88,68 $",
-      "variation": "−2,33 %",
-      "date": "2026-12-28",
-      "v": -2.33
+      "valeur": "88,61 $",
+      "variation": "−1,71 %",
+      "date": "2026-12-29",
+      "v": -1.71
      },
      {
       "nom": "Euro / dollar",
-      "valeur": "1,0688",
-      "variation": "+0,13 %",
-      "date": "2026-12-28",
-      "v": 0.13
+      "valeur": "1,0680",
+      "variation": "−0,17 %",
+      "date": "2026-12-29",
+      "v": -0.17
      }
     ]
    }
   },
   "agenda/evenements": {
-   "ts": 1798450070817,
+   "ts": 1798510125903,
    "data": {
     "__enc": 1,
-    "salt": "Hh4A2mvq0EBQ3eRAGAb8uQ==",
-    "iv": "Rjx0BB2GvOXOwlv6",
-    "ct": "o3IrCFocrTXMWQlIl4vhNLBxnWDFYzWDX7XhXyPVdG+phkx7GW/f8+Rn9TzNsvmJ80Jl977i17y6wgR84dQPRq2W6c2Tx/Kv2kUKHF10f8MmitW+U1HC3qgjKXfdYMEsEH1NP30fdG/zl9HR5V3pVV1p/4o8CP5K8v65fnbgT9zxFnbpRJ0="
+    "salt": "czlO9afIjoqjlweEyDA59A==",
+    "iv": "EMGy0opXbwOb9+IC",
+    "ct": "PkJ6rTBabZ5kUwdxpwEQp2Gj7WbGcZC42gr6L4eFomTf1zDSJ7gxlZUxO9a35HbL1ayOeKOamBrv2h482mPnLMwwM1XTA/zaLcNQgNovJND2O/InvbEYp//NgEK5pUq4sS9nPK8gqiSseAmr1l8sScN7NfpooV+eGqwF4H6GmU5NDWXomg=="
    }
   },
   "briefs/2026-12-12": {
@@ -5992,11 +6033,11 @@
    }
   },
   "paris/spot": {
-   "ts": 1798450316405,
+   "ts": 1798510848685,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "lundi 28 décembre 2026 à 10:27",
+    "maj": "mardi 29 décembre 2026 à 03:08",
     "sources": []
    }
   },
