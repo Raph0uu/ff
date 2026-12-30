@@ -1,11 +1,336 @@
 {
- "maj": "2026-12-29T09:27:42.257Z",
+ "maj": "2026-12-30T01:44:01.893Z",
  "docs": {
   "actu/fil": {
-   "ts": 1798536462257,
+   "ts": 1798595041892,
    "data": {
-    "maj": "mardi 29 décembre, 16 h 16 (heure de Bandung, mise à jour automatique)",
+    "maj": "mercredi 30 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "monde-15iai48",
+      "ajout": "2026-12-30T08:14",
+      "heure": "8 h 14",
+      "categorie": "Monde",
+      "titre": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis…",
+      "resume": "Au Congo-Brazzaville, le président a gracié deux figures majeures de l'opposition, Jean-Marie Michel Mokoko et André Okombi Salissa. Tous deux étaient d'anciens candidats à l'élection présidentielle de 2016 et purgeaient de lourdes peines de prison.",
+      "enjeu": "Cette mesure peut favoriser une détente politique intérieure et rassurer certains partenaires extérieurs. La suite dépendra de la réintégration réelle de ces opposants dans la vie publique locale.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
+      }
+     },
+     {
+      "id": "conomie-c7c7mf",
+      "ajout": "2026-12-30T07:56",
+      "heure": "7 h 56",
+      "categorie": "Économie",
+      "titre": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
+      "resume": "L'anthropologue et économiste belge Paul Jorion est décédé. Il était notamment reconnu pour avoir anticipé la crise financière des subprimes après avoir étudié la finance.",
+      "enjeu": "Pour un étudiant en commerce, ses travaux rappellent l'importance de surveiller les fragilités du système financier mondial pour anticiper les chocs de marché.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html"
+      }
+     },
+     {
+      "id": "monde-19ym7hm",
+      "ajout": "2026-12-30T07:44",
+      "heure": "7 h 44",
+      "categorie": "Monde",
+      "titre": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
+      "resume": "Donald Trump a qualifié de très positives les discussions menées par son secrétaire d'État Marco Rubio avec Cuba. Les États-Unis affirment avoir transmis leurs conditions et maintenir un contact permanent avec les responsables cubains.",
+      "enjeu": "Une évolution des relations américano-cubaines peut modifier le commerce et les flux d'échanges dans les Caraïbes. La suite dépendra des concessions acceptées par La Havane face aux exigences américaines.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html"
+      }
+     },
+     {
+      "id": "monde-1zsta3",
+      "ajout": "2026-12-30T07:36",
+      "heure": "7 h 36",
+      "categorie": "Monde",
+      "titre": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
+      "resume": "Privé d'exportations de viande et de miel vers l'Union européenne, le Brésil dénonce une mesure discriminatoire. Le gouvernement de Brasilia prépare des mesures de réciprocité et promet d'utiliser les voies légales pour protéger ses ventes agricoles.",
+      "enjeu": "Ce différend touche directement le commerce agroalimentaire mondial et montre comment les blocages sanitaires peuvent déclencher des mesures de rétorsion douanières. Si la crise s'aggrave, les flux d'exportation brésiliens pourraient chercher d'autres débouchés, notamment en Asie.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html"
+      }
+     },
+     {
+      "id": "monde-1dm1qcm",
+      "ajout": "2026-12-30T07:09",
+      "heure": "7 h 09",
+      "categorie": "Monde",
+      "titre": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+      "resume": "Plusieurs explosions ont secoué Kiev juste avant l'application d'une trêve temporaire de 48 heures négociée par les États-Unis. Ces frappes illustrent la fragilité des cessez-le-feu prévus pour les fêtes.",
+      "enjeu": "Les perturbations militaires répétées maintiennent une incertitude élevée sur les marchés de l'énergie et des matières premières en Europe.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions"
+      }
+     },
+     {
+      "id": "france-1e1uydl",
+      "ajout": "2026-12-30T05:19",
+      "heure": "5 h 19",
+      "categorie": "France",
+      "titre": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+      "resume": "Le président ukrainien a prévenu qu'une offensive massive russe comprenant environ 70 missiles se préparait avant le Nouvel An. Cette alerte survient juste avant une pause temporaire des combats prévue jusqu'au 2 janvier.",
+      "enjeu": "L'intensité des bombardements menace la stabilité des infrastructures et pèse sur les prévisions économiques régionales. L'attention se porte sur le respect effectif de la trêve annoncée.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-138430n",
+      "ajout": "2026-12-30T05:17",
+      "heure": "5 h 17",
+      "categorie": "Monde",
+      "titre": "Sénégal : Idrissa Seck, de retour en politique, veut former une coalition d'opposition",
+      "resume": "L'ancien Premier ministre sénégalais Idrissa Seck annonce son retour au premier plan. Il souhaite rassembler une large alliance d'opposition pour peser face au président en exercice et à la majorité parlementaire.",
+      "enjeu": "La recomposition politique au Sénégal peut influencer la stabilité institutionnelle et le climat des affaires du pays à moyen terme.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-s%C3%A9n%C3%A9gal-idrissa-seck-de-retour-en-politique-veut-former-une-coalition-d-opposition"
+      }
+     },
+     {
+      "id": "monde-1w1m26h",
+      "ajout": "2026-12-30T03:52",
+      "heure": "3 h 52",
+      "categorie": "Monde",
+      "titre": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+      "resume": "Le Conseil de sécurité de l'ONU s'est réuni en urgence suite aux frappes des États-Unis sur Cuba. L'institution se heurte toutefois au droit de veto américain, qui limite sa capacité d'action directe.",
+      "enjeu": "Les blocages diplomatiques à l'ONU montrent les limites des institutions internationales pour sécuriser les zones de tension commerciale et géopolitique.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto"
+      }
+     },
+     {
+      "id": "monde-1tzsaeg",
+      "ajout": "2026-12-30T03:43",
+      "heure": "3 h 43",
+      "categorie": "Monde",
+      "titre": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+      "resume": "Donald Trump et son administration ont appuyé leurs frappes à Cuba en diffusant des visuels de drones présentés comme menaçants. Cependant, les analyses disponibles indiquent que ces images manquent de contexte pour confirmer l'ampleur du danger.",
+      "enjeu": "Les justifications d'interventions militaires par des menaces de technologies de défense peuvent aggraver les tensions régionales et peser sur les voies maritimes voisines.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump"
+      }
+     },
+     {
+      "id": "france-6j4i72",
+      "ajout": "2026-12-30T02:55",
+      "heure": "2 h 55",
+      "categorie": "France",
+      "titre": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
+      "resume": "Plusieurs membres de l'ONU ont demandé aux États-Unis de cesser leurs frappes contre Cuba lors d'une réunion d'urgence. De son côté, Washington affirme être intervenu uniquement pour contrer une menace militaire directe.",
+      "enjeu": "Cette crise diplomatique entretient l'incertitude dans la région Amérique latine et Caraïbes, surveillée par les marchés émergents.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-sur-cuba-a-l-onu-les-etats-unis-sont-exhortes-a-s-abstenir-de-toute-nouvelle-attaque_8348966.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-1ycvfza",
+      "ajout": "2026-12-30T02:38",
+      "heure": "2 h 38",
+      "categorie": "Monde",
+      "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+      "resume": "Joseph Menconi, figure du banditisme corse, a été abattu en pleine rue à Cannes lors d'un règlement de comptes en voiture. Le parquet a confirmé le décès et signalé la présence d'un blessé lors de l'attaque.",
+      "enjeu": "Ce fait divers sanglant souligne les défis sécuritaires locaux, sans impact économique global identifiable.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes"
+      }
+     },
+     {
+      "id": "france-t0cdue",
+      "ajout": "2026-12-30T02:32",
+      "heure": "2 h 32",
+      "categorie": "France",
+      "titre": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+      "resume": "Après la mort d'une fillette sur un manège à La Grande-Motte, trois personnes de l'établissement ont été mises en examen pour homicide involontaire. Les deux exploitants adultes ont été assignés sous contrôle judiciaire.",
+      "enjeu": "Cette affaire judiciaire pourrait déboucher sur des contrôles réglementaires accrus pour les exploitants de parcs de loisirs.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_8348990.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "asie-39mr9k",
+      "ajout": "2026-12-30T02:31",
+      "heure": "2 h 31",
+      "categorie": "Asie",
+      "titre": "En Mongolie, un garçon de 11 ans intronisé nouveau chef spirituel bouddhiste",
+      "resume": "Un enfant de onze ans a été officiellement intronisé comme nouveau chef spirituel bouddhiste à Oulan-Bator en Mongolie. Son choix, soutenu dès 2023 par le Dalaï Lama, suscite depuis le début de vives protestations des autorités chinoises.",
+      "enjeu": "Cet événement ravive les rivalités géopolitiques et religieuses en Asie de l'Est, notamment entre Pékin et le bouddhisme tibétain. Les réactions futures de la Chine pourraient influer sur ses relations diplomatiques et économiques avec la Mongolie.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-en-mongolie-un-gar%C3%A7on-de-11-ans-intronis%C3%A9-nouveau-chef-spirituel-bouddhiste"
+      }
+     },
+     {
+      "id": "monde-g7zkz9",
+      "ajout": "2026-12-30T02:00",
+      "heure": "2 h 00",
+      "categorie": "Monde",
+      "titre": "Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population…",
+      "resume": "Un sociologue souligne que la communauté cubaine installée en Floride partage des sentiments partagés après les bombardements américains. Tout en espérant des changements politiques, beaucoup s'inquiètent des risques réels encourus par leurs familles sur l'île.",
+      "enjeu": "L'évolution de la crise cubaine influe sur les transferts financiers des diasporas et sur la stabilité migratoire dans la zone caraïbe.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html"
+      }
+     },
+     {
+      "id": "monde-1y9r927",
+      "ajout": "2026-12-30T01:24",
+      "heure": "1 h 24",
+      "categorie": "Monde",
+      "titre": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
+      "resume": "Une bousculade mortelle a coûté la vie à 21 personnes durant un concert de l'artiste Tiakola au Cameroun. Les organisateurs ont été appréhendés pour les nécessités de l'enquête pendant que le pays rend hommage aux victimes.",
+      "enjeu": "Le drame pose la question des normes de sécurité événementielle et de gestion des foules pour les grandes manifestations culturelles en Afrique centrale.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil"
+      }
+     },
+     {
+      "id": "monde-1l0h06g",
+      "ajout": "2026-12-30T00:37",
+      "heure": "0 h 37",
+      "categorie": "Monde",
+      "titre": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+      "resume": "Des enregistrements montrant des détenus secrets dans les sous-sols du palais présidentiel ont fait scandale en République démocratique du Congo. Une enquête ordonnée par la présidence s'est heurtée à des blocages imposés par la garde du site.",
+      "enjeu": "Ces tensions internes à Kinshasa peuvent fragiliser la gouvernance du pays, un acteur clé du commerce mondial de matières premières minières.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html"
+      }
+     },
+     {
+      "id": "asie-5palg9",
+      "ajout": "2026-12-29T23:38",
+      "heure": "23 h 38",
+      "categorie": "Asie",
+      "titre": "Le Bangladesh accuse l'Inde d'avoir facilité la venue de Sheikh Hasina à sa frontière, New Delhi dément",
+      "resume": "Le Bangladesh reproche à l'Inde d'avoir aidé l'ancienne Première ministre Sheikh Hasina à s'approcher de la frontière lors d'une tentative de retour avortée. Les autorités indiennes rejettent ces accusations tout en confirmant avoir pris des mesures de surveillance.",
+      "enjeu": "Les frictions entre Dacca et New Delhi risquent de ralentir les projets d'intégration commerciale et logistique en Asie du Sud. Les observateurs surveillent si la frontière reste fluide pour le transport de marchandises.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment"
+      }
+     },
+     {
+      "id": "france-6pojbz",
+      "ajout": "2026-12-29T23:30",
+      "heure": "23 h 30",
+      "categorie": "France",
+      "titre": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée…",
+      "resume": "Des travaux visant l'indépendance en énergie et en eau dans la villa californienne de Sam Altman font parler dans les médias. Ces aménagements nourrissent les rumeurs sur l'inquiétude des acteurs majeurs face aux dérives possibles de l'IA.",
+      "enjeu": "L'attitude des grands dirigeants de la tech américaine reflète les craintes autour des risques industriels et sociétaux liés à l'intelligence artificielle.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "science-15sxd8u",
+      "ajout": "2026-12-29T23:30",
+      "heure": "23 h 30",
+      "categorie": "Science",
+      "titre": "En 2026, les maths ont été submergées par le tsunami de l’IA",
+      "resume": "Les systèmes d'intelligence artificielle ont franchi un cap marquant en parvenant à résoudre des problèmes mathématiques jusqu'ici sans réponse. Cette avancée bouscule les méthodes de travail de la communauté scientifique mondiale.",
+      "enjeu": "Les progrès de l'intelligence artificielle transforment la recherche et ouvrent la voie à de nouvelles applications industrielles et financières. La rapidité d'adoption de ces outils déterminera les gains de productivité des entreprises de technologie.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/29/en-2026-les-maths-ont-ete-submergees-par-le-tsunami-de-l-ia_6826282_1650684.html"
+      }
+     },
+     {
+      "id": "conomie-1by5rgp",
+      "ajout": "2026-12-29T23:15",
+      "heure": "23 h 15",
+      "categorie": "Économie",
+      "titre": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
+      "resume": "Le groupe chinois Huawei a décidé de mettre en vente son usine de production d'équipements télécoms récemment bâtie en Alsace. Face aux restrictions potentielles de l'Union européenne sur ses matériels 4G et 5G, l'entreprise renonce à son exploitation.",
+      "enjeu": "Cette vente illustre l'impact direct des barrières réglementaires et géopolitiques sur les investissements industriels chinois en Europe. Elle pousse les équipementiers télécoms asiatiques à revoir leur stratégie de chaîne d'approvisionnement.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
+      }
+     },
+     {
+      "id": "asie-12bkybs",
+      "ajout": "2026-12-29T23:08",
+      "heure": "23 h 08",
+      "categorie": "Asie",
+      "titre": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques",
+      "resume": "La junte au pouvoir en Birmanie organise des échanges régionaux en vue d'une conférence de paix prévue début 2027. Cependant, les principaux groupes armés ethniques refusent d'y participer, limitant la portée de ces discussions.",
+      "enjeu": "L'absence d'accord durable en Birmanie maintient l'instabilité politique et perturbe les échanges commerciaux au sein de l'ASEAN.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques"
+      }
+     },
+     {
+      "id": "conomie-190p2c1",
+      "ajout": "2026-12-29T23:00",
+      "heure": "23 h 00",
+      "categorie": "Économie",
+      "titre": "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »",
+      "resume": "Une tribune publiée par plusieurs experts défend l'idée que la résistance des sociétés face aux crises passe par une prise en compte accrue de leurs parties prenantes. Le texte met en avant le modèle de l'économie de la mutualité pour sécuriser les activités.",
+      "enjeu": "Pour de futurs managers, ce concept rappelle que la valeur d'une entreprise dépend aussi de ses relations durables avec ses partenaires commerciaux et son écosystème.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2026/12/29/la-capacite-des-entreprises-a-traverser-les-crises-depend-aussi-de-la-solidite-des-relations-nouees-avec-leurs-parties-prenantes_6826278_3232.html"
+      }
+     },
+     {
+      "id": "asie-1ryb4dl",
+      "ajout": "2026-12-29T22:38",
+      "heure": "22 h 38",
+      "categorie": "Asie",
+      "titre": "L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens",
+      "resume": "Selon les services de renseignement sud-coréens, des cybercriminels nord-coréens ont dérobé environ 7 milliards de dollars d'actifs en cryptomonnaies durant l'année. Ce niveau record de piratages marque une nette progression par rapport aux années précédentes.",
+      "enjeu": "Ces cyberattaques massives montrent les failles du secteur des actifs numériques et renforcent la pression pour une régulation financière plus stricte, particulièrement en Asie.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens"
+      }
+     },
+     {
+      "id": "conomie-17hxemu",
+      "ajout": "2026-12-29T22:15",
+      "heure": "22 h 15",
+      "categorie": "Économie",
+      "titre": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+      "resume": "En France, la majorité des dossiers déposés pour surendettement concernent des femmes. Les données montrent que cette tendance s'explique en grande partie par le poids des familles monoparentales et des parcours professionnels plus précaires.",
+      "enjeu": "Ce phénomène met en lumière des vulnérabilités économiques qui touchent directement la consommation des ménages et l'inclusion financière.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html"
+      }
+     },
+     {
+      "id": "science-1q6vdqk",
+      "ajout": "2026-12-29T17:30",
+      "heure": "17 h 30",
+      "categorie": "Science",
+      "titre": "Drépanocytose : « A quoi bon dépister chaque enfant si l’on ne garantit pas ensuite à chacun, où qu’il vive, une prise en charge complète ?…",
+      "resume": "Des soignants et élus demandent une amélioration de la prise en charge de la drépanocytose sur l'ensemble du territoire français. Ils réclament un débat officiel à l'Assemblée pour garantir l'accès aux thérapies innovantes après le dépistage.",
+      "enjeu": "L'égalité d'accès aux traitements médicaux est un enjeu de santé publique qui influe sur les dépenses sociales et l'offre hospitalière.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2026/12/29/drepanocytose-a-quoi-bon-depister-chaque-enfant-si-l-on-ne-garantit-pas-ensuite-a-chacun-ou-qu-il-vive-une-prise-en-charge-complete_6826235_1650684.html"
+      }
+     },
      {
       "id": "monde-rzgihj",
       "ajout": "2026-12-29T16:03",
@@ -200,384 +525,9 @@
        "titre": "France 24",
        "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-marco-rubio-figure-centrale-des-frappes-am%C3%A9ricaines-contre-cuba"
       }
-     },
-     {
-      "id": "conomie-aaqj5p",
-      "ajout": "2026-12-29T12:00",
-      "heure": "12 h 00",
-      "categorie": "Économie",
-      "titre": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
-      "resume": "Confrontée à la rivalité industrielle de la Chine, l'Allemagne a fait évoluer son modèle économique traditionnel en 2026. Le pays remet désormais en cause ses principes sur la dette, l'intervention publique et l'ouverture commerciale.",
-      "enjeu": "La concurrence entre l'Europe et les exportateurs d'Asie redéfinit les flux du commerce international. Si l'Allemagne s'endette davantage et protège ses usines, cela changera les règles commerciales avec ses partenaires mondiaux.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html"
-      }
-     },
-     {
-      "id": "conomie-12rps1i",
-      "ajout": "2026-12-29T12:00",
-      "heure": "12 h 00",
-      "categorie": "Économie",
-      "titre": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-      "resume": "Avec plus de décès que de naissances depuis 2025, la France subit un vieillissement marqué de sa population. Ce phénomène crée de fortes incertitudes sur la viabilité du modèle social et le financement futur des retraites.",
-      "enjeu": "Le déclin démographique pèse sur la croissance économique, les finances publiques et la productivité à long terme. C'est un problème que partagent de nombreux pays développés ainsi que plusieurs économies d'Asie de l'Est.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html"
-      }
-     },
-     {
-      "id": "conomie-gzeavl",
-      "ajout": "2026-12-29T12:00",
-      "heure": "12 h 00",
-      "categorie": "Économie",
-      "titre": "ETF : comment investir sans frais de courtage",
-      "resume": "De nombreux courtiers en ligne mettent en avant des ETF sans frais de courtage pour séduire de nouveaux investisseurs. Toutefois, les offres comportent souvent des conditions précises qui masquent des coûts annexes.",
-      "enjeu": "Comprendre les frais réels d'une transaction est une base essentielle pour gérer son portefeuille en bourse. Ces offres facilitent l'accès au marché pour les débutants, mais imposent de bien lire les conditions d'exécution.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html"
-      }
-     },
-     {
-      "id": "science-1hfjr8d",
-      "ajout": "2026-12-29T12:00",
-      "heure": "12 h 00",
-      "categorie": "Science",
-      "titre": "Des momies retirées de musées britanniques faute de « consentement » des défunts",
-      "resume": "Des musées au Royaume-Uni ont retiré des momies de leurs expositions faute de consentement des personnes décédées. Cette démarche fait suite à une refonte de leurs critères éthiques sur le respect des restes humains.",
-      "enjeu": "Les institutions culturelles occidentales réévaluent la provenance de leurs collections historiques. Ces choix éthiques peuvent influencer les relations patrimoniales et diplomatiques avec les pays d'origine des objets.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/international/article/2026/12/29/des-momies-retirees-de-musees-britanniques-faute-de-consentement-des-defunts_6826200_3210.html"
-      }
-     },
-     {
-      "id": "france-q1wz1b",
-      "ajout": "2026-12-29T11:54",
-      "heure": "11 h 54",
-      "categorie": "France",
-      "titre": "Un \"niveau d'engagement sans précédent\" malgré \"beaucoup de regrets\" : Antonio Guterres, un chef de l'ONU qui a été en première ligne du…",
-      "resume": "Antonio Guterres termine son second mandat à la direction de l'ONU en mettant en avant ses efforts pour le climat. Son action a toutefois été freinée par des crises internationales et par l'opposition des États-Unis de Donald Trump.",
-      "enjeu": "La gouvernance globale et les politiques climatiques dépendent fortement de la coopération multilatérale. Le départ du chef de l'ONU intervient à un moment de fortes tensions entre grandes puissances exportatrices.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/crise-climatique/un-niveau-d-engagement-sans-precedent-malgre-beaucoup-de-regrets-antonio-guterres-un-chef-de-l-onu-qui-a-ete-en-premiere-ligne-du-front-climatique_8331912.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-1thx16j",
-      "ajout": "2026-12-29T07:46",
-      "heure": "7 h 46",
-      "categorie": "Monde",
-      "titre": "Les frappes de Donald Trump sur Cuba condamnées à travers le monde, de nombreux appels au dialogue",
-      "resume": "Les frappes militaires des États-Unis contre le port de La Havane ont suscité une vague de condamnations de la part de l'ONU, de la Chine, de la Russie et de l'Iran. Des pays européens et le Canada appellent quant à eux au dialogue et au calme.",
-      "enjeu": "Une détérioration soudaine des relations internationales crée de l'incertitude sur les marchés financiers mondiaux. Les investisseurs surveillent de près les risques d'extension du conflit aux routes maritimes proches des Caraïbes.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne"
-      }
-     },
-     {
-      "id": "asie-1xw6ifg",
-      "ajout": "2026-12-29T06:00",
-      "heure": "6 h 00",
-      "categorie": "Asie",
-      "titre": "Indonésie: à Bornéo, les habitants inquiets par les feux de forêt",
-      "resume": "D'après l'organisme Nusantara Atlas, les incendies ont ravagé au moins 3,5 millions d'hectares en Indonésie ces derniers mois. L'île de Bornéo est particulièrement touchée par ces feux d'une ampleur jugée inédite par les observateurs.",
-      "enjeu": "Ces feux touchent directement l'Indonésie et perturbent l'activité économique locale, le transport aérien et la santé publique. Les dégâts environnementaux à Bornéo pèsent aussi sur les engagements climatiques de la région.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261228-indon%C3%A9sie-%C3%A0-born%C3%A9o-les-habitants-inquiets-par-les-feux-de-for%C3%AAt"
-      }
-     },
-     {
-      "id": "monde-14ev2eu",
-      "ajout": "2026-12-29T05:39",
-      "heure": "5 h 39",
-      "categorie": "Monde",
-      "titre": "USA / Cuba : le retour d'un bras de fer historique",
-      "resume": "Après de nouvelles frappes de l'armée américaine, Cuba a annoncé la rupture complète de ses relations diplomatiques avec Washington. Cette décision marque une nouvelle escalade majeure dans une rivalité vieille de plusieurs décennies.",
-      "enjeu": "La rupture officielle des liens diplomatiques stoppe les espoirs d'ouverture commerciale entre les deux pays. Cela isole davantage l'économie cubaine et durcit les positions politiques sur le continent américain.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique"
-      }
-     },
-     {
-      "id": "monde-1zown7",
-      "ajout": "2026-12-29T05:21",
-      "heure": "5 h 21",
-      "categorie": "Monde",
-      "titre": "La présidente du Mexique sort de sa position de \"non ingérence\" et appelle au dialogue",
-      "resume": "La présidente Claudia Sheinbaum a rompu avec la neutralité habituelle du Mexique en demandant le respect de la souveraineté cubaine après les frappes américaines. Le pays continue d'appeler à la discussion tout en maintenant ses envois humanitaires de pétrole.",
-      "enjeu": "Le Mexique joue un rôle clé dans l'approvisionnement en énergie de son voisin cubain malgré la pression des États-Unis. La position mexicaine sera déterminante pour l'équilibre diplomatique et les échanges énergétiques régionaux.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-la-pr%C3%A9sidente-du-mexique-sort-de-sa-position-de-non-ing%C3%A9rence-et-appelle-au-dialogue"
-      }
-     },
-     {
-      "id": "monde-qkvgxe",
-      "ajout": "2026-12-29T04:46",
-      "heure": "4 h 46",
-      "categorie": "Monde",
-      "titre": "\"Ce n'est pas vraiment une surprise\" : témoignage et images de Cuba, après les frappes américaines",
-      "resume": "Des frappes aériennes américaines ont ciblé une base militaire dans le port de la capitale cubaine dans la nuit du 27 au 28 décembre. Des témoignages sur place et des vérifications d'images confirment l'ampleur des dégâts matériels causés par l'attaque.",
-      "enjeu": "L'impact des bombardements sur les installations portuaires perturbe la logistique locale et les approvisionnements de base. Cela aggrave la vulnérabilité économique de l'île face au commerce extérieur.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-pas-vraiment-surprise-t%C3%A9moignage-images-cuba-apr%C3%A8s-frappes-am%C3%A9ricaines"
-      }
-     },
-     {
-      "id": "monde-emzfw2",
-      "ajout": "2026-12-29T04:05",
-      "heure": "4 h 05",
-      "categorie": "Monde",
-      "titre": "Après les frappes états-uniennes à Cuba, la guerre des fausses images en ligne",
-      "resume": "Dans la foulée des frappes conduites par les États-Unis à La Havane, la capitale cubaine, dans la nuit du 27 au 28 décembre, de fausses images ont commencé à circuler sur les réseaux sociaux. Décryptage avec la rédaction des Observateurs.",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-apr%C3%A8s-frappes-%C3%A9tats-uniennes-cuba-guerre-fausses-images-ligne"
-      }
-     },
-     {
-      "id": "conomie-vni78r",
-      "ajout": "2026-12-29T04:00",
-      "heure": "4 h 00",
-      "categorie": "Économie",
-      "titre": "Les brèves critiques « essais » du « Monde des livres » : Christian Baudelot, Elie During, Sébastien Malaprade, Rahul Markovits, Montaigne…",
-      "resume": "Comme chaque semaine, notre sélection de parutions récentes, au-delà des titres phares.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-essais-du-monde-des-livres-christian-baudelot-elie-during-sebastien-malaprade-rahul-markovits-montaigne_6826094_3260.html"
-      }
-     },
-     {
-      "id": "monde-5q53nn",
-      "ajout": "2026-12-29T03:49",
-      "heure": "3 h 49",
-      "categorie": "Monde",
-      "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
-      "resume": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé lundi que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Selon la Défense civile, \"des milliers de personnes sont toujours portées disparues\".",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
-      }
-     },
-     {
-      "id": "monde-5d811c",
-      "ajout": "2026-12-29T03:28",
-      "heure": "3 h 28",
-      "categorie": "Monde",
-      "titre": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
-      "resume": "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles et de DCA (défense contre avion). Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civile cubaine.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html"
-      }
-     },
-     {
-      "id": "conomie-1anbj3b",
-      "ajout": "2026-12-29T03:04",
-      "heure": "3 h 04",
-      "categorie": "Économie",
-      "titre": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
-      "resume": "L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
-      }
-     },
-     {
-      "id": "conomie-fx3hv8",
-      "ajout": "2026-12-29T03:03",
-      "heure": "3 h 03",
-      "categorie": "Économie",
-      "titre": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
-      "resume": "La plus haute juridiction administrative a rejeté, lundi 28 décembre, les recours déposés par l’UNSA-Fonction publique contre des décrets de juillet 2025 venus étendre les compétences des préfets.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html"
-      }
-     },
-     {
-      "id": "monde-zeubl7",
-      "ajout": "2026-12-29T02:40",
-      "heure": "2 h 40",
-      "categorie": "Monde",
-      "titre": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
-      "resume": "Le président américain a justifié les frappes aériennes contre La Havane, en assurant que les Cubains étaient en train de se munir de nouveaux armements dans l’objectif de mener des actions contre les Etats-Unis, sans apporter de preuves. Chuck Schumer, le leader des démocrates au Sénat, a dénoncé un « aventurisme…",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html"
-      }
-     },
-     {
-      "id": "monde-ssymeb",
-      "ajout": "2026-12-29T02:39",
-      "heure": "2 h 39",
-      "categorie": "Monde",
-      "titre": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre »,…",
-      "resume": "Le chef de l’Etat cubain s’est exprimé à la télévision cubaine avant de rejoindre une manifestation devant l’ambassade américaine à La Havane. Lors d’une conférence de presse, Donald Trump a justifié les bombardements de lundi matin sur La Havane et envisagé de « ne pas en rester là ».",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html"
-      }
-     },
-     {
-      "id": "france-3v6xm7",
-      "ajout": "2026-12-29T02:26",
-      "heure": "2 h 26",
-      "categorie": "France",
-      "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la…",
-      "resume": "Cette mesure concerne les foyers où les parents gagnent au moins 30 000 euros de revenu par part, et représenterait environ 60 millions d'euros d'économie selon le gouvernement.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-vh1fnn",
-      "ajout": "2026-12-29T02:00",
-      "heure": "2 h 00",
-      "categorie": "Monde",
-      "titre": "Frappe américaine contre Cuba : la chronologie de la montée en tension sous Donald Trump",
-      "resume": "Washington a lancé, dans la nuit du 27 au 28 décembre, une attaque contre le port de La Havane, la dernière étape en date dans la dégradation des relations entre les deux Etats.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/frappe-americaine-contre-cuba-la-chronologie-de-la-montee-en-tension-sous-donald-trump_6826088_4355770.html"
-      }
-     },
-     {
-      "id": "asie-h8exqx",
-      "ajout": "2026-12-29T01:24",
-      "heure": "1 h 24",
-      "categorie": "Asie",
-      "titre": "Puces Nvidia: l'entreprise Megaspeed International inculpée à Singapour",
-      "resume": "Septième société poursuivie dans la vaste enquête singapourienne sur les puces Nvidia, Megaspeed International est accusée d'avoir participé au transfert illégal de 576 serveurs, d'une valeur de près de 162 millions de dollars. Washington soupçonne l'entreprise d'avoir contourné ses restrictions au profit de la Chine.…",
-      "enjeu": "",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261228-puces-nvidia-l-entreprise-megaspeed-international-inculp%C3%A9e-%C3%A0-singapour"
-      }
-     },
-     {
-      "id": "monde-2uscb0",
-      "ajout": "2026-12-29T01:16",
-      "heure": "1 h 16",
-      "categorie": "Monde",
-      "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième…",
-      "resume": "Sur sa chaîne Telegram, le président ukrainien écrit lundi soir que la Russie prévoit « d’envoyer 70 missiles » sur « les infrastructures énergétiques, les infrastructures critiques et en approvisionnement en eau ».",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html"
-      }
-     },
-     {
-      "id": "france-r6j4xg",
-      "ajout": "2026-12-29T00:16",
-      "heure": "0 h 16",
-      "categorie": "France",
-      "titre": "Raisons de sécurité ou volonté de renverser le régime… Pourquoi les Etats-Unis ont-ils attaqué Cuba ?",
-      "resume": "Après des semaines de menaces et d'intimidations, Washington a mené une première frappe \"de précision\" contre son voisin, ennemi de longue date. Une installation militaire a notamment été détruite.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/cuba/raisons-de-securite-ou-volonte-de-renverser-le-regime-pourquoi-les-etats-unis-ont-ils-attaque-cuba_8347007.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-deu48c",
-      "ajout": "2026-12-29T00:00",
-      "heure": "0 h 00",
-      "categorie": "France",
-      "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
-      "resume": "L'incident, inédit depuis la Seconde Guerre mondiale, avait été largement condamné par l'Otan et les pays de l'Union européenne. Le président finlandais a de nouveau souligné lundi la \"gravité\" de l'intrusion aérienne et prévenu son homologue russe \"qu'une telle situation ne devait plus jamais se reproduire\".",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "science-1pioc5c",
-      "ajout": "2026-12-29T00:00",
-      "heure": "0 h 00",
-      "categorie": "Science",
-      "titre": "L’actualité scientifique 2026 vue par « Le Monde » : retrouvez les 24 faits marquants et cinq personnalités de l’année",
-      "resume": "L’espoir d’un vaccin contre le cancer, le survol de la Lune par Artemis-2, des fossiles préhumains au Maroc… (Re)découvrez les temps forts de l’actualité scientifique et médicale, ainsi que les personnalités qui ont laissé leur empreinte sur l’année écoulée.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/28/l-actualite-scientifique-2026-vue-par-le-monde-retrouvez-les-24-faits-marquants-et-cinq-personnalites-de-l-annee_6826075_1650684.html"
-      }
      }
     ],
     "en": {
-     "monde-1thx16j": {
-      "titre": "Donald Trump's strikes on Cuba condemned worldwide, many calls for dialogue",
-      "resume": "The United States hit military targets in the port of Havana in Cuba, sparking strong international reactions. While the UN, China, Iran, and Russia condemn a \"violation\" and an \"aggression\", the European Union called for restraint on Monday, alongside Canada, France, and...",
-      "enjeu": ""
-     },
-     "asie-1xw6ifg": {
-      "titre": "Indonesia: in Borneo, residents worried by wildfires",
-      "resume": "Fires that have ravaged Indonesia for several months have burnt at least 3.5 million hectares. This is the latest report from the monitoring body Nusantara Atlas, which calls the situation unprecedented. The fire season in the country was particularly intense, especially in Borneo. Residents are trying...",
-      "enjeu": ""
-     },
-     "monde-14ev2eu": {
-      "titre": "US / Cuba: the return of a historic standoff",
-      "resume": "Cuba is 145 km away from the Florida coast. Yet these two countries have opposed each other for nearly 70 years. With Monday's US strikes and Havana's announcement that it has cut diplomatic ties with Washington, this historic confrontation now reaches a new...",
-      "enjeu": ""
-     },
-     "monde-1zown7": {
-      "titre": "Mexico's president leaves her \"non-intervention\" stance and calls for dialogue",
-      "resume": "Mexican President Claudia Sheinbaum demanded \"unconditional\" respect for Cuba's sovereignty on Monday and called for dialogue after overnight US strikes against Havana. \"Mexico's position has remained the same for months, the country sent oil as humanitarian aid to Cuba\",...",
-      "enjeu": ""
-     },
-     "monde-qkvgxe": {
-      "titre": "\"It is not really a surprise\": witness account and images from Cuba after the US strikes",
-      "resume": "Overnight on 27 to 28 December, US strikes hit a military site in Havana, Cuba. The Observers editorial team spoke with a resident of the Cuban capital and looked closely at the images shared after the bombing.",
-      "enjeu": ""
-     },
-     "monde-emzfw2": {
-      "titre": "After the US strikes in Cuba, the online battle of fake images",
-      "resume": "Following the strikes carried out by the United States in Havana, the Cuban capital, overnight on 27 to 28 December, fake images began circulating on social media. Analysis with the Observers editorial team.",
-      "enjeu": ""
-     },
-     "conomie-vni78r": {
-      "titre": "Brief non-fiction reviews from \"Le Monde des livres\": Christian Baudelot, Elie During, Sébastien Malaprade, Rahul Markovits, Montaigne...",
-      "resume": "Like every week, here is our selection of recent releases, beyond the leading titles.",
-      "enjeu": ""
-     },
-     "monde-5q53nn": {
-      "titre": "Gaza: the war death toll has reached 75,000, according to the Ministry of Health",
-      "resume": "The Gaza Ministry of Health, run by Hamas, announced on Monday that 75,000 people had been killed in the Palestinian territory since the start of the war sparked by the 7 October 2023 attack. According to Civil Defence, \"thousands of people are still missing\".",
-      "enjeu": ""
-     },
-     "monde-5d811c": {
-      "titre": "With US strikes on Cuba, Donald Trump further disrupts global air traffic",
-      "resume": "Major global aviation authorities banned commercial airliners from flying over Cuban airspace on Monday morning, because of risks from missile fire and anti-aircraft weapons. This disrupts flight routes in the Caribbean and worsens the crisis in Cuban civil aviation.",
-      "enjeu": ""
-     },
-     "conomie-1anbj3b": {
-      "titre": "Bercy reports a new \"data theft\" after an intrusion into its land registry portal",
-      "resume": "Access to the \"cadastre.gouv.fr\" website has been cut off by ministry services since 24 December. The full scale of the stolen information and the number of people affected are still being assessed.",
-      "enjeu": ""
-     },
      "monde-rzgihj": {
       "titre": "AFCON 2027: CAF chief reassures on tournament organisation",
       "resume": "CAF President Patrice Motsepe said he was confident about holding the 2027 Africa Cup of Nations in Kenya, Tanzania and Uganda. However, concerns remain about progress in the preparations.",
@@ -627,6 +577,56 @@
       "titre": "LIVE, Cuba: UN Security Council emergency meeting set for Tuesday at 4 pm",
       "resume": "At the request of China and Russia, the United Nations Security Council is holding an emergency session on Tuesday. The meeting focuses on the military strikes carried out by the United States on Cuban territory.",
       "enjeu": "A crisis meeting at the UN highlights escalating tensions between Washington, Moscow and Beijing. Any diplomatic gridlock between these powers could weaken trade and increase international market volatility."
+     },
+     "monde-15iai48": {
+      "titre": "Congo-Brazzaville: release of Jean-Marie Michel Mokoko and André Okombi Salissa, opposition figures pardoned by President Denis…",
+      "resume": "In Congo-Brazzaville, the president has pardoned two major opposition figures, Jean-Marie Michel Mokoko and André Okombi Salissa. Both were former candidates in the 2016 presidential election and were serving heavy prison sentences.",
+      "enjeu": "This measure could help ease domestic political tensions and reassure foreign partners. What happens next will depend on the real return of these opponents to local public life."
+     },
+     "conomie-c7c7mf": {
+      "titre": "Death of Paul Jorion, the Belgian anthropologist and economist who predicted the subprime crisis",
+      "resume": "Belgian anthropologist and economist Paul Jorion has died. He was particularly known for predicting the subprime financial crisis after studying finance.",
+      "enjeu": "For a business student, his work is a reminder of the need to watch weaknesses in the global financial system to anticipate market shocks."
+     },
+     "monde-19ym7hm": {
+      "titre": "LIVE, Cuba: Donald Trump describes talks led by Marco Rubio with Havana as 'extremely good'",
+      "resume": "Donald Trump described the discussions led by his Secretary of State Marco Rubio with Cuba as very positive. The United States says it has delivered its conditions and keeps constant contact with Cuban officials.",
+      "enjeu": "A shift in US-Cuba relations could alter trade flows in the Caribbean. The outcome will depend on the concessions accepted by Havana in response to American demands."
+     },
+     "monde-1zsta3": {
+      "titre": "Brazil, banned from exporting meat and honey to the European Union, considers 'reciprocity' measures",
+      "resume": "Cut off from exporting meat and honey to the European Union, Brazil criticises a discriminatory move. The government in Brasilia is preparing reciprocal measures and promises to use legal routes to protect its farm sales.",
+      "enjeu": "This dispute directly impacts global agri-food trade and shows how health bans can trigger customs retaliation. If the crisis worsens, Brazilian export flows could seek other outlets, especially in Asia."
+     },
+     "monde-1dm1qcm": {
+      "titre": "Ukrainian capital attacked a few hours before the New Year truce",
+      "resume": "Several explosions shook Kyiv just before the start of a temporary 48-hour truce negotiated by the United States. These strikes show how fragile holiday ceasefires can be.",
+      "enjeu": "Repeated military disruption keeps uncertainty high in European energy and raw materials markets."
+     },
+     "france-1e1uydl": {
+      "titre": "War in Ukraine: Volodymyr Zelensky warns of a Russian 'massive attack' before the New Year truce",
+      "resume": "The Ukrainian president warned that a massive Russian offensive involving around 70 missiles was being prepared before the New Year. This warning comes just before a temporary pause in fighting scheduled until 2 January.",
+      "enjeu": "The intensity of the strikes threatens infrastructure stability and weighs on regional economic forecasts. Attention is focused on whether the announced truce will actually be respected."
+     },
+     "monde-138430n": {
+      "titre": "Senegal: Idrissa Seck returns to politics, aims to form an opposition coalition",
+      "resume": "Former Senegalese Prime Minister Idrissa Seck has announced his return to the political front line. He wants to build a broad opposition alliance to challenge the current president and the parliamentary majority.",
+      "enjeu": "Political realignment in Senegal could affect the country's institutional stability and business climate in the medium term."
+     },
+     "monde-1w1m26h": {
+      "titre": "Cuban crisis: is the UN trapped by the veto power?",
+      "resume": "The UN Security Council held an emergency meeting following US strikes on Cuba. However, the institution faces the American veto power, which limits its ability to take direct action.",
+      "enjeu": "Diplomatic deadlock at the UN illustrates the limits of international institutions in securing areas of trade and geopolitical tension."
+     },
+     "monde-1tzsaeg": {
+      "titre": "Real threat or bluff? What the images of Cuban drones shared by Trump show",
+      "resume": "Donald Trump and his administration supported their strikes on Cuba by releasing images of drones presented as a threat. However, available analyses suggest these images lack context to confirm the scale of the danger.",
+      "enjeu": "Justifying military actions with defence technology threats can worsen regional tensions and disrupt nearby shipping routes."
+     },
+     "france-6j4i72": {
+      "titre": "US strikes on Cuba: at the UN, the United States urged to refrain from further attacks",
+      "resume": "Several UN members asked the United States to stop its strikes on Cuba during an emergency meeting. For its part, Washington says it took action only to counter an immediate military threat.",
+      "enjeu": "This diplomatic crisis fuels uncertainty in Latin America and the Caribbean, an area closely watched by emerging markets."
      }
     },
     "gloss": {
@@ -3832,7 +3832,7 @@
      "advance screenings": "avant-premières",
      "dalai lama": "dalaï-lama",
      "red line": "ligne rouge",
-     "security council": "conseil de sécurité",
+     "security council": "Conseil de sécurité",
      "anti-tank hedgehogs": "hérissons antichars",
      "social media": "réseaux sociaux",
      "state of emergency": "état d'urgence",
@@ -4002,15 +4002,504 @@
      "stock indices": "indices boursiers",
      "tax competition": "concurrence fiscale",
      "un security council": "conseil de sécurité de l'onu",
-     "vote-buying": "achat de voix"
+     "vote-buying": "achat de voix",
+     "retaliatory measures": "mesures de rétorsion",
+     "non-tariff barriers": "barrières non tarifaires",
+     "secretary of state": "secrétaire d'État",
+     "international reactions": "réactions internationales",
+     "political risk": "risque politique",
+     "investor sentiment": "sentiment des investisseurs",
+     "loud explosions": "fortes explosions",
+     "put up for sale": "mettre en vente",
+     "network equipment": "matériel réseau",
+     "supreme court": "Cour suprême",
+     "vote buying": "achat de voix",
+     "non-governmental organisations": "organisations non gouvernementales",
+     "institutional instability": "instabilité institutionnelle",
+     "equity markets": "marchés actions",
+     "trading volumes": "volumes d'échange",
+     "price swings": "variations de cours",
+     "subprime crisis": "crise des subprimes",
+     "veto power": "droit de veto"
     }
    }
   },
   "foot/derniere": {
-   "ts": 1798535779547,
+   "ts": 1798594092344,
    "data": {
-    "maj": "mardi 29 décembre, 16 h 16 (heure de Bandung, mise à jour automatique)",
+    "maj": "mercredi 30 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "europe-1y9ozqj",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Unis contre le racisme » : l'OM dévoile une chanson quelques jours après les sanctions de l'UEFA",
+      "resume": "Quelques jours après les lourdes sanctions de l'UEFA contre l'OM à la suite de violences survenues avant le match contre le Levski Sofia en Ligue Europa, le club phocéen a sorti un titre intitulé « Unis contre le racisme ».",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/-unis-contre-le-racisme-l-om-devoile-une-chanson-quelques-jours-apres-les-sanctions-de-l-uefa/1753791#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1fw5qxj",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Tottenham"
+      ],
+      "fiab": "Très fiable",
+      "titre": "De nouveaux points lâchés mais une deuxième période convaincante : avec ce Tottenham, Roberto De Zerbi peut espérer",
+      "resume": "Tottenham n'a gagné qu'un seul match en décembre, mais la seconde période assez furieuse des Spurs face à Brighton (1-1) suscitera un peu plus d'optimisme autour de l'ère Roberto De Zerbi.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/De-nouveaux-points-laches-mais-une-deuxieme-periode-convaincante-avec-ce-tottenham-roberto-de-zerbi-peut-esperer/1753790#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1ezu0ic",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Benfica s'impose face au Sporting Portugal et inflige une deuxième défaite à Paulo Fonseca",
+      "resume": "Rapidement mené par le Sporting Portugal, Benfica a renversé la situation en première période et l'a emporté (3-1) mardi, lors de la 16e journée de Championnat. C'est la deuxième défaite de Paulo Fonseca avec les Lions.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Benfica-s-impose-face-au-sporting-portugal-et-inflige-une-deuxieme-defaite-a-paulo-fonseca/1753785#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-1niohy5",
+      "date": "2026-12-30",
+      "cat": "Coach",
+      "clubs": [
+       "Chelsea"
+      ],
+      "fiab": "Très fiable",
+      "titre": "« Mon message était mauvais » : malgré ses excuses, Wesley Fofana peut-il se relancer à Chelsea ?",
+      "resume": "Comme le souhaitait l'entraîneur de Chelsea, Xabi Alonso, Wesley Fofana a finalement exprimé des regrets au sujet de l'entretien accordé à Zack Nani, dans l'espoir de calmer la fronde des fans à son encontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/-mon-message-etait-mauvais-malgre-ses-excuses-wesley-fofana-peut-il-se-relancer-a-chelsea/1753761#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-6oe8nm",
+      "date": "2026-12-30",
+      "cat": "Coach",
+      "clubs": [
+       "Arsenal",
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Avec Donnarumma sur le banc, Manchester City concède un nul logique face à Everton",
+      "resume": "Sans Donnarumma, laissé sur le banc après ses bourdes à répétition, Manchester City a concédé un nul face à Everton en Premier League ce mardi soir (0-0). Les Citizens ont montré un pâle visage tout au long de la rencontre et restent à trois points du leader Arsenal. Titulaires, le Français Cherki…",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Avec-donnarumma-sur-le-banc-manchester-city-concede-un-nul-logique-face-a-everton/1753779#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-1rahz2r",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Juventus"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Physique incertain du joueur, besoin de liquidités de la Juve... Pourquoi la piste Yildiz paraît plus simple à conclure pour le PSG que…",
+      "resume": "Décidé à recruter un jeune attaquant dès cet hiver, le PSG pourrait faire une offre à la Juventus pour son international turc Kenan Yildiz. A priori, le club parisien entretient d'autres pistes en parallèle.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Physique-incertain-du-joueur-besoin-de-liquidites-de-la-juve-pourquoi-la-piste-yildiz-parait-plus-simple-a-conclure-pour-le-psg-que-celle-menant-a-nusa/1753777#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1rpmdl1",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Tottenham"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Séduisant et dominateur en seconde période, Tottenham n'était pas loin de surprendre Brighton mais ne prend qu'un point",
+      "resume": "Très dominateur en seconde période, le Tottenham de Roberto De Zerbi a joliment bousculé Brighton (1-1), troisième de Premier League et surprise de la saison.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Seduisant-et-dominateur-en-deuxieme-periode-tottenham-n-etait-pas-loin-de-surprendre-brighton-mais-ne-prend-qu-un-point/1753773#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-39xcgx",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Leeds fait tomber Hull City pour la première fois de la saison à domicile et s'empare provisoirement de la quatrième place",
+      "resume": "Le derby du Yorkshire est revenu à Leeds, assez facile vainqueur de Hull (5-0), après avoir ouvert le score très vite sur penalty. Les Whites sont (provisoirement) quatrièmes après ce huitième succès de la saison.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Leeds-fait-tomber-hull-city-pour-la-premiere-fois-de-la-saison-a-domicile-et-s-empare-provisoirement-de-la-quatrieme-place/1753772#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-g97wvc",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Découvrez les trois épisodes de la série «Luis Enrique : vous ne pouvez pas comprendre !»",
+      "resume": "",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/serie/luis-enrique-vous-ne-pouvez-pas-comprendre/#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-193jt41",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Mercato : Romelu Lukaku vers un départ de Fenerbahçe, qui cherche déjà son remplaçant",
+      "resume": "Taclé par son entraîneur Emre Belözoglu mardi, Romelu Lukaku va vraisemblablement quitter Fenerbahçe cet hiver. Le club turc s'est mis en quête d'un remplaçant, tandis que le Celta Vigo serait intéressé pour le faire venir dans le cadre d'un prêt.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Mercato-romelu-lukaku-vers-un-depart-de-fenerbahce-qui-cherche-deja-son-remplacant/1753764#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-m1o0f6",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Après l'OM, le Levski Sofia saisit à son tour le TAS à la suite des incidents en Ligue Europa",
+      "resume": "Après l'OM, le Levski Sofia a décidé de saisir le Tribunal arbitral du sport (TAS) pour contester les sanctions infligées par l'UEFA à la suite des graves incidents survenus avant le match de Ligue Europa le 26 novembre au Vélodrome.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Apres-l-om-le-levski-sofia-saisit-a-son-tour-le-tas-a-la-suite-des-incidents-en-ligue-europa/1753762#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-dypso5",
+      "date": "2026-12-30",
+      "cat": "Coach",
+      "clubs": [
+       "Tottenham"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Critiqué par son coach De Zerbi, Omar Marmoush répond sur le terrain face à Brighton en Premier League",
+      "resume": "Bien en dessous du niveau qu'il devrait avoir selon son entraîneur Roberto De Zerbi, l'attaquant de Tottenham, Omar Marmoush, a répondu, ce mardi. L'Égyptien a lancé les Spurs face à Brighton en Premier League d'une frappe du gauche.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Critique-par-son-entraineur-omar-marmoush-repond-sur-le-terrain-face-a-brighton-en-premier-league/1753759#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-ghnysm",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Une tête de porc pour lui faire peur: un leader ultra argentin condamné à 10 ans de prison après des menaces contre Di Maria",
+      "resume": "La justice argentine a reconnu coupable et condamné à dix ans de prison le leader d'un groupe de supporters des Newell's Old Boys après ses menaces contre Angel Di Maria en 2024. L'individu avait tenté d'intimider l'ancien joueur du PSG et de la sélection argentine pour le persuader de ne pas…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/une-tete-de-porc-pour-lui-faire-peur-un-leader-ultra-argentin-condamne-a-10-ans-de-prison-apres-des-menaces-contre-di-maria_AV-202612290541.html"
+      }
+     },
+     {
+      "id": "mercato-x3r5m2",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "DIRECT. Mercato: Cherki, Thauvin, Yildiz... toutes les infos et rumeurs mercato du jour",
+      "resume": "Suivez, sur RMC Sport, toutes les infos et rumeurs autour du mercato. Le marché des transferts ouvrira le 1er janvier prochain et sera clôturé le 1er février.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-28-decembre-2026_LN-202612280171.html"
+      }
+     },
+     {
+      "id": "mercato-o0hbmx",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Juventus"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Mercato: qui est Kenan Yildiz, le prodige turc de la Juventus dont le profil plait au PSG",
+      "resume": "Pisté par le Paris Saint-Germain lors du mercato hivernal, Kenan Yildiz n'a presque pas joué de la saison à cause d'une blessure au pied. Mais le Turc de 21 ans, joyau de la Juventus, reste un joueur frisson capable d'endosser des responsabilités et d'évoluer à plusieurs postes. Une pépite rare en…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/mercato-qui-est-kenan-yildiz-le-prodige-turc-de-la-juventus-dont-le-profil-plait-au-psg_AV-202612290534.html"
+      }
+     },
+     {
+      "id": "europe-12k5fkr",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "\"Si c’était une question d’argent...\": le président de Concarneau répond à la polémique sur le prix des places face au PSG",
+      "resume": "Alors que le prix des billets pour le seizième de finale de Coupe de France entre l'US Concarneau et le Paris Saint-Germain, délocalisé au stade du Roudourou à Guingamp, suscite le mécontentement de certains supporters, Jacques Piriou, président de Concarneau, a tenu à répondre aux critiques dans…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/coupe-de-france-si-c-etait-une-question-d-argent-j-aurais-demande-d-aller-jouer-a-paris-le-president-de-concarneau-repond-a-la-polemique-sur-les-prix-des-places-avant-le-16e-de-finale-face-au-psg_AV-202612290526.html"
+      }
+     },
+     {
+      "id": "europe-13iy9h",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Arsenal",
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Everton-Manchester City: les Skyblues accrochés, Cherki et Haaland décevants",
+      "resume": "Après avoir repris des points sur Arsenal ce week-end, Manchester City fait une nouvelle mauvaise opération avec un match nul sur la pelouse d'Everton (0-0), mardi soir. Les hommes d'Enzo Maresca sont à trois points d'Arsenal, qui joue mercredi soir face à Fulham et peut reprendre six points…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/direct-everton-manchester-city-suivez-le-match-de-la-18e-journee-de-premier-league-entre-les-toffees-et-les-skyblues-en-live_LS-202612290432.html"
+      }
+     },
+     {
+      "id": "europe-1lehi2b",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester City"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Kevin De Bruyne",
+      "resume": "Kevin De Bruyne est né le 28 juin 1991 à Tronchiennes (Drongen en flamand). Il joue au football pour Manchester City et l'équipe nationale de Belgique au poste de milieu de terrain. Avec la Belgique, il finit 3e de la Coupe du monde 2018. Il a été champion d'Angleterre trois fois avec Manchester…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/kevin-de-bruyne_DN-202108310524.html"
+      }
+     },
+     {
+      "id": "mercato-mnz1z",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [
+       "Manchester City"
+      ],
+      "fiab": "Rumeur",
+      "titre": "\"Ça sent la fausse bonne idée\": l'After Foot pas emballée par une possible arrivée de Kevin De Bruyne au Paris FC",
+      "resume": "Le Paris FC chercherait à attirer Kevin De Bruyne lors du mercato hivernal selon plusieurs médias mais la piste menant au milieu de terrain belge suscite des réserves chez les consultants de l'émission l'After Foot sur RMC. Kévin Diaz et Maxime Chanot s'interrogent notamment sur la capacité…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/ca-sent-la-fausse-bonne-idee-l-after-foot-pas-emballee-par-une-possible-arrivee-de-kevin-de-bruyne-au-paris-fc_AV-202612290523.html"
+      }
+     },
+     {
+      "id": "europe-6upz2l",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Concarneau-PSG : \"Si c'était un problème d'argent, on aurait joué à Paris\" affirme Jacques Piriou",
+      "resume": "Le président de l'US Concarneau Jacques Piriou était l'invité de l'After Foot qui affronte le PSG samedi 9 janvier en 16e de finale de la Coupe de France. Il justifie notamment le choix du Stade de Roudourou à Guingamp pour accueillir cette rencontre.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/video-concarneau-psg-si-c-etait-un-probleme-d-argent-on-aurait-joue-a-paris-affirme-jacques-piriou_VN-202612290504.html"
+      }
+     },
+     {
+      "id": "coach-ebcmrf",
+      "date": "2026-12-30",
+      "cat": "Coach",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Très fiable",
+      "titre": "\"Qui connaît la réalité?\": Pochettino entretient le flou sur l’affaire Balogun et l’intervention de Trump lors de la Coupe du monde 2026",
+      "resume": "Ancien sélectionneur des États-Unis et désormais en place à Manchester United, Mauricio Pochettino est revenu sur la polémique autour de la suspension de Folarin Balogun lors de la Coupe du monde 2026. Sans commenter directement l’intervention de Donald Trump auprès de la FIFA, le technicien…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/coupe-du-monde/qui-connait-la-realite-pochettino-entretient-le-flou-sur-l-affaire-balogun-et-l-intervention-de-trump-lors-de-la-coupe-du-monde-2026_AV-202612290500.html"
+      }
+     },
+     {
+      "id": "mercato-6qoeon",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "De Bruyne au Paris FC ? \"Ça peut être compliqué pour lui physiquement\" craint Diaz",
+      "resume": "Kevin Diaz réagit à l'info de Foot Mercato qui explique que le Paris FC est très chaud sur le dossier de Kevin De Bruyne. Le consultant de l'After Foot est beaucoup moins chaud…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/video-de-bruyne-au-paris-fc-ca-peut-etre-complique-pour-lui-physiquement-craint-diaz_VN-202612290498.html"
+      }
+     },
+     {
+      "id": "coach-1lnv1g9",
+      "date": "2026-12-30",
+      "cat": "Coach",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Coupe du Monde 2026 : la curieuse sortie de Pochettino sur Trump",
+      "resume": "Depuis son arrivée sur le banc de Manchester United, Mauricio Pochettino n’avait pas encore été amené à s’exprimer publiquement sur le cas Folarin Balogun. L’entraîneur argentin a été questionné ce (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4944022358489742765-coupe-du-monde-2026-la-curieuse-sortie-de-pochettino-sur-trump"
+      }
+     },
+     {
+      "id": "europe-1xgzd22",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Coupe de France, PSG : le président de Concarneau répond à la polémique",
+      "resume": "Le match de Coupe de France prévu entre Concarneau et le PSG (9 janvier) suscite déjà la polémique dans la cité bretonne. Malgré un stade flambant neuf de 3 422 places inauguré en juin dernier, le (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6451822954810569259-coupe-de-france-le-president-de-concarneau-repond-a-la-polemique-contre-le-psg"
+      }
+     },
+     {
+      "id": "coach-12jqlaz",
+      "date": "2026-12-30",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Fulham a identifié un successeur à Alvaro Arbeloa",
+      "resume": "Les débuts d’Alvaro Arbeloa à Fulham ne répondent pas aux attentes. Le club londonien occupe la 18e place après 17 journées et n’a remporté que deux matchs de championnat. L’ancien coach éphémère du (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5817610925091189928-fulham-a-identifie-un-successeur-a-alvaro-arbeloa"
+      }
+     },
+     {
+      "id": "europe-vcwom7",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester City"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Premier League : un tout petit Manchester City déçoit à Everton",
+      "resume": "Avec un Cherki très décevant, et un Rulli préféré à Donnarumma et convaincant, Manchester City a obtenu un pénible match nul sur la pelouse d’Everton (0-0). Les hommes d’Enzo Maresca sont passés à (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6249031128050033499-premier-league-un-tout-petit-manchester-city-decoit-a-everton"
+      }
+     },
+     {
+      "id": "europe-ei2u6e",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Elon Musk cité pour investir à Manchester United",
+      "resume": "Manchester United pourrait accueillir Elon Musk parmi ses futurs actionnaires. Selon le Daily Mail, l’entrepreneur américain, fondateur de Tesla et de SpaceX, figure parmi les investisseurs (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2226424810938355471-elon-musk-cite-pour-investir-a-manchester-united"
+      }
+     },
+     {
+      "id": "mercato-1xnxjoi",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "« Luis Campos a réussi à changer les mentalités au PSG » : les grandes révélations de José Boto",
+      "resume": "Après deux saisons couronnées de six titres à Flamengo, José Boto a décidé de tourner la page brésilienne. Dans un long entretien exclusif accordé à Foot Mercato, le dirigeant portugais révèle les (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8093464635427185081-luis-campos-a-reussi-a-changer-les-mentalites-au-psg-les-grandes-revelations-de-jose-boto"
+      }
+     },
+     {
+      "id": "europe-11nyv4q",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester City",
+       "Tottenham"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Premier League : Leeds colle une manita à Hull City, Tottenham accroche Brighton",
+      "resume": "Alors que Manchester City se déplace actuellement à Everton, Leeds s’est largement imposé sur la pelouse de Hull City, dans ce derby du Yorkshire. Les visiteurs ont rapidement pris les commandes grâce (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3159627122351000423-premier-league-leeds-colle-une-manita-a-hull-city-tottenham-accroche-brighton"
+      }
+     },
+     {
+      "id": "europe-kuv4t9",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "Marseille",
+       "OL"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Coupe de France : une probable interdiction de déplacement pour les supporters de l’OL face à Endoume",
+      "resume": "La rencontre entre l’US Marseille Endoume et l’Olympique Lyonnais, comptant pour les seizièmes de finale de la Coupe de France, a été classée à hauts risques (4/5) par la DNLH. À une dizaine de jours (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2956883360636275904-coupe-de-france-une-probable-interdiction-de-deplacement-pour-les-supporters-de-lol-face-a-endoume"
+      }
+     },
+     {
+      "id": "mercato-kxei2b",
+      "date": "2026-12-30",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Ilias Akhomach prêté avec obligation d’achat à Valence",
+      "resume": "Nous vous en informions il y a deux jours, Ilias Akhomach est maintenant un joueur de Valence. Un accord de prêt avec obligation d’achat (3,5 M€ + 20 % sur un potentiel futur transfert) a été trouvé (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5096231275953557843-ilias-akhomach-prete-avec-obligation-dachat-a-valence"
+      }
+     },
+     {
+      "id": "europe-2r7hgg",
+      "date": "2026-12-30",
+      "cat": "Europe",
+      "clubs": [
+       "PSG",
+       "Juventus"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Juventus : Kenan Yildiz est d’accord pour rejoindre le PSG !",
+      "resume": "Le PSG est intéressé par Kenan Yildiz, mais l’international turc ne compte pas forcer son départ de la Juventus. Même s’il est ouvert à une arrivée à Paris, il entend respecter les exigences de son (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a1346969725594659416-juventus-kenan-yildiz-est-daccord-pour-rejoindre-le-psg"
+      }
+     },
      {
       "id": "europe-12vj5tp",
       "date": "2026-12-29",
@@ -4409,482 +4898,15 @@
        "titre": "L'Équipe — Football",
        "url": "https://www.lequipe.fr/Football/Article/Somme-de-s-excuser-apres-son-interview-avec-zack-nani-wesley-fofana-pourrait-quitter-chelsea/1753611#at_medium=RSS_feeds"
       }
-     },
-     {
-      "id": "coach-1blp863",
-      "date": "2026-12-29",
-      "cat": "Coach",
-      "clubs": [
-       "Manchester City"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Devenu second rôle à Manchester City, peu en confiance avec son entraîneur Enzo Maresca, Rayan Cherki s'interroge sur son avenir",
-      "resume": "La relation entre Enzo Maresca et le milieu international français de Manchester City Rayan Cherki, pourtant performant sur ses dernières apparitions, ne s'est visiblement pas soignée après les courtes vacances de Noël.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Devenu-second-role-a-manchester-city-peu-en-confiance-avec-son-entraineur-rayan-cherki-s-interroge-sur-son-avenir/1753591#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ligue 1-9hpqtp",
-      "date": "2026-12-29",
-      "cat": "Ligue 1",
-      "clubs": [
-       "PSG",
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "L'OM va retrouver les chemins de l'entraînement au complet, avant de se déplacer à Brest en Ligue 1",
-      "resume": "Deuxième de Ligue 1 derrière le PSG, Marseille reprend le fil de sa saison après la trêve hivernale, ce mardi. Bruno Genesio pourra compter sur tous ses éléments.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/L-om-va-retrouver-les-chemins-de-l-entrainement-au-complet-avant-de-se-deplacer-a-brest-en-ligue-1/1753594#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ligue 1-fcpg0w",
-      "date": "2026-12-29",
-      "cat": "Ligue 1",
-      "clubs": [
-       "Lyon",
-       "OL"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Avant d'affronter Le Mans en Ligue 1 et avec beaucoup d'absents, une reprise en public pour les joueurs de l'OL",
-      "resume": "Lyon a décidé d'ouvrir sa reprise au public, mardi au Groupama Training Center. Une première cette saison.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Avant-d-affronter-le-mans-en-ligue-1-et-avec-beaucoup-d-absents-une-reprise-en-public-pour-les-joueurs-de-l-ol/1753593#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-oifnyw",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [
-       "Naples"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Kevin De Bruyne vers un départ au PSV Eindhoven",
-      "resume": "Arrivé à Naples à l'été 2025, Kevin De Bruyne va selon toute vraisemblance quitter le club italien pour rejoindre le PSV Eindhoven. Les parties cherchent encore à trouver un accord définitif.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Kevin-de-bruyne-vers-un-depart-au-psv-eindhoven/1753589#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-cv0uc",
-      "date": "2026-12-29",
-      "cat": "Mercato",
-      "clubs": [
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "« C'est dangereux si De Lange se blesse » : l'OM et sa drôle de doublure Théo Vermot, qui n'a encore jamais joué un match chez les pros",
-      "resume": "Désireux de prolonger Jeffrey De Lange, l'OM ne semble pas avoir érigé la quête d'un second gardien en priorité hivernale. Le numéro 2 reste Théo Vermot, bientôt 30 ans et aucun match en pro au compteur, une situation insolite pour le cador de L1.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/-c-est-dangereux-si-de-lange-se-blesse-l-om-et-sa-drole-de-doublure-theo-vermot-qui-n-a-encore-jamais-joue-un-match-chez-les-pros/1753582#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-esy6da",
-      "date": "2026-12-29",
-      "cat": "Coach",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "La série documentaire « Luis Enrique : vous ne pouvez pas comprendre ! » disponible sur le site de L'Équipe",
-      "resume": "En ligne sur L'Équipe explore, le documentaire en trois épisodes, « Luis Enrique : vous ne pouvez pas comprendre ! », plonge en immersion dans le travail et l'intimité du coach espagnol lors de sa première saison sur le banc du PSG.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/La-serie-documentaire-luis-enrique-vous-ne-pouvez-pas-comprendre-disponible-sur-le-site-de-l-equipe/1753579#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-ntqldg",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Dans ma tête ils se sont mis d'accord\": l'étonnante théorie d'un joueur sénégalais après la panenka ratée de Brahim Diaz en finale de la…",
-      "resume": "Mamadou Sarr est revenu sur la panenka ratée de Brahim Diaz en finale de la CAN 2025 au micro de Canal+ Sport Afrique. À l'image de Younès Belhanda sur RMC courant octobre, le défenseur sénégalais suspecte Brahim Diaz et Edouard Mendy de s'être mis d'accord pour rater cette tentative sur penalty.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-d-afrique-des-nations/dans-ma-tete-ils-se-sont-mis-d-accord-l-etonnante-theorie-d-un-joueur-senegalais-apres-la-panenka-ratee-de-brahim-diaz-en-finale-de-la-can-2025_AV-202612280518.html"
-      }
-     },
-     {
-      "id": "mercato-3stgm3",
-      "date": "2026-12-29",
-      "cat": "Mercato",
-      "clubs": [
-       "Chelsea"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Chelsea: interview avec Zack Nani, huées des fans et agacement de Xabi Alonso… le bras de fer qui pousse Wesley Fofana vers la sortie",
-      "resume": "En difficulté à Chelsea, Wesley Fofana est désormais dans le viseur de son coach Xabi Alonso et d’une partie des supporters en raison d’un entretien récemment accordé au streameur Zack Nani. Les tensions actuelles pourraient entraîner le départ du défenseur français lors du mercato hivernal.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/chelsea-interview-avec-zack-nani-huees-des-fans-et-agacement-de-xabi-alonso-le-bras-de-fer-qui-pousse-wesley-fofana-vers-la-sortie_AV-202612280510.html"
-      }
-     },
-     {
-      "id": "coach-1f9uycs",
-      "date": "2026-12-29",
-      "cat": "Coach",
-      "clubs": [
-       "Barça",
-       "Barcelone"
-      ],
-      "fiab": "Très fiable",
-      "titre": "FC Barcelone",
-      "resume": "Le FC Barcelone, ou Barça, est un club de football espagnol fondé en 1899, situé en Catalogne. L'équipe, surnommée Blaugrana, évolue au Camp Nou, stade de près de 100.000 places. A son palmarès, 26 titres de champion d'Espagne, 31 Coupes du roi, cinq Ligues des champions notamment. Xavi est…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/liga/fc-barcelone_DN-202304140698.html"
-      }
-     },
-     {
-      "id": "mercato-1lhwvak",
-      "date": "2026-12-29",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Barça",
-       "Barcelone"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Football: les U13 du PSG éliminent les pépites du Barça et s'offrent un chambrage XXL après la qualification",
-      "resume": "En quart de finale de LaLiga FC Futures, les jeunes U13 du Paris Saint-Germain ont éliminé le FC Barcelone (2-1). En fin de rencontre, l'ambiance entre les deux équipes est devenue électrique, les titis parisiens s'étant permis quelques provocations après leur belle qualification.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/football-les-u13-du-psg-s-offre-les-pepites-du-barca-et-s-offre-un-chambrage-xxl-apres-la-qualification_AV-202612280508.html"
-      }
-     },
-     {
-      "id": "mercato-2kjne5",
-      "date": "2026-12-29",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Juventus"
-      ],
-      "fiab": "Rumeur",
-      "titre": "\"Vraiment une top recrue\": l’After Foot emballé par la perspective de voir Kenan Yildiz rejoindre le PSG",
-      "resume": "Selon La Gazzetta dello Sport, le PSG s’activerait pour tenter de recruter Kenan Yildiz, le milieu offensif de la Juventus, afin de renforcer son secteur offensif lors du mercato d’hiver. Pour les membres de l’After Foot sur RMC, le Turc de 21 ans a le profil idoine pour venir compenser les longues…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/vraiment-une-top-recrue-l-after-foot-emballe-par-la-perspective-de-voir-kenan-yildiz-rejoindre-le-psg_AV-202612280501.html"
-      }
-     },
-     {
-      "id": "europe-ojs2ze",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Neymar est le dernier crack né au Brésil\", Lula a-t-il raison ?",
-      "resume": "Le président de Brésil Lula a poussé un coup de gueule sur la formation au Brésil. \"On a pas de Mbappé ou de Dembele. Neymar est le dernier crack né au Brésil\" a-t-il regretté. Où sont passés les cracks brésiliens ? Kevin Diaz et Maxime Chanot en débattent dans l'After Foot.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/video-neymar-est-le-dernier-crack-ne-au-bresil-lula-a-t-il-raison_VN-202612280500.html"
-      }
-     },
-     {
-      "id": "ldc-1kd3fr8",
-      "date": "2026-12-29",
-      "cat": "LDC",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "La course aux 1000 buts de Ronaldo est-elle fantastique ou pathétique ?",
-      "resume": "Présent ce lundi à la cérémonie des Globe Soccer Awards, Cristiano Ronaldo a évoqué son objectif d'atteindre les 1000 buts qu'il mettra même au-dessus de sa première Ligue des champions. Fantastique ou pathétique ? Le débat fait rage dans l'After Foot entre Maxime Chanot et Kevin Diaz.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/video-la-course-au-1000-buts-de-ronaldo-est-elle-fantastique-ou-pathetique_VN-202612280488.html"
-      }
-     },
-     {
-      "id": "europe-19ghpvy",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "\"Un grand rendez-vous nous est volé\": les ultras de Concarneau boycottent l'affiche de Coupe de France face au PSG",
-      "resume": "Les Konk Kerne Fans 1911, principale association de supporters de l'US Concarneau, ne seront pas au stade de Roudourou pour assister au seizième de finale face au Paris Saint-Germain le 9 janvier. Agacés par la délocalisation à Guingamp ainsi que par les prix proposés pour assister à la rencontre,…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/coupe-de-france/un-grand-rendez-vous-nous-est-vole-les-ultras-de-concarneau-boycottent-l-affiche-de-coupe-de-france-face-au-psg_AV-202612280486.html"
-      }
-     },
-     {
-      "id": "europe-1b1q6ld",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Des jeunes du PSG provoquent un scandale dans un tournoi en Espagne",
-      "resume": "Le Paris Saint-Germain continue de faire parler dans le tournoi réservé aux jeunes de moins de 13 ans LaLiga FC Futures, organisé en Espagne. Après un excellent parcours en phase de poules, les jeunes (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a2237946865552239229-des-jeunes-du-psg-provoquent-un-scandale-dans-un-tournoi-en-espagne"
-      }
-     },
-     {
-      "id": "europe-1l5v4h9",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [
-       "Lens"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Lens : la réponse cash d’Ismaëlo Ganiou sur son avenir",
-      "resume": "À 21 ans, Ismaëlo Ganiou est considéré comme l’un des meilleurs talents en devenir du RC Lens. Jeune défenseur central candidat aux Bleus, l’Artésien voit son nom être régulièrement cité dans le (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8100057713902349024-lens-la-reponse-cash-dismaelo-ganiou-sur-son-avenir"
-      }
-     },
-     {
-      "id": "europe-1tbd4us",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [
-       "Chelsea"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Chelsea : les tensions explosent avec Wesley Fofana, poussé vers la sortie cet hiver",
-      "resume": "Entre les tensions avec Xabi Alonso, la fracture avec les supporters et son refus de présenter des excuses, Wesley Fofana traverse une période particulièrement délicate à Chelsea. Les dirigeants (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4927390249818181144-chelsea-les-tensions-explosent-avec-wesley-fofana-pousse-vers-la-sortie-cet-hiver"
-      }
-     },
-     {
-      "id": "mercato-9ivhi",
-      "date": "2026-12-29",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Juventus"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : le prix réclamé par la Juventus pour Kenan Yildiz",
-      "resume": "Et si c’était lui ? Depuis hier, l’Italie ne parle que de ça : le PSG serait prêt à formuler une offre majeure à la Juventus Turin pour lui arracher son milieu offensif turc Kenan Yildiz. Côté (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a864821722944310063-psg-le-prix-reclame-par-la-juventus-pour-kenan-yildiz"
-      }
-     },
-     {
-      "id": "europe-cirzlg",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Officiel",
-      "titre": "Al-Qadsiah annonce le décès de l’épouse de Julián Quiñones",
-      "resume": "Terrible nouvelle pour Julián Quiñones. Le club saoudien d’Al-Qadsiah a publié ce lundi 28 décembre un message officiel pour annoncer le décès de l’épouse de son attaquant de 29 ans, Ana Gabriela. (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5126882603849558448-al-qadsiah-annonce-le-deces-de-lepouse-de-julian-quinones"
-      }
-     },
-     {
-      "id": "europe-yu3y6j",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Le Franco-Ivoirien Davy Gui agite le Besiktas et la Premier League",
-      "resume": "Parti de Dijon et de France à 19 ans après seulement 12 apparitions en National, Davy Gui est en train de se faire un nom au Portugal sous les couleurs d’Alverca. Après un premier exercice (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3860520930022946454-le-franco-ivoirien-davy-gui-agite-le-besiktas-et-la-premier-league"
-      }
-     },
-     {
-      "id": "europe-tzeqgo",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "QSI, Red Bull, City Football Group… la Serie A est le futur eldorado des multipropriétés",
-      "resume": "Selon nos informations, plusieurs fonds d’investissement et groupes internationaux multiplient les démarches pour racheter des clubs en Italie. Red Bull ou encore Black Knight Football Club (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8648136058868732325-qsi-red-bull-city-football-group-la-serie-a-est-le-futur-eldorado-des-multiproprietes"
-      }
-     },
-     {
-      "id": "europe-1vqvtjf",
-      "date": "2026-12-29",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "L’agent d’Endrick fait le point sur son avenir",
-      "resume": "L’avenir d’Endrick au Real Madrid continue d’alimenter les discussions. En marge de la cérémonie des Globe Soccer Awards, Giovanni Branchini, l’agent de l’attaquant brésilien, est revenu sur l’intérêt (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6765206841084159199-lagent-dendrick-fait-le-point-sur-son-avenir"
-      }
-     },
-     {
-      "id": "mercato-11jl4rp",
-      "date": "2026-12-29",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Angers annonce l’arrivée de Formose Mendy",
-      "resume": "Angers SCO tient son nouveau renfort défensif. Le club angevin a officialisé l’arrivée de Formose Mendy, prêté par le FC Lorient jusqu’à la fin de la saison. Âgé de 25 ans, le défenseur central (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a605656462642811423-angers-annonce-larrivee-de-formose-mendy"
-      }
-     },
-     {
-      "id": "mercato-bzqwvc",
-      "date": "2026-12-29",
-      "cat": "Mercato",
-      "clubs": [
-       "Atlético"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Strasbourg : une recrue estivale très proche de Boca Juniors",
-      "resume": "Le passage de Mateo Del Blanco en France pourrait déjà toucher à sa fin. Arrivé au RC Strasbourg à l’été 2026 en provenance du Club Atlético Unión de Santa Fe, le latéral gauche de 22 ans serait (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a4470462671724636285-strasbourg-une-recrue-estivale-tres-proche-de-boca-juniors"
-      }
-     },
-     {
-      "id": "europe-12w8n3o",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Méthode de travail bien ciblée, proximité mais rudesse lorsqu'il n'est pas écouté : malgré le classement catastrophique de Manchester…",
-      "resume": "Mauricio Pochettino tente d'imposer son style à Manchester United, mélange d'exigence et de souplesse, dans un club qui est sorti de la zone rouge en Premier League après sa victoire contre Nottingham Forest dimanche (2-0).",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Methode-de-travail-bien-ciblee-proximite-mais-rudesse-lorsqu-il-n-est-pas-ecoute-malgre-le-classement-catastrophique-de-manchester-united-mauricio-pochettino-s-est-mue-en-dresseur-de-diables/1753434#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-1gef6aw",
-      "date": "2026-12-28",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Paulo Duarte quitte son poste de sélectionneur de Guinée pour salaires impayés",
-      "resume": "Le Portugais Paulo Duarte a démissionné de son poste de sélectionneur de la Guinée en raison de « plusieurs mois de salaires impayés », a annoncé le technicien, dimanche.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Paulo-duarte-quitte-son-poste-de-selectionneur-de-guinee-pour-salaires-impayes/1753484#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-122u0f9",
-      "date": "2026-12-28",
-      "cat": "Europe",
-      "clubs": [
-       "Arsenal"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Une circulation de balle qui endort, une défense secouée et, au bout du compte, deux points envolés : rattrapé par Crystal Palace, Arsenal…",
-      "resume": "Incapable de gagner chez le dernier, Crystal Palace, et médiocre offensivement, Arsenal a seulement remporté 2 de ses 9 derniers matches toutes compétitions confondues.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Une-circulation-de-balle-qui-endort-une-defense-secouee-arsenal-est-a-la-peine/1753456#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-qqi7is",
-      "date": "2026-12-28",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Walter Mazzarri limogé par l'Iraklis Salonique",
-      "resume": "Six mois après son arrivée, Walter Mazzarri a été limogé de son poste d'entraîneur de l'Iraklis Salonique, ce week-end, en raison des mauvais résultats du club grec, dixième du Championnat.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Walter-mazzarri-limoge-par-l-iraklis-salonique/1753477#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-n25grq",
-      "date": "2026-12-28",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Tony Popovic quitte son poste et n'est plus sélectionneur de l'Australie",
-      "resume": "Tony Popovic a décidé de quitter son poste de sélectionneur de l'Australie, a annoncé la Fédération australienne (FFA), ce lundi. L'Australien de 53 ans devrait diriger un club dont l'identité n'a pas été précisée.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Tony-popovic-quitte-son-poste-et-n-est-plus-selectionneur-de-l-australie/1753473#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ligue 1-3q7ko6",
-      "date": "2026-12-28",
-      "cat": "Ligue 1",
-      "clubs": [
-       "Lille",
-       "LOSC"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Qualification pour les play-offs en C1, remontée vers les premières places en L1 : le menu de début d'année de Lille s'annonce copieux",
-      "resume": "À l'arrêt en fin d'année, le LOSC, qui reprend l'entraînement ce lundi, a bien l'intention de vite rebondir, avec pour objectifs de continuer sa route en C1 et de remonter vers les premières places en Championnat.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Qualification-pour-les-play-offs-en-c1-remontee-vers-les-premieres-places-en-l1-le-menu-de-debut-d-annee-de-lille-s-annonce-copieux/1753418#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-5stmmk",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [
-       "OL"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Encore des blessés et un mercato à bien négocier : l'OL veut oublier la fin de l'année 2026",
-      "resume": "Freiné par les blessures de longue durée et ses manques dans la finition, l'OL, en quête d'un avant-centre en prêt, voire d'un milieu, reprend ce lundi matin avec l'envie de repartir sur de nouvelles bases en 2027.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Apres-une-fin-d-annee-contrariee-l-ol-veut-aborder-2027-dans-une-meilleure-dynamique-et-avec-un-effectif-renforce/1753414#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-7hhpla",
-      "date": "2026-12-28",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Globe Soccer Awards 2026: à quelle heure et sur quelle chaîne TV regarder la cérémonie de remise des trophées",
-      "resume": "Qui s'apprête à succéder à Ousmane Dembélé ? La 17e cérémonie des Globe Soccer Awards prendra place ce lundi après-midi dans le luxueux hôtel Atlantis The Palm de Dubaï où la crême de la crême du football mondial est attendu (Ronaldo, Mbappé, Yamal...). A quelle heure et sur quelle chaîne TV…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/globe-soccer-awards-a-quelle-heure-et-sur-quelle-chaine-tv-regarder-la-ceremonie-de-remise-des-trophees_AV-202612280198.html"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1798535966869,
+   "ts": 1798594513878,
    "data": {
-    "maj": "mardi 29 décembre, 16 h 16 (heure de Bandung, mise à jour automatique)",
+    "maj": "mercredi 30 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4892,14 +4914,14 @@
       "nom": "S&P 500",
       "quoi": "Les 500 plus grandes entreprises américaines. Ton ETF S&P 500 le copie.",
       "moteurs": "Résultats des grandes entreprises américaines, taux de la Fed, taux de change euro/dollar.",
-      "p1m": 1.66,
+      "p1m": 1.31,
       "p1a": null,
-      "note": "Indice de clôture du 28 décembre : 7 418,97 $ (Yahoo Finance).",
-      "recent": "L'indice américain a cédé 0,16 % lors de la séance du 28 décembre, terminant à 7 418,97 $. Il conserve néanmoins une progression de 1,66 % sur l'ensemble du mois écoulé.",
+      "note": "Indice de clôture du 29 décembre : 7 393,40 $ (Yahoo Finance).",
+      "recent": "L'indice américain a reculé de 0,34 % le 29 décembre à 7 393,40 $. Sur un mois glissant, il conserve néanmoins une avancée de 1,31 %.",
       "scenarios": {
-       "haussier": "Si les investisseurs américains privilégient la solidité économique générale, le cours pourrait repartir à la hausse.",
-       "baissier": "Si les incertitudes liées aux frappes militaires à Cuba augmentent la nervosité générale, le marché pourrait poursuivre son repli.",
-       "surveiller": "Le climat géopolitique international et les retombées de la réunion du Conseil de sécurité de l'ONU."
+       "haussier": "Si la baisse du pétrole allège les coûts des entreprises américaines, alors l'indice pourrait reprendre sa dynamique positive.",
+       "baissier": "Si les tensions diplomatiques internationales ravivent la nervosité à Wall Street, alors le S&P 500 pourrait effacer ses gains mensuels.",
+       "surveiller": "La clôture annuelle des marchés américains."
       }
      },
      {
@@ -4907,14 +4929,14 @@
       "nom": "Stoxx Europe 600",
       "quoi": "600 grandes et moyennes entreprises européennes. Ton ETF Stoxx 600 le copie.",
       "moteurs": "Économie européenne, taux de la BCE, banques et industrie.",
-      "p1m": 2.87,
-      "p1a": 12.4,
-      "note": "Indice de clôture du 29 décembre : 662,31 € (Yahoo Finance).",
-      "recent": "L'indice européen a progressé de 0,12 % le 29 décembre pour atteindre 662,31 €. Sur une période d'un mois, il affiche une progression solide de 2,87 %.",
+      "p1m": 2.74,
+      "p1a": null,
+      "note": "Indice de clôture du 28 décembre : 661,52 € (Yahoo Finance).",
+      "recent": "Le Stoxx Europe 600 a terminé en hausse de 0,68 % à 661,52 € lors de sa dernière séance. Sa performance sur un mois atteint ainsi 2,74 %.",
       "scenarios": {
-       "haussier": "Si les valeurs industrielles européennes maintiennent leur dynamique récente, la tendance positive pourrait se poursuivre.",
-       "baissier": "Si les inquiétudes sur la compétitivité industrielle face à la concurrence chinoise pèsent sur le moral, l'indice pourrait reculer.",
-       "surveiller": "Les données macroéconomiques européennes et les orientations commerciales de l'industrie allemande."
+       "haussier": "Si la détente sur les prix de l'énergie soutient la rentabilité des firmes européennes, alors l'indice pourra poursuivre sa progression.",
+       "baissier": "Si le conflit à l'Est de l'Europe ou les différends commerciaux avec le Brésil s'enveniment, alors l'indice risque de corriger.",
+       "surveiller": "Le respect effectif du cessez-le-feu de 48 heures en Ukraine."
       }
      },
      {
@@ -4925,11 +4947,11 @@
       "p1m": -2.29,
       "p1a": null,
       "note": "Cours de clôture du 28 décembre : 56,77 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "L'ETF représentatif a reculé de 0,60 % le 28 décembre pour clôturer à 56,77 $. Sa performance sur un mois ressort en baisse de 2,29 %.",
+      "recent": "L'ETF représentatif a cédé 0,60 % le 28 décembre pour s'établir à 56,77 $. Il affiche une baisse de 2,29 % sur l'ensemble du mois écoulé.",
       "scenarios": {
-       "haussier": "Si l'attractivité des places asiatiques majeures comme Tokyo ou Séoul se diffuse aux autres pays en développement, un rebond est envisageable.",
-       "baissier": "Si les turbulences politiques en Asie du Sud-Est ou la baisse de la bourse de Jakarta accentuent les retraits, la baisse pourrait continuer.",
-       "surveiller": "La stabilité institutionnelle régionale et l'orientation des flux de capitaux internationaux."
+       "haussier": "Si la baisse du baril de pétrole profite aux économies émergentes importatrices d'énergie, alors le segment pourrait rebondir.",
+       "baissier": "Si les incertitudes politiques au Brésil et en Thaïlande incitent à la prudence, alors la défiance envers les marchés émergents persistera.",
+       "surveiller": "L'impact des sanctions commerciales européennes sur les exportations brésiliennes."
       }
      },
      {
@@ -4940,11 +4962,11 @@
       "p1m": -5.74,
       "p1a": null,
       "note": "Cours de clôture du 28 décembre : 141,85 $ (Yahoo Finance).",
-      "recent": "L'action a terminé la séance du 28 décembre sur une note stable à +0,01 %, s'établissant à 141,85 $. Elle reste toutefois en repli de 5,74 % sur un mois.",
+      "recent": "Le titre s'est stabilisé lors de la séance du 28 décembre avec une micro-hausse de 0,01 % à 141,85 $. Sur un mois, la valeur accuse un repli de 5,74 %.",
       "scenarios": {
-       "haussier": "Si l'intérêt pour les valeurs de puces électroniques reprend après le repli récent, le titre pourrait rebondir.",
-       "baissier": "Si le secteur technologique subit de nouvelles prises de bénéfices dans le sillage du Nasdaq, le cours pourrait baisser.",
-       "surveiller": "La dynamique d'ensemble du secteur des semi-conducteurs au niveau mondial."
+       "haussier": "Si la demande d'équipements pour l'intelligence artificielle continue de tirer le secteur, alors le cours pourrait amorcer une reprise.",
+       "baissier": "Si les restrictions commerciales internationales pèsent davantage sur la chaîne tech, alors la pression vendeuse pourrait continuer.",
+       "surveiller": "Le sentiment général sur le secteur technologique américain après le repli du Nasdaq."
       }
      },
      {
@@ -4955,11 +4977,11 @@
       "p1m": 7.84,
       "p1a": null,
       "note": "Cours de clôture du 28 décembre : 274,04 $ (Yahoo Finance).",
-      "recent": "Le titre a légèrement fléchi de 0,06 % le 28 décembre pour finir à 274,04 $. Il conserve une avance marquée de 7,84 % sur les trente derniers jours.",
+      "recent": "L'action a terminé la séance du 28 décembre sur une note quasi stable à 274,04 $ (-0,06 %). Elle présente une solide hausse mensuelle de 7,84 %.",
       "scenarios": {
-       "haussier": "Si la confiance des consommateurs et la demande de services en ligne restent bien orientées, la hausse pourrait continuer.",
-       "baissier": "Si la baisse globale observée sur les valeurs technologiques s'accentue, le cours pourrait consolider ses gains.",
-       "surveiller": "Les indicateurs de consommation mondiale et le comportement du secteur technologique américain."
+       "haussier": "Si la consommation liée aux fêtes et les services en ligne restent bien orientés, alors le titre peut consolider ses sommets récents.",
+       "baissier": "Si les prises de bénéfices s'étendent sur les valeurs de croissance américaines, alors le cours pourrait corriger une partie de son gain mensuel.",
+       "surveiller": "La résistance du pouvoir d'achat des ménages en fin d'année."
       }
      },
      {
@@ -4970,11 +4992,11 @@
       "p1m": 2.26,
       "p1a": null,
       "note": "Cours de clôture du 28 décembre : 682,01 $ (Yahoo Finance).",
-      "recent": "L'action a baissé de 0,51 % lors de la séance du 28 décembre pour clôturer à 682,01 $. Sur un mois, sa performance reste positive avec un gain de 2,26 %.",
+      "recent": "Le cours a fléchi de 0,51 % le 28 décembre pour finir à 682,01 $. Sa progression sur un mois reste positive avec un gain de 2,26 %.",
       "scenarios": {
-       "haussier": "Si le volume des transactions commerciales et des voyages internationaux se maintient à un niveau élevé, le titre pourrait repartir vers le haut.",
-       "baissier": "Si les perturbations des routes aériennes et les tensions mondiales freinent les flux marchands, le cours pourrait reculer.",
-       "surveiller": "L'activité générale des échanges marchands et les déplacements internationaux."
+       "haussier": "Si le volume des transactions internationales demeure soutenu, alors le titre pourrait reprendre sa marche en avant.",
+       "baissier": "Si les frictions sur le commerce mondial freinent les échanges transfrontaliers, alors la valeur pourrait stagner.",
+       "surveiller": "L'évolution des flux commerciaux internationaux."
       }
      },
      {
@@ -4982,14 +5004,14 @@
       "nom": "Air Liquide",
       "quoi": "Le leader mondial des gaz industriels et médicaux.",
       "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
-      "p1m": -3.03,
-      "p1a": 27.6,
-      "note": "Cours de clôture du 29 décembre : 186,14 € (Yahoo Finance).",
-      "recent": "Le cours a cédé 0,21 % le 29 décembre pour se fixer à 186,14 €. Sur un mois glissant, la valeur accuse une diminution de 3,03 %.",
+      "p1m": -2.82,
+      "p1a": null,
+      "note": "Cours de clôture du 28 décembre : 186,54 € (Yahoo Finance).",
+      "recent": "Le titre a progressé de 0,29 % lors de la séance du 28 décembre à 186,54 €. Sur un mois glissant, l'action enregistre toutefois une baisse de 2,82 %.",
       "scenarios": {
-       "haussier": "Si la demande en gaz pour les grands secteurs industriels résiste, une reprise progressive pourrait intervenir.",
-       "baissier": "Si le ralentissement de l'appareil industriel en Allemagne et en Europe s'accentue, la valorisation pourrait rester sous pression.",
-       "surveiller": "L'évolution de la production industrielle sur le continent européen."
+       "haussier": "Si la décrue des cours du gaz et du pétrole réduit les coûts de production, alors le groupe industriel pourrait regagner du terrain.",
+       "baissier": "Si l'activité industrielle européenne ralentit sous le coup des incertitudes géopolitiques, alors le cours continuera de s'effriter.",
+       "surveiller": "La stabilité des coûts de l'énergie en Europe."
       }
      },
      {
@@ -5000,11 +5022,11 @@
       "p1m": 15.92,
       "p1a": null,
       "note": "Cours de clôture du 28 décembre : 729,11 $ (Yahoo Finance).",
-      "recent": "L'action a enregistré un recul de 1,06 % lors de la séance du 28 décembre à 729,11 $. Elle affiche cependant une très forte hausse de 15,92 % sur un mois.",
+      "recent": "L'action a enregistré un repli de 1,06 % à 729,11 $ le 28 décembre. Elle conserve néanmoins une très forte progression de 15,92 % sur un mois.",
       "scenarios": {
-       "haussier": "Si l'engagement sur les plateformes numériques et les recettes publicitaires demeurent vigoureux, la progression pourrait reprendre.",
-       "baissier": "Si des arbitrages conduisent les investisseurs à sécuriser les gains exceptionnels du mois, le titre pourrait corriger davantage.",
-       "surveiller": "Le sentiment des investisseurs à l'égard des grandes plateformes du numérique."
+       "haussier": "Si les investisseurs continuent de plébisciter les leaders des technologies numériques, alors la tendance haussière reprendra son cours.",
+       "baissier": "Si les arbitrages de fin d'année déclenchent des ventes de sécurité après une forte hausse, alors le titre pourrait corriger.",
+       "surveiller": "Les flux d'investissements sur les géants de la tech américaine."
       }
      },
      {
@@ -5015,11 +5037,11 @@
       "p1m": 5.53,
       "p1a": null,
       "note": "Cours de clôture du 28 décembre : 290,16 $ (Yahoo Finance).",
-      "recent": "Le titre a abandonné 0,94 % le 28 décembre pour se situer à 290,16 $. Sur l'ensemble du mois, sa trajectoire reste positive avec une avance de 5,53 %.",
+      "recent": "Le titre a baissé de 0,94 % le 28 décembre pour clôturer à 290,16 $. Sur le mois écoulé, sa performance s'établit en hausse de 5,53 %.",
       "scenarios": {
-       "haussier": "Si les marchés américains retrouvent un élan favorable sur les valeurs du secteur Internet, le cours pourrait remonter.",
-       "baissier": "Si la baisse du Nasdaq se prolonge sous l'effet des tensions géopolitiques, l'action pourrait subir de nouvelles pressions vendeuses.",
-       "surveiller": "L'orientation générale des indices technologiques à New York."
+       "haussier": "Si les avancées de l'intelligence artificielle renforcent les perspectives des services web, alors le cours repartira à la hausse.",
+       "baissier": "Si le repli généralisé du Nasdaq entraîne l'ensemble du secteur, alors l'action risque de tester ses supports récents.",
+       "surveiller": "La clôture de la séance technologique américaine."
       }
      },
      {
@@ -5027,14 +5049,14 @@
       "nom": "ASML",
       "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
       "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
-      "p1m": 9.35,
-      "p1a": 44.46,
-      "note": "Cours de clôture du 29 décembre : 1 310,00 € (Yahoo Finance).",
-      "recent": "Le titre a progressé de 0,92 % le 29 décembre pour terminer à 1 310,00 €. Sur une période d'un mois, il affiche une hausse appréciable de 9,35 %.",
+      "p1m": 8.35,
+      "p1a": null,
+      "note": "Cours de clôture du 28 décembre : 1 298,00 € (Yahoo Finance).",
+      "recent": "Le groupe néerlandais a bondi de 2,06 % lors de la séance du 28 décembre pour atteindre 1 298,00 €. Sa hausse sur un mois s'élève à 8,35 %.",
       "scenarios": {
-       "haussier": "Si la demande mondiale pour les équipements avancés de fabrication de puces reste soutenue, la tendance haussière pourrait se confirmer.",
-       "baissier": "Si les frictions commerciales internationales entraînent de nouvelles barrières sur le matériel de haute technologie, le cours pourrait fléchir.",
-       "surveiller": "Les annonces relatives aux flux d'exportation de matériel technologique vers les marchés asiatiques."
+       "haussier": "Si les fabricants de semi-conducteurs maintiennent des commandes élevées pour leurs usines, alors la progression du cours pourra se poursuivre.",
+       "baissier": "Si les barrières réglementaires et géopolitiques autour des équipements tech européens se durcissent, alors la valeur pourrait freiner son élan.",
+       "surveiller": "Les mesures européennes touchant les infrastructures et équipements télécoms."
       }
      }
     ],
@@ -5083,962 +5105,99 @@
    }
   },
   "marches/indices": {
-   "ts": 1798535779547,
+   "ts": 1798594092344,
    "data": {
-    "maj": "mardi 29 décembre, 16 h 16 (heure de Bandung, mise à jour automatique)",
+    "maj": "mercredi 30 décembre, 8 h 28 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
-      "valeur": "8 405,03 €",
-      "variation": "+0,05 %",
-      "date": "2026-12-29",
-      "v": 0.05
+      "valeur": "8 401,16 €",
+      "variation": "+0,23 %",
+      "date": "2026-12-28",
+      "v": 0.23
      },
      {
       "nom": "Stoxx Europe 600",
-      "valeur": "662,31 €",
-      "variation": "+0,12 %",
-      "date": "2026-12-29",
-      "v": 0.12
+      "valeur": "661,52 €",
+      "variation": "+0,68 %",
+      "date": "2026-12-28",
+      "v": 0.68
      },
      {
       "nom": "S&P 500",
-      "valeur": "7 418,97 $",
-      "variation": "−0,16 %",
-      "date": "2026-12-28",
-      "v": -0.16
+      "valeur": "7 393,40 $",
+      "variation": "−0,34 %",
+      "date": "2026-12-29",
+      "v": -0.34
      },
      {
       "nom": "Nasdaq",
-      "valeur": "25 090,63 $",
-      "variation": "−0,38 %",
-      "date": "2026-12-28",
-      "v": -0.38
+      "valeur": "24 936,33 $",
+      "variation": "−0,61 %",
+      "date": "2026-12-29",
+      "v": -0.61
      },
      {
       "nom": "Dow Jones",
-      "valeur": "50 481,92 $",
-      "variation": "−0,11 %",
-      "date": "2026-12-28",
-      "v": -0.11
+      "valeur": "50 455,94 $",
+      "variation": "−0,05 %",
+      "date": "2026-12-29",
+      "v": -0.05
      },
      {
       "nom": "Nikkei (Tokyo)",
-      "valeur": "60 755,81 JPY",
-      "variation": "+1,35 %",
-      "date": "2026-12-29",
-      "v": 1.35
+      "valeur": "61 091,58 JPY",
+      "variation": "+1,91 %",
+      "date": "2026-12-30",
+      "v": 1.91
      },
      {
       "nom": "Kospi (Séoul)",
-      "valeur": "5 238,44 KRW",
-      "variation": "+1,93 %",
-      "date": "2026-12-29",
-      "v": 1.93
+      "valeur": "5 162,82 KRW",
+      "variation": "+0,46 %",
+      "date": "2026-12-30",
+      "v": 0.46
      },
      {
       "nom": "Jakarta (IHSG)",
-      "valeur": "5 120,60 IDR",
-      "variation": "−1,03 %",
-      "date": "2026-12-29",
-      "v": -1.03
+      "valeur": "5 173,86 IDR",
+      "variation": "−0,30 %",
+      "date": "2026-12-28",
+      "v": -0.3
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "88,87 $",
-      "variation": "−1,42 %",
-      "date": "2026-12-29",
-      "v": -1.42
+      "valeur": "86,51 $",
+      "variation": "−4,04 %",
+      "date": "2026-12-30",
+      "v": -4.04
      },
      {
       "nom": "Euro / dollar",
-      "valeur": "1,0679",
-      "variation": "−0,18 %",
-      "date": "2026-12-29",
-      "v": -0.18
+      "valeur": "1,0627",
+      "variation": "−0,46 %",
+      "date": "2026-12-30",
+      "v": -0.46
      }
     ]
    }
   },
   "agenda/evenements": {
-   "ts": 1798535779547,
+   "ts": 1798594092344,
    "data": {
     "__enc": 1,
-    "salt": "1pFqZt+YbzPmobsPXyCJZQ==",
-    "iv": "MlVY8XLxwYpx3Ihl",
-    "ct": "gSBZIx7CU3jir2EYIYy1kw9w/pWzaXZglGwy7kg/OIN6bVcyGyEf0QcHgJQyhLYM+SKqlcYIV1jDuvwnwzqSYjfpIsLkyXQquBOskz30cvKJkkzKVaNFI1szrswbYZZclOGgpyqIvqXOWc7OgGTnvmZ6yzeuCvgW0PYjxOIqKuC+UyQWLfY="
+    "salt": "iLcLO7FVAw4rE701C5qS5w==",
+    "iv": "wkQvWoOZz67pJxRa",
+    "ct": "TCpdz4XdPEDXK0CAWNkv4lGbhvIERNIY9OvLB64Qs/BNhhd7Td8hTZRyc3Hb8tcunF40i6fD6sdJSlWcCNnaCSoAhLe8mQ7FV9HiOjVv3IcC5EQlNZvJyeDzNOtPccBXkD5lyPfv0MQp0Kui0iCCKBMYwiIKoT42MsB9EQKxvy/Sann8+APLTA=="
    }
   },
   "paris/spot": {
-   "ts": 1798536159208,
+   "ts": 1798594686710,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "mardi 29 décembre 2026 à 10:16",
+    "maj": "mercredi 30 décembre 2026 à 02:28",
     "sources": []
-   }
-  },
-  "briefs/2026-12-13": {
-   "ts": 1797128065894,
-   "data": {
-    "date": "2026-12-13",
-    "maj": "2026-12-13, 9 h (heure de Bandung, rédigé par Gemini)",
-    "actu": [
-     {
-      "categorie": "Monde · Commerce international",
-      "titre": "Pacte commercial entre l'Inde et le Canada",
-      "resume": "Le Canada et l'Inde ont conclu un accord bilatéral de libre-échange qualifié d'historique. Ce traité vise à plus que doubler les flux commerciaux entre les deux nations partenaires. Il marque également une relance des relations diplomatiques, fragilisées depuis 2023 à la suite de tensions entourant la communauté sikh au Canada.",
-      "enjeu": "Pour tes études en commerce international, cet accord illustre comment la diplomatie économique peut relancer les flux bilatéraux. Il renforce aussi le rôle de l'Inde dans les chaînes d'approvisionnement des pays émergents.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
-      }
-     },
-     {
-      "categorie": "Asie · Économie et éducation",
-      "titre": "Objectifs de formation au Vietnam",
-      "resume": "Le Vietnam enregistre un taux de scolarisation en primaire supérieur à 98 %, l'un des plus élevés d'Asie du Sud-Est. Les autorités visent désormais une croissance économique à deux chiffres pour le pays. Pour y parvenir et atteindre le statut de pays à revenu supérieur, l'accent est mis sur la qualification de la jeunesse malgré plusieurs défis éducatifs persistants.",
-      "enjeu": "En tant qu'étudiant à Bandung, suivre l'essor de l'Asie du Sud-Est est primordial pour comprendre l'évolution de la main-d'œuvre régionale. Cela peut modifier la compétitivité industrielle des pays émergents voisins.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261212-au-vietnam-les-d%C3%A9fis-de-l-%C3%A9ducation-malgr%C3%A9-la-gratuit%C3%A9-de-l-%C3%A9cole"
-      }
-     },
-     {
-      "categorie": "Économie · Finance internationale",
-      "titre": "Le Brésil diversifie ses dettes avec les Panda bonds",
-      "resume": "Le Brésil a émis des obligations dénommées Panda bonds en monnaie chinoise, le yuan. Le président Lula souhaite élargir les sources de capitaux pour son gouvernement. Cette stratégie cherche à limiter la dépendance financière envers les États-Unis alors que les pressions de Washington augmentent sur les alliés de Pékin.",
-      "enjeu": "Cette démarche montre l'usage grandissant des devises alternatives au dollar dans le financement des pays émergents. Cela impacte directement la géopolitique monétaire et les flux de capitaux internationaux.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html"
-      }
-     },
-     {
-      "categorie": "Économie · Cybersécurité",
-      "titre": "Cyberattaques contre plusieurs ministères français",
-      "resume": "Les ministères français de la santé, du travail et de l'économie ont subi des cyberattaques récentes. Les autorités précisent qu'aucun vol de données n'a été constaté durant ces incidents. Peu avant, la CNIL avait pointé du doigt des failles aux finances publiques après des intrusions estivales ayant touché près d'un million d'usagers.",
-      "enjeu": "La sécurisation des réseaux administratifs et d'entreprises devient un enjeu de résilience majeur pour les économies européennes. Cela souligne l'importance des investissements dans l'infrastructure numérique et les logiciels fiables.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
-      }
-     },
-     {
-      "categorie": "Monde · Politique et budget",
-      "titre": "Démission du chef du gouvernement en Belgique",
-      "resume": "Le Premier ministre belge Bart De Wever a remis sa démission en raison d'une impasse politique sur le budget de l'État. Les partenaires de coalition s'opposaient sur l'équilibre à trouver entre nouvelles rentrées fiscales et coupes dans les dépenses publiques. Le souverain avait refusé un précédent départ quelques semaines plus tôt.",
-      "enjeu": "Cette instabilité budgétaire rappelle les difficultés de gouvernance en Europe face à la discipline budgétaire. Cela peut nourrir l'attentisme des investisseurs sur les actifs européens cotés.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
-      }
-     }
-    ],
-    "marches": {
-     "titre": "Séance mitigée entre rebond technologique à Wall Street et repli en Asie",
-     "resume": "La séance du 11 décembre 2026 montre des écarts marqués selon les zones géographiques. À Wall Street, le Nasdaq a progressé de 1,09 % à 23 587,96 $ et le S&P 500 a pris 0,28 % à 7 066,17 $, tandis que le Dow Jones a cédé 0,31 % à 48 993,88 $. En Europe, le Stoxx Europe 600 a reculé de 0,64 % à 643,67 € et le CAC 40 a perdu 0,37 % à 8 230,29 €. Les places asiatiques ont nettement baissé avec le Nikkei à -3,76 % (57 564,61 JPY), le Kospi à -5,36 % (5 064,32 KRW) et l'indice de Jakarta (IHSG) à -2,22 % (5 194,49 IDR). Sur les matières premières et les devises, le pétrole Brent a chuté de 6,00 % à 84,77 $ et l'euro s'est déprécié de 1,19 % face au dollar à 1,0762.",
-     "indices": [
-      {
-       "nom": "CAC 40",
-       "valeur": "8 230,29 €",
-       "variation": "−0,37 %",
-       "note": ""
-      },
-      {
-       "nom": "Stoxx Europe 600",
-       "valeur": "643,67 €",
-       "variation": "−0,64 %",
-       "note": "Le marché européen recule de 0,64 % à 643,67 €, tout en conservant un gain de 10,72 % sur un an."
-      },
-      {
-       "nom": "S&P 500",
-       "valeur": "7 066,17 $",
-       "variation": "+0,28 %",
-       "note": "L'indice américain progresse légèrement de 0,28 % à 7 066,17 $, restant sur une baisse de 7,26 % sur un mois."
-      },
-      {
-       "nom": "Nasdaq",
-       "valeur": "23 587,96 $",
-       "variation": "+1,09 %",
-       "note": "Le secteur technologique américain s'est démarqué positivement avec une avance de 1,09 % à 23 587,96 $."
-      },
-      {
-       "nom": "Dow Jones",
-       "valeur": "48 993,88 $",
-       "variation": "−0,31 %",
-       "note": ""
-      },
-      {
-       "nom": "Nikkei (Tokyo)",
-       "valeur": "57 564,61 JPY",
-       "variation": "−3,76 %",
-       "note": ""
-      },
-      {
-       "nom": "Kospi (Séoul)",
-       "valeur": "5 064,32 KRW",
-       "variation": "−5,36 %",
-       "note": ""
-      },
-      {
-       "nom": "Jakarta (IHSG)",
-       "valeur": "5 194,49 IDR",
-       "variation": "−2,22 %",
-       "note": "La bourse locale indonésienne a terminé la dernière séance en net repli de 2,22 % à 5 194,49 IDR."
-      },
-      {
-       "nom": "Pétrole Brent",
-       "valeur": "84,77 $",
-       "variation": "−6,00 %",
-       "note": "Le baril a enregistré une lourde chute de 6,00 % pour terminer à 84,77 $."
-      },
-      {
-       "nom": "Euro / dollar",
-       "valeur": "1,0762",
-       "variation": "−1,19 %",
-       "note": ""
-      }
-     ],
-     "aSuivre": {
-      "texte": "Les marchés devront digérer la chute marquée des cours du pétrole et le repli appuyé des bourses asiatiques. Il faudra suivre si le rebond des valeurs technologiques américaines parvient à soutenir les indices mondiaux. Cela influencera directement le comportement de tes lignes diversifiées en Europe et aux États-Unis.",
-      "scenarios": {
-       "hausse": "Si la dynamique positive des grandes valeurs technologiques américaines se prolonge, alors le S&P 500 et les marchés d'actions pourraient stabiliser leurs pertes récentes.",
-       "baisse": "Si la correction observée en Asie et les incertitudes budgétaires européennes pèsent sur le sentiment général, alors les indices Stoxx Europe 600 et Marchés émergents pourraient rester sous pression."
-      }
-     },
-     "concept": {
-      "titre": "Panda bonds",
-      "texte": "Un Panda bond est une obligation émise sur le marché intérieur chinois par un émetteur étranger, libellée en yuans. Cela permet à un État ou une entreprise internationale de lever de la dette directement auprès des investisseurs locaux en Chine. L'émetteur cherche souvent à diversifier ses sources de financement pour éviter de dépendre exclusivement du dollar américain. Récemment, le gouvernement brésilien a justement utilisé ce mécanisme pour émettre de la dette en yuans afin de réduire son exposition aux canaux de crédit traditionnels des États-Unis."
-     },
-     "sources": [
-      {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
-      },
-      {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261212-au-vietnam-les-d%C3%A9fis-de-l-%C3%A9ducation-malgr%C3%A9-la-gratuit%C3%A9-de-l-%C3%A9cole"
-      },
-      {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/economie/article/2026/12/12/avec-les-panda-bonds-le-bresil-emprunte-en-yuans-pour-reduire-sa-dependance-aux-etats-unis_6821188_3234.html"
-      },
-      {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
-      },
-      {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
-      }
-     ]
-    },
-    "mensuel": null,
-    "en": {
-     "actu": [
-      {
-       "titre": "Trade pact between India and Canada",
-       "resume": "Canada and India have concluded a bilateral free trade agreement described as historic. This treaty aims to more than double trade flows between the two partner nations. It also marks a restart in diplomatic relations, which were weakened since 2023 following tensions around the Sikh community in Canada.",
-       "enjeu": "For your studies in international trade, this agreement shows how economic diplomacy can revive bilateral flows. It also strengthens India's role in the supply chains of emerging countries."
-      },
-      {
-       "titre": "Training goals in Vietnam",
-       "resume": "Vietnam has a primary school enrolment rate of over 98%, one of the highest in South-East Asia. The authorities now aim for double-digit economic growth for the country. To achieve this and reach high-income country status, the focus is on training young people despite several ongoing educational challenges.",
-       "enjeu": "As a student in Bandung, following the rise of South-East Asia is essential to understand changes in the regional workforce. This could change the industrial competitiveness of neighbouring emerging countries."
-      },
-      {
-       "titre": "Brazil diversifies its debts with Panda bonds",
-       "resume": "Brazil has issued bonds called Panda bonds in Chinese currency, the yuan. President Lula wants to expand funding sources for his government. This strategy aims to limit financial dependence on the United States as pressure from Washington increases on Beijing's allies.",
-       "enjeu": "This move shows the growing use of alternative currencies to the dollar to finance emerging countries. It directly affects monetary geopolitics and international capital flows."
-      },
-      {
-       "titre": "Cyberattacks hit several French ministries",
-       "resume": "The French ministries of health, labour, and the economy were hit by recent cyberattacks. The authorities state that no data theft was found during these incidents. Shortly before, the CNIL pointed out flaws in public finances after summer intrusions affected nearly 1 million users.",
-       "enjeu": "Securing administrative and corporate networks is becoming a major resilience issue for European economies. This highlights the importance of investments in digital infrastructure and reliable software."
-      },
-      {
-       "titre": "Resignation of the head of government in Belgium",
-       "resume": "Belgian Prime Minister Bart De Wever has resigned due to a political stalemate over the state budget. The coalition partners disagreed on the balance between new tax revenues and cuts in public spending. The king had rejected an earlier resignation a few weeks ago.",
-       "enjeu": "This fiscal instability highlights governance difficulties in Europe regarding fiscal discipline. It could encourage a wait-and-see attitude among investors towards listed European assets."
-      }
-     ],
-     "marches": {
-      "titre": "Mixed session between tech rebound on Wall Street and retreat in Asia",
-      "resume": "The session on 11 December 2026 shows clear differences across geographical areas. On Wall Street, the Nasdaq rose by 1.09% to $23,587.96 and the S&P 500 gained 0.28% to $7,066.17, while the Dow Jones fell by 0.31% to $48,993.88. In Europe, the Stoxx Europe 600 fell by 0.64% to €643.67 and the CAC 40 lost 0.37% to €8,230.29. Asian markets dropped sharply, with the Nikkei down 3.76% (57,564.61 JPY), the Kospi down 5.36% (5,064.32 KRW), and the Jakarta index (IHSG) down 2.22% (5,194.49 IDR). In commodities and currencies, Brent crude oil dropped by 6.00% to $84.77 and the euro fell by 1.19% against the dollar to 1.0762.",
-      "aSuivre": {
-       "texte": "Markets will have to absorb the sharp fall in oil prices and the steep decline in Asian stock markets. Investors will watch whether the rebound in US tech stocks can support global indices. This will directly influence how your diversified holdings in Europe and the United States behave.",
-       "scenarios": {
-        "hausse": "If the positive trend in major US tech stocks continues, the S&P 500 and equity markets could stabilise their recent losses.",
-        "baisse": "If the correction seen in Asia and European budget uncertainties weigh on general sentiment, the Stoxx Europe 600 and Emerging Markets indices could remain under pressure."
-       }
-      },
-      "concept": {
-       "titre": "Panda bonds",
-       "texte": "A Panda bond is a bond issued on the Chinese domestic market by a foreign issuer and denominated in yuan. This allows a foreign state or international company to raise debt directly from local investors in China. The issuer often aims to diversify its funding sources to avoid relying solely on the US dollar. Recently, the Brazilian government used this exact mechanism to issue debt in yuan to reduce its exposure to traditional credit channels in the United States."
-      }
-     },
-     "mensuel": null,
-     "gloss": {
-      "pact": "pacte, accord",
-      "concluded": "conclu",
-      "described": "décrit, qualifié",
-      "treaty": "traité",
-      "double": "doubler",
-      "partner": "partenaire",
-      "nations": "nations, pays",
-      "restart": "relance, reprise",
-      "around": "autour de, environ",
-      "sikh": "sikh",
-      "community": "communauté",
-      "your": "votre, vos",
-      "studies": "études",
-      "how": "comment",
-      "diplomacy": "diplomatie",
-      "revive": "relancer, ranimer",
-      "strengthens": "renforce",
-      "india's": "de l'Inde",
-      "training": "formation",
-      "goals": "objectifs",
-      "vietnam": "Vietnam",
-      "primary": "primaire",
-      "school": "école",
-      "enrolment": "scolarisation, inscription",
-      "rate": "taux",
-      "one": "un, l'un",
-      "highest": "le plus élevé",
-      "south-east": "sud-est",
-      "now": "actuellement, maintenant",
-      "aim": "viser, objectif",
-      "double-digit": "à deux chiffres",
-      "growth": "croissance",
-      "achieve": "atteindre, réaliser",
-      "reach": "atteindre",
-      "high-income": "à haut revenu",
-      "status": "statut, rang",
-      "focus": "se concentrer, priorité",
-      "ongoing": "en cours",
-      "educational": "éducatif",
-      "challenges": "défis, enjeux",
-      "student": "étudiant, élève",
-      "bandung": "Bandung",
-      "rise": "hausse, montée",
-      "essential": "essentiel",
-      "understand": "comprendre",
-      "changes": "changements, évolutions",
-      "regional": "régional",
-      "workforce": "main-d'œuvre",
-      "change": "changement",
-      "competitiveness": "compétitivité",
-      "neighbouring": "voisin",
-      "brazil": "Brésil",
-      "diversifies": "diversifie",
-      "debts": "dettes",
-      "panda": "panda",
-      "bonds": "obligations",
-      "issued": "émis",
-      "called": "appelé, dénommé",
-      "chinese": "chinois",
-      "yuan": "yuan",
-      "president": "président",
-      "lula": "Lula",
-      "wants": "veut, souhaite",
-      "expand": "élargir, développer",
-      "funding": "financement",
-      "sources": "sources",
-      "strategy": "stratégie",
-      "limit": "limiter",
-      "dependence": "dépendance",
-      "pressure": "pression",
-      "increases": "augmente",
-      "beijing's": "de Pékin",
-      "allies": "alliés",
-      "move": "initiative, mesure",
-      "growing": "croissant",
-      "use": "utilisation, usage",
-      "currencies": "devises, monnaies",
-      "affects": "affecte, influence",
-      "monetary": "monétaire",
-      "geopolitics": "géopolitique",
-      "cyberattacks": "cyberattaques",
-      "hit": "toucher, frapper",
-      "french": "français",
-      "ministries": "ministères",
-      "health": "santé",
-      "labour": "travail, emploi",
-      "recent": "récent",
-      "state": "État, étatique",
-      "theft": "vol",
-      "found": "trouvé, constaté",
-      "incidents": "incidents",
-      "shortly": "peu après, bientôt",
-      "cnil": "CNIL",
-      "pointed": "pointé du doigt",
-      "flaws": "failles, défauts",
-      "summer": "été",
-      "intrusions": "intrusions",
-      "affected": "touché, affecté",
-      "nearly": "près de, presque",
-      "million": "million",
-      "users": "utilisateurs",
-      "corporate": "d'entreprise, privé",
-      "networks": "réseaux",
-      "resilience": "résilience",
-      "issue": "enjeu, problème",
-      "economies": "économies",
-      "importance": "importance",
-      "reliable": "fiable",
-      "software": "logiciel",
-      "resigned": "démissionné",
-      "stalemate": "impasse",
-      "coalition": "coalition",
-      "partners": "partenaires",
-      "disagreed": "en désaccord",
-      "balance": "équilibre, solde",
-      "ago": "il y a",
-      "fiscal": "budgétaire, fiscal",
-      "governance": "gouvernance",
-      "regarding": "concernant",
-      "discipline": "discipline",
-      "encourage": "encourager, inciter",
-      "wait-and-see": "attentisme",
-      "attitude": "attitude, posture",
-      "listed": "coté en bourse",
-      "rebound": "rebond",
-      "retreat": "recul, repli",
-      "clear": "clair, net",
-      "differences": "différences, écarts",
-      "geographical": "géographique",
-      "areas": "zones, régions",
-      "dropped": "chuté, baissé",
-      "index": "indice",
-      "ihsg": "IHSG",
-      "absorb": "absorber",
-      "prices": "prix, cours",
-      "steep": "abrupte, forte",
-      "stock": "action, titre",
-      "watch": "surveiller, observer",
-      "whether": "si",
-      "stocks": "actions, valeurs",
-      "diversified": "diversifié",
-      "holdings": "participations, avoirs",
-      "behave": "se comporter",
-      "positive": "positif, favorable",
-      "trend": "tendance",
-      "stabilise": "se stabiliser",
-      "correction": "correction",
-      "uncertainties": "incertitudes",
-      "general": "général",
-      "sentiment": "sentiment, climat",
-      "under": "sous, selon",
-      "bond": "obligation",
-      "issuer": "émetteur",
-      "denominated": "libellé",
-      "allows": "permet",
-      "avoid": "éviter",
-      "relying": "compter sur",
-      "solely": "uniquement",
-      "recently": "récemment",
-      "brazilian": "brésilien",
-      "used": "utilisé",
-      "mechanism": "mécanisme",
-      "reduce": "réduire",
-      "exposure": "exposition",
-      "traditional": "traditionnel",
-      "credit": "crédit",
-      "channels": "canaux, circuits",
-      "spain": "Espagne",
-      "nine": "neuf",
-      "years": "ans, années",
-      "abroad": "à l'étranger",
-      "arrival": "arrivée",
-      "ahead": "devant, en avance",
-      "potential": "potentiel",
-      "madrid": "Madrid",
-      "return": "retour, rendement",
-      "revives": "relance, ravive",
-      "remained": "resté, demeuré",
-      "influences": "influence",
-      "driver": "moteur, vecteur",
-      "eurozone": "zone euro",
-      "turnaround": "redressement, retournement",
-      "alliances": "alliances",
-      "stir": "susciter, agiter",
-      "spanish": "espagnol",
-      "sabyl": "Sabyl",
-      "ghoussoub": "Ghoussoub",
-      "i": "je",
-      "am": "suis",
-      "lebanese": "libanais",
-      "can't": "ne peut pas",
-      "manage": "gérer, réussir",
-      "french-lebanese": "franco-libanais",
-      "writer": "écrivain",
-      "shared": "partagé",
-      "thoughts": "réflexions, avis",
-      "identity": "identité",
-      "detailed": "détaillé",
-      "feeling": "sentiment",
-      "caught": "pris, coincé",
-      "fully": "pleinement, totalement",
-      "integrated": "intégré",
-      "neither": "ni, aucun",
-      "lebanon": "Liban",
-      "nor": "ni",
-      "account": "récit, compte",
-      "explores": "explore, analyse",
-      "complex": "complexe",
-      "experience": "expérience",
-      "split": "divisé, partagé",
-      "dual": "double",
-      "belonging": "appartenance",
-      "millions": "millions",
-      "diasporas": "diasporas",
-      "connected": "connecté, lié",
-      "shed": "jeter, apporter",
-      "light": "lumière, éclairage",
-      "close": "étroit, proche",
-      "ties": "liens, relations",
-      "middle": "Moyen",
-      "east": "Orient",
-      "education": "éducation",
-      "schooling": "scolarisation",
-      "region": "région",
-      "investing": "investir",
-      "youth": "jeunesse",
-      "must": "doit, devoir",
-      "turn": "transformer, tourner",
-      "massive": "massif",
-      "market-ready": "adapté au marché",
-      "skills": "compétences",
-      "success": "succès, réussite",
-      "model": "modèle",
-      "higher": "supérieur, plus élevé",
-      "value-added": "à valeur ajoutée",
-      "sign": "signe, signal",
-      "signed": "signé",
-      "partnership": "partenariat",
-      "relaunches": "relance",
-      "damaged": "endommagé",
-      "barriers": "barrières, obstacles",
-      "should": "devrait",
-      "pick": "prendre, choisir",
-      "speed": "vitesse",
-      "significantly": "significativement",
-      "women": "femmes",
-      "karyn": "Karyn",
-      "nishimura-poup": "Nishimura-Poup",
-      "e": "e",
-      "her": "son, sa",
-      "book": "livre",
-      "journalist": "journaliste",
-      "daily": "quotidien",
-      "life": "vie",
-      "she": "elle",
-      "analyses": "analyse",
-      "weight": "poids",
-      "rigid": "rigide",
-      "unspoken": "implicite, tacite",
-      "norms": "normes",
-      "frame": "encadrer, structurer",
-      "personal": "personnel",
-      "professional": "professionnel",
-      "lives": "vies",
-      "integrating": "intégrer",
-      "japanese": "japonais",
-      "topic": "sujet, thème",
-      "ages": "âges",
-      "social": "social",
-      "productivity": "productivité",
-      "world's": "du monde, mondial",
-      "fourth-largest": "quatrième plus grand",
-      "progress": "progrès, avancée",
-      "repair": "réparation",
-      "project": "projet",
-      "limoges": "Limoges",
-      "town": "ville",
-      "hall": "mairie, hôtel de ville",
-      "faces": "fait face à",
-      "urgent": "urgent",
-      "large-scale": "à grande échelle",
-      "badly": "gravement, lourdement",
-      "fire": "incendie",
-      "protests": "manifestations, contestations",
-      "october": "octobre",
-      "race": "course",
-      "building's": "du bâtiment",
-      "facade": "façade",
-      "unexpected": "imprévu, inattendu",
-      "cost": "coût",
-      "damage": "dégâts, dommages",
-      "depend": "dépendre",
-      "consolidation": "consolidation, renforcement",
-      "deadlines": "délais, échéances",
-      "even": "même",
-      "reconstruction": "reconstruction",
-      "costs": "coûts",
-      "debris": "décombres, débris",
-      "right": "juste, droit",
-      "next": "prochain, à côté",
-      "my": "mon, ma",
-      "grandson": "petit-fils",
-      "blast": "explosion, déflagration",
-      "killed": "tué",
-      "property": "propriété, immobilier",
-      "tragedy": "tragédie",
-      "such": "tel, comme",
-      "hungary": "Hongrie",
-      "bulgaria": "Bulgarie",
-      "offered": "offert, proposé",
-      "aid": "aide, assistance",
-      "severe": "grave, sévère",
-      "accidents": "accidents",
-      "disrupt": "perturber",
-      "trigger": "déclencher",
-      "solidarity": "solidarité",
-      "investigations": "enquêtes",
-      "need": "besoin, nécessité",
-      "identify": "identifier",
-      "failures": "défaillances, échecs",
-      "assess": "évaluer",
-      "site's": "du site",
-      "activity": "activité",
-      "israel": "Israël",
-      "ultra-orthodox": "ultra-orthodoxe",
-      "party": "parti",
-      "criticises": "critique",
-      "yair": "Yair",
-      "lapid": "Lapid",
-      "working": "travailler",
-      "shabbat": "shabbat",
-      "criticised": "critiqué",
-      "claims": "affirmations, revendications",
-      "conducted": "mené, conduit",
-      "talks": "pourparlers, discussions",
-      "life-or-death": "vital, capital",
-      "show": "montrer, spectacle",
-      "religious": "religieux",
-      "weaken": "affaiblir",
-      "governing": "au pouvoir, dirigeant",
-      "coalitions": "coalitions",
-      "delay": "retarder, différer",
-      "houthi": "houthi",
-      "strikes": "frappes",
-      "saudi": "saoudien",
-      "arabia": "Arabie",
-      "deadly": "meurtrier, mortel",
-      "attack": "attaque",
-      "aden": "Aden",
-      "yemen": "Yémen",
-      "yemen's": "du Yémen",
-      "houthis": "houthis",
-      "launched": "lancé",
-      "coastguards": "garde-côtes",
-      "carried": "mené, transporté",
-      "seizure": "saisie, confiscation",
-      "weapons": "armes",
-      "shipment": "cargaison, envoi",
-      "destined": "destiné",
-      "them": "eux, leur",
-      "military": "militaire",
-      "arabian": "arabique",
-      "peninsula": "péninsule",
-      "threatens": "menace",
-      "maritime": "maritime",
-      "eastern": "oriental, de l'est",
-      "routes": "routes, voies",
-      "escalation": "escalade",
-      "freight": "fret",
-      "transport": "transport",
-      "reactions": "réactions",
-      "senegal": "Sénégal",
-      "pastef": "Pastef",
-      "cheikh": "Cheikh",
-      "bara": "Bara",
-      "ndiaye": "Ndiaye",
-      "prosecuted": "poursuivi en justice",
-      "defamation": "diffamation",
-      "insult": "outrage, insulte",
-      "senegalese": "sénégalais",
-      "member": "membre, député",
-      "detained": "détenu",
-      "leaving": "quittant, départ",
-      "placed": "placé",
-      "police": "police",
-      "custody": "garde à vue",
-      "insults": "insultes, outrages",
-      "institutional": "institutionnel",
-      "closely": "étroitement, de près",
-      "observers": "observateurs",
-      "gauge": "mesurer, évaluer",
-      "civil": "civile",
-      "liberties": "libertés",
-      "iran": "Iran",
-      "supreme": "suprême",
-      "mojtaba": "Mojtaba",
-      "khamenei": "Khamenei",
-      "rejects": "rejette",
-      "title": "titre",
-      "marja": "marja",
-      "rank": "rang, grade",
-      "shia": "chiite",
-      "clergy": "clergé",
-      "iranian": "iranien",
-      "announced": "annoncé",
-      "turning": "tournant, refusant",
-      "theological": "théologique",
-      "held": "détenu, occupé",
-      "predecessor": "prédécesseur",
-      "structure": "structure",
-      "tehran": "Téhéran",
-      "guides": "oriente, guide",
-      "player": "acteur, joueur",
-      "leader's": "du dirigeant",
-      "choices": "choix",
-      "shape": "façonner, modeler",
-      "medium": "moyen",
-      "africa": "Afrique",
-      "get": "obtenir, accéder",
-      "healthcare": "soins de santé",
-      "broke": "ruiné, fauché",
-      "challenge": "défi",
-      "universal": "universel",
-      "coverage": "couverture",
-      "hundreds": "centaines",
-      "africans": "Africains",
-      "lack": "manquer de",
-      "affordable": "abordable",
-      "poverty": "pauvreté",
-      "pay": "payer",
-      "treatment": "traitement",
-      "rolling": "déploiement",
-      "according": "selon",
-      "care": "soins",
-      "pillar": "pilier",
-      "development": "développement",
-      "african": "africain",
-      "continent": "continent",
-      "effective": "efficace",
-      "insurance": "assurance",
-      "households": "ménages, foyers",
-      "vulnerable": "vulnérable",
-      "shocks": "chocs",
-      "beijing": "Pékin",
-      "american": "américain",
-      "but": "mais",
-      "offers": "offres, propose",
-      "real": "réel, immobilier",
-      "precise": "précis",
-      "provides": "fournit",
-      "large": "grand, important",
-      "share": "part de marché, action",
-      "consumed": "consommé",
-      "supplies": "approvisionnements, fournitures",
-      "presidential": "présidentiel",
-      "election": "élection",
-      "elys": "Élysée",
-      "acknowledges": "reconnaît, admet",
-      "marine": "maritime, Marine",
-      "tondelier": "Tondelier",
-      "vote": "vote, scrutin",
-      "ecologists": "écologistes",
-      "members": "membres, adhérents",
-      "pulling": "tirant, retirant",
-      "voted": "voté",
-      "favour": "faveur",
-      "la": "la",
-      "insoumise": "insoumise",
-      "shifts": "changements, évolutions",
-      "environmental": "environnemental",
-      "policies": "politiques",
-      "balances": "équilibres, soldes",
-      "jean-luc": "Jean-Luc",
-      "m": "M.",
-      "lenchon's": "de Mélenchon",
-      "candidacy": "candidature",
-      "ecologist": "écologiste",
-      "bid": "offre, tentative",
-      "makes": "fait, rend",
-      "alliance": "alliance",
-      "alters": "modifie, altère",
-      "electoral": "électoral",
-      "landscape": "paysage",
-      "business": "affaires, entreprises",
-      "environment": "environnement, climat",
-      "court": "tribunal, cour",
-      "closure": "fermeture",
-      "donald": "Donald",
-      "trump": "Trump",
-      "upmarket": "haut de gamme",
-      "golf": "golf",
-      "course": "parcours, cours",
-      "potomac": "Potomac",
-      "federal": "fédéral",
-      "administration": "administration, gouvernement",
-      "wanted": "recherché, souhaité",
-      "redevelop": "réaménager, restructurer",
-      "highlight": "souligner, mettre en avant",
-      "rulings": "décisions de justice",
-      "land": "foncier, terrain",
-      "management": "gestion, direction",
-      "law": "loi, droit",
-      "prisons": "prisons",
-      "burkina": "Burkina",
-      "faso": "Faso",
-      "those": "ceux, celles",
-      "russia": "Russie",
-      "intriguing": "intrigant",
-      "journey": "parcours, trajet",
-      "finnish": "finlandais",
-      "fighter": "combattant, avion de chasse",
-      "ukraine": "Ukraine",
-      "daniel": "Daniel",
-      "grekin": "Grekin",
-      "fought": "combattu",
-      "arrested": "arrêté",
-      "carrying": "transportant, détenant",
-      "russian": "russe",
-      "passport": "passeport",
-      "handed": "remis, transmis",
-      "moscow": "Moscou",
-      "where": "où",
-      "received": "reçu",
-      "sentence": "peine, condamnation",
-      "unusual": "inhabituel",
-      "reflects": "reflète",
-      "complexity": "complexité",
-      "modern": "moderne",
-      "conflicts": "conflits",
-      "make": "rendre, fabriquer",
-      "cooperation": "coopération",
-      "uncertain": "incertain",
-      "win": "gagner, remporter",
-      "ai": "IA, intelligence artificielle",
-      "relies": "dépend, s'appuie",
-      "opinion": "opinion, avis",
-      "piece": "tribune, article",
-      "gros": "Gros",
-      "reliance": "dépendance",
-      "lead": "mener, avantage",
-      "redirected": "réorienté",
-      "encourages": "encourage, incite",
-      "promote": "promouvoir",
-      "expertise": "expertise, savoir-faire",
-      "manufacturing": "industrie manufacturière",
-      "rivalry": "rivalité, concurrence",
-      "shapes": "façonne, structure",
-      "mastering": "maîtrise",
-      "cutting-edge": "de pointe, innovant",
-      "weapon": "arme, atout",
-      "decarbonise": "décarboner",
-      "district": "urbain, de quartier",
-      "heating": "chauffage",
-      "network": "réseau",
-      "finland": "Finlande",
-      "bets": "parie, mise",
-      "smrs": "SMR, petits réacteurs",
-      "small": "petit, réduit",
-      "reactors": "réacteurs",
-      "develop": "développer",
-      "looking": "cherchant, envisageant",
-      "modular": "modulaire",
-      "want": "vouloir, souhaiter",
-      "transition": "transition",
-      "creates": "crée, génère",
-      "attracts": "attire",
-      "stable": "stable",
-      "low-carbon": "bas-carbone",
-      "three": "trois",
-      "days": "jours",
-      "mourning": "deuil",
-      "begins": "commence",
-      "others": "autres",
-      "accident": "accident",
-      "high": "élevé, haut",
-      "vital": "vital, crucial",
-      "protect": "protéger",
-      "shot": "tir, abattu",
-      "warsaw": "Varsovie",
-      "daughter": "fille",
-      "story": "histoire, reportage",
-      "survivor": "survivant",
-      "nazi": "nazi",
-      "cruelty": "cruauté",
-      "polish": "polonais",
-      "resistance": "résistance",
-      "jolanda": "Jolanda",
-      "survived": "survécu",
-      "firing": "licenciement, tir",
-      "squad": "peloton, équipe",
-      "uprising": "soulèvement, révolte",
-      "publishing": "édition, publication",
-      "keep": "garder, maintenir",
-      "memory": "mémoire",
-      "alive": "vivant, actif",
-      "civilian": "civil",
-      "populations": "populations",
-      "events": "événements",
-      "marco": "Marco",
-      "fuchs": "Fuchs",
-      "satellite": "satellite",
-      "maker": "fabricant, constructeur",
-      "ohb": "OHB",
-      "symbol": "symbole",
-      "germany's": "de l'Allemagne",
-      "space": "spatial, espace",
-      "german": "allemand",
-      "manufacturer": "fabricant, industriel",
-      "gaining": "gagnant, en hausse",
-      "leadership": "leadership, direction",
-      "bremen-based": "basé à Brême",
-      "helping": "aidant, soutenant",
-      "catch": "rattraper, capture",
-      "drives": "stimule, motive",
-      "innovation": "innovation",
-      "high-value": "à forte valeur",
-      "commercial": "commercial",
-      "deals": "accords, contrats",
-      "competition": "concurrence",
-      "position": "position, part",
-      "launches": "lance, lancements"
-     },
-     "expr": {
-      "free trade agreement": "accord de libre-échange",
-      "trade flows": "flux commerciaux",
-      "supply chains": "chaînes d'approvisionnement",
-      "emerging countries": "pays émergents",
-      "enrolment rate": "taux de scolarisation",
-      "high-income country": "pays à revenu supérieur",
-      "funding sources": "sources de capitaux",
-      "data theft": "vol de données",
-      "public finances": "finances publiques",
-      "head of government": "chef du gouvernement",
-      "prime minister": "premier ministre",
-      "tax revenues": "rentrées fiscales",
-      "public spending": "dépenses publiques",
-      "wait-and-see attitude": "attentisme",
-      "domestic market": "marché intérieur",
-      "value-added": "valeur ajoutée",
-      "trade barriers": "barrières commerciales",
-      "labour market": "marché du travail",
-      "social norms": "normes sociales",
-      "town hall": "mairie",
-      "race against time": "course contre la montre",
-      "local authorities": "collectivités locales",
-      "property damage": "dégâts matériels",
-      "emergency aid": "aide d'urgence",
-      "ultra-orthodox": "ultraorthodoxe",
-      "foreign minister": "ministre des affaires étrangères",
-      "arabian peninsula": "péninsule arabique",
-      "trade routes": "routes commerciales",
-      "police custody": "garde à vue",
-      "civil liberties": "libertés publiques",
-      "supreme leader": "guide suprême",
-      "medium term": "moyen terme",
-      "universal health coverage": "couverture santé universelle",
-      "human capital": "capital humain"
-     }
-    }
    }
   },
   "briefs/2026-12-15": {
@@ -9938,6 +9097,243 @@
       "tax competition": "concurrence fiscale",
       "un security council": "conseil de sécurité de l'onu",
       "vote-buying": "achat de voix"
+     }
+    }
+   }
+  },
+  "briefs/2026-12-30": {
+   "ts": 1798595041892,
+   "data": {
+    "date": "2026-12-30",
+    "maj": "2026-12-30, 8 h (heure de Bandung, rédigé par Gemini)",
+    "actu": [
+     {
+      "categorie": "Amérique latine / Europe · Commerce international",
+      "titre": "Tensions commerciales entre le Brésil et l'UE",
+      "resume": "L'Union européenne a interdit les importations de viande et de miel en provenance du Brésil. En réponse, Brasilia dénonce une mesure discriminatoire et prépare des mesures de rétorsion fondées sur la réciprocité. Le gouvernement brésilien affirme vouloir mobiliser tous les recours juridiques pour défendre ses producteurs agricoles.",
+      "enjeu": "Ce différend illustre les barrières non tarifaires qui pèsent sur les échanges mondiaux et sur les chaînes agroalimentaires. Une escalade pourrait perturber les flux commerciaux entre l'Europe et l'un des plus grands marchés émergents.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html"
+      }
+     },
+     {
+      "categorie": "Amériques · Géopolitique",
+      "titre": "Pourparlers entre Washington et La Havane",
+      "resume": "Donald Trump a qualifié d'extrêmement bons les échanges menés par son secrétaire d'État Marco Rubio avec Cuba. Les États-Unis ont transmis leurs conditions au gouvernement cubain tout en maintenant un contact régulier. Cette phase diplomatique intervient après de récentes frappes américaines sur l'île qui avaient suscité de vives réactions internationales.",
+      "enjeu": "L'évolution des relations américano-cubaines conditionne la stabilité régionale et le niveau de risque politique dans la zone Caraïbes. Tout apaisement ou durcissement influencera les cours des matières premières et le sentiment des investisseurs sur les actifs américains.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html"
+      }
+     },
+     {
+      "categorie": "Europe de l'Est · Conflit international",
+      "titre": "Frappes sur Kiev avant la trêve",
+      "resume": "Au moins quatre fortes explosions ont touché la capitale ukrainienne dans la nuit précédant une pause des hostilités. Cette attaque survient juste avant une trêve de quarante-huit heures négociée sous l'égide des États-Unis pour les fêtes du Nouvel An. Le président ukrainien avait alerté sur le risque d'une offensive massive préparée par la Russie avant ce cessez-le-feu.",
+      "enjeu": "La poursuite du conflit ukrainien entretient la volatilité sur les marchés européens et sur le secteur de l'énergie. Les investisseurs surveillent la solidité de ces trêves temporaires pour évaluer le risque géopolitique global.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions"
+      }
+     },
+     {
+      "categorie": "Europe / Asie · Industrie & Tech",
+      "titre": "Huawei met en vente son usine en France",
+      "resume": "Le constructeur de télécommunications chinois Huawei a décidé de céder son usine de cinquante-deux mille mètres carrés située en Alsace. Le groupe prévoyait d'y fabriquer des antennes 4G et 5G pour le marché européen. Face au risque d'une interdiction de ses composants au sein de l'Union européenne, l'entreprise a dû renoncer à ce projet industriel.",
+      "enjeu": "Ce retrait met en lumière la fragmentation croissante du secteur technologique mondial entre l'Occident et les groupes chinois. Pour l'Asie et l'Europe, ces restrictions redéfinissent la localisation des chaînes de production de matériel réseau.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
+      }
+     },
+     {
+      "categorie": "Asie du Sud-Est · Risque politique",
+      "titre": "Crise politique et corruption au Sénat thaïlandais",
+      "resume": "La Cour suprême de Thaïlande a suspendu vingt-cinq sénateurs suspectés d'achats de voix et de fraudes lors des élections de 2024. Le scandale secoue les institutions de Bangkok et menace d'impliquer d'autres membres du pouvoir exécutif. Les organisations non gouvernementales et l'opposition réclament une enquête élargie sur ces pratiques électorales.",
+      "enjeu": "En tant qu'économie clé de l'ASEAN, la Thaïlande voit sa prime de risque politique grimper avec ce scandale. Cette instabilité institutionnelle peut peser sur la confiance des investisseurs internationaux dans la région du Sud-Est asiatique.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-tha%C3%AFlande-un-vaste-scandale-de-corruption-et-fraude-%C3%A9lectorale-vise-de-nombreux-s%C3%A9nateurs-et-le-gouvernement"
+      }
+     }
+    ],
+    "marches": {
+     "titre": "Clôture contrastée entre repli à Wall Street et rebond en Asie",
+     "resume": "Les marchés actions ont évolué en ordre dispersé lors des dernières séances. À Wall Street, le S&P 500 a reculé de 0,34 % à 7 393,40 $ le 29 décembre, tandis que le Nasdaq a cédé 0,61 % à 24 936,33 $ et le Dow Jones a fini stable à 50 455,94 $ (-0,05 %). En Europe, la séance du 28 décembre s'était montrée plus favorable avec une hausse de 0,68 % pour le Stoxx Europe 600 à 661,52 € et de 0,23 % pour le CAC 40 à 8 401,16 €. En Asie le 30 décembre, le Nikkei à Tokyo a fortement progressé de 1,91 % à 61 091,58 JPY et le Kospi a gagné 0,46 % à 5 162,82 KRW, alors que l'IHSG de Jakarta avait terminé en baisse de 0,30 % à 5 173,86 IDR le 28 décembre. Sur les matières premières et les devises, le baril de pétrole Brent a chuté de 4,04 % à 86,51 $, tandis que l'euro s'affiche en repli de 0,46 % face au dollar à 1,0627.",
+     "indices": [
+      {
+       "nom": "CAC 40",
+       "valeur": "8 401,16 €",
+       "variation": "+0,23 %",
+       "note": ""
+      },
+      {
+       "nom": "Stoxx Europe 600",
+       "valeur": "661,52 €",
+       "variation": "+0,68 %",
+       "note": "L'indice européen s'est adjugé 0,68 % à 661,52 € le 28 décembre, portant sa progression sur un mois à 2,74 %."
+      },
+      {
+       "nom": "S&P 500",
+       "valeur": "7 393,40 $",
+       "variation": "−0,34 %",
+       "note": "L'indice phare américain a enregistré un repli de 0,34 % lors de la séance du 29 décembre, s'établissant à 7 393,40 $."
+      },
+      {
+       "nom": "Nasdaq",
+       "valeur": "24 936,33 $",
+       "variation": "−0,61 %",
+       "note": "L'indice technologique a cédé 0,61 % à 24 936,33 $ le 29 décembre, pesé par les prises de bénéfices dans la tech."
+      },
+      {
+       "nom": "Dow Jones",
+       "valeur": "50 455,94 $",
+       "variation": "−0,05 %",
+       "note": ""
+      },
+      {
+       "nom": "Nikkei (Tokyo)",
+       "valeur": "61 091,58 JPY",
+       "variation": "+1,91 %",
+       "note": "La place japonaise a bondi de 1,91 % à 61 091,58 JPY lors de la séance du 30 décembre."
+      },
+      {
+       "nom": "Kospi (Séoul)",
+       "valeur": "5 162,82 KRW",
+       "variation": "+0,46 %",
+       "note": ""
+      },
+      {
+       "nom": "Jakarta (IHSG)",
+       "valeur": "5 173,86 IDR",
+       "variation": "−0,30 %",
+       "note": ""
+      },
+      {
+       "nom": "Pétrole Brent",
+       "valeur": "86,51 $",
+       "variation": "−4,04 %",
+       "note": "Le baril de brut a connu une nette correction de 4,04 % le 30 décembre pour revenir à 86,51 $."
+      },
+      {
+       "nom": "Euro / dollar",
+       "valeur": "1,0627",
+       "variation": "−0,46 %",
+       "note": ""
+      }
+     ],
+     "aSuivre": {
+      "texte": "Les investisseurs surveillent l'application effective de la trêve du Nouvel An en Europe de l'Est ainsi que l'évolution des négociations entre les États-Unis et Cuba. Dans un contexte de volumes réduits pour la fin d'année, tout nouvel obstacle géopolitique ou commercial entre blocs économiques peut amplifier les mouvements de cours sur tes actions et ETF.",
+      "scenarios": {
+       "hausse": "Si le calme géopolitique s'installe et que les tensions commerciales restent cantonnées, alors les marchés actions mondiaux pourraient consolider leurs gains récents.",
+       "baisse": "Si les frappes reprennent massivement ou que les mesures de rétorsion douanières s'étendent, alors l'aversion au risque pourrait faire chuter les indices occidentaux et émergents."
+      }
+     },
+     "concept": {
+      "titre": "Les mesures de rétorsion commerciale",
+      "texte": "Dans le commerce international, des mesures de rétorsion désignent des sanctions douanières ou réglementaires qu'un pays impose en réponse à une mesure jugée déloyale de la part d'un partenaire. Un État commence par restreindre l'entrée de certains produits, souvent pour des motifs sanitaires ou stratégiques. Le partenaire visé réplique alors en taxant ou en interdisant à son tour des importations ciblées pour compenser son préjudice économique. Par exemple, après l'interdiction européenne touchant sa viande et son miel, le Brésil menace d'appliquer le principe de réciprocité contre des produits de l'Union européenne."
+     },
+     "sources": [
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html"
+      },
+      {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html"
+      },
+      {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions"
+      },
+      {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html"
+      },
+      {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-tha%C3%AFlande-un-vaste-scandale-de-corruption-et-fraude-%C3%A9lectorale-vise-de-nombreux-s%C3%A9nateurs-et-le-gouvernement"
+      }
+     ]
+    },
+    "mensuel": null,
+    "en": {
+     "actu": [
+      {
+       "titre": "Trade tensions between Brazil and the EU",
+       "resume": "The European Union has banned imports of meat and honey from Brazil. In response, Brasilia criticises a discriminatory measure and is preparing retaliatory measures based on reciprocity. The Brazilian government says it wants to use all legal remedies to defend its agricultural producers.",
+       "enjeu": "This dispute highlights the non-tariff barriers that affect global trade and agri-food supply chains. An escalation could disrupt trade flows between Europe and one of the largest emerging markets."
+      },
+      {
+       "titre": "Talks between Washington and Havana",
+       "resume": "Donald Trump described the discussions led by his Secretary of State Marco Rubio with Cuba as extremely good. The United States sent its conditions to the Cuban government while maintaining regular contact. This diplomatic phase comes after recent American strikes on the island that sparked strong international reactions.",
+       "enjeu": "The development of US-Cuba relations shapes regional stability and political risk in the Caribbean. Any easing or hardening of tensions will influence commodity prices and investor sentiment on US assets."
+      },
+      {
+       "titre": "Strikes on Kyiv before the truce",
+       "resume": "At least four loud explosions hit the Ukrainian capital during the night before a pause in fighting. This attack comes just before a 48-hour truce brokered by the United States for the New Year holidays. The Ukrainian president had warned about the risk of a massive offensive prepared by Russia before this ceasefire.",
+       "enjeu": "The ongoing Ukrainian conflict maintains volatility across European markets and the energy sector. Investors are watching the strength of these temporary truces to assess global geopolitical risk."
+      },
+      {
+       "titre": "Huawei puts its French factory up for sale",
+       "resume": "Chinese telecoms manufacturer Huawei has decided to sell its 52,000-square-metre factory located in Alsace. The group planned to produce 4G and 5G antennas there for the European market. Facing the risk of a ban on its components within the European Union, the company had to drop this industrial project.",
+       "enjeu": "This withdrawal highlights the growing fragmentation of the global tech sector between the West and Chinese groups. For Asia and Europe, these restrictions reshape where network equipment supply chains are located."
+      },
+      {
+       "titre": "Political crisis and corruption in the Thai Senate",
+       "resume": "Thailand's Supreme Court has suspended 25 senators suspected of vote buying and fraud during the 2024 elections. The scandal shakes Bangkok's institutions and threatens to involve other members of the executive branch. Non-governmental organisations and the opposition demand a broader investigation into these electoral practices.",
+       "enjeu": "As a key ASEAN economy, Thailand is seeing its political risk premium rise with this scandal. This institutional instability could weigh on international investor confidence in Southeast Asia."
+      }
+     ],
+     "marches": {
+      "titre": "Mixed close between a pullback on Wall Street and a rebound in Asia",
+      "resume": "Equity markets showed mixed performances in recent sessions. On Wall Street, the S&P 500 fell 0.34% to $7,393.40 on 29 December, while the Nasdaq lost 0.61% to $24,936.33 and the Dow Jones ended flat at $50,455.94 (-0.05%). In Europe, the 28 December session was more positive, with a 0.68% rise for the Stoxx Europe 600 to €661.52 and 0.23% for the CAC 40 to €8,401.16. In Asia on 30 December, Tokyo's Nikkei rose strongly by 1.91% to JPY 61,091.58 and the Kospi gained 0.46% to KRW 5,162.82, whereas Jakarta's IHSG had ended down 0.30% at IDR 5,173.86 on 28 December. In commodities and currencies, Brent crude oil dropped 4.04% to $86.51, while the euro slipped 0.46% against the dollar to 1.0627.",
+      "aSuivre": {
+       "texte": "Investors are watching the actual implementation of the New Year truce in Eastern Europe, as well as the progress of talks between the United States and Cuba. With low holiday trading volumes, any new geopolitical or trade hurdle between economic blocs could amplify price swings on your shares and ETFs.",
+       "scenarios": {
+        "hausse": "If geopolitical calm sets in and trade tensions remain limited, global stock markets could consolidate their recent gains.",
+        "baisse": "If strikes resume heavily or retaliatory tariffs spread, risk aversion could drag down Western and emerging indices."
+       }
+      },
+      "concept": {
+       "titre": "Trade retaliation measures",
+       "texte": "In international trade, retaliatory measures refer to customs duties or regulatory sanctions that a country imposes in response to an action considered unfair by a partner. A state first restricts the entry of certain goods, often for health or strategic reasons. The targeted partner then responds by taxing or banning selected imports to offset its economic loss. For instance, after the European ban on its meat and honey, Brazil threatens to apply the principle of reciprocity against European Union products."
+      }
+     },
+     "mensuel": null,
+     "gloss": {},
+     "expr": {
+      "retaliatory measures": "mesures de rétorsion",
+      "non-tariff barriers": "barrières non tarifaires",
+      "supply chains": "chaînes d'approvisionnement",
+      "emerging markets": "marchés émergents",
+      "secretary of state": "secrétaire d'État",
+      "international reactions": "réactions internationales",
+      "political risk": "risque politique",
+      "commodity prices": "cours des matières premières",
+      "investor sentiment": "sentiment des investisseurs",
+      "loud explosions": "fortes explosions",
+      "ceasefire": "cessez-le-feu",
+      "geopolitical risk": "risque géopolitique",
+      "put up for sale": "mettre en vente",
+      "network equipment": "matériel réseau",
+      "supreme court": "Cour suprême",
+      "vote buying": "achat de voix",
+      "executive branch": "pouvoir exécutif",
+      "non-governmental organisations": "organisations non gouvernementales",
+      "risk premium": "prime de risque",
+      "institutional instability": "instabilité institutionnelle",
+      "equity markets": "marchés actions",
+      "trading volumes": "volumes d'échange",
+      "price swings": "variations de cours",
+      "risk aversion": "aversion au risque",
+      "customs duties": "droits de douane",
+      "subprime crisis": "crise des subprimes",
+      "business climate": "climat des affaires",
+      "security council": "Conseil de sécurité",
+      "veto power": "droit de veto",
+      "shipping routes": "voies maritimes"
      }
     }
    }
