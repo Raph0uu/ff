@@ -1,11 +1,284 @@
 {
- "maj": "2027-01-01T01:36:54.710Z",
+ "maj": "2027-01-01T09:17:12.151Z",
  "docs": {
   "actu/fil": {
-   "ts": 1798767254980,
+   "ts": 1798794819917,
    "data": {
-    "maj": "vendredi 1 janvier, 8 h 31 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 1 janvier, 16 h 09 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "monde-1t14x69",
+      "ajout": "2027-01-01T16:00",
+      "heure": "16 h 00",
+      "categorie": "Monde",
+      "titre": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
+      "resume": "Depuis l'invasion de l'Ukraine en 2022, les citoyens lituaniens rejoignent massivement l'Union des tireurs pour s'entraîner aux armes. Le même phénomène d'engagement civil est observé dans les deux autres pays baltes face à la menace russe.",
+      "enjeu": "Cette mobilisation montre la persistance du risque géopolitique en Europe de l'Est, ce qui peut influencer les dépenses publiques et la confiance des marchés régionaux. La suite dépendra de l'évolution des tensions militaires avec Moscou.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html"
+      }
+     },
+     {
+      "id": "science-15rmvjh",
+      "ajout": "2027-01-01T16:00",
+      "heure": "16 h 00",
+      "categorie": "Science",
+      "titre": "Réduire le tabac en même temps que l’alcool, un duo gagnant",
+      "resume": "Le Défi de janvier et le Dry January proposent de stopper temporairement l'alcool. Les experts soulignent que coupler cette pause avec une baisse du tabac optimise les gains pour la santé, l'association des deux substances augmentant leur dangerosité.",
+      "enjeu": "Les campagnes de santé publique influent directement sur les habitudes de consommation et les ventes des filières de l'alcool et du tabac. Si ces initiatives s'ancrent durablement, elles pourraient peser sur les revenus de ces géants industriels.",
+      "source": {
+       "titre": "Le Monde — Sciences",
+       "url": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html"
+      }
+     },
+     {
+      "id": "monde-9sjl05",
+      "ajout": "2027-01-01T15:58",
+      "heure": "15 h 58",
+      "categorie": "Monde",
+      "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+      "resume": "Raul Castro s'est exprimé publiquement pour la première fois depuis une récente attaque menée par les États-Unis. Bien qu'il ait quitté la présidence en 2018, l'ancien dirigeant affirme avec assurance que Cuba réussira à surmonter les épreuves.",
+      "enjeu": "Ce regain de tension avec Washington menace la stabilité économique locale et complique les échanges commerciaux dans la zone Caraïbes. La réaction américaine déterminera si les sanctions économiques vont encore se durcir.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html"
+      }
+     },
+     {
+      "id": "france-shoxju",
+      "ajout": "2027-01-01T15:51",
+      "heure": "15 h 51",
+      "categorie": "France",
+      "titre": "Hommage aux victimes de Crans-Montana : une cérémonie de commémoration débute à Grône, en Suisse",
+      "resume": "Un an après le terrible incendie qui a causé la mort de 41 personnes et fait 115 blessés, la Suisse honore les victimes. Une cérémonie de commémoration a été organisée à Grône, marquant un Nouvel An empreint de recueillement.",
+      "enjeu": "Ce type de drame entraîne souvent un renforcement des normes de sécurité pour le secteur touristique et l'hôtellerie en montagne. Les conclusions des enquêtes pourraient impacter les coûts opérationnels et les assurances de ces établissements.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-1vkr9n8",
+      "ajout": "2027-01-01T15:35",
+      "heure": "15 h 35",
+      "categorie": "Monde",
+      "titre": "Cuba \"surmontera tous les obstacles\" : Raul Castro sort de son silence après l'attaque américaine",
+      "resume": "Dans son allocution de Nouvel An, l'ex-président Raul Castro a promis que l'île surmonterait ses difficultés. Cette sortie médiatique fait suite à une opération américaine ayant ciblé le port de La Havane en début de semaine.",
+      "enjeu": "La hausse des frictions géopolitiques autour des infrastructures portuaires cubaines perturbe la logistique maritime et le commerce régional. Une escalade supplémentaire isolerait davantage l'économie de l'île.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine"
+      }
+     },
+     {
+      "id": "france-ceydk7",
+      "ajout": "2027-01-01T15:26",
+      "heure": "15 h 26",
+      "categorie": "France",
+      "titre": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
+      "resume": "Les astronomes utilisent désormais l'intelligence artificielle pour examiner rapidement des millions de clichés captés par les télescopes. Ces outils révèlent des objets célestes inconnus jusqu'ici et pourraient transformer notre vision du cosmos.",
+      "enjeu": "L'usage de l'intelligence artificielle pour analyser de gigantesques volumes de données s'étend à la recherche fondamentale, stimulant les investissements technologiques mondiaux. À terme, ces innovations algorithmiques se diffusent vers l'industrie et le commerce de données.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/galaxies-mysterieuses-et-planetes-naines-l-intelligence-artificielle-revolutionne-l-astronomie_8314524.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-yslq2l",
+      "ajout": "2027-01-01T15:10",
+      "heure": "15 h 10",
+      "categorie": "Monde",
+      "titre": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+      "resume": "De nouveaux tirs et bombardements conduits par l'armée israélienne ont fait 13 morts à Gaza, dont deux mineurs de 4 et 15 ans. Tsahal a indiqué avoir visé des cibles terroristes, sans apporter davantage de précisions.",
+      "enjeu": "La poursuite du conflit au Proche-Orient maintient une instabilité chronique qui pèse sur les routes commerciales et les marchés énergétiques mondiaux. Une extension des frappes risque de bloquer tout espoir d'accord de cessez-le-feu.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html"
+      }
+     },
+     {
+      "id": "monde-1a4idkq",
+      "ajout": "2027-01-01T14:52",
+      "heure": "14 h 52",
+      "categorie": "Monde",
+      "titre": "En direct : la trêve se poursuit en Ukraine, les Russes n'ont quasiment pas progressé en 2026",
+      "resume": "Selon l'AFP et les données de l'ISW, les troupes russes sont restées quasi statiques sur le terrain en 2026. La trêve temporaire mise en place pour le Nouvel An doit prendre fin en soirée, après avoir brièvement calmé les affrontements.",
+      "enjeu": "La stabilité du front et les trêves impactent directement les corridors d'exportation de matières premières, notamment pour les pays importateurs en Asie. La fin de cette pause pourrait relancer immédiatement les hostilités et l'incertitude économique.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026"
+      }
+     },
+     {
+      "id": "conomie-1e9hs0v",
+      "ajout": "2027-01-01T14:18",
+      "heure": "14 h 18",
+      "categorie": "Économie",
+      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul…",
+      "resume": "Le 1er janvier apporte son lot de changements financiers en France avec la hausse du gaz et du passe Navigo, ainsi que le gel des APL. Les impayés de loyer sont plus strictement encadrés et Bercy lance un guichet de régularisation fiscale.",
+      "enjeu": "Ces ajustements tarifaires et fiscaux réduisent le pouvoir d'achat des ménages français, ce qui peut freiner la consommation intérieure. Les entreprises des secteurs du gaz et des transports devront s'adapter à la réaction des usagers.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
+      }
+     },
+     {
+      "id": "monde-17xrpcm",
+      "ajout": "2027-01-01T14:06",
+      "heure": "14 h 06",
+      "categorie": "Monde",
+      "titre": "\"Tous unis par le même drame\" : un an après l'incendie, Crans-Montana entre larmes et recueillement",
+      "resume": "Les proches des victimes et les habitants de Crans-Montana ont partagé une Saint-Sylvestre de deuil avant les commémorations officielles. L'incendie survenu un an plus tôt dans le bar Le Constellation reste au cœur de la mémoire locale.",
+      "enjeu": "La gestion de cette tragédie affecte l'image de la station et rappelle l'importance de la gestion des risques pour les acteurs économiques du tourisme. Le secteur surveille les éventuelles réformes réglementaires qui en découleront.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/europe/20270101-tous-unis-par-le-m%C3%AAme-drame-un-an-apr%C3%A8s-l-incendie-crans-montana-entre-larmes-et-recueillement"
+      }
+     },
+     {
+      "id": "monde-ihg5s1",
+      "ajout": "2027-01-01T14:00",
+      "heure": "14 h 00",
+      "categorie": "Monde",
+      "titre": "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme",
+      "resume": "Face à la poussée des partis eurosceptiques et populistes, l'Union européenne peine de plus en plus à trancher sur les dossiers majeurs. La tenue d'élections dans sept pays membres cette année accentue cette difficulté de gouvernance.",
+      "enjeu": "Le blocage politique européen freine l'adoption de traités commerciaux et de budgets communs, essentiels pour les partenaires économiques mondiaux. Les échéances électorales risquent d'accentuer cette paralysie institutionnelle.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html"
+      }
+     },
+     {
+      "id": "asie-1i7eor2",
+      "ajout": "2027-01-01T13:56",
+      "heure": "13 h 56",
+      "categorie": "Asie",
+      "titre": "Lors de ses vœux du Nouvel An, le président chinois Xi Jinping affiche sa confiance",
+      "resume": "Dans son message du Nouvel An, Xi Jinping a vanté la solidité économique et les avancées technologiques de la Chine. Cette prise de parole confiante intervient avant une année décisive menant au congrès du Parti communiste à l'automne 2027.",
+      "enjeu": "La santé économique et technologique de la Chine est cruciale pour le commerce de toute l'Asie, notamment pour des partenaires régionaux comme l'Indonésie. Les orientations politiques de Pékin guideront la trajectoire des investissements et de la croissance asiatique.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20270101-lors-de-ses-v%C5%93ux-du-nouvel-an-le-pr%C3%A9sident-chinois-xi-jinping-affiche-sa-confiance"
+      }
+     },
+     {
+      "id": "monde-1mlhrr2",
+      "ajout": "2027-01-01T13:50",
+      "heure": "13 h 50",
+      "categorie": "Monde",
+      "titre": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
+      "resume": "Blessés et familles des disparus se sont réunis durant la nuit devant le bar sinistré, transformé en mémorial, à Crans-Montana. Ce recueillement précède la cérémonie protocolaire en hommage aux 41 victimes de la catastrophe.",
+      "enjeu": "Ce drame continue de mobiliser l'attention publique et rappelle la rigueur imposée aux exploitants d'établissements recevant du public. Les décisions judiciaires à venir pourraient redéfinir les responsabilités légales et financières des gérants.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html"
+      }
+     },
+     {
+      "id": "monde-1vw04vj",
+      "ajout": "2027-01-01T13:43",
+      "heure": "13 h 43",
+      "categorie": "Monde",
+      "titre": "En 2027, une élection présidentielle qui crispe la France et l'Europe",
+      "resume": "L'élection présidentielle française de 2027 suscite de vives inquiétudes nationales et européennes en raison de la montée des contestations contre les partis traditionnels. Ce vote pourrait transformer en profondeur l'orientation et l'influence de la France.",
+      "enjeu": "La perspective d'une rupture politique en France crée de l'incertitude sur la future politique budgétaire et commerciale du pays au sein de l'UE. Les investisseurs internationaux surveillent ce risque politique qui pourrait peser sur les marchés européens.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon"
+      }
+     },
+     {
+      "id": "france-ooa3a8",
+      "ajout": "2027-01-01T13:30",
+      "heure": "13 h 30",
+      "categorie": "France",
+      "titre": "Tempête Eric : le Lot placé en vigilance orange \"pluie-inondation\" pour la journée de vendredi, 64 départements en alerte au total",
+      "resume": "La tempête Eric menace la France et entraîne la mise en alerte orange de 64 départements pour divers risques dont le vent et la pluie. Le département du Lot est particulièrement surveillé pour des risques d'inondations ce vendredi.",
+      "enjeu": "Les intempéries majeures peuvent paralyser les réseaux de transport, interrompre les chaînes d'approvisionnement et coûter cher aux assureurs. La multiplication de ces alertes météo teste la résilience des infrastructures économiques locales.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "conomie-jcu6kb",
+      "ajout": "2027-01-01T13:16",
+      "heure": "13 h 16",
+      "categorie": "Économie",
+      "titre": "Ce qui change le 1er janvier pour le budget des ménages",
+      "resume": "Comme chaque début d'année, de nombreux changements financiers entrent en vigueur pour les ménages français. Ils concernent aussi bien la réévaluation du Smic et des retraites que l'évolution des aides sociales et des frais de santé.",
+      "enjeu": "Les modifications simultanées des salaires minimums, impôts et aides sociales redéfinissent le budget disponible pour consommer et épargner. Ces évolutions influencent directement la demande intérieure et les coûts salariaux des entreprises.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html"
+      }
+     },
+     {
+      "id": "france-hqrxjm",
+      "ajout": "2027-01-01T13:04",
+      "heure": "13 h 04",
+      "categorie": "France",
+      "titre": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+      "resume": "L'année 2027 sera marquée par une succession de rendez-vous majeurs, combinant calendrier politique sous tension et compétitions sportives planétaires. Franceinfo a synthétisé les vingt-sept temps forts mondiaux et nationaux à anticiper.",
+      "enjeu": "Ces grands rendez-vous mêlent risques politiques et retombées économiques d'envergure, notamment pour l'événementiel sportif et les échanges internationaux. Les marchés devront naviguer entre ces moments d'incertitude et ces opportunités d'activité.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "conomie-1bmd0yb",
+      "ajout": "2027-01-01T13:00",
+      "heure": "13 h 00",
+      "categorie": "Économie",
+      "titre": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+      "resume": "L'économiste Yanis Varoufakis estime qu'imposer fiscalement les géants technologiques ne suffit plus. Il préconise de transférer une partie de leurs actions dans un fonds public afin de verser un dividende universel aux citoyens.",
+      "enjeu": "Ce débat théorique sur la propriété des grandes entreprises tech questionne le modèle de financement de l'innovation et des marchés d'actions mondiaux. Si de telles politiques étaient discutées au niveau gouvernemental, elles transformeraient la valorisation des géants technologiques.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html"
+      }
+     },
+     {
+      "id": "conomie-mjdd6f",
+      "ajout": "2027-01-01T11:00",
+      "heure": "11 h 00",
+      "categorie": "Économie",
+      "titre": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+      "resume": "Le ministère de l'Économie met en place un guichet spécial pour inciter les contribuables à régulariser leurs avoirs non déclarés, particulièrement en cryptomonnaies. L'État français table sur un milliard d'euros de recettes supplémentaires en un an.",
+      "enjeu": "L'encadrement fiscal des cryptomonnaies s'accélère, ce qui montre que les États cherchent à intégrer ces actifs numériques dans l'économie légale. Pour les investisseurs, cela signifie une surveillance accrue des flux financiers non déclarés.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html"
+      }
+     },
+     {
+      "id": "conomie-cein7g",
+      "ajout": "2027-01-01T11:00",
+      "heure": "11 h 00",
+      "categorie": "Économie",
+      "titre": "Le calendrier des jours fériés en 2027 (et pour les années suivantes)",
+      "resume": "Un outil en ligne permet désormais d'anticiper la disposition des jours fériés pour 2027 et les décennies futures. Il aide les salariés et employeurs à visualiser les ponts possibles pour organiser leurs plannings à l'avance.",
+      "enjeu": "La répartition des jours non travaillés influence la productivité industrielle mais favorise la consommation dans les services et le tourisme. Les entreprises doivent anticiper ces périodes pour planifier leurs activités et leurs flux logistiques.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/le-calendrier-des-jours-feries-en-2027-et-pour-les-annees-suivantes_6827177_4355770.html"
+      }
+     },
+     {
+      "id": "monde-1283153",
+      "ajout": "2027-01-01T07:44",
+      "heure": "7 h 44",
+      "categorie": "Monde",
+      "titre": "La tempête Éric déferle sur la France, appels à la vigilance pour le jour de l'An",
+      "resume": "La tempête Éric frappe le territoire français pour le premier jour de l'année 2027, poussant les autorités à la prudence. Des vents soufflant jusqu'à 130 km/h et de très fortes précipitations sont attendus sur plusieurs régions.",
+      "enjeu": "Les perturbations liées aux tempêtes violentes impactent le commerce de détail et les transports dès l'ouverture de l'année. Les réparations des dégâts matériels vont mobiliser des ressources financières importantes pour les collectivités et les assureurs.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an"
+      }
+     },
      {
       "id": "monde-4wyu8e",
       "ajout": "2027-01-01T05:54",
@@ -251,279 +524,6 @@
       "source": {
        "titre": "franceinfo",
        "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "science-rcc1wz",
-      "ajout": "2026-12-31T22:09",
-      "heure": "22 h 09",
-      "categorie": "Science",
-      "titre": "Deux nouvelles maladies rares seront recherchées lors des dépistages à la naissance en France à partir de septembre 2027",
-      "resume": "La France ajoutera deux nouvelles pathologies métaboliques rares à son programme de dépistage néonatal à partir de septembre 2027. Ces analyses sanguines porteront désormais sur un ensemble de dix-huit maladies dépistées dès la naissance.",
-      "enjeu": "Ce dépistage systématique permet de traiter ces pathologies très tôt pour éviter de lourdes complications de santé. À long terme, ces préventions médicales réduisent les coûts hospitaliers de prise en charge pour le système de santé publique.",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html"
-      }
-     },
-     {
-      "id": "conomie-1mtwslf",
-      "ajout": "2026-12-31T22:00",
-      "heure": "22 h 00",
-      "categorie": "Économie",
-      "titre": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
-      "resume": "Donald Trump a interdit les envois de fonds depuis les États-Unis vers la Somalie au motif de lutter contre le financement du terrorisme. Cette décision prive de nombreuses familles d'un soutien financier essentiel dans un contexte de crise humanitaire.",
-      "enjeu": "Ce blocage menace directement le niveau de vie de millions de foyers somaliens qui dépendent de ces flux de capitaux pour consommer. L'économie somalienne risque de voir émerger des réseaux financiers clandestins plus coûteux et difficiles à contrôler.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html"
-      }
-     },
-     {
-      "id": "conomie-ia3q40",
-      "ajout": "2026-12-31T22:00",
-      "heure": "22 h 00",
-      "categorie": "Économie",
-      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul…",
-      "resume": "Plusieurs réformes entrent en vigueur au 1er janvier en France, dont l'augmentation des prix du gaz et des transports parisiens, ainsi que le gel des aides au logement. De nouvelles règles fiscales et un durcissement des critères d'impayés de loyer s'appliquent aussi.",
-      "enjeu": "Ces hausses de tarifs et réductions de prestations vont peser sur le pouvoir d'achat des ménages français. Cette pression sur le budget quotidien pourrait freiner les dépenses de consommation courante en début d'année.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html"
-      }
-     },
-     {
-      "id": "asie-1jiazif",
-      "ajout": "2026-12-31T20:04",
-      "heure": "20 h 04",
-      "categorie": "Asie",
-      "titre": "Une avocate chinoise soupçonnée d'avoir espionné des diplomates américains au profit de son pays",
-      "resume": "La justice des États-Unis enquête sur une avocate chinoise soupçonnée d'avoir espionné des diplomates américains pour le compte de Pékin. Cette affaire ravive les tensions autour des questions de renseignement et d'espionnage entre les deux pays.",
-      "enjeu": "Cette enquête risque de refroidir encore un peu plus les relations bilatérales entre les deux premières puissances économiques mondiales. Une hausse des méfiances pourrait conduire à des contrôles accrus sur les personnels diplomatiques et les entreprises transfrontalières.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-une-avocate-chinoise-soup%C3%A7onn%C3%A9e-d-avoir-espionn%C3%A9-des-diplomates-am%C3%A9ricains-au-profit-de-son-pays"
-      }
-     },
-     {
-      "id": "asie-1yjs2pe",
-      "ajout": "2026-12-31T19:25",
-      "heure": "19 h 25",
-      "categorie": "Asie",
-      "titre": "Thaïlande: après la découverte de migrants Rohingyas sur une île, le HCR appelle à mieux les protéger",
-      "resume": "Environ 240 migrants rohingyas et bangladais ont été découverts dénutris sur des îles thaïlandaises après plus de deux mois de captivité. Face à cette situation, le HCR demande aux autorités de renforcer la protection de ces réfugiés.",
-      "enjeu": "Cette découverte rappelle la crise migratoire persistante dans le golfe du Bengale et ses routes maritimes en Asie du Sud-Est. La Thaïlande et ses voisins de l'ASEAN vont subir de nouvelles pressions pour coordonner la surveillance côtière et l'accueil humanitaire.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-tha%C3%AFlande-apr%C3%A8s-la-d%C3%A9couverte-de-migrants-rohingyas-sur-une-%C3%AEle-le-hcr-appelle-%C3%A0-mieux-les-prot%C3%A9ger"
-      }
-     },
-     {
-      "id": "monde-2v85a0",
-      "ajout": "2026-12-31T16:00",
-      "heure": "16 h 00",
-      "categorie": "Monde",
-      "titre": "« La non-prolifération des armes de destruction massive reste une norme politique, sociétale et morale puissante à l’échelle mondiale »",
-      "resume": "Une analyse souligne que les traités interdisant les armes de destruction massive conservent une force morale et juridique majeure à l'échelle internationale. L'auteur rappelle que la majorité des pays soutient activement les organes de surveillance de l'ONU.",
-      "enjeu": "Le respect des traités de désarmement conditionne la stabilité géopolitique globale nécessaire au commerce international. La suite montrera si les institutions internationales conservent assez d'autorité pour contraindre les pays tentés de sortir de ce cadre légal.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/idees/article/2026/12/31/la-non-proliferation-des-armes-de-destruction-massive-reste-une-norme-politique-societale-et-morale-puissante-a-l-echelle-mondiale_6826960_3232.html"
-      }
-     },
-     {
-      "id": "science-my4jms",
-      "ajout": "2026-12-31T16:00",
-      "heure": "16 h 00",
-      "categorie": "Science",
-      "titre": "Le gui, ce pique-assiette avec lequel on fête le Jour de l’an",
-      "resume": "« La vie cachée des plantes ». Les boules vertes ornées de perles blanches de ce porte-bonheur pompent la sève des arbres qu’elles parasitent, mais produisent leurs propres sucres, qu’elles ne partagent pas. Un mode de vie aussi fascinant qu’amoral.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/sciences/article/2026/12/31/le-gui-ce-pique-assiette-avec-lequel-on-fete-le-jour-de-l-an_6826958_1650684.html"
-      }
-     },
-     {
-      "id": "monde-1y8w8kq",
-      "ajout": "2026-12-31T15:59",
-      "heure": "15 h 59",
-      "categorie": "Monde",
-      "titre": "Retrait des Casques bleus du Sud-Liban : quelle solution après la Finul ?",
-      "resume": "La Finul, ce sont les yeux et les oreilles des Nations unies au sud du Liban. Mais les autorités libanaises redoutent le départ de cette mission de maintien de la paix de l’ONU après 48 ans de présence. Cela signifie qu’il n’y aurait plus d’acteur extérieur, témoins aux premières loges de la guerre entre Israël et le…",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/focus/20261231-retrait-des-casques-bleus-du-sud-liban-quelle-solution-apr%C3%A8s-la-finul"
-      }
-     },
-     {
-      "id": "france-1njgtx5",
-      "ajout": "2026-12-31T15:43",
-      "heure": "15 h 43",
-      "categorie": "France",
-      "titre": "Le site de traitement des permis de conduire suspendu après une suspicion de cyberattaque",
-      "resume": "A ce stade, aucune exfiltration de données n'a été découverte, a assuré Laurent Nuñez jeudi.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-9new4e",
-      "ajout": "2026-12-31T15:33",
-      "heure": "15 h 33",
-      "categorie": "Monde",
-      "titre": "Début de la trêve du Nouvel An entre l'Ukraine et la Russie après des frappes meurtrières",
-      "resume": "Une trêve de 48 heures négociée sous médiation américaine a débuté mercredi soir entre l'Ukraine et la Russie pour le Nouvel an, après une journée d'échanges de frappes meurtrières. Les précisions d'Emmanuelle Chaze, correspondante de France 24 en Ukraine.",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-l-ukraine-et-la-russie-apr%C3%A8s-des-frappes-meurtri%C3%A8res"
-      }
-     },
-     {
-      "id": "france-1pking3",
-      "ajout": "2026-12-31T14:58",
-      "heure": "14 h 58",
-      "categorie": "France",
-      "titre": "Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés en France, annonce Laurent Nuñez, un peu plus que l'an dernier",
-      "resume": "Trois missions leur sont confiées : la \"sécurisation\" des \"grands rassemblements de personnes dans l'espace public\", la \"lutte contre la délinquance\", et la \"lutte contre les violences urbaines dans certains quartiers\", selon le ministre.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-1t0z519",
-      "ajout": "2026-12-31T14:47",
-      "heure": "14 h 47",
-      "categorie": "Monde",
-      "titre": "En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés",
-      "resume": "L’autocar, qui se rendait en Géorgie, tôt jeudi, pour célébrer le Nouvel An, a dérapé sur une route verglacée, quittant la chaussée.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html"
-      }
-     },
-     {
-      "id": "monde-vcyvub",
-      "ajout": "2026-12-31T14:16",
-      "heure": "14 h 16",
-      "categorie": "Monde",
-      "titre": "Un an après l'incendie meurtrier dans un bar, Crans-Montana rend hommage aux victimes",
-      "resume": "Marquée par le souvenir du drame, la station suisse de Crans-Montana s'apprête à vivre une Saint-Sylvestre particulière. Un an après l'incendie du bar Le Constellation, qui a fait 41 morts et 115 blessés, familles endeuillées, proches et habitants se réuniront jeudi soir pour rendre hommage aux victimes, avant une…",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20261231-suisse-un-an-apr%C3%A8s-incendie-meurtrier-bar-crans-montana-rend-hommage-victimes-constellation"
-      }
-     },
-     {
-      "id": "monde-pqx06t",
-      "ajout": "2026-12-31T14:06",
-      "heure": "14 h 06",
-      "categorie": "Monde",
-      "titre": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines",
-      "resume": "Washington accuse La Havane d’abriter des bases d’espionnage non loin de la Floride. Si un faisceau d’indices suggère le rôle de Pékin dans l’installation de sites d’écoute, rien ne permet de prouver de façon certaine, à ce stade, l’implication directe de la Chine ou de la Russie dans leur utilisation.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html"
-      }
-     },
-     {
-      "id": "monde-10xwvr6",
-      "ajout": "2026-12-31T14:05",
-      "heure": "14 h 05",
-      "categorie": "Monde",
-      "titre": "Premier League : Arsenal reprend le large après sa victoire à Fulham",
-      "resume": "Arsenal s'est imposé sur la pelouse de Fulham (2-1) et a conforté sa place de leader en Premier League. Menés, les Gunners ont renversé la rencontre en première période grâce à des buts d'Hincapié puis de Tzolis. Ils comptent désormais six points d'avance sur Manchester City.",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261231-premier-league-arsenal-reprend-le-large-apr%C3%A8s-sa-victoire-%C3%A0-fulham"
-      }
-     },
-     {
-      "id": "conomie-16lvp2w",
-      "ajout": "2026-12-31T13:31",
-      "heure": "13 h 31",
-      "categorie": "Économie",
-      "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
-      "resume": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026.",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
-      }
-     },
-     {
-      "id": "science-1ugonr9",
-      "ajout": "2026-12-31T13:30",
-      "heure": "13 h 30",
-      "categorie": "Science",
-      "titre": "Les 10 billets du blog « Réalités Biomédicales » les plus lus de 2026",
-      "resume": "Dans ce « top 10 » : un parasite de serpent découvert lors d’une opération, une dent retrouvée dans une paupière, un patient parlant une langue étrangère au réveil d’une anesthésie générale, du Coca-Cola pour dissoudre un fécalome géant. Décidément, la médecine n’en finit pas de nous surprendre !",
-      "enjeu": "",
-      "source": {
-       "titre": "Le Monde — Sciences",
-       "url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/31/les-10-billets-du-blog-realites-biomedicales-les-plus-lus-de-2026_6826950_6579630.html"
-      }
-     },
-     {
-      "id": "monde-1wm61l9",
-      "ajout": "2026-12-31T13:29",
-      "heure": "13 h 29",
-      "categorie": "Monde",
-      "titre": "Cyberattaques : quelques \"gestes barrières\" pour réduire les risques d'intrusion",
-      "resume": "L'année 2026 a été ternie par une succession de cyberattaques, de la commission de la carte d'identité des journalistes professionnels au site de l'Assemblée nationale, en passant par la Direction des finances publiques. Voici quelques bonnes pratiques pour limiter la casse.",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/%C3%A9co-tech/20261231-cyberattaques-quelques-gestes-barri%C3%A8res-r%C3%A9duire-risques-intrusion"
-      }
-     },
-     {
-      "id": "monde-6j9x0e",
-      "ajout": "2026-12-31T13:28",
-      "heure": "13 h 28",
-      "categorie": "Monde",
-      "titre": "La Russie et l'Ukraine échangent 350 prisonniers de guerre de chaque camp",
-      "resume": "La Russie et l'Ukraine ont procédé à un échange de 350 prisonniers de guerre de chaque camp, dans le cadre d'un accord conclu sous médiation américaine en novembre, et impliquant au total 3 404 personnes. La seconde partie de l'échange, comprenant de nouveau 350 personnes de chaque camp, doit avoir lieu jeudi.",
-      "enjeu": "",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-la-russie-et-l-ukraine-%C3%A9changent-350-prisonniers-de-guerre-de-chaque-camp"
-      }
-     },
-     {
-      "id": "france-z3oqdx",
-      "ajout": "2026-12-31T13:17",
-      "heure": "13 h 17",
-      "categorie": "France",
-      "titre": "Tempête Eric : six départements placés en vigilance orange vendredi pour le vent ou la pluie-inondation",
-      "resume": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, accompagnées de fortes vagues.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "france-e8pvl9",
-      "ajout": "2026-12-31T13:05",
-      "heure": "13 h 05",
-      "categorie": "France",
-      "titre": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
-      "resume": "Dominique et Anne-Martine Sanglard ont perdu leur fils de 21 ans dans l'incendie du bar Le Constellation, en Suisse, lors du réveillon du Nouvel An 2026. Ils racontent à franceinfo une année de douleur, de colère, mais aussi de solidarité.",
-      "enjeu": "",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-peut-plus-rien-nous-rendre-un-an-apres-la-mort-de-leo-dans-l-incendie-de-crans-montana-l-impossible-deuil-de-ses-parents_8331675.html#xtor=RSS-3-[lestitres]"
       }
      }
     ],
@@ -4104,10 +4104,276 @@
    }
   },
   "foot/derniere": {
-   "ts": 1798767100520,
+   "ts": 1798794597846,
    "data": {
-    "maj": "vendredi 1 janvier, 8 h 31 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 1 janvier, 16 h 09 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "europe-hgpc6h",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Toujours pisté par Santos mais retenu par Bruno Genesio : où en est la situation d'Emerson, possiblement sur le départ de l'OM ?",
+      "resume": "L'OM et Bruno Genesio tiennent à leur latéral gauche expérimenté. Et se disent sans nouvelle concrète du club brésilien, où l'international italien a été formé à l'adolescence.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Toujours-piste-par-santos-mais-retenu-par-bruno-genesio-ou-en-est-la-situation-d-emerson-possiblement-sur-le-depart-de-l-om/1754089#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-1cx8vu",
+      "date": "2027-01-01",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Transferts : après l'arrêt Lassana Diarra, la FIFA fait évoluer sa réglementation en faveur des joueurs",
+      "resume": "Un peu plus de deux ans après l'arrêt Diarra, la FIFA met en place son nouveau règlement du statut et du transfert des joueurs. Avec quelques avancées notables, même si la révolution imaginée n'aura pas lieu.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Transferts-apres-l-arret-lassana-diarra-la-fifa-fait-evoluer-sa-reglementation-en-faveur-des-joueurs/1754069#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-3ucmzm",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Les 10 événements marquants de 2027 : les Bleues enfin en demi-finales d'une Coupe du monde ?",
+      "resume": "De janvier à décembre, le calendrier sportif de 2027 ne va pas manquer d'événements marquants. La Coupe du monde féminine de football va rythmer l'été et l'équipe de France essaiera de rester le plus longtemps possible au Brésil.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Les-10-evenements-marquants-de-2027-les-bleues-enfin-en-demi-finales-d-une-coupe-du-monde/1754070#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ldc-1q6t5vc",
+      "date": "2027-01-01",
+      "cat": "LDC",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Les 10 événements marquants de 2027 : le PSG va-t-il réaliser la passe de trois en Ligue des champions ?",
+      "resume": "De janvier à décembre, le calendrier sportif de 2027 ne va pas manquer d'événements marquants. Double champion d'Europe en titre, le Paris-Saint-Germain a rendez-vous avec l'histoire le 5 juin prochain à Madrid, pour réaliser un triplé rare dans l'histoire de la Ligue des champions.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Les-10-evenements-marquants-de-2027-le-psg-va-t-il-realiser-la-passe-de-trois-en-ligue-des-champions/1754053#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1id6hwh",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "« From North to South », instantanés d'Angleterre du nord au sud : Guy Stéphan et l'appel de Londres",
+      "resume": "Tout au long de la semaine, partez avec nous en expédition en Angleterre, terre de football par excellence lors des fêtes de fin d'année. Sixième arrêt à Londres, dans les pas de Guy Stéphan, dont le fils Julien est manager de Queens Park Rangers, en Championship.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/-from-north-to-south-instantanes-d-angleterre-du-nord-au-sud-guy-stephan-et-l-appel-de-londres/1754065#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1n6jggg",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Jérémy Jacquet, Thierno Barry, Rayan Cherki... le bulletin de mi-saison des Français de Premier League",
+      "resume": "À mi-chemin de la saison, les Français de Premier League avancent en ordre dispersé. Jérémy Jacquet et Thierno Barry ont pris la lumière, quand d'autres attendent toujours de voir le terrain ou de retrouver leurs jambes.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Jeremy-jacquet-thierno-barry-rayan-cherki-le-bulletin-de-mi-saison-des-francais-de-premier-league/1754067#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-1rt7ewy",
+      "date": "2027-01-01",
+      "cat": "Mercato",
+      "clubs": [
+       "Rennes"
+      ],
+      "fiab": "Officiel",
+      "titre": "Alexis Sanchez bientôt libre, une lessive hivernale à Rennes et les conséquences de la blessure d’Endrick…Les dix rumeurs mercato du…",
+      "resume": "Le mercato d’hiver a officiellement ouvert ses portes dans les principaux championnats européens ce vendredi. Retrouvez les dix rumeurs mercato de ce vendredi avec du mouvement à prévoir chez certains clubs de Ligue 1 ou des équipes de Premier League déjà prêtes à débourser des fortunes pour se…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/alexis-sanchez-bientot-libre-une-lessive-hivernale-a-rennes-et-les-consequences-de-la-blessure-d-endrick-les-dix-rumeurs-mercato-du-vendredi-1er-janvier-2027_AV-202701010157.html"
+      }
+     },
+     {
+      "id": "coach-158lw3o",
+      "date": "2027-01-01",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Hull City à la recherche d'un de ses joueurs: l'ancien marseillais Robinio Vaz est introuvable depuis plusieurs jours",
+      "resume": "En marge du déplacement à Sunderland samedi, Sergej Jakirovic a révélé ne pas savoir où se trouve Robinio Vaz. L'entraîneur de Hull City a précisé ne pas avoir de nouvelles de l'attaquant depuis le 19 décembre.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/hull-city-a-la-recherche-d-un-de-ses-joueurs-l-ancien-marseillais-robinio-vaz-est-introuvable-depuis-plusieurs-jours_AV-202701010156.html"
+      }
+     },
+     {
+      "id": "ligue 1-dynvvu",
+      "date": "2027-01-01",
+      "cat": "Ligue 1",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Ligue 1: Thauvin, Sinayoko, De Lange... qui est le meilleur joueur de la première partie de saison ?",
+      "resume": "L'année 2026 est terminée, place à un premier bilan. Qui sont les joueurs de Ligue 1 qui se sont le plus démarqués sur ce début de saison 2026-2027 ? Les chroniqueurs de l'After ont donné leur Top 3.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-thauvin-sinayoko-de-lange-qui-est-le-meilleur-joueur-de-la-premiere-partie-de-saison_AV-202701010142.html"
+      }
+     },
+     {
+      "id": "europe-17am4y9",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Pourquoi janvier 2027 est un (nouveau) mois sous tension pour les instances du football français",
+      "resume": "Encore une année mouvementée pour le football français? 2027 ne devrait pas faire exception. Plusieurs rendez-vous importants sont programmés dès le mois de janvier et devraient donner le ton des mois à venir au sein des instances. Explications.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/pourquoi-janvier-2027-est-un-nouveau-mois-sous-tension-pour-les-instances-du-football-francais_AN-202701010025.html"
+      }
+     },
+     {
+      "id": "europe-hko7qp",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Marquinhos, Ronaldo, Lewandowski, Olmo... comment les stars du football ont passé le réveillon du Nouvel An",
+      "resume": "Les stars du football ont profité du réveillon du Nouvel An pour passer des moments plus ou moins festifs avec leurs proches, en famille ou entre amis. Petit tour d'horizon.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/marquinhos-ronaldo-lewandowski-olmo-comment-les-stars-du-football-ont-passe-le-reveillon-du-nouvel-an_AV-202701010129.html"
+      }
+     },
+     {
+      "id": "coach-17prbzn",
+      "date": "2027-01-01",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "\"Ça te remet immédiatement dedans\": le sélectionneur de l'Espagne lance déjà le choc de Ligue des nations contre la France",
+      "resume": "Luis de la Fuente s'est exprimé ce jeudi au sujet du prochain quart de finale de Ligue des nations entre l'Espagne et la France. Malgré son statut de champion du monde acquis en 2026, le sélectionneur de la Roja se méfie des Bleus de Zinédine Zidane.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-des-nations/ca-te-remet-immediatement-dedans-le-selectionneur-de-l-espagne-lance-deja-le-choc-de-ligue-des-nations-contre-la-france_AV-202701010127.html"
+      }
+     },
+     {
+      "id": "europe-175nrj",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [
+       "Marseille",
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Sécurité, clarté, résilience: comment Bruno Genesio a libéré le plein potentiel mental de l'OM",
+      "resume": "TRIBUNE. À l’intersaison, le départ de plusieurs cadres laissait présager un déclassement sportif inévitable pour l'OM. Sur le terrain, la réalité est tout autre: en misant sur Bruno Genesio, Marseille ne s’est pas contenté d’attirer un technicien, mais un véritable architecte de la stabilité…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/securite-clarte-resilience-comment-bruno-genesio-a-libere-le-plein-potentiel-mental-de-l-om_AV-202701010015.html"
+      }
+     },
+     {
+      "id": "europe-l2wjz6",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Abderrazak Hamdallah devient le meilleur buteur de l’histoire de la Saudi Pro League",
+      "resume": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5931565352156425169-abderrazak-hamdallah-devient-le-meilleur-buteur-de-lhistoire-de-la-saudi-pro-league"
+      }
+     },
+     {
+      "id": "europe-evneip",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : les premiers mots de la pépite JJ Gabriel",
+      "resume": "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid. À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3353154986824493540-real-madrid-les-premiers-mots-de-la-pepite-jj-gabriel"
+      }
+     },
+     {
+      "id": "mercato-9v2fly",
+      "date": "2027-01-01",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Le montage financier XXL du PSG pour s’offrir Kenan Yildiz",
+      "resume": "Déterminé à s’offrir Kenan Yildiz, le Paris Saint-Germain prépare une offensive financière XXL. Outre une indemnité de transfert qui pourrait atteindre les 100 millions d’euros, le club de la capitale (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a1963218167902351907-le-montage-financier-xxl-du-psg-pour-soffrir-kenan-yildiz"
+      }
+     },
+     {
+      "id": "mercato-9h8mzg",
+      "date": "2027-01-01",
+      "cat": "Mercato",
+      "clubs": [
+       "Real Madrid"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Real Madrid : Kylian Mbappé s’offre une double distinction en Espagne",
+      "resume": "Kylian Mbappé termine l’année 2026 avec deux nouvelles distinctions individuelles. À l’occasion du traditionnel sondage organisé par le quotidien espagnol AS, l’attaquant du Real Madrid a été élu (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6145406604975366386-real-madrid-kylian-mbappe-soffre-une-double-distinction-en-espagne"
+      }
+     },
+     {
+      "id": "europe-mnt4qg",
+      "date": "2027-01-01",
+      "cat": "Europe",
+      "clubs": [
+       "Liverpool"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Aston Villa : Unai Emery dénonce le manque de cohérence de l’arbitrage",
+      "resume": "Unai Emery avait du mal à digérer les décisions arbitrales après la défaite d’Aston Villa face à Liverpool. Interrogé au micro de la BBC dans l’émission Match of the Day, le technicien espagnol a (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8629222667919490193-aston-villa-unai-emery-denonce-le-manque-de-coherence-de-larbitrage"
+      }
+     },
+     {
+      "id": "mercato-1gktsuj",
+      "date": "2027-01-01",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Quel mercato hivernal pour le PSG ?",
+      "resume": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a2639351232033409698-quel-mercato-hivernal-pour-le-psg"
+      }
+     },
      {
       "id": "mercato-1sbgchg",
       "date": "2027-01-01",
@@ -4690,291 +4956,15 @@
        "titre": "RMC Sport — Football",
        "url": "https://rmcsport.bfmtv.com/football/je-ferai-tout-pour-poursuivre-notre-reve-la-douleur-immense-du-frere-de-diogenes-rescape-de-l-accident-du-bateau_AV-202612310056.html"
       }
-     },
-     {
-      "id": "ldc-d4t8ow",
-      "date": "2026-12-31",
-      "cat": "LDC",
-      "clubs": [
-       "Liverpool",
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Liverpool",
-      "resume": "Liverpool est un club de football anglais évoluant en Premier League, situé dans le nord de l'Angleterre et fondé en 1892. Les joueurs sont surnommés les Reds, en référence à la couleur rouge de leur maillot. Jürgen Klopp en est l'entraîneur depuis 2015. Le stade de Liverpool, rival historique de…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/liverpool_DN-202304160355.html"
-      }
-     },
-     {
-      "id": "blessure-1d5fnuo",
-      "date": "2026-12-31",
-      "cat": "Blessure",
-      "clubs": [
-       "Liverpool"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Liverpool: tout juste de retour, Bradley Barcola sort de nouveau blessé",
-      "resume": "Absent lors du dernier match, Bradley Barcola a rejoué mercredi lors de la victoire de Liverpool contre Aston Villa (2-5) avant de quitter le terrain, de nouveau blessé.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/liverpool-tout-juste-de-retour-bradley-barcola-sort-de-nouveau-blesse_AV-202612310034.html"
-      }
-     },
-     {
-      "id": "mercato-12jef6i",
-      "date": "2026-12-31",
-      "cat": "Mercato",
-      "clubs": [
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Mercato OM : la réponse cash de Lorenzi sur la rumeur Ajorque",
-      "resume": "À l’approche de l’ouverture du mercato hivernal, Ludovic Ajorque a notamment été annoncé dans le viseur de l’Olympique de Marseille. Interrogé à ce sujet dans un entretien accordé au Télégramme, (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6301093617370420982-mercato-om-la-reponse-cash-de-lorenzi-sur-la-rumeur-ajorque"
-      }
-     },
-     {
-      "id": "mercato-19uy411",
-      "date": "2026-12-31",
-      "cat": "Mercato",
-      "clubs": [
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Gregory Lorenzi annonce la couleur pour le mercato de l’OM",
-      "resume": "Après un mercato estival sans la moindre recrue en raison de ses graves difficultés financières, l’Olympique de Marseille espère enfin pouvoir se renforcer cet hiver. Grégory Lorenzi, le directeur (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3644132325378000132-gregory-lorenzi-annonce-la-couleur-pour-le-mercato-de-lom"
-      }
-     },
-     {
-      "id": "europe-1vkch0f",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [
-       "Arsenal"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Le RB Leipzig fixe ses exigences pour Antonio Nusa",
-      "resume": "Arsenal devra sortir le chéquier pour s’attacher les services d’Antonio Nusa. Selon les informations de Sky Germany, le RB Leipzig considère toujours son ailier norvégien comme intransférable cet (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a2118001372891065959-le-rb-leipzig-fixe-ses-exigences-pour-antonio-nusa"
-      }
-     },
-     {
-      "id": "europe-1rtay2v",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : Vinicius Jr a pris une décision pour son avenir",
-      "resume": "Déterminé à retrouver sa place de titulaire au Real Madrid, Vinicius Jr a profité de ses vacances pour suivre une préparation physique intensive. Mais le Brésilien se prépare également à un éventuel (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3867331690433288451-real-madrid-vinicius-jr-a-pris-une-decision-pour-son-avenir"
-      }
-     },
-     {
-      "id": "mercato-1kjhszy",
-      "date": "2026-12-31",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Le magnifique geste de Lionel Messi pour une ville argentine sinistrée",
-      "resume": "Lionel Messi s’apprête une nouvelle fois à faire parler sa générosité. À l’occasion des fêtes de Noël, le huituple Ballon d’Or a été touché par la lettre d’Antonella García, une jeune Argentine de 11 (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5066668878573291587-le-magnifique-geste-de-lionel-messi-pour-une-ville-argentine-sinistree"
-      }
-     },
-     {
-      "id": "europe-l0iu3e",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester United"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Manchester United : tout le monde retourne sa veste sur Marcus Rashford",
-      "resume": "Buteur et passeur contre Sunderland ce mercredi soir, Marcus Rashford est en train de retrouver des couleurs avec Manchester United. Le joueur formé à Carrington semble avoir repris confiance sous (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a2161010333312095793-manchester-united-marcus-rashford-est-en-train-de-fermer-des-bouches"
-      }
-     },
-     {
-      "id": "mercato-1ez3fhp",
-      "date": "2026-12-31",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Santos : l’enterrement de Diógenes aura lieu vendredi",
-      "resume": "Le football brésilien s’apprête à rendre un dernier hommage à Diógenes. Décédé à l’âge de 25 ans à la suite d’un tragique accident de bateau survenu mardi à Búzios, le gardien de but de Santos sera (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a7123145838124399529-santos-lenterrement-de-diogenes-aura-lieu-vendredi"
-      }
-     },
-     {
-      "id": "mercato-1avjtc1",
-      "date": "2026-12-31",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "Juventus"
-      ],
-      "fiab": "Rumeur",
-      "titre": "PSG : le dossier Randal Kolo Muani pourrait tout changer pour Kenan Yildiz",
-      "resume": "Prêt à frapper fort pour s’offrir Kenan Yildiz cet hiver, le Paris Saint-Germain dispose d’un précieux levier dans ses négociations avec la Juventus Turin. Le club italien doit encore près de 30 (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8106210513350408543-psg-le-dossier-randal-kolo-muani-pourrait-tout-changer-pour-kenan-yildiz"
-      }
-     },
-     {
-      "id": "europe-1fa1gva",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Gianluigi Buffon reprend ses études à 48 ans",
-      "resume": "Gianluigi Buffon (48 ans) s’est lancé dans un nouveau défi loin du football. Après avoir quitté ses fonctions auprès de la sélection italienne en avril dernier, l’ancien gardien a décidé de reprendre (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8484251731538094895-gianluigi-buffon-reprend-ses-etudes-a-48-ans"
-      }
-     },
-     {
-      "id": "europe-14lsx1l",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Israël : un club visé par une plainte auprès de la FIFA après des chants racistes",
-      "resume": "Les supporters du Beitar Jérusalem sont une nouvelle fois au cœur d’une polémique liée au racisme dans les tribunes. Mardi, lors d’une rencontre de championnat face à Bnei Sakhnin, club basé dans une (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8586478573477921253-israel-un-club-vise-par-une-plainte-aupres-de-la-fifa-apres-des-chants-racistes"
-      }
-     },
-     {
-      "id": "europe-edqnuc",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Pochettino : « Rashford est un joueur exceptionnel »",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-pochettino-rashford-est-un-joueur-exceptionnel/20248470#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "blessure-lgz882",
-      "date": "2026-12-31",
-      "cat": "Blessure",
-      "clubs": [
-       "Liverpool"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Mené 2-0 après quarante minutes, Liverpool s'impose largement face à Aston Villa",
-      "resume": "Les Reds, qui ont joué à onze contre dix pendant plus d'une heure et qui ont perdu Bradley Barcola sur blessure au cours de la seconde période, ont arraché à Villa Park (5-2) trois points qui ressemblent à un miracle tant ils ont été dominés en début de match. Ils sont quatrièmes de Premier League.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Mene-2-0-apres-quarante-minutes-liverpool-s-impose-largement-face-a-aston-villa/1753954#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "ligue 1-1kzwsen",
-      "date": "2026-12-31",
-      "cat": "Ligue 1",
-      "clubs": [
-       "PSG",
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Billets chers ou prix populaires : le dilemme des petits clubs face au PSG, à l'OM et aux cadors de Ligue 1 en Coupe de France",
-      "resume": "Concarneau vend jusqu'à 70 euros ses billets pour la réception du PSG en Coupe de France à Guingamp (9 janvier). D'autres clubs, déjà passés par là, ont fait des choix différents. Tous partagent la même équation : comment rentrer dans ses frais sans faire fuir son public ?",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Billets-chers-ou-prix-populaires-le-dilemme-des-petits-clubs-face-au-psg-a-l-om-et-aux-cadors-de-ligue-1-en-coupe-de-france/1753863#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-1hkpdz2",
-      "date": "2026-12-31",
-      "cat": "Coach",
-      "clubs": [
-       "Chelsea"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Avec Wesley Fofana resté sur le banc, Chelsea déroule à Ipswich grâce à Moisés Caicedo",
-      "resume": "Vainqueurs sans trembler sur la pelouse de Portman Road ce mercredi soir (4-0) lors de la 18e journée de Premier League, Chelsea conclue en beauté l'année 2026. Un succès porté notamment par le doublé de Moisés Caicedo.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Porte-par-moises-caicedo-double-buteur-chelsea-deroule-face-a-ipswich-qui-s-enfonce-en-bas-de-tableau-de-premier-league/1753952#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-18ep4ze",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Pas de foot à la TV le samedi après-midi : pourquoi l'Angleterre continue de ne pas diffuser tous les matches de Premier League",
-      "resume": "En Angleterre, la tradition du « 3 p.m. blackout », l'interdiction de diffuser à la télé des matches de foot le samedi entre 14h45 et 17h15 perdure quelle que soit la division. Mais jusqu'à quand ?",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Medias/Article/Pas-de-football-a-la-tv-le-samedi-apres-midi-pourquoi-l-angleterre-continue-de-ne-pas-diffuser-tous-les-matches-de-premier-league/1751775#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "blessure-m84cqp",
-      "date": "2026-12-31",
-      "cat": "Blessure",
-      "clubs": [
-       "Liverpool"
-      ],
-      "fiab": "Très fiable",
-      "titre": "À peine de retour comme titulaire, Bradley Barcola sort sur blessure avec Liverpool à Aston Villa",
-      "resume": "Bradley Barcola a dû céder sa place à la 70e minute du match de Premier League entre Aston Villa et Liverpool, mercredi. L'ailier français, qui était forfait samedi dernier face à Hull (1-1), a cédé sa place à Federico Chiesa, qui a quelques instants plus tard donné l'avantage aux Reds.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/A-peine-de-retour-bradley-barcola-sort-sur-blessure-avec-liverpool-a-aston-villa/1753949#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-140b4t8",
-      "date": "2026-12-31",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "« Il s'est barré et a abandonné les gens dans l'eau » : les premiers éléments de l'enquête sur la mort de Diogenes accablent le capitaine…",
-      "resume": "C'est pour sauver son bébé tombé à l'eau lors d'une excursion familiale à Buzios que Diogenes, le gardien de Santos, a perdu la vie. Sa mère, son fils, et la nounou de celui-ci se sont également noyés. Le Brésil est sous le choc.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/-il-s-est-barre-et-a-abandonne-les-gens-dans-l-eau-les-premiers-elements-de-l-enquete-sur-la-mort-de-diogenes-accablent-le-capitaine-du-bateau/1753946#at_medium=RSS_feeds"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1798767100520,
+   "ts": 1798794597846,
    "data": {
-    "maj": "vendredi 1 janvier, 8 h 31 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 1 janvier, 16 h 09 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -5002,80 +4992,80 @@
       "nom": "Marchés émergents",
       "quoi": "Les grandes entreprises des pays émergents (Chine, Inde, Taïwan, Corée, Brésil…).",
       "moteurs": "Le dollar, l'économie chinoise, les fabricants de puces asiatiques, les matières premières.",
-      "p1m": -5.67,
+      "p1m": -6.62,
       "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 56,37 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "Dernière séance : −0,63 %. Sur un mois : −5,67 %."
+      "note": "Cours de clôture du 31 décembre : 56,42 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
+      "recent": "Dernière séance : +0,09 %. Sur un mois : −6,62 %."
      },
      {
       "cle": "nvidia",
       "nom": "NVIDIA",
       "quoi": "Le fabricant des puces qui font tourner presque toute l'intelligence artificielle.",
       "moteurs": "Dépenses des géants du cloud, restrictions d'export vers la Chine, confiance dans le boom de l'IA.",
-      "p1m": -10.41,
+      "p1m": -13.93,
       "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 136,67 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −2,46 %. Sur un mois : −10,41 %."
+      "note": "Cours de clôture du 31 décembre : 134,85 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −1,33 %. Sur un mois : −13,93 %."
      },
      {
       "cle": "amazon",
       "nom": "Amazon.com",
       "quoi": "Le géant du commerce en ligne ; l'essentiel de ses bénéfices vient d'AWS, son cloud.",
       "moteurs": "Croissance d'AWS, dépenses en centres de données, consommation.",
-      "p1m": 5.06,
+      "p1m": 2.87,
       "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 271,84 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −0,78 %. Sur un mois : +5,06 %."
+      "note": "Cours de clôture du 31 décembre : 270,02 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −0,67 %. Sur un mois : +2,87 %."
      },
      {
       "cle": "mastercard",
       "nom": "MasterCard",
       "quoi": "Un réseau de paiement qui touche une petite commission sur chaque transaction.",
       "moteurs": "Dépenses des consommateurs, voyages internationaux, réglementation des frais de carte.",
-      "p1m": 1.92,
+      "p1m": 0.33,
       "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 676,52 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −0,97 %. Sur un mois : +1,92 %."
+      "note": "Cours de clôture du 31 décembre : 663,60 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −1,91 %. Sur un mois : +0,33 %."
      },
      {
       "cle": "airliquide",
       "nom": "Air Liquide",
       "quoi": "Le leader mondial des gaz industriels et médicaux.",
       "moteurs": "Activité industrielle mondiale, marges, réputation de valeur solide.",
-      "p1m": -3.04,
-      "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 186,44 € (Yahoo Finance).",
-      "recent": "Dernière séance : +0,24 %. Sur un mois : −3,04 %."
+      "p1m": -3.23,
+      "p1a": 27.56,
+      "note": "Cours de clôture du 31 décembre : 185,84 € (Yahoo Finance).",
+      "recent": "Dernière séance : −0,32 %. Sur un mois : −3,23 %."
      },
      {
       "cle": "meta",
       "nom": "Meta Platforms (A)",
       "quoi": "La maison mère de Facebook, Instagram et WhatsApp ; presque tout vient de la publicité.",
       "moteurs": "Recettes publicitaires, dépenses en IA, réglementation.",
-      "p1m": 11.32,
+      "p1m": 8.51,
       "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 705,19 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −2,34 %. Sur un mois : +11,32 %."
+      "note": "Cours de clôture du 31 décembre : 703,13 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −0,29 %. Sur un mois : +8,51 %."
      },
      {
       "cle": "alphabet",
       "nom": "Alphabet (A)",
       "quoi": "La maison mère de Google, YouTube, Google Cloud et Waymo.",
       "moteurs": "Publicité sur Google face aux assistants IA, Google Cloud, dépenses en puces.",
-      "p1m": -4.44,
+      "p1m": -6.24,
       "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 282,05 $ (Yahoo Finance).",
-      "recent": "Dernière séance : −1,23 %. Sur un mois : −4,44 %."
+      "note": "Cours de clôture du 31 décembre : 281,25 $ (Yahoo Finance).",
+      "recent": "Dernière séance : −0,28 %. Sur un mois : −6,24 %."
      },
      {
       "cle": "asml",
       "nom": "ASML",
       "quoi": "Le fabricant néerlandais des machines qui gravent les puces de pointe.",
       "moteurs": "Commandes de TSMC, Samsung et Intel, restrictions d'export vers la Chine.",
-      "p1m": 5.94,
-      "p1a": null,
-      "note": "Cours de clôture du 30 décembre : 1 294,60 € (Yahoo Finance).",
-      "recent": "Dernière séance : −0,20 %. Sur un mois : +5,94 %."
+      "p1m": 6.08,
+      "p1a": 40.03,
+      "note": "Cours de clôture du 31 décembre : 1 290,20 € (Yahoo Finance).",
+      "recent": "Dernière séance : −0,34 %. Sur un mois : +6,08 %."
      }
     ],
     "sources": [
@@ -5123,16 +5113,16 @@
    }
   },
   "marches/indices": {
-   "ts": 1798767100520,
+   "ts": 1798794597846,
    "data": {
-    "maj": "vendredi 1 janvier, 8 h 31 (heure de Bandung, mise à jour automatique)",
+    "maj": "vendredi 1 janvier, 16 h 09 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
-      "valeur": "8 405,01 €",
-      "variation": "+0,11 %",
-      "date": "2026-12-30",
-      "v": 0.11
+      "valeur": "8 377,92 €",
+      "variation": "−0,32 %",
+      "date": "2026-12-31",
+      "v": -0.32
      },
      {
       "nom": "Stoxx Europe 600",
@@ -5185,36 +5175,36 @@
      },
      {
       "nom": "Pétrole Brent",
-      "valeur": "90,26 $",
-      "variation": "+3,71 %",
+      "valeur": "90,33 $",
+      "variation": "+3,79 %",
       "date": "2026-12-31",
-      "v": 3.71
+      "v": 3.79
      },
      {
       "nom": "Euro / dollar",
-      "valeur": "1,0597",
-      "variation": "−0,30 %",
-      "date": "2026-12-31",
-      "v": -0.3
+      "valeur": "1,0552",
+      "variation": "−0,43 %",
+      "date": "2027-01-01",
+      "v": -0.43
      }
     ]
    }
   },
   "agenda/evenements": {
-   "ts": 1798767100520,
+   "ts": 1798794597846,
    "data": {
     "__enc": 1,
-    "salt": "E+zjBNuNb5c9lGcfvM3lEQ==",
-    "iv": "J8Ju+E19m1DulQb9",
-    "ct": "F/fG8JtXT3lz4uMv+UEGhqVFWR53axlS6X/v2zPXu4mOQe0Y0bXIsdFXDBRj2OH716bzD2doIjyXxQK+DWc6J+BdrVVcVJaaja7/5bDFs67+mCfAXy1PvYh5+tUGaQxSHABiLPdcYvtPlvTPscCkVjsaGE4H1v2fGEF0j+AioJGaI3Nc5g=="
+    "salt": "3A4HR3gQAzyM4eV3lybDeA==",
+    "iv": "Tk5GjJcdrWfBfvkZ",
+    "ct": "xAkLoWix8nJwKOpJyUMhoEW6Af7sAs6kDTFSl+KlAeAV5A5PDCgI4JtxSjjsLO5ncKbp6NvMjsHJK8JlPNtGKYooQzqWSfS3v91oEd3FwP8JdrP9oRu0TcYlyCl/qqccJMPX1iTwAZwu5v1+7narmHdGwB8/L3olKVtAaMrYnaKupJSMHEk="
    }
   },
   "paris/spot": {
-   "ts": 1798767328242,
+   "ts": 1798794893223,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "vendredi 1 janvier 2027 à 02:31",
+    "maj": "vendredi 1 janvier 2027 à 10:10",
     "sources": []
    }
   },
