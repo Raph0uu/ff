@@ -1,11 +1,219 @@
 {
- "maj": "2027-01-02T01:32:06.354Z",
+ "maj": "2027-01-02T09:05:45.074Z",
  "docs": {
   "actu/fil": {
-   "ts": 1798853526354,
+   "ts": 1798880590325,
    "data": {
-    "maj": "samedi 2 janvier, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 2 janvier, 16 h 01 (heure de Bandung, mise à jour automatique)",
     "items": [
+     {
+      "id": "conomie-14jv2zk",
+      "ajout": "2027-01-02T16:00",
+      "heure": "16 h 00",
+      "categorie": "Économie",
+      "titre": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+      "resume": "Les fabricants chinois de smartphones comme Xiaomi et Oppo perdent du terrain en Europe. Cette baisse s'explique par la forte hausse des prix des puces mémoires, très demandées par les centres de données dédiés à l'intelligence artificielle.",
+      "enjeu": "Cette hausse des coûts montre comment l'essor de l'intelligence artificielle perturbe la chaîne d'approvisionnement des géants technologiques asiatiques. Si cette pression persiste, ces marques chinoises pourraient voir leurs marges et leurs exportations mondiales continuer de baisser.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html"
+      }
+     },
+     {
+      "id": "monde-653viw",
+      "ajout": "2027-01-02T15:19",
+      "heure": "15 h 19",
+      "categorie": "Monde",
+      "titre": "Tempête Éric : 13 départements en orange, 350 000 foyers toujours privés d'électricité",
+      "resume": "La vigilance rouge a été levée en Gironde et dans les Landes après le passage de la tempête Éric, mais treize départements restent en vigilance orange. Environ 350 000 foyers sont encore privés d'électricité, principalement en Bourgogne-Franche-Comté.",
+      "enjeu": "Les coupures d'électricité et les dégâts matériels peuvent ralentir localement l'activité économique et les transports en France. La priorité des prochains jours sera la remise en état du réseau et l'évaluation du coût pour les assureurs.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange"
+      }
+     },
+     {
+      "id": "france-1fcseqx",
+      "ajout": "2027-01-02T15:17",
+      "heure": "15 h 17",
+      "categorie": "France",
+      "titre": "Guerre au Moyen-Orient : les Etats-Unis ont ciblé le Guide suprême iranien, Mojtaba Khamenei, selon Donald Trump",
+      "resume": "Donald Trump a affirmé que les frappes menées avec Israël ont ciblé le Guide suprême iranien, Mojtaba Khamenei. Le président américain n'a cependant pas précisé si le dirigeant avait survécu à cette attaque.",
+      "enjeu": "Viser le plus haut dirigeant d'un pays producteur de pétrole fait grimper d'un coup le risque géopolitique mondial. Si sa disparition est confirmée, la gouvernance de l'Iran et la stabilité de toute la région pourraient basculer.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-tnyfry",
+      "ajout": "2027-01-02T14:38",
+      "heure": "14 h 38",
+      "categorie": "Monde",
+      "titre": "Israël : face à l’Iran, la première guerre de Gadi Eisenkot",
+      "resume": "Israël est de nouveau en état d'urgence après une offensive contre Téhéran menée avec un fort soutien de Washington. Cette opération constitue le premier grand test militaire pour le nouveau Premier ministre israélien, Gadi Eisenkot.",
+      "enjeu": "L'évolution de ce conflit au Moyen-Orient influence directement les routes maritimes et les marchés de l'énergie essentiels pour l'Asie. La suite dépendra de la solidité politique du dirigeant israélien et de l'ampleur du soutien militaire américain.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html"
+      }
+     },
+     {
+      "id": "france-10jv1lr",
+      "ajout": "2027-01-02T14:11",
+      "heure": "14 h 11",
+      "categorie": "France",
+      "titre": "Tempête Eric : la Corse passe en vigilance orange “pluie-inondation”, comme la Gironde et les Landes, dont l’alerte rouge a été levée",
+      "resume": "La Corse est passée en vigilance orange pour pluie et inondation, rejoignant la Gironde et les Landes où l'alerte rouge a pris fin. Dans les Alpes, six départements restent également sous surveillance pour neige, verglas et avalanches.",
+      "enjeu": "Les intempéries à répétition perturbent la logistique régionale et pèsent sur les finances publiques locales. Les autorités surveillent désormais le risque de crues et d'avalanches dans les zones encore menacées.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/environnement/meteo/tempete-eric-la-corse-passe-en-vigilance-orange-pluie-inondation-comme-la-gironde-et-les-landes-dont-l-alerte-rouge-a-ete-levee_8353304.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "france-3ilnun",
+      "ajout": "2027-01-02T14:03",
+      "heure": "14 h 03",
+      "categorie": "France",
+      "titre": "\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles…",
+      "resume": "Les villes israéliennes font face à des tirs de missiles après de nouvelles frappes massives menées avec les États-Unis contre l'Iran. Donald Trump a prévenu que les opérations allaient durer et que les négociations étaient abandonnées, tandis que Téhéran riposte aussi dans le Golfe.",
+      "enjeu": "Une guerre prolongée dans le Golfe menace le commerce maritime international et l'approvisionnement énergétique mondial. La fin des pourparlers laisse craindre un cycle d'attaques et de ripostes sans issue diplomatique rapide.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-1m6jtcx",
+      "ajout": "2027-01-02T13:53",
+      "heure": "13 h 53",
+      "categorie": "Monde",
+      "titre": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+      "resume": "L'économiste Joseph Stiglitz alerte sur le risque d'une paralysie politique aux États-Unis après les élections de mi-mandat. Selon lui, ce blocage institutionnel et les tensions actuelles pourraient alimenter plusieurs crises et peser lourdement sur l'économie mondiale.",
+      "enjeu": "Un blocage institutionnel aux États-Unis affaiblirait la première économie mondiale et freinerait le commerce international. Cela pourrait créer une incertitude durable sur les marchés financiers et ralentir la croissance globale.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html"
+      }
+     },
+     {
+      "id": "france-1f6byu",
+      "ajout": "2027-01-02T13:26",
+      "heure": "13 h 26",
+      "categorie": "France",
+      "titre": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+      "resume": "Les États-Unis et Israël ont mené des bombardements massifs sur l'Iran, près d'un an après le début de leur guerre. En réponse, Téhéran a lancé des attaques visant plusieurs pays voisins du Golfe.",
+      "enjeu": "L'extension des frappes aux pays du Golfe met en péril les flux pétroliers dont dépendent fortement les économies asiatiques. Une escalade régionale risque de renchérir les coûts de transport et de déstabiliser les marchés.",
+      "source": {
+       "titre": "franceinfo",
+       "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-[lestitres]"
+      }
+     },
+     {
+      "id": "monde-16oeiwr",
+      "ajout": "2027-01-02T12:54",
+      "heure": "12 h 54",
+      "categorie": "Monde",
+      "titre": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+      "resume": "Donald Trump a annoncé une vaste offensive combinant missiles, frappes aériennes et drones contre l'Iran. En riposte, Téhéran a tiré des missiles vers Israël ainsi que sur les Émirats arabes unis, le Koweït, Bahreïn et l'Arabie saoudite.",
+      "enjeu": "L'implication directe des pays du Golfe dans les ripostes élargit la zone de conflit au cœur des routes commerciales maritimes. Les prochains jours diront si les infrastructures énergétiques de ces pays partenaires seront touchées.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"
+      }
+     },
+     {
+      "id": "monde-b1d955",
+      "ajout": "2027-01-02T12:30",
+      "heure": "12 h 30",
+      "categorie": "Monde",
+      "titre": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas…",
+      "resume": "Depuis le cessez-le-feu de juin 2026, les restes explosifs de la guerre ont provoqué seize accidents, faisant 8 morts et 29 blessés dans le sud du Liban. L'armée libanaise et des ONG tentent de déminer la zone et de sensibiliser la population.",
+      "enjeu": "La présence d'engins non explosés bloque la reprise de l'agriculture, du commerce local et de la reconstruction au Liban. Sans sécurisation rapide des terres, le retour des habitants et la relance économique resteront très limités.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html"
+      }
+     },
+     {
+      "id": "monde-1gix3iv",
+      "ajout": "2027-01-02T12:30",
+      "heure": "12 h 30",
+      "categorie": "Monde",
+      "titre": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
+      "resume": "Les Nations unies traversent une crise historique, rendue visible par leur impuissance face aux conflits à Gaza et en Ukraine. Malgré ces blocages, les partisans du droit international continuent de défendre la coopération entre pays.",
+      "enjeu": "L'affaiblissement de l'ONU fragilise les règles communes qui encadrent les échanges et la paix dans le commerce international. Si le multilatéralisme recule, les relations économiques mondiales risquent de devenir plus instables et fragmentées.",
+      "source": {
+       "titre": "Le Monde — International",
+       "url": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html"
+      }
+     },
+     {
+      "id": "conomie-nfrxhe",
+      "ajout": "2027-01-02T12:30",
+      "heure": "12 h 30",
+      "categorie": "Économie",
+      "titre": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+      "resume": "Après avoir atteint des records en 2025, les cryptomonnaies ont fortement chuté en 2026. Cette baisse s'explique par des failles de sécurité, l'échec de la dérégulation américaine et la concurrence de l'intelligence artificielle.",
+      "enjeu": "Ce plongeon rappelle aux jeunes investisseurs la très forte volatilité des actifs numériques face aux défis techniques et réglementaires. La confiance des marchés dépendra de la capacité du secteur à prouver sa sécurité face aux piratages.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html"
+      }
+     },
+     {
+      "id": "conomie-1yf3k6v",
+      "ajout": "2027-01-02T12:25",
+      "heure": "12 h 25",
+      "categorie": "Économie",
+      "titre": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+      "resume": "L'économiste Nouriel Roubini s'appuie sur la pensée de Marx pour analyser l'essor de l'intelligence artificielle. Il suggère de redistribuer aux citoyens une partie de la valeur créée par l'IA afin d'éviter les dégâts d'un chômage technologique de masse.",
+      "enjeu": "Le remplacement potentiel d'emplois par l'IA pose la question du pouvoir d'achat futur des consommateurs à l'échelle mondiale. Les gouvernements pourraient être amenés à débattre de nouveaux impôts ou de redistribution pour soutenir la demande.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html"
+      }
+     },
+     {
+      "id": "conomie-bwvhx4",
+      "ajout": "2027-01-02T12:20",
+      "heure": "12 h 20",
+      "categorie": "Économie",
+      "titre": "Thomas Piketty : « Une égalisation des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord…",
+      "resume": "L'économiste Thomas Piketty propose d'instaurer un quotient conjugal égalitaire pour rapprocher les revenus des conjoints après impôt. Son idée vise à garantir que chaque membre d'un couple touche le même salaire net chaque mois.",
+      "enjeu": "Modifier les règles fiscales des couples vise à réduire les inégalités financières directes entre les partenaires. Un tel projet nécessiterait des réformes administratives profondes pour changer la redistribution des salaires nets.",
+      "source": {
+       "titre": "Le Monde — Économie",
+       "url": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html"
+      }
+     },
+     {
+      "id": "asie-mdbvoq",
+      "ajout": "2027-01-02T12:01",
+      "heure": "12 h 01",
+      "categorie": "Asie",
+      "titre": "Corée du Sud: les exportations s'envolent grâce à l'essor de l'intelligence artificielle",
+      "resume": "Grâce au boom de l'intelligence artificielle, les exportations de la Corée du Sud ont bondi de plus de 68 % en 2026, un record depuis 53 ans. Le pays profite massivement de la demande mondiale pour ses composants électroniques.",
+      "enjeu": "Ce record confirme la place centrale de l'Asie, et particulièrement de la Corée du Sud, au cœur des chaînes de valeur de la tech mondiale. La suite dépendra de la capacité des fabricants de puces à maintenir cette production face à la demande mondiale.",
+      "source": {
+       "titre": "RFI — Asie-Pacifique",
+       "url": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle"
+      }
+     },
+     {
+      "id": "monde-lebk3g",
+      "ajout": "2027-01-02T08:48",
+      "heure": "8 h 48",
+      "categorie": "Monde",
+      "titre": "Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+      "resume": "Donald Trump ne justifie plus seulement ses frappes en Iran par la menace nucléaire. Il accuse désormais Téhéran de préparer des assassinats de responsables et de développer des armes chimiques.",
+      "enjeu": "L'élargissement des motifs de guerre modifie le cadre géopolitique et rend une sortie de crise diplomatique plus lointaine. Cela augmente l'incertitude pour le commerce international et les routes maritimes de la région.",
+      "source": {
+       "titre": "France 24",
+       "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump"
+      }
+     },
      {
       "id": "monde-1fss2p3",
       "ajout": "2027-01-02T07:35",
@@ -316,214 +524,6 @@
       "source": {
        "titre": "Le Monde — International",
        "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html"
-      }
-     },
-     {
-      "id": "france-shoxju",
-      "ajout": "2027-01-01T15:51",
-      "heure": "15 h 51",
-      "categorie": "France",
-      "titre": "Hommage aux victimes de Crans-Montana : une cérémonie de commémoration débute à Grône, en Suisse",
-      "resume": "Un an après le terrible incendie qui a causé la mort de 41 personnes et fait 115 blessés, la Suisse honore les victimes. Une cérémonie de commémoration a été organisée à Grône, marquant un Nouvel An empreint de recueillement.",
-      "enjeu": "Ce type de drame entraîne souvent un renforcement des normes de sécurité pour le secteur touristique et l'hôtellerie en montagne. Les conclusions des enquêtes pourraient impacter les coûts opérationnels et les assurances de ces établissements.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-1vkr9n8",
-      "ajout": "2027-01-01T15:35",
-      "heure": "15 h 35",
-      "categorie": "Monde",
-      "titre": "Cuba \"surmontera tous les obstacles\" : Raul Castro sort de son silence après l'attaque américaine",
-      "resume": "Dans son allocution de Nouvel An, l'ex-président Raul Castro a promis que l'île surmonterait ses difficultés. Cette sortie médiatique fait suite à une opération américaine ayant ciblé le port de La Havane en début de semaine.",
-      "enjeu": "La hausse des frictions géopolitiques autour des infrastructures portuaires cubaines perturbe la logistique maritime et le commerce régional. Une escalade supplémentaire isolerait davantage l'économie de l'île.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine"
-      }
-     },
-     {
-      "id": "france-ceydk7",
-      "ajout": "2027-01-01T15:26",
-      "heure": "15 h 26",
-      "categorie": "France",
-      "titre": "Galaxies mystérieuses et planètes naines... L'intelligence artificielle révolutionne l'astronomie",
-      "resume": "Les astronomes utilisent désormais l'intelligence artificielle pour examiner rapidement des millions de clichés captés par les télescopes. Ces outils révèlent des objets célestes inconnus jusqu'ici et pourraient transformer notre vision du cosmos.",
-      "enjeu": "L'usage de l'intelligence artificielle pour analyser de gigantesques volumes de données s'étend à la recherche fondamentale, stimulant les investissements technologiques mondiaux. À terme, ces innovations algorithmiques se diffusent vers l'industrie et le commerce de données.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/galaxies-mysterieuses-et-planetes-naines-l-intelligence-artificielle-revolutionne-l-astronomie_8314524.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "monde-yslq2l",
-      "ajout": "2027-01-01T15:10",
-      "heure": "15 h 10",
-      "categorie": "Monde",
-      "titre": "A Gaza, 13 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
-      "resume": "De nouveaux tirs et bombardements conduits par l'armée israélienne ont fait 13 morts à Gaza, dont deux mineurs de 4 et 15 ans. Tsahal a indiqué avoir visé des cibles terroristes, sans apporter davantage de précisions.",
-      "enjeu": "La poursuite du conflit au Proche-Orient maintient une instabilité chronique qui pèse sur les routes commerciales et les marchés énergétiques mondiaux. Une extension des frappes risque de bloquer tout espoir d'accord de cessez-le-feu.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html"
-      }
-     },
-     {
-      "id": "monde-1a4idkq",
-      "ajout": "2027-01-01T14:52",
-      "heure": "14 h 52",
-      "categorie": "Monde",
-      "titre": "En direct : la trêve se poursuit en Ukraine, les Russes n'ont quasiment pas progressé en 2026",
-      "resume": "Selon l'AFP et les données de l'ISW, les troupes russes sont restées quasi statiques sur le terrain en 2026. La trêve temporaire mise en place pour le Nouvel An doit prendre fin en soirée, après avoir brièvement calmé les affrontements.",
-      "enjeu": "La stabilité du front et les trêves impactent directement les corridors d'exportation de matières premières, notamment pour les pays importateurs en Asie. La fin de cette pause pourrait relancer immédiatement les hostilités et l'incertitude économique.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20270101-en-direct-la-tr%C3%AAve-se-pousuit-en-ukraine-les-russes-n-ont-quasiment-pas-progress%C3%A9-en-2026"
-      }
-     },
-     {
-      "id": "conomie-1e9hs0v",
-      "ajout": "2027-01-01T14:18",
-      "heure": "14 h 18",
-      "categorie": "Économie",
-      "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul…",
-      "resume": "Le 1er janvier apporte son lot de changements financiers en France avec la hausse du gaz et du passe Navigo, ainsi que le gel des APL. Les impayés de loyer sont plus strictement encadrés et Bercy lance un guichet de régularisation fiscale.",
-      "enjeu": "Ces ajustements tarifaires et fiscaux réduisent le pouvoir d'achat des ménages français, ce qui peut freiner la consommation intérieure. Les entreprises des secteurs du gaz et des transports devront s'adapter à la réaction des usagers.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
-      }
-     },
-     {
-      "id": "monde-17xrpcm",
-      "ajout": "2027-01-01T14:06",
-      "heure": "14 h 06",
-      "categorie": "Monde",
-      "titre": "\"Tous unis par le même drame\" : un an après l'incendie, Crans-Montana entre larmes et recueillement",
-      "resume": "Les proches des victimes et les habitants de Crans-Montana ont partagé une Saint-Sylvestre de deuil avant les commémorations officielles. L'incendie survenu un an plus tôt dans le bar Le Constellation reste au cœur de la mémoire locale.",
-      "enjeu": "La gestion de cette tragédie affecte l'image de la station et rappelle l'importance de la gestion des risques pour les acteurs économiques du tourisme. Le secteur surveille les éventuelles réformes réglementaires qui en découleront.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/europe/20270101-tous-unis-par-le-m%C3%AAme-drame-un-an-apr%C3%A8s-l-incendie-crans-montana-entre-larmes-et-recueillement"
-      }
-     },
-     {
-      "id": "monde-ihg5s1",
-      "ajout": "2027-01-01T14:00",
-      "heure": "14 h 00",
-      "categorie": "Monde",
-      "titre": "Union européenne : la machine se grippe, sur fond de montée de l’euroscepticisme",
-      "resume": "Face à la poussée des partis eurosceptiques et populistes, l'Union européenne peine de plus en plus à trancher sur les dossiers majeurs. La tenue d'élections dans sept pays membres cette année accentue cette difficulté de gouvernance.",
-      "enjeu": "Le blocage politique européen freine l'adoption de traités commerciaux et de budgets communs, essentiels pour les partenaires économiques mondiaux. Les échéances électorales risquent d'accentuer cette paralysie institutionnelle.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/union-europeenne-la-machine-se-grippe-sur-fond-de-montee-de-l-euroscepticisme_6827282_3210.html"
-      }
-     },
-     {
-      "id": "asie-1i7eor2",
-      "ajout": "2027-01-01T13:56",
-      "heure": "13 h 56",
-      "categorie": "Asie",
-      "titre": "Lors de ses vœux du Nouvel An, le président chinois Xi Jinping affiche sa confiance",
-      "resume": "Dans son message du Nouvel An, Xi Jinping a vanté la solidité économique et les avancées technologiques de la Chine. Cette prise de parole confiante intervient avant une année décisive menant au congrès du Parti communiste à l'automne 2027.",
-      "enjeu": "La santé économique et technologique de la Chine est cruciale pour le commerce de toute l'Asie, notamment pour des partenaires régionaux comme l'Indonésie. Les orientations politiques de Pékin guideront la trajectoire des investissements et de la croissance asiatique.",
-      "source": {
-       "titre": "RFI — Asie-Pacifique",
-       "url": "https://www.rfi.fr/fr/asie-pacifique/20270101-lors-de-ses-v%C5%93ux-du-nouvel-an-le-pr%C3%A9sident-chinois-xi-jinping-affiche-sa-confiance"
-      }
-     },
-     {
-      "id": "monde-1mlhrr2",
-      "ajout": "2027-01-01T13:50",
-      "heure": "13 h 50",
-      "categorie": "Monde",
-      "titre": "A Crans-Montana, un an après le drame, les proches des victimes se sont recueillis durant la nuit, avant une cérémonie officielle vendredi",
-      "resume": "Blessés et familles des disparus se sont réunis durant la nuit devant le bar sinistré, transformé en mémorial, à Crans-Montana. Ce recueillement précède la cérémonie protocolaire en hommage aux 41 victimes de la catastrophe.",
-      "enjeu": "Ce drame continue de mobiliser l'attention publique et rappelle la rigueur imposée aux exploitants d'établissements recevant du public. Les décisions judiciaires à venir pourraient redéfinir les responsabilités légales et financières des gérants.",
-      "source": {
-       "titre": "Le Monde — International",
-       "url": "https://www.lemonde.fr/international/article/2027/01/01/a-crans-montana-un-an-apres-le-drame-les-proches-des-victimes-se-sont-recueillis-durant-la-nuit-avant-une-ceremonie-officielle-vendredi_6827281_3210.html"
-      }
-     },
-     {
-      "id": "monde-1vw04vj",
-      "ajout": "2027-01-01T13:43",
-      "heure": "13 h 43",
-      "categorie": "Monde",
-      "titre": "En 2027, une élection présidentielle qui crispe la France et l'Europe",
-      "resume": "L'élection présidentielle française de 2027 suscite de vives inquiétudes nationales et européennes en raison de la montée des contestations contre les partis traditionnels. Ce vote pourrait transformer en profondeur l'orientation et l'influence de la France.",
-      "enjeu": "La perspective d'une rupture politique en France crée de l'incertitude sur la future politique budgétaire et commerciale du pays au sein de l'UE. Les investisseurs internationaux surveillent ce risque politique qui pourrait peser sur les marchés européens.",
-      "source": {
-       "titre": "France 24",
-       "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon"
-      }
-     },
-     {
-      "id": "france-ooa3a8",
-      "ajout": "2027-01-01T13:30",
-      "heure": "13 h 30",
-      "categorie": "France",
-      "titre": "Tempête Eric : le Lot placé en vigilance orange \"pluie-inondation\" pour la journée de vendredi, 64 départements en alerte au total",
-      "resume": "La tempête Eric menace la France et entraîne la mise en alerte orange de 64 départements pour divers risques dont le vent et la pluie. Le département du Lot est particulièrement surveillé pour des risques d'inondations ce vendredi.",
-      "enjeu": "Les intempéries majeures peuvent paralyser les réseaux de transport, interrompre les chaînes d'approvisionnement et coûter cher aux assureurs. La multiplication de ces alertes météo teste la résilience des infrastructures économiques locales.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-jcu6kb",
-      "ajout": "2027-01-01T13:16",
-      "heure": "13 h 16",
-      "categorie": "Économie",
-      "titre": "Ce qui change le 1er janvier pour le budget des ménages",
-      "resume": "Comme chaque début d'année, de nombreux changements financiers entrent en vigueur pour les ménages français. Ils concernent aussi bien la réévaluation du Smic et des retraites que l'évolution des aides sociales et des frais de santé.",
-      "enjeu": "Les modifications simultanées des salaires minimums, impôts et aides sociales redéfinissent le budget disponible pour consommer et épargner. Ces évolutions influencent directement la demande intérieure et les coûts salariaux des entreprises.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html"
-      }
-     },
-     {
-      "id": "france-hqrxjm",
-      "ajout": "2027-01-01T13:04",
-      "heure": "13 h 04",
-      "categorie": "France",
-      "titre": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
-      "resume": "L'année 2027 sera marquée par une succession de rendez-vous majeurs, combinant calendrier politique sous tension et compétitions sportives planétaires. Franceinfo a synthétisé les vingt-sept temps forts mondiaux et nationaux à anticiper.",
-      "enjeu": "Ces grands rendez-vous mêlent risques politiques et retombées économiques d'envergure, notamment pour l'événementiel sportif et les échanges internationaux. Les marchés devront naviguer entre ces moments d'incertitude et ces opportunités d'activité.",
-      "source": {
-       "titre": "franceinfo",
-       "url": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]"
-      }
-     },
-     {
-      "id": "conomie-1bmd0yb",
-      "ajout": "2027-01-01T13:00",
-      "heure": "13 h 00",
-      "categorie": "Économie",
-      "titre": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
-      "resume": "L'économiste Yanis Varoufakis estime qu'imposer fiscalement les géants technologiques ne suffit plus. Il préconise de transférer une partie de leurs actions dans un fonds public afin de verser un dividende universel aux citoyens.",
-      "enjeu": "Ce débat théorique sur la propriété des grandes entreprises tech questionne le modèle de financement de l'innovation et des marchés d'actions mondiaux. Si de telles politiques étaient discutées au niveau gouvernemental, elles transformeraient la valorisation des géants technologiques.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html"
-      }
-     },
-     {
-      "id": "conomie-mjdd6f",
-      "ajout": "2027-01-01T11:00",
-      "heure": "11 h 00",
-      "categorie": "Économie",
-      "titre": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
-      "resume": "Le ministère de l'Économie met en place un guichet spécial pour inciter les contribuables à régulariser leurs avoirs non déclarés, particulièrement en cryptomonnaies. L'État français table sur un milliard d'euros de recettes supplémentaires en un an.",
-      "enjeu": "L'encadrement fiscal des cryptomonnaies s'accélère, ce qui montre que les États cherchent à intégrer ces actifs numériques dans l'économie légale. Pour les investisseurs, cela signifie une surveillance accrue des flux financiers non déclarés.",
-      "source": {
-       "titre": "Le Monde — Économie",
-       "url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html"
       }
      }
     ],
@@ -4056,9 +4056,9 @@
    }
   },
   "foot/derniere": {
-   "ts": 1798853064703,
+   "ts": 1798880477269,
    "data": {
-    "maj": "samedi 2 janvier, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 2 janvier, 16 h 01 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "id": "europe-1xpcnm7",
@@ -4074,6 +4074,343 @@
       "source": {
        "titre": "RMC Sport — Football",
        "url": "https://rmcsport.bfmtv.com/football/liga/direct-espanyol-fc-barcelone-suivez-le-derby-barcelonais-match-de-la-18e-journee-de-liga-en-live_LS-202701010357.html"
+      }
+     },
+     {
+      "id": "europe-1x4plpp",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [
+       "PSG",
+       "Lens"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Attaquant axial à la « Benzema », ailier percutant, voire milieu : à quel poste Quentin Ndjantou, en feu en décembre, peut-il être le plus…",
+      "resume": "Homme fort de l'attaque parisienne en décembre, le polyvalent talent de 19 ans Quentin Ndjantou a prouvé qu'il pouvait être une solution crédible. Reste à définir à quel poste il serait le plus utile au PSG de 2027, qui commencera l'année par un déplacement à Lens dimanche (20 h 45) ?",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Attaquant-axial-a-la-benzema-ailier-percutant-voire-milieu-a-quel-poste-quentin-ndjantou-en-feu-en-decembre-peut-il-etre-le-plus-utile-au-psg-de-2027/1754166#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1cpfmfe",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Dominic Calvert-Lewin, quand il a choisi de quitter Everton : « Ma famille a reçu des menaces de mort »",
+      "resume": "Après son but contre Everton, son ancien club, vendredi soir, à l'occasion de la victoire de Leeds (3-1), Dominic Calvert-Lewin est revenu sur les menaces subies par ses proches quand il a décidé de quitter les Toffees.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Dominic-calvert-lewin-quand-il-a-choisi-de-quitter-everton-ma-famille-a-recu-des-menaces-de-mort/1754241#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "ligue 1-15rm3jf",
+      "date": "2027-01-02",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Marseille"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Brest-Marseille en Ligue 1 ?",
+      "resume": "Pour le compte de la quinzième journée, Marseille se déplace sur la pelouse de Brest. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-brest-marseille-en-ligue-1/1753982#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-hfa5v0",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [
+       "Barcelone"
+      ],
+      "fiab": "Très fiable",
+      "titre": "À quelle heure et sur quelle chaîne voir Espanyol Barcelone - FC Barcelone en Liga ?",
+      "resume": "Pour le compte de la dix-huitième journée de Liga, le FC Barcelone se déplace sur la pelouse de l'Espanyol. Retrouvez ici toutes les informations concernant la rencontre.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-espanyol-barcelone-fc-barcelone-en-liga/1753977#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-r1sfk7",
+      "date": "2027-01-02",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "Lyon",
+       "Nice"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Que souhaiter à l'OM en 2027 ? « Si je devais choisir, ce serait plutôt un titre », tranche Bruno Genesio",
+      "resume": "Après avoir terminé l'année avec deux succès importants en Ligue 1 face à Nice (1-0) et Lyon (2-1), l'OM a formulé un voeu simple : garder ce cap. Avant, pourquoi pas, de rêver à mieux, comme l'a susurré son entraîneur Bruno Genesio.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Que-souhaiter-a-l-om-en-2027-si-je-devais-choisir-ce-serait-plutot-un-titre-tranche-bruno-genesio/1754202#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "mercato-11abc52",
+      "date": "2027-01-02",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Discussions en cours, offre de prolongation... En fin de contrat, Ludovic Ajorque sera-t-il encore Brestois à l'issue du mercato d'hiver ?",
+      "resume": "Ludovic Ajorque enchaîne les performances abouties avec le Stade Brestois. À bientôt 33 ans et en fin de contrat, l'attaquant réunionnais hésite à prolonger car il sait attiser les convoitises.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Discussions-en-cours-offre-de-prolongation-en-fin-de-contrat-ludovic-ajorque-sera-t-il-encore-brestois-a-l-issue-du-mercato-d-hiver/1754209#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-1jkx6uc",
+      "date": "2027-01-02",
+      "cat": "Coach",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "« On trouve aussi des côtés positifs » : Luka Elsner, entraîneur globe-trotteur passé par Chypre, la France ou la Pologne, évoque le…",
+      "resume": "Passé par Le Havre et Reims en France, Luka Elsner a essentiellement entraîné à l'étranger. Le technicien slovène (44 ans) souligne l'enrichissement que cela représente pour ses proches.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Actualites/Passe-notamment-par-chypre-la-belgique-la-france-ou-encore-la-pologne-luka-elsner-evoque-les-mouvements-incessants-des-entraineurs-on-trouve-aussi-des-cotes-positifs/1753181#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "coach-1xu57wo",
+      "date": "2027-01-02",
+      "cat": "Coach",
+      "clubs": [
+       "Lens"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Un début d'année décisif pour Thorgan Hazard : décevant à Lens depuis son retour dans son club formateur, l'attaquant doit vite rebondir",
+      "resume": "De retour dans son club formateur, le Lensois Thorgan Hazard vit une saison catastrophique. Quasiment pas utilisé par le nouvel entraîneur, Didier Digard, depuis sa nomination le 13 novembre, le Belge doit se relancer. Rien n'est figé, en tout cas, sur sa situation en ce mois de janvier, que Lens…",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/Un-debut-d-annee-decisif-pour-thorgan-hazard-dans-son-club-formateur-decevant-a-lens-depuis-son-retour-l-attaquant-doit-vite-rebondir/1754194#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-1swglja",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "« Pas l'impression qu'on soit un club en crise » : malgré des statistiques inquiétantes, Angers ne veut pas s'affoler",
+      "resume": "À l'image de son directeur sportif, Laurent Boissier, Angers ne veut pas s'attarder sur sa première partie de saison difficile. Mais plutôt regarder devant, sans se plaindre, dans sa quête de maintien. Premier rendez-vous de l'année 2027 à Toulouse samedi (21 heures), pour sortir de la zone rouge.",
+      "source": {
+       "titre": "L'Équipe — Football",
+       "url": "https://www.lequipe.fr/Football/Article/-pas-l-impression-qu-on-soit-un-club-en-crise-malgre-les-chiffres-alarmants-et-les-inquietudes-angers-ne-veut-pas-s-affoler/1754185#at_medium=RSS_feeds"
+      }
+     },
+     {
+      "id": "europe-mj3ixg",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [
+       "PSG",
+       "Barcelone"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Lionel Messi",
+      "resume": "Lionel Andrès Messi Cuccitini, appelé Lionel Messi, évolue comme attaquant au PSG (après avoir fait toute sa carrière à Barcelone) et en équipe nationale argentine. Considéré comme l'un des plus grands joueurs de tous les temps, il est le seul joueur à avoir remporté 7 Ballons d'or. Au-delà de ses…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/lionel-messi_DN-201411260316.html"
+      }
+     },
+     {
+      "id": "europe-1fjpzys",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [
+       "Barça",
+       "Barcelone"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Derby de Barcelone: l'Espanyol fait monter la tension avec une vidéo moqueuse sur les polémiques arbitrales du Barça: de l'affaire Negreira…",
+      "resume": "La rivalité du plus vieux derby d'Espagne ne sera jamais démodée... L'Espanyol Barcelone accueille le Barça ce samedi à 21h et une vidéo promotionnelle diffusée 24 heures avant la rencontre par les Pericos donne déjà le ton: moquerie sur moquerie, l'Espanyol accable son rival historique en pointant…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/derby-de-barcelone-l-espanyol-fait-monter-la-tension-avec-une-video-moqueuse-sur-les-polemiques-arbitrales-du-barca-de-l-affaire-negreira-au-but-de-la-main-de-messi_AN-202701020107.html"
+      }
+     },
+     {
+      "id": "europe-18vsmx0",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Diaz assure que les Bleus \"peuvent rivaliser\" avec l'Espagne en 2027",
+      "resume": "Les Bleus peuvent-ils enfin battre l'Espagne en 2027 ? Kevin Diaz et Maxime Chanot donnent les raisons d'y croire dans l'After Foot.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/equipe-de-france/video-diaz-assure-que-les-bleus-peuvent-rivaliser-avec-l-espagne-en-2027_VN-202701020103.html"
+      }
+     },
+     {
+      "id": "ligue 1-rchqxc",
+      "date": "2027-01-02",
+      "cat": "Ligue 1",
+      "clubs": [
+       "OM"
+      ],
+      "fiab": "Très fiable",
+      "titre": "DIRECT. Brest-OM: suivez le match d'ouverture de la 15e journée de Ligue 1 en live",
+      "resume": "Le millésime 2027 de la Ligue 1 débute dès ce samedi 2 janvier, avec le match d'ouverture de la 15e journée de championnat: il oppose Brest à l'OM. Coup d'envoi à 17h en Bretagne, à suivre dans notre direct commenté sur RMC Sport.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-brest-om-suivez-le-match-d-ouverture-de-la-15e-journee-de-ligue-1-en-live_LS-202701020037.html"
+      }
+     },
+     {
+      "id": "europe-1k5rmg2",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [],
+      "fiab": "Très fiable",
+      "titre": "Leeds: la réponse parfaite de Calvert-Lewin aux supporters d'Everton, qui ont menacé de mort sa famille",
+      "resume": "Buteur avec Leeds contre son ancien club d'Everton, Dominic Calvert-Lewin en a profité pour régler ses comptes avec les supporters des Toffees, qui avaient ciblé son épouse au moment de son départ du club.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/premier-league/leeds-la-reponse-parfaite-de-calvert-lewin-aux-supporters-d-everton-qui-ont-menace-de-mort-sa-famille_AV-202701020097.html"
+      }
+     },
+     {
+      "id": "mercato-3wx1j6",
+      "date": "2027-01-02",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Officiel",
+      "titre": "DIRECT. Mercato: la Juve a fixé le prix de Yildiz",
+      "resume": "Le mercato d'hiver 2027 a officiellement ouvert ses portes le 1er janvier dans plusieurs pays. Suivez dans ce live toutes les rumeurs et les officialisations de transferts.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-31-decembre-2026_LN-202612310087.html"
+      }
+     },
+     {
+      "id": "europe-18vbi20",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [
+       "Barcelone",
+       "Chelsea"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Une étonnante référence au franquisme: Marcos Alonso pris dans une grosse polémique en Espagne",
+      "resume": "L'année 2027 a commencé par une vive polémique pour Marcos Alonso, latéral du Celta passé par Chelsea et Barcelone, qui a formulé ses vœux en reprenant un slogan propre à la dictature franquiste.",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/une-etonnante-reference-au-franquisme-marcos-alonso-pris-dans-une-grosse-polemique-en-espagne_AV-202701020085.html"
+      }
+     },
+     {
+      "id": "mercato-1uf1qb9",
+      "date": "2027-01-02",
+      "cat": "Mercato",
+      "clubs": [
+       "Barcelone"
+      ],
+      "fiab": "Très fiable",
+      "titre": "Espanyol - Barcelone : à quelle heure et sur quelle chaîne regarder le match de Liga en direct ?",
+      "resume": "Le derby barcelonais promet une reprise bouillante en Liga ! Irrésistible avant la trêve hivernale, le FC Barcelone se déplace sur la pelouse de son voisin, l’Espanyol, avec l’ambition de prolonger son impressionnante série de victoires. Voici toutes les informations pour suivre cette rencontre en…",
+      "source": {
+       "titre": "RMC Sport — Football",
+       "url": "https://rmcsport.bfmtv.com/football/liga/espanyol-barcelone-a-quelle-heure-et-sur-quelle-chaine-regarder-le-match-de-liga-en-direct_AN-202701020006.html"
+      }
+     },
+     {
+      "id": "coach-bxewe",
+      "date": "2027-01-02",
+      "cat": "Coach",
+      "clubs": [
+       "OM",
+       "Inter"
+      ],
+      "fiab": "Rumeur",
+      "titre": "La Lazio et Gennaro Gattuso veulent relancer Valentin Barco",
+      "resume": "La Lazio réalise une première partie de saison pleine de prouesses. Leader incontestable de Serie A avec cinq unités d’avance sur l’Inter, le groupe mené par l’ancien entraîneur de l’OM, Gennaro (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a5956674228000522066-la-lazio-et-gennaro-gattuso-veulent-relancer-valentin-barco"
+      }
+     },
+     {
+      "id": "mercato-1b4nci0",
+      "date": "2027-01-02",
+      "cat": "Mercato",
+      "clubs": [],
+      "fiab": "Rumeur",
+      "titre": "Le mystère Robinio Vaz intrigue l’Europe",
+      "resume": "Prêté par l’AS Roma à Hull City, Robinio Vaz est introuvable depuis le 19 décembre selon son entraîneur. En attendant que son avenir s’éclaircisse cet hiver, le mystère autour de l’attaquant français (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a6530745774122640956-le-mystere-robinio-vaz-intrigue-leurope"
+      }
+     },
+     {
+      "id": "ligue 1-tm3dv2",
+      "date": "2027-01-02",
+      "cat": "Ligue 1",
+      "clubs": [
+       "Marseille"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Les dessous de la brouille de Grégory Lorenzi à Brest",
+      "resume": "L’Olympique de Marseille se déplace cet après-midi, 17h, à Brest pour le retour de la Ligue 1 et l’ouverture de la 15ème journée. Une rencontre aux conditions incertaines due à la tempête Eric qui a (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4504683945853566107-les-dessous-de-la-brouille-de-gregory-lorenzi-a-brest"
+      }
+     },
+     {
+      "id": "mercato-oko9gb",
+      "date": "2027-01-02",
+      "cat": "Mercato",
+      "clubs": [
+       "PSG",
+       "Juventus"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Mercato PSG : le nouveau prix fou réclamé par la Juventus pour Kenan Yildiz",
+      "resume": "La Juventus a fait connaître au PSG ses intentions concernant Kenan Yildiz. Les dirigeants italiens attendent désormais un montant entre 120 et 130 millions d’euros, bonus compris (et facilement (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a8117191267583831647-mercato-psg-le-nouveau-prix-fou-reclame-par-la-juventus-pour-kenan-yildiz"
+      }
+     },
+     {
+      "id": "europe-1vh4dfn",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [
+       "Chelsea"
+      ],
+      "fiab": "Rumeur",
+      "titre": "L’AS Roma passe à l’action pour Alejandro Garnacho",
+      "resume": "L’AS Roma accélère sur le dossier Alejandro Garnacho. Comme rapporté par Fabrizio Romano, le club italien a entamé des discussions directes avec Chelsea afin d’étudier la possibilité d’accueillir (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a3724023347402728751-las-roma-passe-a-laction-pour-alejandro-garnacho"
+      }
+     },
+     {
+      "id": "europe-1g7lboq",
+      "date": "2027-01-02",
+      "cat": "Europe",
+      "clubs": [
+       "Manchester United"
+      ],
+      "fiab": "Rumeur",
+      "titre": "Samir Nasri dézingue Manchester United : « la cellule de recrutement est vraiment nulle à ch** »",
+      "resume": "Samir Nasri n’a pas épargné Manchester United. Ce vendredi, l’ancien international français a vivement critiqué la politique sportive des Red Devils, pointant notamment du doigt les lacunes de leur (…)",
+      "source": {
+       "titre": "Foot Mercato",
+       "url": "https://www.footmercato.net/a4831701720271738067-samir-nasri-dezingue-manchester-united-la-cellule-de-recrutement-est-vraiment-nulle-a-ch"
       }
      },
      {
@@ -4583,341 +4920,15 @@
        "titre": "RMC Sport — Football",
        "url": "https://rmcsport.bfmtv.com/football/transferts/alexis-sanchez-bientot-libre-une-lessive-hivernale-a-rennes-et-les-consequences-de-la-blessure-d-endrick-les-dix-rumeurs-mercato-du-vendredi-1er-janvier-2027_AV-202701010157.html"
       }
-     },
-     {
-      "id": "coach-158lw3o",
-      "date": "2027-01-01",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Hull City à la recherche d'un de ses joueurs: l'ancien marseillais Robinio Vaz est introuvable depuis plusieurs jours",
-      "resume": "En marge du déplacement à Sunderland samedi, Sergej Jakirovic a révélé ne pas savoir où se trouve Robinio Vaz. L'entraîneur de Hull City a précisé ne pas avoir de nouvelles de l'attaquant depuis le 19 décembre.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/premier-league/hull-city-a-la-recherche-d-un-de-ses-joueurs-l-ancien-marseillais-robinio-vaz-est-introuvable-depuis-plusieurs-jours_AV-202701010156.html"
-      }
-     },
-     {
-      "id": "ligue 1-dynvvu",
-      "date": "2027-01-01",
-      "cat": "Ligue 1",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Ligue 1: Thauvin, Sinayoko, De Lange... qui est le meilleur joueur de la première partie de saison ?",
-      "resume": "L'année 2026 est terminée, place à un premier bilan. Qui sont les joueurs de Ligue 1 qui se sont le plus démarqués sur ce début de saison 2026-2027 ? Les chroniqueurs de l'After ont donné leur Top 3.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-thauvin-sinayoko-de-lange-qui-est-le-meilleur-joueur-de-la-premiere-partie-de-saison_AV-202701010142.html"
-      }
-     },
-     {
-      "id": "europe-17am4y9",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Pourquoi janvier 2027 est un (nouveau) mois sous tension pour les instances du football français",
-      "resume": "Encore une année mouvementée pour le football français? 2027 ne devrait pas faire exception. Plusieurs rendez-vous importants sont programmés dès le mois de janvier et devraient donner le ton des mois à venir au sein des instances. Explications.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ligue-1/pourquoi-janvier-2027-est-un-nouveau-mois-sous-tension-pour-les-instances-du-football-francais_AN-202701010025.html"
-      }
-     },
-     {
-      "id": "europe-hko7qp",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Marquinhos, Ronaldo, Lewandowski, Olmo... comment les stars du football ont passé le réveillon du Nouvel An",
-      "resume": "Les stars du football ont profité du réveillon du Nouvel An pour passer des moments plus ou moins festifs avec leurs proches, en famille ou entre amis. Petit tour d'horizon.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/marquinhos-ronaldo-lewandowski-olmo-comment-les-stars-du-football-ont-passe-le-reveillon-du-nouvel-an_AV-202701010129.html"
-      }
-     },
-     {
-      "id": "coach-17prbzn",
-      "date": "2027-01-01",
-      "cat": "Coach",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "\"Ça te remet immédiatement dedans\": le sélectionneur de l'Espagne lance déjà le choc de Ligue des nations contre la France",
-      "resume": "Luis de la Fuente s'est exprimé ce jeudi au sujet du prochain quart de finale de Ligue des nations entre l'Espagne et la France. Malgré son statut de champion du monde acquis en 2026, le sélectionneur de la Roja se méfie des Bleus de Zinédine Zidane.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/ligue-des-nations/ca-te-remet-immediatement-dedans-le-selectionneur-de-l-espagne-lance-deja-le-choc-de-ligue-des-nations-contre-la-france_AV-202701010127.html"
-      }
-     },
-     {
-      "id": "europe-175nrj",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [
-       "Marseille",
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Sécurité, clarté, résilience: comment Bruno Genesio a libéré le plein potentiel mental de l'OM",
-      "resume": "TRIBUNE. À l’intersaison, le départ de plusieurs cadres laissait présager un déclassement sportif inévitable pour l'OM. Sur le terrain, la réalité est tout autre: en misant sur Bruno Genesio, Marseille ne s’est pas contenté d’attirer un technicien, mais un véritable architecte de la stabilité…",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/securite-clarte-resilience-comment-bruno-genesio-a-libere-le-plein-potentiel-mental-de-l-om_AV-202701010015.html"
-      }
-     },
-     {
-      "id": "europe-l2wjz6",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Rumeur",
-      "titre": "Abderrazak Hamdallah devient le meilleur buteur de l’histoire de la Saudi Pro League",
-      "resume": "Abderrazak Hamdallah a définitivement inscrit son nom dans la légende du football saoudien. En portant son total à 162 réalisations en Saudi Pro League, l’international marocain est devenu le seul (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a5931565352156425169-abderrazak-hamdallah-devient-le-meilleur-buteur-de-lhistoire-de-la-saudi-pro-league"
-      }
-     },
-     {
-      "id": "europe-evneip",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : les premiers mots de la pépite JJ Gabriel",
-      "resume": "Considéré comme l’un des plus grands talents de sa génération en Angleterre, JJ Gabriel va poursuivre sa progression du côté du Real Madrid. À seulement 16 ans, le jeune prodige, qui faisait jusqu’ici (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a3353154986824493540-real-madrid-les-premiers-mots-de-la-pepite-jj-gabriel"
-      }
-     },
-     {
-      "id": "mercato-9v2fly",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Le montage financier XXL du PSG pour s’offrir Kenan Yildiz",
-      "resume": "Déterminé à s’offrir Kenan Yildiz, le Paris Saint-Germain prépare une offensive financière XXL. Outre une indemnité de transfert qui pourrait atteindre les 100 millions d’euros, le club de la capitale (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a1963218167902351907-le-montage-financier-xxl-du-psg-pour-soffrir-kenan-yildiz"
-      }
-     },
-     {
-      "id": "mercato-9h8mzg",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Real Madrid : Kylian Mbappé s’offre une double distinction en Espagne",
-      "resume": "Kylian Mbappé termine l’année 2026 avec deux nouvelles distinctions individuelles. À l’occasion du traditionnel sondage organisé par le quotidien espagnol AS, l’attaquant du Real Madrid a été élu (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a6145406604975366386-real-madrid-kylian-mbappe-soffre-une-double-distinction-en-espagne"
-      }
-     },
-     {
-      "id": "europe-mnt4qg",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [
-       "Liverpool"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Aston Villa : Unai Emery dénonce le manque de cohérence de l’arbitrage",
-      "resume": "Unai Emery avait du mal à digérer les décisions arbitrales après la défaite d’Aston Villa face à Liverpool. Interrogé au micro de la BBC dans l’émission Match of the Day, le technicien espagnol a (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a8629222667919490193-aston-villa-unai-emery-denonce-le-manque-de-coherence-de-larbitrage"
-      }
-     },
-     {
-      "id": "mercato-1gktsuj",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Quel mercato hivernal pour le PSG ?",
-      "resume": "En janvier 2026, le PSG avait juste saisi l’opportunité Dro Fernandez pour 8 M€. En 2027, c’est un autre type de somme qu’il va falloir sortir pour tenter de récupérer une nouvelle pépite offensive, (…)",
-      "source": {
-       "titre": "Foot Mercato",
-       "url": "https://www.footmercato.net/a2639351232033409698-quel-mercato-hivernal-pour-le-psg"
-      }
-     },
-     {
-      "id": "mercato-1sbgchg",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Des opportunités en or à saisir pour les clubs : le onze des joueurs libres en fin de saison",
-      "resume": "Libres de s'engager là où ils le souhaitent dès le 1er janvier 2027, à six mois de la fin de leur contrat, de nombreux joueurs pourraient changer de club lors du prochain mercato estival. Une opportunité à saisir pour les formations dont l'enveloppe destinée aux transferts n'est pas extensible.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Des-opportunites-en-or-a-saisir-pour-les-clubs-le-onze-des-joueurs-libres-en-fin-de-saison/1753222#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-121dfcb",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [
-       "Manchester City"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Avec son record de matches disputés, où Cherki se situe-t-il parmi les forçats du jeu des dernières décennies ?",
-      "resume": "Avec 74 matches disputés entre Manchester City et la France, Rayan Cherki a été le joueur le plus souvent aligné lors de l'année civile 2026. Mais comment cette mobilisation se traduit-elle en minutes, et que dit-elle de la saison du Français ?",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/Avec-son-record-de-matches-disputes-ou-cherki-se-situe-t-il-parmi-les-forcats-du-jeu-des-dernieres-decennies/1753999#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-9vt32",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Bilan du top 30 des meilleurs espoirs nés en 2008 (1/2) : la marche est haute pour Ahanor et Satpaev",
-      "resume": "Au mois de juin, nous avions établi un top 30 des meilleurs joueurs du monde nés en 2008. La trêve hivernale est l'occasion de dresser un premier bilan, en commençant par les joueurs qui ont vu leur progression ralentir. Demain, retrouvez les confirmations.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Bilan-du-top-30-des-meilleurs-espoirs-nes-en-2008-1-2-la-marche-est-haute-pour-ahanor-et-satpaev/1753945#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "europe-1tky0i5",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Luis Enrique, en mémoire de sa fille Xana",
-      "resume": "",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/explore/video/l-equipe-explore-serie-video-vous-ne-pouvez-pas-comprendre-episode-3-xana/20248375#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "coach-2lbmlg",
-      "date": "2027-01-01",
-      "cat": "Coach",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Souvenirs d'enfance, mobilité 3.0, rapport à son vestiaire, rôle de son psychologue Joaquin Valdes : l'entraîneur du PSG Luis Enrique nous…",
-      "resume": "Dans un passionnant échange diffusé sur Youtube avec des représentants d'un centre de psychologie basé chez lui, à Gijon, et dirigé notamment par son psychologue Joaquin Valdes, l'entraîneur du PSG Luis Enrique dévoile des pans de sa méthode. Une heure d'une grande richesse.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Souvenirs-d-enfance-mobilite-3-0-rapport-a-son-vestiaire-role-de-son-psychologue-joaquin-valdes-l-entraineur-du-psg-luis-enrique-nous-fait-plonger-dans-les-coulisses-de-sa-methode/1754085#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "blessure-17kl79n",
-      "date": "2027-01-01",
-      "cat": "Blessure",
-      "clubs": [
-       "Real Madrid"
-      ],
-      "fiab": "Rumeur",
-      "titre": "Blessé à l'entraînement mercredi, l'attaquant du Real Madrid Endrick absent plusieurs mois ?",
-      "resume": "Endrick s'est blessé à l'entraînement mercredi et souffre d'une fracture du métatarse. L'attaquant brésilien du Real Madrid pourrait manquer le reste de la saison.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Blesse-a-l-entrainement-mercredi-l-attaquant-du-real-madrid-endrick-absent-plusieurs-mois/1754084#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-1ounlep",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [
-       "Real Madrid",
-       "Manchester United"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Le Real Madrid et Manchester United s'accordent sur le transfert de la pépite JJ Gabriel",
-      "resume": "Manchester United et le Real Madrid ont trouvé un accord sur le transfert de JJ Gabriel, 16 ans, considéré comme l'un des talents les plus prometteurs de sa génération.",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Actualites/Le-real-madrid-et-manchester-united-s-accordent-sur-le-transfert-de-la-pepite-jj-gabriel/1754074#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-12osqg2",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "À quelle CAN 2027 s'attendre pour la première en Afrique de l'Est depuis 50 ans ?",
-      "resume": "La Tanzanie, le Kenya et l'Ouganda, qui organisent la prochaine CAN (19 juin-17 juillet), veulent convaincre que tout sera prêt alors que des doutes sont nés au fil des retards accumulés. Où en est donc cette triple candidature alors que les inspecteurs de la CAF se déplaceront fin janvier pour…",
-      "source": {
-       "titre": "L'Équipe — Football",
-       "url": "https://www.lequipe.fr/Football/Article/A-quelle-can-2027-s-attendre-pour-la-premiere-en-afrique-de-l-est-depuis-50-ans/1754049#at_medium=RSS_feeds"
-      }
-     },
-     {
-      "id": "mercato-7ch54f",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [
-       "PSG",
-       "OM"
-      ],
-      "fiab": "Très fiable",
-      "titre": "Yildiz et le PSG, l'avenir de Vinicius, l'OM... Ces gros dossiers qui vont animer le mercato d'hiver",
-      "resume": "Le mercato d'hiver 2027 s'ouvre ce vendredi à minuit. Voici les gros dossiers qui risquent bien d'animer les prochaines semaines.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/yildiz-et-le-psg-l-avenir-de-vinicius-l-om-ces-gros-dossiers-qui-vont-animer-le-mercato-d-hiver_AV-202612310459.html"
-      }
-     },
-     {
-      "id": "mercato-1f8npaa",
-      "date": "2027-01-01",
-      "cat": "Mercato",
-      "clubs": [],
-      "fiab": "Très fiable",
-      "titre": "Van Dijk, De Bruyne, Mateta, Modric, Cristiano Ronaldo: ces joueurs libres de s'engager avec le club de leur choix au 1er janvier",
-      "resume": "Si le 1er janvier marque l'ouverture du marché des transferts, la date offre aussi la possibilité aux joueurs en fin de contrat en juin prochain de s'engager librement avec le club de leur choix. La cuvée 2027 a une sacrée allure.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/transferts/van-dijk-de-bruyne-mateta-modric-cristiano-ronaldo-ces-joueurs-libres-de-s-engager-avec-le-club-de-leur-choix-au-1er-janvier_AV-202612310277.html"
-      }
-     },
-     {
-      "id": "europe-m543r8",
-      "date": "2027-01-01",
-      "cat": "Europe",
-      "clubs": [
-       "PSG"
-      ],
-      "fiab": "Très fiable",
-      "titre": "L'année du football 2026 : \"Un moment fou, un monument...\"L'After rembobine",
-      "resume": "Autour de Carine Galli, Maxime Chanot et Elton Mokolo se sont souvenu(e)s de l'année du football 2026 : de la finale de la CAN au doublé du PSG en passant par le Mondial américain et des matchs intenses, L'After rembobine.",
-      "source": {
-       "titre": "RMC Sport — Football",
-       "url": "https://rmcsport.bfmtv.com/football/video-l-annee-du-football-2026-un-moment-fou-un-monument-l-after-rembobnine_VN-202612310406.html"
-      }
      }
     ],
     "comptes": []
    }
   },
   "perf/derniere": {
-   "ts": 1798853246528,
+   "ts": 1798880477269,
    "data": {
-    "maj": "samedi 2 janvier, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 2 janvier, 16 h 01 (heure de Bandung, mise à jour automatique)",
     "avertissement": "Chiffres calculés automatiquement à partir des cours de clôture, dans la devise de cotation. Ta performance réelle en euros peut différer.",
     "lignes": [
      {
@@ -4928,12 +4939,7 @@
       "p1m": -1.87,
       "p1a": null,
       "note": "Indice de clôture du 31 décembre : 7 265,61 $ (Yahoo Finance).",
-      "recent": "L'indice phare américain a terminé l'année à 7 265,61 points après un recul de 0,90 % lors de la séance du 31 décembre. Sur l'ensemble du dernier mois, sa baisse cumulée ressort à 1,87 %.",
-      "scenarios": {
-       "haussier": "si les tensions internationales retombent et rassurent les intervenants de marché.",
-       "baissier": "si les coûts de l'énergie s'envolent et pèsent sur les perspectives des grandes entreprises américaines.",
-       "surveiller": "la reprise officielle des cotations à Wall Street début janvier après le jour férié."
-      }
+      "recent": "Dernière séance : −0,90 %. Sur un mois : −1,87 %."
      },
      {
       "cle": "stoxx",
@@ -4943,12 +4949,7 @@
       "p1m": 2.15,
       "p1a": 11.79,
       "note": "Indice de clôture du 31 décembre : 662,68 € (Yahoo Finance).",
-      "recent": "Le panier européen a fini la séance du 31 décembre presque inchangé à 662,68 points (-0,05 %). Il affiche une bonne dynamique mensuelle de +2,15 % et une progression annuelle de 11,79 %.",
-      "scenarios": {
-       "haussier": "si la résilience globale des valeurs européennes compense les incertitudes d'approvisionnement en gaz.",
-       "baissier": "si l'embargo sur le GNL russe provoque une hausse trop vive des coûts pour l'industrie du continent.",
-       "surveiller": "l'évolution des tarifs européens de l'énergie suite à l'arrêt des importations de GNL russe."
-      }
+      "recent": "Dernière séance : −0,05 %. Sur un mois : +2,15 %."
      },
      {
       "cle": "emerging",
@@ -4958,12 +4959,7 @@
       "p1m": -6.62,
       "p1a": null,
       "note": "Cours de clôture du 31 décembre : 56,42 $ (Yahoo Finance, ETF iShares MSCI Emerging Markets pris comme repère).",
-      "recent": "L'ETF représentatif a clôturé à 56,42 dollars le 31 décembre sur un petit gain quotidien de 0,09 %. La performance sur le mois écoulé reste en net retrait de 6,62 %.",
-      "scenarios": {
-       "haussier": "si les économies asiatiques confirment leur dynamisme malgré un environnement commercial incertain.",
-       "baissier": "si le ralentissement de l'économie chinoise et la hausse des prix pétroliers freinent la croissance émergente.",
-       "surveiller": "les signaux économiques en provenance de Chine après les annonces de Xi Jinping."
-      }
+      "recent": "Dernière séance : +0,09 %. Sur un mois : −6,62 %."
      },
      {
       "cle": "nvidia",
@@ -4973,12 +4969,7 @@
       "p1m": -13.93,
       "p1a": null,
       "note": "Cours de clôture du 31 décembre : 134,85 $ (Yahoo Finance).",
-      "recent": "L'action du géant des puces a cédé 1,33 % lors de la dernière séance pour finir à 134,85 dollars. Le titre a connu une fin d'année difficile avec une baisse mensuelle de 13,93 %.",
-      "scenarios": {
-       "haussier": "si l'intérêt mondial pour les infrastructures d'intelligence artificielle relance les achats sur le cours.",
-       "baissier": "si le repli général du secteur technologique américain se poursuit face à la montée des risques globaux.",
-       "surveiller": "la réaction du compartiment des semi-conducteurs lors de la réouverture des marchés américains."
-      }
+      "recent": "Dernière séance : −1,33 %. Sur un mois : −13,93 %."
      },
      {
       "cle": "amazon",
@@ -4988,12 +4979,7 @@
       "p1m": 2.87,
       "p1a": null,
       "note": "Cours de clôture du 31 décembre : 270,02 $ (Yahoo Finance).",
-      "recent": "Le distributeur en ligne et spécialiste du cloud a clôturé à 270,02 dollars, enregistrant un repli de 0,67 % le 31 décembre. Sur le mois, l'action conserve une trajectoire favorable avec un gain de 2,87 %.",
-      "scenarios": {
-       "haussier": "si les revenus tirés du commerce en ligne et du cloud restent solides au premier trimestre.",
-       "baissier": "si le renchérissement du baril de pétrole augmente fortement les frais de transport et de livraison du groupe.",
-       "surveiller": "les indicateurs de consommation des ménages au sortir de la période des fêtes."
-      }
+      "recent": "Dernière séance : −0,67 %. Sur un mois : +2,87 %."
      },
      {
       "cle": "mastercard",
@@ -5003,12 +4989,7 @@
       "p1m": 0.33,
       "p1a": null,
       "note": "Cours de clôture du 31 décembre : 663,60 $ (Yahoo Finance).",
-      "recent": "Le réseau de paiement a fléchi de 1,91 % lors de la dernière séance pour atteindre 663,60 dollars. Sur un mois, la performance du titre demeure légèrement positive à +0,33 %.",
-      "scenarios": {
-       "haussier": "si les dépenses des consommateurs et les flux de voyages mondiaux maintiennent un rythme élevé.",
-       "baissier": "si un contexte géopolitique troublé freine les déplacements internationaux et les transactions transfrontalières.",
-       "surveiller": "les tendances sur le volume global des paiements par carte en début d'année."
-      }
+      "recent": "Dernière séance : −1,91 %. Sur un mois : +0,33 %."
      },
      {
       "cle": "airliquide",
@@ -5018,12 +4999,7 @@
       "p1m": -3.23,
       "p1a": 27.56,
       "note": "Cours de clôture du 31 décembre : 185,84 € (Yahoo Finance).",
-      "recent": "Le titre du groupe de gaz industriels s'est établi à 185,84 euros (-0,32 % sur la séance) et recule de 3,23 % sur un mois. Sur l'ensemble de l'année écoulée, sa progression atteint toutefois 27,56 %.",
-      "scenarios": {
-       "haussier": "si l'entreprise parvient à répercuter efficacement les variations de coûts énergétiques dans ses prix de vente.",
-       "baissier": "si les turbulences sur l'approvisionnement gazier en Europe pèsent lourdement sur la demande industrielle.",
-       "surveiller": "l'impact de l'arrêt des livraisons de gaz russe sur les usines partenaires en Europe."
-      }
+      "recent": "Dernière séance : −0,32 %. Sur un mois : −3,23 %."
      },
      {
       "cle": "meta",
@@ -5033,12 +5009,7 @@
       "p1m": 8.51,
       "p1a": null,
       "note": "Cours de clôture du 31 décembre : 703,13 $ (Yahoo Finance).",
-      "recent": "Le cours de Meta a terminé à 703,13 dollars le 31 décembre après une légère baisse journalière de 0,29 %. Le titre affiche une excellente tenue sur un mois avec une avancée de 8,51 %.",
-      "scenarios": {
-       "haussier": "si les recettes publicitaires numériques conservent leur forte dynamique observée en fin d'année.",
-       "baissier": "si la prudence générale sur les actions technologiques déclenche des prises de bénéfices après la hausse mensuelle.",
-       "surveiller": "la tenue des valorisations des géants du web lors des premières séances de janvier."
-      }
+      "recent": "Dernière séance : −0,29 %. Sur un mois : +8,51 %."
      },
      {
       "cle": "alphabet",
@@ -5048,12 +5019,7 @@
       "p1m": -6.24,
       "p1a": null,
       "note": "Cours de clôture du 31 décembre : 281,25 $ (Yahoo Finance).",
-      "recent": "L'action de la maison mère de Google a terminé à 281,25 dollars, marquant un léger repli de 0,28 % sur la séance. La tendance mensuelle est négative, le titre affichant une baisse de 6,24 %.",
-      "scenarios": {
-       "haussier": "si les applications concrètes d'intelligence artificielle et la recherche stimulent à nouveau les revenus.",
-       "baissier": "si la baisse de l'ensemble du secteur de la tech américaine pèse à court terme sur le cours.",
-       "surveiller": "les volumes d'échanges sur les valeurs technologiques à la reprise de Wall Street."
-      }
+      "recent": "Dernière séance : −0,28 %. Sur un mois : −6,24 %."
      },
      {
       "cle": "asml",
@@ -5063,12 +5029,7 @@
       "p1m": 6.08,
       "p1a": 40.03,
       "note": "Cours de clôture du 31 décembre : 1 290,20 € (Yahoo Finance).",
-      "recent": "L'équipementier néerlandais a terminé l'année à 1 290,20 euros (-0,34 % sur la séance), signant un gain mensuel de 6,08 %. Sa performance annuelle s'avère très robuste avec une hausse de 40,03 %.",
-      "scenarios": {
-       "haussier": "si la demande mondiale en machines de gravure avancées pour puces électroniques reste soutenue.",
-       "baissier": "si de nouvelles frictions commerciales ou des tensions géopolitiques limitent ses livraisons mondiales.",
-       "surveiller": "les perspectives du marché asiatique des semi-conducteurs pour le début d'année."
-      }
+      "recent": "Dernière séance : −0,34 %. Sur un mois : +6,08 %."
      }
     ],
     "sources": [
@@ -5116,9 +5077,9 @@
    }
   },
   "marches/indices": {
-   "ts": 1798853064703,
+   "ts": 1798880477269,
    "data": {
-    "maj": "samedi 2 janvier, 8 h 24 (heure de Bandung, mise à jour automatique)",
+    "maj": "samedi 2 janvier, 16 h 01 (heure de Bandung, mise à jour automatique)",
     "items": [
      {
       "nom": "CAC 40",
@@ -5194,20 +5155,20 @@
    }
   },
   "agenda/evenements": {
-   "ts": 1798853064703,
+   "ts": 1798880477269,
    "data": {
     "__enc": 1,
-    "salt": "ljFzSdhFH2k2HgMDhPtZCw==",
-    "iv": "6LO/92Qk0+ftXXq+",
-    "ct": "sIwQg2q5aDot5k1c5y0Ccpjql4RJtcGi6AXRQer7N0YV1Pp3ApZ3yJrs2c87d+RRCrKUtUPziYXX3tm/fJ4snIBfFnYjSdFSDmZsUrKV8LdWgAKO2PMAxe5iERVEvUHrZHx2bHFdfhNbWkvuwYTXmqIr5QK85ZR2BOoZnoE1KR7Mlhc="
+    "salt": "9nIyxfDumJWPFRIzm1awbg==",
+    "iv": "jtwIkWRBEC+qlddO",
+    "ct": "3PneOP8w2f6NG2xP8Jo2TOnqPTGGRmSsg7VqEnacM+hq7dGhJ+KTxPQLos83Do2MwnWOlV2aBrvbfuBumEUUl+uRMcH3xAbGocUvssncThlFtUrX1AZ87wWcUjT2IW3cyI8Fug8tJx2jUF264EXeV2l4ye7kVh49u45e/sjAd4FCl3wG"
    }
   },
   "paris/spot": {
-   "ts": 1798853454799,
+   "ts": 1798880663644,
    "data": {
     "aucun": true,
     "message": "Spot indisponible cette fois (quota Gemini atteint pour le moment).",
-    "maj": "samedi 2 janvier 2027 à 02:24",
+    "maj": "samedi 2 janvier 2027 à 10:01",
     "sources": []
    }
   },
